@@ -5,367 +5,534 @@
       "ai": true,
       "articles": 5,
       "category": "business",
-      "extended_summary": "California voters rejected Proposition 40 on Nov. 3, defeating a one-time 5% tax on the state's roughly 200 billionaires after opponents spent about $378 million. While Sen. Bernie Sanders and Rep. Ro Khanna push the Make Billionaires Pay Their Fair Share Act in Congress—imposing a 5% annual tax on Americans worth more than $1 billion, targeting 938 billionaires—tax expert Peter Barnes argues against billionaire-only taxes. Barnes, a former Treasury and General Electric tax counsel, proposes instead a U.S. wealth tax of about 0.5% applied to households with $10 million to $15 million or more in wealth. He argues a lower rate on a broader base is fairer and more workable, noting wealthy households may hold illiquid assets. He also insists any wealth tax must be national, as no single state can succeed when wealthy residents can relocate.",
+      "extended_summary": "The European Union has institutionalized mechanisms to pressure left-wing governments through financial markets rather than direct confrontation. Article 63 of the Treaty on the Functioning of the European Union enshrines the free movement of capital, conferring on investors the power to veto national economic policies through market reactions. When governments deviate from neoliberal norms, investors sell bonds, prices fall, and yields rise to punishing levels that make economic policy untenable. This system of organized pressure was applied to Greece, forcing the country to submit to whatever torment was required. A potential left-wing government in France would face identical treatment, leaving only three options: submission, attempting to change the system, or escape.",
       "id": "international-business-1",
-      "micro_summary": "California voters rejected a 5% tax on billionaires while expert Peter Barnes advocates a broader 0.5% wealth tax.",
+      "micro_summary": "The EU uses sovereign bond yields under Article 63 to discipline left-wing governments, as with Greece.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.686,
+      "score": 0.592,
       "sources": [
         {
-          "publisher": "Fortune",
-          "url": "https://fortune.com/2026/11/28/peter-barnes-wealth-tax-billionaires-class-warfare/"
+          "publisher": "New Left Review",
+          "url": "https://newleftreview.org/sidecar/posts/french-leave"
         },
-        {
-          "publisher": "Advisor Perspectives",
-          "url": "https://www.advisorperspectives.com/commentaries/2026/11/28/why-cant-soak-rich"
-        },
-        {
-          "publisher": "International Tax Review",
-          "url": "https://www.internationaltaxreview.com/article/2h7ikt4lgavpu10u4z4zk/direct-tax/a-taxing-week-billionaires-are-the-next-multilateral-tax-battleground"
-        }
-      ],
-      "summary": "California voters rejected Proposition 40, a 5% tax on roughly 200 billionaires, on Nov. 3 after opponents spent $378 million. Expert Peter Barnes advocates a 0.5% national wealth tax on households worth $10 million to $15 million or more.",
-      "timestamp": "2026-11-28T11:53:00Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "business",
-      "extended_summary": "European leaders spent almost 14 hours in Brussels on Thursday without reaching an agreement on the 2028-2034 EU budget, ending the special summit shortly after midnight with no deal. They did agree to put forward Spain's Pablo Hernández de Cos as the next president of the European Central Bank, along with Laurence Boone and Markus Brunnermeier as the two other members of the ECB's Executive Board. Both moves were timed ahead of France's presidential election next spring, where Marine Le Pen leads polls at 34–36% in the first round and wins every hypothetical runoff tested. Le Pen had warned other governments not to agree the budget before French voters have their say, calling it a “democratic scandal,” and advocates capping France's net EU contribution at €5 billion annually, down from around €8 billion.",
-      "id": "international-business-3",
-      "micro_summary": "EU leaders end 14-hour summit without 2028-2034 budget deal but nominate Pablo Hernández de Cos as next ECB president.",
-      "publishers": 4,
-      "scope": "international",
-      "score": 0.566,
-      "sources": [
         {
           "publisher": "Financial Times",
           "url": "https://www.ft.com/content/9bbd926e-ccef-4717-9044-48a23c9353ba?syn-25a6b1a6=1"
         },
         {
-          "publisher": "European Business Magazine",
-          "url": "https://europeanbusinessmagazine.com/europes-race-against-le-pen/"
+          "publisher": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4972472-rates-spark-rates-resist-bearish-pressure-as-france-faces-rating-risk?source=generic_rss"
         }
       ],
-      "summary": "European leaders ended a 14-hour Brussels summit without a 2028-2034 budget deal but agreed to nominate Spain's Pablo Hernández de Cos as next European Central Bank president alongside Laurence Boone and Markus Brunnermeier.",
-      "timestamp": "2026-11-27T05:01:25Z"
+      "summary": "The European Union employs sovereign bond yields through financial markets to discipline left-wing governments, a mechanism that subjected Greece to severe pressure and could target a future French left-wing administration.",
+      "timestamp": "2026-11-27T10:16:24Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "entertainment",
+      "extended_summary": "Edwin Sifuna, a first-term senator, is emerging as a potential presidential contender in next year's elections He has yet to officially declare his intention to run for the presidency, but some young Kenyans have already decided that Senator Edwin Sifuna is the candidate they want to lead the country in next year's elections. With his sharp tongue, quick wit and growing crowds at political rallies, the 44-year-old is emerging as an unexpected force to challenge President William Ruto, 59, and a potential headache for established opposition figures with presidential ambitions of their own. Some of his admirers have compared him to a young Barack Obama, who inspired millions with his message of hope and change during his historic US presidential campaign in 2008. But political analysts caution that the excitement surrounding Sifuna may be running ahead of his own strength, arguing that much of his popularity is driven by social",
+      "id": "international-entertainment-1",
+      "micro_summary": "Edwin Sifuna: Can Kenya’s rising political star turn popularity into a presidential bid?",
+      "publishers": 3,
+      "scope": "international",
+      "score": 0.483,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno"
+        },
+        {
+          "publisher": "Tuko News",
+          "url": "https://www.tuko.co.ke/politics/648209-miguna-miguna-blocks-edwin-sifuna-criticising-presidential-bid-weeks/"
+        },
+        {
+          "publisher": "The Star, Kenya",
+          "url": "https://www.the-star.co.ke/news/2026-11-29-sifuna-signals-emerging-political-paradigm-shift"
+        }
+      ],
+      "summary": "Edwin Sifuna: Can Kenya’s rising political star turn popularity into a presidential bid?",
+      "timestamp": "2026-11-29T00:58:01Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "Benjamin Netanyahu announced he would agree to Israeli opposition leader Gadi Eisenkot becoming prime minister first as part of a rotating national unity government, with Netanyahu serving initially as alternate prime minister. The proposal came after President Isaac Herzog tasked Eisenkot with forming a government within 28 days following October's election. In the election, Eisenkot's centrist Yashar party and three other Jewish opposition parties won 48 seats, while Netanyahu's right-wing bloc won 53 seats, both short of a majority in the 120-seat Knesset. Eisenkot invited Netanyahu to accelerated negotiations, accusing Likud of stalling talks ahead of the 6 December deadline. Eisenkot has secured coalition deals with Yisrael Beiteinu and The Democrats, while Naftali Bennett's Beyachad party supports a unity government with Eisenkot first as PM. Two Arab-led alliances won an unprecedented 19 seats, positioning them as potential kingmakers, though most Jewish parties pledged not to work with them.",
+      "extended_summary": "Benjamin Netanyahu met his political rival Gadi Eisenkot at the Israeli military headquarters in Tel Aviv on Sunday to discuss forming a unity government under a rotating premiership. Netanyahu offered to let Eisenkot serve as prime minister first, proposing each leader serve one year in rotation over four years, while Eisenkot insisted on serving three years first. The talks lasted two hours and ended without an agreement, with a joint statement describing the discussion as businesslike while both sides sought to bridge substantial differences. Eisenkot subsequently stated he was committed to forming a coalition with opposition parties without Netanyahu, though leaving the door open for Likud to join later, and confirmed there were no plans for further meetings. The negotiations had stalled over disagreements regarding the inclusion of far-right minister Itamar Ben-Gvir and parties representing Palestinian citizens of Israel, with both blocs refusing assistance from Arab parties that won a record 19 seats in the 120-member Knesset following the inconclusive October 27 elections. Eisenkot faces a December 6 deadline to secure a parliamentary majority.",
       "id": "international-politics-1",
-      "micro_summary": "Benjamin Netanyahu agreed to Gadi Eisenkot becoming prime minister first in a rotating unity government after October's election.",
+      "micro_summary": "Netanyahu and Eisenkot meet but unity government talks collapse over rotating premiership terms.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.866,
+      "score": 0.851,
       "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government"
+        },
         {
           "publisher": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo"
         },
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
-        },
-        {
-          "publisher": "The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/11/27/how-israels-odd-couple-politics-could-be-close-toppling-netanyahu/"
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/11/29/israel-election-benjamin-netanyahu-gadi-eisenkot/"
         }
       ],
-      "summary": "Benjamin Netanyahu agreed to Gadi Eisenkot becoming prime minister first in a rotating unity government, serving as alternate prime minister, after October's election left both blocs short of majority in the 120-seat Knesset before a 6 December deadline.",
-      "timestamp": "2026-11-28T21:06:28Z"
+      "summary": "Benjamin Netanyahu met Gadi Eisenkot at military headquarters in Tel Aviv to discuss a unity government with rotating premiership, but talks ended after two hours without agreement, with Eisenkot committed to forming a coalition without Netanyahu.",
+      "timestamp": "2026-11-29T13:30:13Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "Customs officers at Lima's Jorge Chavez International Airport discovered more than 600 live animals in the luggage of two Chinese nationals who were traveling to China via Paris. The seizure included 387 tarantulas of different species, 166 centipedes, 112 scorpions, seven lizards, and six dead ants wrapped in wet paper towels. The specimens, collected from biodiversity-rich regions including Madre de Dios, Loreto, and Junín, were stored in ziplock plastic bags and valued at approximately $100,000. Some varieties were thought to be novel to scientists, with one species categorized as vulnerable. The two suspects were arrested by Peru's National Police and face proceedings by the Specialised Environmental Prosecutor's Office. Transporting wild animals without permits in Peru carries fines up to 27,500,000 soles. An expert described the seizure as a major blow to wildlife traffickers supplying the exotic pet trade in Asian and European markets.",
+      "extended_summary": "Pakistan's military is deploying approximately 100 soldiers from the army's Lahore Corps in Punjab to Saudi Arabia to support the kingdom amid ongoing attacks by Yemen's Houthi rebels. A send-off ceremony was held Saturday attended by Pakistani Defence Minister Khawaja Muhammad Asif and Saudi Ambassador Rajeh Tami Albugamy. The troops will operate within Saudi territory under existing defense cooperation arrangements to strengthen the kingdom's defensive capabilities. The deployment follows a meeting in Islamabad between officials from Pakistan, Saudi Arabia, and Turkiye, who condemned Houthi attacks as \"heinous\" and reaffirmed support under the Mecca Joint Declaration. Saudi Arabia has been fighting the Houthis for over a decade, and fighting escalated this summer. The Houthis have seized much of Yemen's Red Sea coastline and launched direct attacks on Saudi Arabia, killing dozens. Pakistan and Turkiye have stated their support focuses on defending Saudi Arabia, not attacking the Houthis in Yemen.",
       "id": "international-politics-2",
-      "micro_summary": "Customs officers seized more than 600 live animals from two Chinese nationals at Lima airport.",
+      "micro_summary": "Pakistan is deploying about 100 troops to Saudi Arabia to strengthen its defenses against Houthi attacks.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.812,
+      "score": 0.829,
       "sources": [
         {
-          "publisher": "Metro.co.uk",
-          "url": "https://metro.co.uk/2026/11/28/600-live-animals-including-tarantulas-found-tourists-suitcases-29826336/"
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
         },
         {
-          "publisher": "The Times",
-          "url": "https://www.thetimes.com/world/latin-america/article/peru-tarantulas-insects-airport-009gq3cqg"
+          "publisher": "AP News",
+          "url": "https://apnews.com/article/pakistan-saudi-turkey-meeting-trilateral-alliance-6c17e4827e5aef3e69f78cdb01d597dc"
         },
         {
-          "publisher": "ABS-CBN",
-          "url": "https://www.abs-cbn.com/news/world/2026/11/28/peru-finds-677-live-tarantulas-scorpions-and-centipedes-in-travelers-luggage-1053"
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/pakistan-deploys-troops-saudi-arabia-army-says-2026-11-29/"
         }
       ],
-      "summary": "Customs officers at Lima's Jorge Chavez International Airport discovered over 600 live animals, including 387 tarantulas, in the luggage of two Chinese nationals traveling to China. The suspects were arrested and face legal proceedings.",
-      "timestamp": "2026-11-28T15:55:00Z"
+      "summary": "Pakistan is sending approximately 100 soldiers from its Lahore Corps to Saudi Arabia to support the kingdom's defense against Houthi attacks from Yemen, operating within Saudi territory under existing defense cooperation arrangements.",
+      "timestamp": "2026-11-29T14:10:04Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "Italian Prime Minister Giorgia Meloni confronted Ukrainian President Volodymyr Zelensky in an angry phone call over Ukraine's drone strike on a Russian ship in the eastern Libyan port of Benghazi. Meloni told Zelensky she was \"really fed up\" after Italy said it received no warning of the strike, despite Zelensky claiming such operations were coordinated with partners. Defence Minister Guido Crosetto confirmed that France, Germany, NATO, and the EU had also not been informed. Zelensky later apologized, acknowledging partners had not been warned. Italian officials said Zelensky's claim had drawn Italy into the operation, exposing its Mediterranean interests to possible Russian retaliation and endangering Italian companies. Foreign Minister Antonio Tajani called Zelensky's assertion false. The episode created domestic political costs for Meloni's centre-right coalition and fed fears of Russian interference in possible early elections.",
+      "extended_summary": "Chiang Wan-an of the Kuomintang won Taipei's mayoral election with 54% of the vote, defeating Puma Shen of the ruling Democratic Progressive Party. The KMT retained key mayoral seats in Taipei but posted significant losses elsewhere, winning 11 of 22 mayoral and county magistrate contests, down from 14 previously. The DPP doubled the number of constituencies it controlled, securing ten wins including in areas seen as KMT strongholds, marking its strongest result in a decade. Shen, a criminologist sanctioned by Beijing and described as a \"diehard\" separatist, conceded defeat but called the outcome a \"victory for democracy.\" The elections, which will not directly impact policy toward China, are viewed as a gauge of support ahead of presidential elections due in early 2028. Beijing warned that reunification could not be stopped and reiterated its claims over Taiwan.",
       "id": "international-politics-3",
-      "micro_summary": "Italian PM Meloni confronted Zelensky over Ukraine's unannounced drone strike on a Russian ship in Libya.",
+      "micro_summary": "Chiang Wan-an of the KMT won Taipei's mayoral race with 54% of the vote, defeating DPP candidate Puma Shen.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.801,
+      "score": 0.819,
       "sources": [
         {
           "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/world-news/2026/11/28/meloni-criticises-zelensky-over-libyan-port-attack/"
+          "url": "https://www.telegraph.co.uk/world-news/2026/11/29/taipei-votes-for-closer-china-ties-mayoral-election/"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+        }
+      ],
+      "summary": "Chiang Wan-an of the KMT won Taipei's mayoral race with 54% of the vote, defeating DPP's Puma Shen, while the DPP doubled its controlled constituencies to ten and the KMT won eleven races in local elections.",
+      "timestamp": "2026-11-29T11:40:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Ukrainian drones attacked a Russian convoy in Benghazi, Libya on November 22, destroying the missile corvette Merkury and disabling the transport Angara. A second convoy with the tanker Yelnya, transports Lady D, Lady R and Maia-1, and frigate Admiral Golovko turned around in the Mediterranean. Italian Prime Minister Giorgia Meloni confronted President Volodymyr Zelensky in an angry phone call after learning Italy and allies received no warning of the strike. Zelensky had claimed operations were coordinated with partners, but Italian Defence Minister Guido Crosetto confirmed France, Germany, NATO and the EU were not informed. Zelensky later apologized to Meloni. Italian officials feared the unannounced strike exposed Italian interests to Russian retaliation and endangered companies in the region. No efforts have been made to recover sensitive cryptographic equipment from the Merkury wreck.",
+      "id": "international-politics-4",
+      "micro_summary": "Ukrainian drone strike sank Russian warship in Libya on November 22, prompting Italian diplomatic protest.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.816,
+      "sources": [
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/"
         },
         {
           "publisher": "Sky News",
           "url": "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434"
         },
         {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/world/europe/russian-military-flotilla-bound-libya-turns-around-after-warship-sunk-nov-22-2026-11-27/"
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/11/28/meloni-criticises-zelensky-over-libyan-port-attack/"
         }
       ],
-      "summary": "Italian Prime Minister Giorgia Meloni confronted Ukrainian President Volodymyr Zelensky in an angry phone call after Ukraine's drone strike on a Russian ship in Benghazi, Libya, which Italy and other allies were not warned about, prompting Zelensky to apologize.",
-      "timestamp": "2026-11-28T17:23:00Z"
+      "summary": "Ukrainian drones struck a Russian convoy in Benghazi, Libya on November 22, sinking the corvette Merkury and disabling the Angara, while a second convoy turned back. Italian PM Meloni confronted Zelensky over the unannounced strike, which he later apologized for.",
+      "timestamp": "2026-11-29T12:42:39Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "North Korea has launched an artificial intelligence chatbot named Fountain of Wisdom, displayed at the National Exhibition of IT Successes. The platform features an interface similar to ChatGPT and was developed by researchers at Kim Il Sung University and a Pyongyang-based software company. It operates exclusively on Kwangmyong, the country's airgapped and heavily censored intranet, and is not accessible on the global web. The chatbot displays a warning stating that only questions related to science and technology may be asked, explicitly prohibiting socio-political content or uncultured questions, and warning that users are fully responsible for consequences of malicious use. It answers queries in Korean and English on topics such as game development software and medical treatments. Experts believe the technology likely relies on an open-weight model from a US or Chinese AI laboratory rather than being built entirely from scratch.",
+      "id": "international-science-1",
+      "micro_summary": "North Korea launched AI chatbot Fountain of Wisdom restricted to science and technology questions on its censored intranet.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.831,
+      "sources": [
+        {
+          "publisher": "Metro.co.uk",
+          "url": "https://metro.co.uk/2026/11/29/north-korea-launches-new-ai-chatbot-chilling-warning-uncultured-questions-29826853/"
+        },
+        {
+          "publisher": "Futurism",
+          "url": "https://futurism.com/artificial-intelligence/north-korea-chatbot-fountain-of-wisdom"
+        },
+        {
+          "publisher": "MLQ.ai",
+          "url": "https://mlq.ai/news/north-koreas-fountain-of-wisdom-ai-chatbot-bars-political-questions/"
+        }
+      ],
+      "summary": "North Korea unveiled the Fountain of Wisdom AI chatbot at its National Exhibition of IT Successes, restricting users to science and technology queries while warning against socio-political questions on the country's censored Kwangmyong intranet.",
+      "timestamp": "2026-11-29T12:01:00Z"
     },
     {
       "ai": true,
       "articles": 10,
       "category": "sports",
-      "extended_summary": "George Russell seized his sixth pole position of the season at the Qatar Grand Prix on Saturday, outpacing Mercedes team-mate and new world champion Kimi Antonelli in a tightly-contested qualifying session. The 28-year-old Briton clocked a best lap of one minute and 21.695 seconds to beat the 20-year-old Italian by 0.128 seconds. It was Russell's 13th career pole and came after a difficult week involving a feud with Max Verstappen in Las Vegas. Antonelli, the sport's youngest champion and Italy's first since 1953, was visibly frustrated after being sent out ahead of Russell for his final flying laps. In the final run, 2025 champion Lando Norris was third for McLaren ahead of team-mate Oscar Piastri, pushing Isack Hadjar to fifth ahead of Verstappen. Charles Leclerc was seventh for Ferrari ahead of Arvid Lindblad, Lewis Hamilton, and Liam Lawson.",
+      "extended_summary": "France led South Africa by 10 points in a Nations Championship rugby match at Allianz Stadium after Sacha Feinberg-Mngomezulu scored a try, winning an aerial contest against Jalibert and converting to cut the lead from 13. Thomas Ramos had earlier put France 13 points up. Kurt-Lee Arendse received a 20-minute red card for a hip-drop tackle on Louis Bielle-Biarrey during the build-up to France's first try, leaving the winger with a serious ankle injury. France scored first-half tries through Theo Attissogbe and Emilien Gailleton, with Ramos adding two conversions and two penalties, while Antoine Dupont had a try ruled out for a knock-on. South Africa introduced Tshituka for captain Kolisi and Etzebeth at half-time, while both teams changed their front rows. South Africa were awarded a penalty for a collapsed maul.",
       "id": "international-sports-1",
-      "micro_summary": "George Russell claimed his sixth pole position of the season at the Qatar Grand Prix with a lap of 1:21.695.",
-      "publishers": 7,
+      "micro_summary": "France led South Africa by 10 points after Feinberg-Mngomezulu scored in the Nations Championship match.",
+      "publishers": 8,
       "scope": "international",
-      "score": 0.878,
+      "score": 0.983,
       "sources": [
         {
-          "publisher": "Formula 1",
-          "url": "https://www.formula1.com/en/latest/article/wolff-explains-why-antonelli-was-unhappy-after-qatar-gp-qualifying-as-russell-pole-merited.uq7afmkJsE6mxw2uAiY20"
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/rugby-union/2026/11/29/south-africa-v-france-live-score-nations-championship/"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/live/cq5y1lmgg92rt"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live?page=with:block-6b0c662e8f0873ed65052028"
         },
         {
           "publisher": "ESPN",
-          "url": "https://www.espn.com/f1/story/_/id/50603972/kimi-antonelli-final-practice-qatar-grand-prix-formula-1"
+          "url": "https://africa.espn.com/espn/story/_/id/50633043/south-africa-vs-france-nations-championship-rugby-final-live-updates-happens"
+        }
+      ],
+      "summary": "France led South Africa by 10 points in a Nations Championship rugby match at Allianz Stadium after Sacha Feinberg-Mngomezulu scored a try, while Kurt-Lee Arendse received a 20-minute red card for a hip-drop tackle that injured Louis Bielle-Biarrey.",
+      "timestamp": "2026-11-29T17:48:45Z"
+    },
+    {
+      "ai": true,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "George Russell claimed his sixth pole position of the season at the Qatar Grand Prix qualifying session, outpacing Mercedes teammate and new world champion Kimi Antonelli by 0.128 seconds with a lap of 1:21.695. The 28-year-old Briton secured his 13th career pole after a difficult week involving a feud with Max Verstappen. Antonelli, who had been fastest in every previous session, finished second but expressed frustration over Mercedes sending him out ahead of Russell for final laps, having requested to go last. Mercedes team principal Toto Wolff explained the decision was made to ensure Antonelli crossed the line in time. Lando Norris qualified third for McLaren ahead of teammate Oscar Piastri, while Isack Hadjar took fifth ahead of Verstappen. Charles Leclerc was seventh for Ferrari.",
+      "id": "international-sports-2",
+      "micro_summary": "George Russell won pole position at the Qatar Grand Prix, beating teammate Kimi Antonelli by 0.128 seconds.",
+      "publishers": 8,
+      "scope": "international",
+      "score": 0.912,
+      "sources": [
+        {
+          "publisher": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/live-text/f1-qatar-gp-follow-the-race-at-lusail-with-live-timing/1128482/"
         },
         {
-          "publisher": "News24",
-          "url": "https://www.news24.com/sport/motorsport/formula-one/live-f1-qatar-grand-prix-practice-1-20261127-0824"
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/sport/formula1/live/c8ejd78rg54t"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live"
+        },
+        {
+          "publisher": "Formula 1",
+          "url": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-in-qatar-after-camara-and-perez-penalties.3azM74UqadmNHBcFAOlNSX"
+        },
+        {
+          "publisher": "RacingNews365",
+          "url": "https://racingnews365.com/toto-wolff-issues-explanation-as-kimi-antonelli-left-outraged-by-mercedes-decision"
         },
         {
           "publisher": "SuperSport",
           "url": "https://supersport.com/motorsport/news/4f957ca1-52fe-45cb-a1b0-83877fcf4034/russell-takes-qatar-pole-in-mercedes-one-two"
         }
       ],
-      "summary": "George Russell secured his sixth pole position of the season at the Qatar Grand Prix, clocking 1:21.695 to beat Mercedes team-mate Kimi Antonelli by 0.128 seconds, while Lando Norris qualified third for McLaren ahead of Oscar Piastri.",
-      "timestamp": "2026-11-28T22:10:00Z"
+      "summary": "George Russell secured his sixth pole of the season at the Qatar Grand Prix, clocking 1:21.695 to beat Mercedes teammate Kimi Antonelli by 0.128 seconds, while Lando Norris took third for McLaren.",
+      "timestamp": "2026-11-29T16:25:27Z"
     },
     {
       "ai": true,
-      "articles": 5,
+      "articles": 10,
       "category": "sports",
-      "extended_summary": "No. 21 Ohio State defeated Michigan 45-0, marking the Buckeyes' biggest win ever over the Wolverines, surpassing a 38-0 victory in 1935. Ohio State wide receiver Jeremiah Smith set the single-season Big Ten record for touchdown catches with his 20th of the season, breaking Desmond Howard's 1991 mark of 19. Smith finished with eight catches for 90 yards and three touchdowns, including a final score on fourth down after being flagged for offensive pass interference on the previous play. Running back Bo Jackson added two touchdowns, including a 29-yard run. Ohio State (8-4) led 21-0 by the second quarter, while Michigan (6-6) managed only limited scoring all season, exceeding 21 points in just two of its previous 11 games.",
-      "id": "international-sports-2",
-      "micro_summary": "No. 21 Ohio State throttled Michigan 45-0 for its biggest win ever over the Wolverines.",
-      "publishers": 5,
+      "extended_summary": "James Maddison scored twice to lead Tottenham to a 2-0 victory over 10-man Sunderland in the Premier League. The midfielder opened the scoring in the 35th minute with a close-range finish from Andy Robertson's cross, then made history by becoming the first Tottenham player to score directly from a corner in the Premier League. Sunderland were reduced to ten men in the 12th minute when Thomas Meunier received a straight red card following a VAR review of a late tackle on Omar Marmoush. The result leaves Sunderland third-bottom and two points from safety in the relegation zone, while Tottenham secured their fifth win in six games. Maddison's brace was his first in league football in nearly two years, and Roberto De Zerbi made six changes to his starting lineup for the match.",
+      "id": "international-sports-3",
+      "micro_summary": "James Maddison scored twice as Tottenham beat 10-man Sunderland 2-0.",
+      "publishers": 7,
       "scope": "international",
-      "score": 0.87,
+      "score": 0.871,
       "sources": [
         {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7819189/2026/11/28/ohio-state-michigan-fighting-rivalry-score/"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report"
         },
         {
-          "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/questions-around-michigan-get-even-bigger-after-no-21-ohio-state-hands-the-wolverines-a-historic-blowout-loss-202929713.html"
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c539grg3mj1po"
         },
         {
-          "publisher": "The Columbus Dispatch",
-          "url": "https://www.dispatch.com/story/sports/columns/2026/11/28/ohio-state-michigan-football-rivalry-fight-analysis/92929654007/"
+          "publisher": "Tottenham Hotspur",
+          "url": "https://www.tottenhamhotspur.com/news/1269202/maddison-double-sinks-10-man-sunderland"
+        },
+        {
+          "publisher": "Football London",
+          "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/sunderland-vs-tottenham-live-goal-34975363"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13613234/sunderland-0-2-tottenham-james-maddisons-double-downs-10-man-sunderland-after-thomas-meuniers-red-card"
         }
       ],
-      "summary": "No. 21 Ohio State defeated Michigan 45-0, its largest margin of victory over the Wolverines, as Jeremiah Smith set the Big Ten single-season record with his 20th touchdown catch.",
-      "timestamp": "2026-11-28T21:36:55Z"
+      "summary": "James Maddison's double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland, leaving the hosts in the relegation zone.",
+      "timestamp": "2026-11-29T15:55:25Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Michigan lost 45-0 to Ohio State, finishing the regular season at 6-6, its worst record since 2014. Head coach Kyle Whittingham called the defeat an embarrassment, stating he did not see it coming and could find no positives on the stat sheet. The offense averaged only 13.2 points in Big Ten play despite a $12 million quarterback and $10 million offensive coordinator. Safety Chris Bracy said Ohio State was simply the better team. Quarterback Bryce Underwood started for the Wolverines. The loss marked a disappointing end to a season that began with controversy and included a benched quarterback and fired coordinator, leading to speculation about Whittingham's future in Ann Arbor.",
-      "id": "international-sports-3",
-      "micro_summary": "Michigan lost 45-0 to Ohio State, finishing 6-6 under coach Kyle Whittingham.",
+      "extended_summary": "Alabama lost the Iron Bowl to rival Auburn 30-23 at home on Saturday night, finishing the regular season with a 9-3 record. The defeat caused the Crimson Tide's College Football Playoff chances to plummet from 90 percent to 21 percent. Alabama will not play in the SEC Championship and holds losses to Auburn, Tennessee, and Georgia this season, going 6-3 in conference play. Their best win is likely an 8-4 Kentucky team. Head coach Kalen DeBoer and quarterback Keelon Russell argued the team still deserves a playoff spot despite the loss, stating they believe in their ability to compete. The loss complicates the Selection Committee's decision regarding at-large bids.",
+      "id": "international-sports-4",
+      "micro_summary": "Alabama lost to Auburn 30-23, finishing 9-3 and seeing playoff odds drop from 90% to 21%.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.852,
+      "score": 0.864,
       "sources": [
         {
           "publisher": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/michigan-fire-kyle-whittingham-hot-seat-ohio-state-blowout/"
+          "url": "https://www.cbssports.com/college-football/news/tom-fornellis-cfp-vibe-alabama-auburn-big-ten/"
         },
         {
           "publisher": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50626693/whittingham-focused-fixing-michigan-45-0-loss"
+          "url": "https://www.espn.com/college-football/story/_/id/50629482/alabama-cfp-hopes-peril-shocking-loss-auburn"
         },
         {
-          "publisher": "MLive.com",
-          "url": "https://www.mlive.com/wolverines/football/2026/11/overheard-outside-michigans-locker-room-a-nightmare-and-changes-to-come.html"
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/kalen-deboer-keelon-russell-cfp-170017945.html"
         }
       ],
-      "summary": "Michigan lost 45-0 to Ohio State, finishing the regular season 6-6. Head coach Kyle Whittingham called the defeat an embarrassment, citing preparation failures and lack of positives on the stat sheet.",
-      "timestamp": "2026-11-28T20:31:40Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "North Melbourne defeated Melbourne by 26 points in the 2026 NAB AFLW Grand Final at Princes Park, securing a historic third consecutive premiership. With two and a half minutes remaining in the final quarter, Bella Eddey kicked a goal that created separation after Melbourne had closed to within six points. North Melbourne had been held goalless since the second quarter. Blaithin Bogue then kicked two goals to extend the final margin. Jas Garner was awarded best-on-ground honours. Following the victory, inaugural captain Emma Kearney and teammate Kate Shierlaw announced their retirement after the club's three-peat. Kearney, who joined North Melbourne in 2019 and led the club to its maiden premiership in 2024, handed over the captaincy to Garner before the 2025 campaign. The win came despite season-ending injuries to players including Mia King and Amy Smith.",
-      "id": "international-sports-4",
-      "micro_summary": "North Melbourne defeats Melbourne by 26 points to claim historic third consecutive AFLW premiership.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.848,
-      "sources": [
-        {
-          "publisher": "Herald Sun",
-          "url": "https://www.heraldsun.com.au/sport/afl/aflw/all-the-celebrations-and-reaction-to-north-melbournes-2026-aflw-premiership-win-over-melbourne/news-story/3ff34eb6048cb3e2273e0a69268a7f23"
-        },
-        {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-11-28/emma-kearney-kate-shierlaw-annouce-retirement-afl/107438332"
-        },
-        {
-          "publisher": "afl.com.au",
-          "url": "https://www.afl.com.au/aflw/news/1645683/how-north-melbourne-kangaroo-bella-eddey-realised-a-dream-in-crucial-grand-final-moment"
-        }
-      ],
-      "summary": "North Melbourne defeated Melbourne by 26 points in the 2026 AFLW Grand Final at Princes Park, securing a historic third consecutive premiership. Bella Eddey kicked a crucial final-quarter goal and Blaithin Bogue added two goals in the final term.",
-      "timestamp": "2026-11-28T23:55:29Z"
+      "summary": "Alabama lost the Iron Bowl to Auburn 30-23 at home, finishing the regular season 9-3. The loss dropped the Crimson Tide's College Football Playoff chances from 90 percent to 21 percent, leaving their postseason hopes uncertain.",
+      "timestamp": "2026-11-29T14:48:39Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "A magnitude 5.0 earthquake struck about 3.5 miles southwest of Manhattan Beach at approximately 9:30 a.m. Saturday, at a depth of roughly 7.6 miles, becoming the largest to hit the Los Angeles County-Orange County area in 12 years. The quake shattered windows at Los Angeles International Airport, forcing aircraft to abort landings, and caused a plume of smoke from the Chevron refinery in El Segundo, prompting a contingency flaring incident and evacuation of several dozen people from a nearby shopping complex. More than 50 aftershocks rattled Southern California in the hours following, including two measuring 4.0 or greater and a latest tremor of magnitude 3.5. Forecasts show a 41% chance of at least one magnitude-4.0 or greater aftershock within the next week and a 99% chance of at least one magnitude-3.0 or greater. Shaking was felt across Los Angeles and Orange counties, including Venice and Silver Lake. There is a small chance the quake could be a foreshock to a larger event.",
-      "id": "international-tragedies-2",
-      "micro_summary": "A magnitude 5.0 earthquake off Manhattan Beach shattered airport windows and damaged a refinery, with dozens of aftershocks following.",
+      "extended_summary": "Ahmed Al Ahmed, a Syrian-Australian shop owner, received Australia's Cross of Valour, the nation's highest civilian bravery honour and only the sixth such award, for disarming one of the gunmen during the Bondi Beach attack on December 14. The terrorist incident targeted a Jewish Hanukkah celebration, killing 15 people and wounding dozens. Al Ahmed sustained multiple gunshot wounds while wrestling a rifle from an attacker, an intervention authorities said saved multiple lives. Governor-General Samantha Mostyn announced the award ahead of the shooting's anniversary. Three victims killed in the attack received posthumous honours: Boris and Sofia Gurman were awarded the Star of Courage, and Ruvien Morrison received the Bravery Medal for attempting to incapacitate a gunman. The attack prompted new national gun buyback laws, tighter background checks, and hate crime crackdowns. Al Ahmed has been hailed as a hero worldwide, including by US President Donald Trump.",
+      "id": "international-tragedies-1",
+      "micro_summary": "Ahmed Al Ahmed received Australia's Cross of Valour for disarming a gunman during the Bondi Beach attack that killed 15.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.849,
+      "score": 0.787,
       "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb"
+        }
+      ],
+      "summary": "Ahmed Al Ahmed received Australia's Cross of Valour for disarming a gunman during the December Bondi Beach attack that killed 15 people and wounded dozens, while three victims received posthumous bravery honours.",
+      "timestamp": "2026-11-29T10:49:26Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "On March 1, six American soldiers were killed when an Iranian drone evaded air defences and struck a temporary tactical command centre in Port Shuaiba, Kuwait, one day after the US and Israel launched their military campaign against Tehran. Reports allege Iran used Elon Musk's Starlink satellite service to operate the one-way attack drone and coordinate forces, though SpaceX strongly denied this, calling the claims 'patently false' and stating there is no evidence the service was used by Iranian forces. Following the attack, SpaceX imposed identity verification requirements for aircraft flying over 100mph and introduced new restrictions on terminal resales to prevent use by adversaries. Musk reportedly sacked two executives over the incident. The Pentagon also denied receiving any report about Starlink use, while reports indicate Musk was angered by the Pentagon's use of Starshield for one-way drones.",
+      "id": "international-tragedies-2",
+      "micro_summary": "Six US soldiers were killed when an Iranian drone struck a command centre in Kuwait.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.756,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/us/news/2026/11/29/iran-used-starlink-in-deadly-attack-on-us-soldiers-war/"
+        },
+        {
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/elon-musk-spacex-iranian-forces-starlink-washington-post-b3093510.html"
+        }
+      ],
+      "summary": "Six American soldiers were killed on March 1 when an Iranian drone hit a tactical command centre in Port Shuaiba, Kuwait, during the early days of the US-Israel war against Iran; reports allege Starlink was used but SpaceX denies this.",
+      "timestamp": "2026-11-29T06:29:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A magnitude 5.0 earthquake struck the Los Angeles area on Saturday morning at 9:30 a.m., centered about 7.6 miles beneath the surface off the coast of Hermosa Beach. The quake, the strongest to hit the region in 12 years, triggered more than 40 aftershocks by midday and caused the strongest shaking in the South Bay since the 1994 Northridge earthquake. Damage included shattered windows and fallen ceiling panels at Los Angeles International Airport Terminal 7, a collapsed chimney, and unplanned flaring at oil refineries. A wine shop in Hermosa Beach lost approximately $45,000 worth of wine when bottles shattered during the main quake and a later aftershock. No injuries or major structural damage were reported. Scientists indicated the quake likely occurred on the Palos Verdes fault or a secondary fault, while the last comparable quake was a magnitude 5.1 event in 2014.",
+      "id": "international-tragedies-3",
+      "micro_summary": "A magnitude 5.0 earthquake struck off the Los Angeles coast Saturday, causing damage but no reported injuries.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.755,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo"
+        },
         {
           "publisher": "The Telegraph",
           "url": "https://www.telegraph.co.uk/world-news/2026/11/28/earthquake-shatters-windows-at-los-angeles-airport/"
         },
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake"
-        },
-        {
-          "publisher": "NBC Los Angeles",
-          "url": "https://www.nbclosangeles.com/news/earthquakes/live-updates-manhattan-beach-earthquake-aftershocks-shake-la/3975757/"
+          "publisher": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-11-28/la-me-quake-so-cal"
         }
       ],
-      "summary": "A magnitude 5.0 earthquake struck off Manhattan Beach Saturday morning, shattering windows at Los Angeles International Airport and damaging a Chevron refinery in El Segundo, with more than 50 aftershocks reported including two of magnitude 4.0 or greater.",
-      "timestamp": "2026-11-28T20:06:00Z"
+      "summary": "A magnitude 5.0 earthquake hit the Los Angeles area Saturday morning, centered off Hermosa Beach, triggering over 40 aftershocks and shattering windows at LAX while causing $45,000 in damage at a wine shop, with no injuries reported.",
+      "timestamp": "2026-11-29T02:00:28Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "The 100th Macy's Thanksgiving Day Parade was moved to Saturday for the first time after a massive storm system brought heavy rain and winds to New York City. The postponement forced hundreds of marching band members from Tennessee to Hawaii to scramble to cover extended stays in Manhattan. Hawaii's Nā Koa Aliʻi All-State Marching Band, comprising 340 students from 44 schools plus 200 family members, faced returning home without performing unless they raised more than $700,000. The students had rehearsed separately once a month for 10 months before assembling in New York. Meanwhile, Texas's Pride of Pearland Marching Band, with 500 members, raised $350,000 to pay for two extra nights of hotels and chartered buses home. Community donations ensured the musicians could perform in the rescheduled event.",
+      "extended_summary": "Ukrainian President Volodymyr Zelensky stated that Kyiv is ready to accept a ceasefire along the line of contact to pave the way for diplomatic negotiations, calling it a compromise given Russia's continued occupation. Meanwhile, Ukrainian forces struck a deployment facility for Russia's elite \"Rubicon\" drone unit in Berdiansk, occupied Zaporizhzhia Oblast, inflicting significant losses. The Rubicon unit forms the core of Russia's Unmanned Systems Forces. Separately, Russian drone strikes killed at least 10 people across Ukraine over the weekend. Moscow claimed its military downed more than 1,000 Ukrainian drones in a night-time attack, with over 500 targeting the Moscow region and 105 destroyed on approach to the capital. Ukraine is also planning to completely destroy the Kerch Bridge connecting Russia with Crimea following recent strikes that partially destroyed the crossing.",
       "id": "international-tragedies-4",
-      "micro_summary": "The 100th Macy's Thanksgiving Day Parade moved to Saturday due to a storm, forcing bands to raise funds.",
-      "publishers": 5,
+      "micro_summary": "Ukraine proposes ceasefire along contact line while striking Russian drone units and facing deadly attacks killing at least 10.",
+      "publishers": 4,
       "scope": "international",
-      "score": 0.824,
+      "score": 0.744,
       "sources": [
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po"
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight"
         },
         {
-          "publisher": "CNN",
-          "url": "https://www.cnn.com/2026/11/27/us/macys-thanksgiving-parade-marching-bands"
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-war-live-putin-drones-nuclear-weapons-casualties-b3091880.html"
         },
         {
-          "publisher": "CBS News",
-          "url": "https://www.cbsnews.com/news/macys-thanksgiving-parade-marching-bands-delay-cost/"
+          "publisher": "Українська правда",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065176/"
         }
       ],
-      "summary": "The 100th Macy's Thanksgiving Day Parade was postponed to Saturday due to a storm, forcing bands from Hawaii and Texas to raise $700,000 and $350,000 to extend their stays in New York City.",
-      "timestamp": "2026-11-28T19:54:16Z"
+      "summary": "Ukraine's president announced readiness to accept a ceasefire along the line of contact for diplomatic talks, while Ukrainian forces struck a Russian elite drone unit deployment in Zaporizhzhia and Russian strikes killed at least 10 people across Ukraine.",
+      "timestamp": "2026-11-29T06:36:27Z"
     },
     {
       "ai": true,
       "articles": 2,
-      "category": "science",
-      "extended_summary": "India and Denmark finalized a Joint Action Plan for 2027-2031 to elevate their bilateral relationship into a Comprehensive Green Strategic Partnership during Danish Foreign Minister Lars Løkke Rasmussen's visit to India on November 27-28. The roadmap expands cooperation beyond clean energy and water management into defence, security, space, and emerging technologies including AI, quantum computing, and cyber security. The agreement was reached at the 5th India-Denmark Joint Commission Meeting in New Delhi co-chaired by Rasmussen and External Affairs Minister S Jaishankar. The formal announcement of the upgraded partnership will be made at the prime ministerial level at a later date. Both sides agreed to explore cooperation in defence industry and counterterrorism, with Denmark reiterating support for India's permanent membership of a reformed UN Security Council. Discussions also covered renewable energy, clean technologies, water management, maritime affairs, health, agriculture, and arctic cooperation.",
-      "id": "national-science-1",
-      "micro_summary": "India and Denmark finalized a 2027-2031 Joint Action Plan to elevate ties to a Comprehensive Green Strategic Partnership.",
+      "category": "business",
+      "extended_summary": "India has emerged as the world's most vibrant capital market after the United States, with its closed capital account protecting domestic exchanges from foreign outflows and supporting local investor growth. While retail investors in other regions increasingly direct funds toward American equities through trading applications, contributing to declining volumes in Southeast Asian markets, India's market structure has fostered internal development. The Indian equity market is considered healthier than its American counterpart due to greater portfolio diversification, an active mid-cap segment, and limited dependence on passive investing, with domestic platforms also prohibiting payment for order flow. Meanwhile, the US accounted for 67.2% of global stock market capitalization under the MSCI AC World Index as of December 24, 2024, a share likely representing a peak and potentially a massive misallocation of capital as foreign exposure to US equities grows amid retail interest in artificial intelligence stocks.",
+      "id": "national-business-1",
+      "micro_summary": "India emerges as the world's most vibrant capital market after the United States.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.643,
+      "score": 0.535,
       "sources": [
         {
           "publisher": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/defence/news/denmark-explores-defence-cooperation-with-india/articleshow/136257291.cms"
+          "url": "https://timesofindia.indiatimes.com/business/india-business/india-has-worlds-most-vibrant-capital-market-after-us-says-jefferies-report/articleshow/136262065.cms"
         },
         {
-          "publisher": "ANI News",
-          "url": "https://www.aninews.in/news/world/asia/india-denmark-ink-202782112031-jap-expand-ties-into-defence-space-quantum-tech-during-fm-rasmussen8217s-visit20261128183937"
+          "publisher": "BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/india-stands-as-worlds-most-vibrant-capital-market-after-us-jefferies/article71757058.ece"
         }
       ],
-      "summary": "India and Denmark adopted a Joint Action Plan for 2027-2031 and agreed to elevate bilateral ties to a Comprehensive Green Strategic Partnership covering defence, space, and emerging technologies, with formal announcement pending at the prime ministerial level.",
-      "timestamp": "2026-11-28T22:34:00Z"
+      "summary": "India has emerged as the world's most vibrant capital market after the United States, protected by a closed capital account that shields domestic exchanges from foreign outflows while the US holds 67.2% of global market capitalization, likely a peak.",
+      "timestamp": "2026-11-29T07:43:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 4,
+      "category": "entertainment",
+      "extended_summary": "Nitesh Tiwari's Ramayana, starring Ranbir Kapoor as Lord Rama, has become the highest-grossing Indian film worldwide without a China release after surpassing Dhurandhar 2's lifetime collection of Rs 1,813.40 crore. After 25 days in theatres, the film has collected approximately Rs 1,814.55 crore globally, including Rs 1,228.94 crore gross domestically and over Rs 602 crore overseas. On Day 25, it earned Rs 13.89 crore net in India, bringing its domestic net to Rs 1,029.09 crore. The achievement surpasses Dangal's worldwide total when excluding China, where Dangal earned over Rs 1,300 crore of its Rs 2,070 crore global gross. Ramayana currently ranks second worldwide behind Dangal when China is included and is gearing up for releases in China, Japan, South Korea and Russia in the first quarter of 2027.",
+      "id": "national-entertainment-1",
+      "micro_summary": "Ramayana becomes the highest-grossing Indian film worldwide without a China release, reaching Rs 1,814.55 crore.",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.712,
+      "sources": [
+        {
+          "publisher": "The Week",
+          "url": "https://www.theweek.in/news/entertainment/2026/11/29/ramayana-box-office-nears-baahubali-record.html"
+        },
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/ramayana-box-office-collection-day-24-ranbir-kapoors-film-eyes-rs-2-000-crore-worldwide-12391459"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ranbir-kapoor-yash-and-sai-pallavis-ramayana-creates-history-overtakes-ranveer-singhs-dhurandhar-2-as-biggest-indian-grosser-worldwide-excluding-china/articleshow/136264856.cms"
+        },
+        {
+          "publisher": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/entertainment/ramayana-box-office-collection-day-25-biggest-indian-film-without-china-but-can-it-beat-dangal-enn26112904791"
+        }
+      ],
+      "summary": "Ramayana has surpassed Dhurandhar 2 to become the highest-grossing Indian film worldwide without a China release, collecting approximately Rs 1,814.55 crore globally after 25 days in theatres.",
+      "timestamp": "2026-11-29T15:34:57Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "entertainment",
+      "extended_summary": "Ramayana: Part 1, directed by Nitesh Tiwari, has registered worldwide gross collections of Rs 18.14 billion as of November 28, with India contributing Rs 12.12 billion. The film surpassed Dhurandhar: The Revenge to become the second highest-grossing Indian film behind Dangal, which earned over Rs 2070.30 crore. It also overtook Pushpa 2 and Baahubali 2. Net India collections stand at Rs 10.15 billion. The film collected Rs 944 crore in its first week, Rs 1519 crore by the second, and Rs 1755 crore after the third. Featuring Yash, Ravi Dubey, Arun Govil, Lara Dutta, Vivek Oberoi and Sunny Deol, it has set records in Thailand and Nepal. With no major competition until December, it aims to cross Rs 2000 crore worldwide, becoming only the second Indian film to do so. Makers are securing release permissions for China, Japan, South Korea and Russia.",
+      "id": "national-entertainment-2",
+      "micro_summary": "Ramayana: Part 1 grossed Rs 18.14 billion worldwide, becoming the second highest-grossing Indian film behind Dangal.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.698,
+      "sources": [
+        {
+          "publisher": "IMDb",
+          "url": "https://www.imdb.com/news/ni66132453/?ref_=ttnw_art_perm"
+        },
+        {
+          "publisher": "MensXP",
+          "url": "https://www.mensxp.com/entertainment/bollywood/187016-ramayana-collection-beats-dhurandhar-2-second-highest-grosser.html"
+        },
+        {
+          "publisher": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/entertainment/ramayana-part-1-box-office-history"
+        }
+      ],
+      "summary": "Ramayana: Part 1 has collected Rs 18.14 billion worldwide, surpassing Dhurandhar: The Revenge to become the second highest-grossing Indian film behind Dangal, with India contributing Rs 12.12 billion and net collections of Rs 10.15 billion.",
+      "timestamp": "2026-11-29T13:04:05Z"
     },
     {
       "ai": true,
       "articles": 2,
-      "category": "sports",
-      "extended_summary": "World Cup winning captain Kapil Dev stated on Saturday that sport in India is on the rise and there is no dearth of talent in the nation. Heading the Professional Golf Tour of India, Dev called Chandigarh a premier sporting city, noting that any sport one wants to play is available there. He emphasized the crucial role of sponsors in sports and rejected the perception that golf is exclusively for the elite, comparing it to cricket which was once played by royalty but is now common. Dev observed a shift from past parental hesitation to current encouragement for children to pursue sports. He believes India has ample sporting talent but requires more resources, suggesting the government cannot be solely responsible for all sports facilities and has many other priorities to manage.",
-      "id": "national-sports-1",
-      "micro_summary": "World Cup captain Kapil Dev states Indian sports are surging with no talent shortage and needs resources.",
+      "category": "entertainment",
+      "extended_summary": "Netflix has decided not to release the upcoming Pakistani series Jo Bachay Hain Sang Samait Lo, starring Fawad Khan and Mahira Khan, in India. The decision follows the Indian government's May 8, 2025 advisory instructing streaming platforms to discontinue Pakistani-origin content citing national security concerns after the Pahalgam terror attack. The Ministry of Information and Broadcasting reminded Netflix of its June 2025 assurance that no Pakistani-origin content would be available to Indian subscribers. The controversy began when the trailer was released on November 24, prompting the All Indian Cine Workers Association and the Federation of Western India Cine Employees to petition Prime Minister Narendra Modi to block the series. FWICE has threatened to withdraw its members from all Netflix productions in India starting December 5 if the platform proceeds with the release. The series has been removed from Netflix's upcoming lineup for Indian subscribers.",
+      "id": "national-entertainment-3",
+      "micro_summary": "Netflix drops Pakistani series Jo Bachay Hain Sang Samait Lo from India lineup amid government advisory and film body protests.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.508,
+      "score": 0.566,
       "sources": [
         {
-          "publisher": "Rediff.com",
-          "url": "https://www.rediff.com/cricket/report/why-kapil-dev-believes-india-can-produce-more-champions/20261128.htm"
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amid-backlash-from-film-bodies-makers-pull-fawad-khan-and-mahira-khans-pakistani-show-jo-bachay-hain-sang-samait-lo-from-india-slate/articleshow/136263779.cms"
         },
         {
-          "publisher": "ThePrint",
-          "url": "https://theprint.in/sport/sports-in-india-on-the-rise-no-dearth-of-talent-kapil-dev/3112012/"
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/entertainment/ott/story/netflix-to-not-release-pakistani-series-jo-bachay-hain-sang-samet-lo-in-india-amid-controversy-3049555-2026-11-29"
         }
       ],
-      "summary": "World Cup winning captain Kapil Dev said Indian sports are on the rise with no dearth of talent, emphasizing the importance of sponsors and noting that parents now encourage children to pursue sports, while calling Chandigarh a sporting city.",
-      "timestamp": "2026-11-28T16:50:14Z"
-    },
-    {
-      "ai": true,
-      "articles": 2,
-      "category": "sports",
-      "extended_summary": "New Zealand established firm control of the second Test against India at Hagley Oval in Christchurch on Day 2, posting 356 in their first innings before bowling the visitors out for 116/6 at stumps. Wicketkeeper Tom Blundell top-scored with 89 off 211 deliveries, while India pacer Akash Deep claimed 5/95. In reply, India suffered a batting collapse losing six wickets, including opener Yashasvi Jaiswal for a duck, Devdutt Padikkal for 21, captain Shubman Gill for 17, Rishabh Pant for 23 and Washington Sundar for 10. Dhruv Jurel remained unbeaten on seven at the close. The hosts now lead by 240 runs, with Kyle Jamieson and Jacob Duffy taking two wickets each for New Zealand.",
-      "id": "national-sports-2",
-      "micro_summary": "New Zealand lead India by 240 runs after Day 2 of the second Test at 356 to 116/6.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.447,
-      "sources": [
-        {
-          "publisher": "DD News",
-          "url": "https://ddnews.gov.in/en/2nd-test-nz-bowlers-seize-control-as-india-down-to-116-6-at-stumps-on-day-2/"
-        },
-        {
-          "publisher": "cricket.com.au",
-          "url": "https://www.cricket.com.au/news/4615815/match-report-new-zealand-india-test-series-wtc-rankings-latest-news-stats"
-        }
-      ],
-      "summary": "New Zealand took control of the second Test against India at Hagley Oval, reaching 356 in their first innings before dismissing India for 116/6 at stumps on Day 2, leaving the visitors trailing by 240 runs.",
-      "timestamp": "2026-11-28T08:58:29Z"
+      "summary": "Netflix will not release the Pakistani series Jo Bachay Hain Sang Samait Lo in India following the government's 2025 advisory on Pakistani content and pressure from film bodies who petitioned Prime Minister Narendra Modi.",
+      "timestamp": "2026-11-29T09:39:00Z"
     }
   ]
 }
