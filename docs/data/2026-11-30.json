@@ -1,0 +1,348 @@
+{
+  "date": "2026-11-30",
+  "events": [
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "Iran's rial surpassed 3 million to the US dollar, marking a record low amid ongoing war with the United States and Israel and severe economic sanctions. The currency has depreciated from approximately 1.15 million rials per dollar a year ago and less than 40,000 nine years ago. Inflation reached 88.7 percent year-on-year in October, with food inflation exceeding 113 percent. The US Treasury launched Operation Economic Outcast nearly 100 days ago and imposed a naval blockade on Iranian ports. Facing the crisis, Iran announced austerity measures including electricity rationing and cuts to food and fuel subsidies. Regional tensions escalated as Kuwait blamed Iran for a drone attack killing two Italians and a Houthi attack on a Saudi refinery killed a Nepali worker, while OPEC warned that strikes on energy targets were hindering oil price stabilization efforts.",
+      "id": "international-business-1",
+      "micro_summary": "Iran's rial hit a record low of 3 million to the US dollar amid war and sanctions.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.656,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/"
+        },
+        {
+          "publisher": "Semafor",
+          "url": "https://www.semafor.com/article/11/29/2026/irans-currency-collapses-as-us-sanctions-inflation-bite"
+        }
+      ],
+      "summary": "Iran's currency fell to a record 3 million rials per US dollar as war, sanctions and 88.7% inflation cripple the economy, prompting austerity measures including electricity rationing and subsidy cuts.",
+      "timestamp": "2026-11-29T13:52:14Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Spain held a snap general election on Sunday with more than 38.6 million eligible voters. Right-wing parties secured a combined 184 seats in the 350-seat Congress of Deputies, eight more than the 176 required for an absolute majority. The center-right People's Party led by Alberto Núñez Feijóo emerged as the largest party with 132 seats and 32.54 percent of the vote, while Prime Minister Pedro Sánchez's Socialist Workers' Party finished second with 116 seats and 28.87 percent. Both major parties lost five seats compared with the July 2023 election. The result ends eight years of Sánchez's leadership, during which Spain recognized Palestinian statehood, imposed an arms embargo on Israel, and accused Jerusalem of genocide in Gaza. Feijóo has opposed several of these measures while also criticizing Prime Minister Benjamin Netanyahu's government, indicating a potential shift in Madrid's foreign policy toward Israel.",
+      "id": "international-politics-2",
+      "micro_summary": "Spain's right-wing parties secured 184 seats, winning an absolute majority in Sunday's general election.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.835,
+      "sources": [
+        {
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/international/article-916518"
+        },
+        {
+          "publisher": "The Economist",
+          "url": "https://www.economist.com/the-world-in-brief/2026/11/29/f5ee42e7-004c-45de-8557-f64f584af4bf"
+        },
+        {
+          "publisher": "Xinhua",
+          "url": "https://english.news.cn/20261130/55c1c8e5bb094f9da7370c62ca308671/c.html"
+        }
+      ],
+      "summary": "Spain's right-wing parties won a combined 184 seats in Sunday's general election, eight more than the 176 needed for an absolute majority. The People's Party secured 132 seats while the Socialists won 116.",
+      "timestamp": "2026-11-29T19:20:09Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "SpaceX denied allegations that Iranian forces used its Starlink service to attack U.S. military targets, demanding a retraction and calling the claims \"patently false.\" The company stated it had no evidence that Starlink was used by Iranian forces. President Trump did not rule out the possibility, telling reporters it was \"possible\" Iran had accessed the service. The Pentagon disputed elements of the claims, stating it had no record of a classified Central Command document describing Iran's military use of the technology. The allegations stated Iran began exploiting Starlink in March to support attacks against U.S. bases in the Middle East, and that Elon Musk learned of the unauthorized use that month. Incoming House Intelligence Committee Chairman Jim Himes said the alleged use was on a list of matters SpaceX must answer for, as Democrats prepare to intensify scrutiny of Musk's businesses.",
+      "id": "international-politics-3",
+      "micro_summary": "SpaceX denied claims that Iran used Starlink to attack U.S. forces while Trump said such use was possible.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.819,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/iran-starlink-trump-elon-musk-b3093604.html"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+        }
+      ],
+      "summary": "SpaceX denied allegations that Iranian forces used its Starlink service to attack U.S. military targets, calling the claims false, while President Trump stated such use was possible and the Pentagon disputed the existence of a related classified document.",
+      "timestamp": "2026-11-29T19:53:51Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "On 29 October 2026, a Russian jet-powered drone struck a platform at Dnipro's railway station where the No. 866 commuter train to Zaporizhzhia was standing, killing 15 people. Dnipropetrovsk Oblast head Oleksandr Hanzha said 11 wounded remain hospitalized. Ukraine's state railway Ukrzaliznytsia, which carries around 60% of the country's freight and 37% of passengers since passenger flights ceased on 24 February 2022, transported 8.14 million people this summer alone. Russia has intensified attacks on rail infrastructure, hitting railways approximately 1,200 times in 2025 and damaging 209 locomotives and 239 passenger carriages in 2025 and early 2026. Trains in the Dnipropetrovsk region now run on adjusted schedules combined with bus transfers, though Ukrzaliznytsia continues services despite regular shelling and security challenges.",
+      "id": "international-politics-4",
+      "micro_summary": "A Russian drone strike on Dnipro railway station killed 15 people on 29 October 2026.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.775,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks"
+        },
+        {
+          "publisher": "Mezha.net",
+          "url": "https://mezha.net/eng/news/mezha-9ee2f3355b5e468240ec4e5b_ukrzaliznytsia_continues_train/"
+        },
+        {
+          "publisher": "Euromaidan Press",
+          "url": "https://euromaidanpress.com/2026/11/23/first-russia-closed-ukraines-skies-now-it-is-hunting-the-railway-that-moves-the-country/"
+        }
+      ],
+      "summary": "A Russian jet-powered drone hit a platform at Dnipro's railway station on 29 October 2026, killing 15 people while the No. 866 train to Zaporizhzhia stood there, as Ukraine's railways continue under adjusted schedules amid attacks.",
+      "timestamp": "2026-11-29T19:55:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "COP31 climate talks in Antalya ended without an agreement for the first time since 2009 after Saudi Arabia and Russia resisted language reaffirming the commitment to move away from fossil fuels. Saudi Arabia announced a wind and solar deal with host Türkiye while blocking the text, and Russia objected to references to the COP28 promise. Britain approved the Jackdaw gas field, Canada cheered a C$33bn expansion doubling its biggest gas export terminal, and Australia signed off on the North West Shelf gas project running until 2070. The EU rejected the final text on 22 November as greenwashing and had promised to buy up to US$750bn of American oil, gas and nuclear fuel by 2028. Rich countries pressed for stronger action while resisting finance commitments, with the EU climate chief declaring new finance talks \"dead in the water\" three weeks before the summit.",
+      "id": "international-science-1",
+      "micro_summary": "COP31 in Antalya ended without agreement first time since 2009 after Saudi Arabia and Russia blocked fossil fuel language.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.802,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/news/2026/nov/29/how-did-cop31-go-wrong-fossil-fuels-global-north-hypocrisy"
+        },
+        {
+          "publisher": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/jpmorgan-barclays-left-failed-cop-eyeing-significant-opportunities"
+        },
+        {
+          "publisher": "openDemocracy",
+          "url": "https://www.opendemocracy.net/cop31-petrostate-sank-cop31-united-kingdom-european-union-africa-saudi-arabia-russia/"
+        }
+      ],
+      "summary": "COP31 climate talks in Antalya ended without an agreement for the first time since 2009 after Saudi Arabia and Russia resisted language reaffirming the commitment to move away from fossil fuels, while other nations approved new fossil fuel projects.",
+      "timestamp": "2026-11-29T15:38:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "The Giants finished a wild, back-and-forth road win over the Colts, erasing a 10-point second-half deficit to stay in first place in the NFC East. Xavier Gipson came up huge for the Giants, taking a 49-yard end around for a touchdown in the first half and returning a 67-yard punt for a score in the fourth quarter that gave the Giants the lead for good.J.J. McCarthy threw for 268 yards and a TD to rookie Malachi Fields, who had 140 yards receiving in his best NFL game. The Giants are now 4-1 in McCarthy's five starts in place of an injured Jaxson Dart.Jameis Winston came in to convert a few huge plays, too: a 1-yard TD sneak early in the fourth quarter and a crucial fourth-and-1 sneak after it was ruled his initial try came up short. That allowed the Giants to drain clock late and hold on for victory.The",
+      "id": "international-sports-1",
+      "micro_summary": "Giants erase 10-point deficit to beat Colts, thwarting Anthony Richardson Sr.'s solid effort.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.886,
+      "sources": [
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/live/giants-colts-score-live-updates-inactives-highlights-stats-where-to-watch-week-12-172114508.html"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873088"
+        },
+        {
+          "publisher": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-12-winners-and-losers-giants-survive-nfc-east-lead-ravens-wild-card-crumble/"
+        }
+      ],
+      "summary": "Giants erase 10-point deficit to beat Colts, thwarting Anthony Richardson Sr.'s solid effort. The Giants finished a wild, back-and-forth road win over the Colts, erasing a 10-point second-half deficit to stay in first place in the NFC East.",
+      "timestamp": "2026-11-30T00:29:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "With 92 percent of votes counted, Spain's People's Party is projected to win about 134 seats and the far-right Vox party 53 seats, improving on its 2023 result of 33. Combined, they surpass the 176 seats needed to govern the 350-member parliament, while Prime Minister Pedro Sanchez's Socialist party is projected to win 115 seats. A coalition would end Sanchez's eight years in power and bring the far right into national government for the first time since democracy was restored after Francisco Franco's death in 1975. Turnout reached 79.1 percent. The new parliament convenes in December to choose the next prime minister.",
+      "id": "international-sports-2",
+      "micro_summary": "Spain's PP and Vox projected to win 134 and 53 seats, enough to govern.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.885,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority"
+        }
+      ],
+      "summary": "Spain's People's Party and Vox are projected to win 134 and 53 seats respectively, combining for over 176 seats needed to form a coalition government and end Prime Minister Pedro Sanchez's eight-year rule.",
+      "timestamp": "2026-11-30T00:20:01Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "France were crowned inaugural Nations Championship winners after defeating two-time reigning world champions South Africa 34-33 in a dramatic final at Twickenham. The Six Nations champions led 20-3 at half-time but South Africa rallied, with Manie Libbok's penalty putting them 34-33 ahead with two minutes remaining. France scored the decisive try in the 85th minute when Maxime Lucu offloaded to Kalvin Gourgues, who passed to Emilien Gailleton, Antoine Dupont, and Theo Attissogbe for the winning score. The victory marked France's first global trophy. South Africa suffered their third consecutive defeat for the first time since September 2021. The match featured tries from Feinberg-Mngomezulu, De Allende, Hooker, and Etzebeth for South Africa, and Attissogbe (2), Gailleton, and Ollivon for France.",
+      "id": "international-sports-3",
+      "micro_summary": "France defeated South Africa 34-33 in the inaugural Nations Championship final at Twickenham with a last-minute try.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.87,
+      "sources": [
+        {
+          "publisher": "ESPN",
+          "url": "https://africa.espn.com/espn/story/_/id/50633043/south-africa-vs-france-nations-championship-rugby-final-happened"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/rugby-union/articles/c6zxvkg8zxggo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/nov/29/rugby-union-nations-championship-south-africa-france-coach-claims-officials-missed-illegal-tackle"
+        }
+      ],
+      "summary": "France won the inaugural Nations Championship 34-33 against South Africa at Twickenham after Theo Attissogbe scored an 85th-minute try, securing France's first global trophy despite South Africa leading 34-33 with two minutes remaining.",
+      "timestamp": "2026-11-29T22:22:59Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Arsenal and Manchester City played out a 2-2 draw at Emirates Stadium. Erling Haaland put City ahead before Kai Havertz equalised for Arsenal before half time. Enzo Fernandez then poked the ball past David Raya to give City a 2-1 lead, but Jurrien Timber bundled the ball in from a late Arsenal corner to level the match at 2-2. The match was overshadowed by a stoppage-time VAR controversy in the 97th minute when Josko Gvardiol's close-range header from a corner appeared to hit Viktor Gyokeres' arms. Referee John Brooks allowed play to continue before VAR Darren England checked the decision, ruling that Gyokeres' arms were in a natural position and not a deliberate handball, denying Manchester City a penalty.",
+      "id": "international-sports-4",
+      "micro_summary": "Arsenal and Manchester City drew 2-2 after a stoppage-time VAR decision denied City a penalty.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.866,
+      "sources": [
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cqn7060pjkreo"
+        }
+      ],
+      "summary": "Arsenal and Manchester City played out a 2-2 draw at Emirates Stadium, with Jurrien Timber scoring a late equaliser after goals from Erling Haaland, Kai Havertz and Enzo Fernandez, amid a controversial 97th-minute VAR handball decision.",
+      "timestamp": "2026-11-29T21:54:27Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "business",
+      "extended_summary": "US President Donald Trump praised Prime Minister Narendra Modi on Sunday, describing him as a \"great leader\" and a \"great man\" who has done a \"fantastic job\" in India. Speaking to reporters upon returning to Washington from spending the Thanksgiving holiday in Florida, Trump commended India's economic performance, stating \"Their economy's good,\" and declared, \"I'm a big Modi fan.\" The remarks follow Trump's description of Modi as a \"very tough man\" during the Quad leaders' summit in Manila on November 17, where he also noted his longstanding relationships with leaders from India, Australia, and Japan. The praise comes as India and the US advance bilateral trade negotiations, with Union Commerce Minister Piyush Goyal stating on November 27 that the trade deal was nearing finalization. The two leaders may meet at the G20 Summit in Miami on December 14 and 15 to review bilateral ties and trade progress.",
+      "id": "national-business-1",
+      "micro_summary": "US President Donald Trump praised Prime Minister Narendra Modi as a \"great leader\" commending India's economic performance.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.731,
+      "sources": [
+        {
+          "publisher": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/world/story/big-modi-fan-trump-praises-pms-leadership-says-indias-economy-is-doing-well-3049964-2026-11-30"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/im-a-big-modi-fan-trump-calls-pm-a-great-man-praises-indias-economy/articleshow/136277892.cms"
+        }
+      ],
+      "summary": "US President Donald Trump praised Prime Minister Narendra Modi as a \"great leader\" and \"great man,\" commending India's strong economy and calling himself a \"big Modi fan\" while returning from Thanksgiving in Florida.",
+      "timestamp": "2026-11-30T00:24:09Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "The 57th International Film Festival of India concluded in Goa on November 28 with an awards ceremony. Rishab Shetty won the Silver Peacock for Best Actor (Male) for his performance in 'Kantara: A Legend - Chapter 1', which also received a Special Mention. The Portuguese-French film 'Aqu', directed by Tiago Guedes, won the Golden Peacock for Best Film. Vishal Chaturvedi received the Best Debut Director award in the Indian Feature Film category for 'Hanuman Ansh'. Among international winners, Volker Schlöndorff won Best Director for 'Visitation', Maya O'Rourke won Best Actor (Female) for 'The Meltdown', Bérenger Thouin's 'The Golden Age' won Best Debut Feature, and 'The River Train' received the Special Jury Award. The festival ran from November 20 to 28 under the theme 'Stories Without Borders'.",
+      "id": "national-entertainment-3",
+      "micro_summary": "Rishab Shetty won Best Actor at the 57th IFFI for 'Kantara: A Legend - Chapter 1'.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.462,
+      "sources": [
+        {
+          "publisher": "Ratopati",
+          "url": "https://english.ratopati.com/story/88767/kantara-actor-rishabh-shetty-won-the-best-actor-award"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/iffi-2026-winners-list-rishab-shetty-wins-best-actor-aqu-takes-home-golden-peacock/articleshow/136263106.cms"
+        }
+      ],
+      "summary": "Rishab Shetty won Best Actor for 'Kantara: A Legend - Chapter 1' at the 57th IFFI in Goa on November 28, where the film also received a Special Mention and 'Aqu' won Best Film.",
+      "timestamp": "2026-11-29T08:42:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Sports Minister Mansukh Mandaviya launched India's first Olympic film at the 100th edition of Fit India Sundays on Cycle in Pune. The film features Mirabai Chanu, Sheetal Devi, Smriti Mandhana and Ayushmann Khurrana, marking the launch of the #IndiaReady4Olympics campaign and India's ambition to host the 2036 Olympic Games. The event drew 50,000 cyclists and included Indian Olympic Association CEO Raghuram Iyer and Olympians Priyanka Goswami, Jaismine Lamboria, Preeti Pawar, Sandeep Kumar, Ashish Kumar Chaudhary and Srabani Nanda. Also present were Youth Olympic gold medallist Ambekar Meetei, Asian Games medallist Suchika Tariyal, taekwondo athlete Kashish Malik, track cyclist David Beckham Elkatohchoongo and mountaineer Baljeet Kaur. The 100th edition recognised grassroots participation with Fit Champs and cycling clubs felicitated. IOA CEO Iyer noted India and Ahmedabad were prepared to host the 2030 Commonwealth Games and 2036 Olympics.",
+      "id": "national-sports-1",
+      "micro_summary": "Sports Minister Mansukh Mandaviya launched India's first Olympic film at the 100th Fit India Sundays on Cycle in Pune.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.66,
+      "sources": [
+        {
+          "publisher": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343402"
+        },
+        {
+          "publisher": "News On AIR",
+          "url": "https://newsonair.gov.in/sports-minister-dr-mansukh-mandaviya-leads-100th-fit-india-sunday-on-cycle-event-in-pune/"
+        },
+        {
+          "publisher": "Indian Broadcasting World",
+          "url": "https://www.indianbroadcastingworld.com/sports-minister-mandaviya-launche/"
+        }
+      ],
+      "summary": "Sports Minister Mansukh Mandaviya launched India's first Olympic film featuring Mirabai Chanu, Sheetal Devi, Smriti Mandhana and Ayushmann Khurrana at the 100th Fit India Sundays on Cycle in Pune, marking the #IndiaReady4Olympics campaign for the 2036 Games bid.",
+      "timestamp": "2026-11-30T00:30:50Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "Jim Bent and Monika Ronk, contestants from Beast Games Season 2, were participating in MrBeast's challenge 'Drive Around Earth In Lamborghini, Keep It!' which required them to drive approximately 20,000 miles around the world in 66 days to win the vehicle. While driving their red Lamborghini on a busy road in India, the car collided with a motorcycle during a turn. The impact caused visible damage to the left side of the supercar, including deep scratches and a dent. Jim Bent expressed shock at the incident, stating, 'I made it to all of Asia without a scratch on my car; I can't say that now.' The crash footage quickly went viral online, with viewers debating fault and noting the difficulties of driving a left-hand drive vehicle in India. The couple had already traveled thousands of miles across several countries before the accident occurred.",
+      "id": "national-tragedies-1",
+      "micro_summary": "Jim Bent and Monika Ronk crashed their Lamborghini into a motorcycle in India during MrBeast's 66-day challenge.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.628,
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "url": "https://indianexpress.com/article/trending/trending-in-india/mrbeast-lamborghini-challenge-two-wheeler-hits-contestant-luxury-car-in-india-10983298/"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/us-streamers/who-are-jim-bent-and-monika-ronk-mrbeasts-lamborghini-challenge-takes-an-unexpected-turn-in-india/articleshow/136275333.cms"
+        }
+      ],
+      "summary": "Jim Bent and Monika Ronk crashed their red Lamborghini into a motorcycle on a busy Indian road while turning during MrBeast's 66-day around-the-world challenge, damaging the car's left side and ending their unblemished journey through Asia.",
+      "timestamp": "2026-11-29T19:54:00Z"
+    }
+  ]
+}
