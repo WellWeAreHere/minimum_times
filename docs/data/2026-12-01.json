@@ -1,0 +1,726 @@
+{
+  "date": "2026-12-01",
+  "events": [
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "Iraq is weighing whether to suspend its OPEC membership or leave the group entirely following a dispute with Saudi Arabia over an assessment of its production capacity. Baghdad seeks to raise its output quota to 5.9 million barrels per day from the current 4.431 million bpd, arguing that review results placing capacity at 4.9 million bpd understate its capabilities. The disagreement stalled the capacity assessment at a recent OPEC meeting where the group held first-quarter 2027 production targets steady but delayed decisions on future levels until June 2027 due to Middle East security uncertainties. Saudi Arabia's Energy Minister Prince Abdulaziz bin Salman stated he had not been informed of any Iraqi plans to leave and stressed that OPEC's cohesiveness remains essential for market stability. Iraq's Oil Ministry subsequently denied reports that Baghdad is considering withdrawal, stating no pressure has been exerted by any country to suspend membership.",
+      "id": "international-business-1",
+      "micro_summary": "Iraq weighs suspending OPEC membership after clashing with Saudi Arabia over production capacity review and output quotas.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.723,
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+        },
+        {
+          "publisher": "Crude Oil Prices Today | OilPrice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html"
+        }
+      ],
+      "summary": "Iraq is considering suspending or leaving OPEC after a dispute with Saudi Arabia over production capacity assessments, while Saudi Arabia's energy minister denied receiving any such notice and emphasized the group's cohesion ahead of a delayed production decision.",
+      "timestamp": "2026-11-30T17:30:18Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "Gold industry groups and civil-society organizations are calling for stronger international checks on the illicit gold trade. The London Bullion Market Association highlighted a joint appeal on November 30, publicizing recommendations to the Financial Action Task Force. More than 35 organizations and individuals signed the underlying letter dated October 19, 2026, including the World Gold Council, Global Witness and The Sentry. The coalition requests that FATF update its 2015 gold analysis and apply closer scrutiny to gold-related risks in country evaluations, particularly for major trading hubs. The appeal also seeks guidance covering financial gold products such as gold-backed investments and tokenized gold. Signatories identify technology-enabled document fraud as a concern, asking FATF to examine how generative AI could fabricate invoices, assay certificates and ownership records. They also call for greater information sharing among financial institutions, regulators and independent experts to improve identification of suspicious activity.",
+      "id": "international-business-2",
+      "micro_summary": "Gold industry groups urge FATF to strengthen international checks on illicit gold trade and financial crime.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.711,
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/3acfa994-06b6-48e8-89c1-d8986c321ed0?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "GoldSilver",
+          "url": "https://goldsilver.com/industry-news/goldsilver-news/gold-industry-illicit-gold-trade-checks/"
+        },
+        {
+          "publisher": "Eurasia Review",
+          "url": "https://www.eurasiareview.com/28112026-africa-illegal-gold-mining-thrives-perpetuates-conflict/"
+        }
+      ],
+      "summary": "More than 35 gold industry and civil-society organizations appealed to the Financial Action Task Force to update international standards against illicit gold trade, update its 2015 analysis, and address risks from tokenized gold and AI-enabled fraud.",
+      "timestamp": "2026-11-30T05:01:02Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "Labour has agreed to remove the post-Brexit exemption that currently shields flights from Britain to the Canary Islands, Madeira and the Azores from the UK emissions trading scheme, with new carbon charges set to take effect in 2028 as part of plans to link Britain's carbon market with the EU's. Airlines are expected to pass the additional costs directly to passengers through higher fares, with aviation experts estimating similar charges could add between £10 and £12 per ticket. The change affects popular winter-sun destinations that received over 6.3 million British visits last year, including 2.7 million to Tenerife alone. Industry leaders warn that some carriers may redirect flights to destinations outside the EU such as Turkey and Egypt to avoid the charges, while travel executives caution that British families will ultimately bear the cost of the green levy on their favourite holiday routes.",
+      "id": "international-business-3",
+      "micro_summary": "Labour will impose carbon charges on flights to Canary Islands, Madeira and Azores from 2028, raising holiday costs.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.69,
+      "sources": [
+        {
+          "publisher": "The Sun",
+          "url": "https://www.thesun.co.uk/money/41203610/burnham-brexit-deal-hikes-euro-holiday-flight-costs/"
+        },
+        {
+          "publisher": "London Business News",
+          "url": "https://londonlovesbusiness.com/winter-sun-holiday-shock-labours-carbon-tax-threatens-to-drive-up-flights-to-the-canaries/"
+        },
+        {
+          "publisher": "AOL.co.uk",
+          "url": "https://www.aol.co.uk/articles/price-warning-over-brits-holidays-115000000.html"
+        }
+      ],
+      "summary": "Labour has agreed to scrap the post-Brexit exemption shielding flights to the Canary Islands, Madeira and the Azores from carbon charges from 2028, likely raising air fares for millions of British holidaymakers as airlines pass on costs.",
+      "timestamp": "2026-11-30T10:42:54Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "Israel's Interior Minister Gideon Saar initiated proceedings to revoke the Israeli passport of Russian-born journalist Andrey Khrzhanovskiy, also known as Andrey X, accusing him of being an extreme provocateur who systematically acts against the state. The 28-year-old, who was born in Russia and repatriated to Israel after the 2022 invasion of Ukraine, faces the measure over statements including explicit declarations that Israel is a colonial apartheid state committing genocide, that IDF soldiers are murderers, and calls for a boycott of Israel. The ministry also cited violent clashes with the Israeli military, illegal entry into the Gaza Strip, and spreading deliberately false reports. Khrzhanovskiy has 14 days to appeal the decision while currently in France. The move follows a request from Diaspora Affairs Minister Amichai Chikli. Khrzhanovskiy was arrested on October 28 after a confrontation in the South Hebron Hills where he was assaulted by settlers, and was subsequently barred from entering the West Bank until January 1, 2027. He was also charged with vandalism in 2024 for placing a Palestinian flag sticker near a memorial.",
+      "id": "international-business-4",
+      "micro_summary": "Israel initiated proceedings to revoke the passport of Russian-born journalist Andrey Khrzhanovskiy for pro-Palestinian statements.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.643,
+      "sources": [
+        {
+          "publisher": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/saar-moves-to-revoke-israeli-passport-of-west-bank-activist-journalist/"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/israeli-journalist-faces-passport-revocation-reporting-settler-violence"
+        },
+        {
+          "publisher": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/11/30/israel-moves-to-revoke-passport-of-russian-born-activist-andrei-khrzhanovsky-a812411"
+        }
+      ],
+      "summary": "Israel's interior minister initiated proceedings to revoke the passport of Russian-born journalist Andrey Khrzhanovskiy, giving him 14 days to appeal, over statements calling Israel an apartheid state and accusing it of genocide.",
+      "timestamp": "2026-11-30T10:42:05Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Israel approved the entry of an initial pilot of the US-backed International Stabilization Force into Gaza to disarm Hamas. The cabinet decision follows the October 2025 ceasefire deal and includes goals of facilitating aid and demilitarizing the territory. Israel stated no reconstruction will begin before Hamas is disarmed, claiming Hamas is the only obstacle to progress. National Security Minister Itamar Ben-Gvir was the only minister to vote against the deployment. Hamas said the move should not divert attention from Israel's ceasefire commitments. Meanwhile, UNRWA's acting chief hoped a new Israeli government would provide a \"reset\" in relations and give the agency space to operate, noting current restrictions have banned its work in Israel and East Jerusalem and closed six schools. He also said the multinational force pilot could work if done properly and criticized ongoing aid restrictions affecting most of Gaza's population.",
+      "id": "international-politics-1",
+      "micro_summary": "Israel approved entry of US-backed International Stabilization Force into Gaza to disarm Hamas under October 2025 ceasefire.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.849,
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/cc0be51d-2da6-45fd-9e6e-0d31ef72e677?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+        }
+      ],
+      "summary": "Israel approved the entry of an initial pilot of the US-backed International Stabilization Force into Gaza with the mission of disarming Hamas, while UNRWA's acting chief hoped a new government would allow the agency space to operate.",
+      "timestamp": "2026-11-30T18:52:22Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Estonia shut its road and pedestrian border crossings with Russia for at least six months starting December 1, citing national security concerns following a foiled arson attempt on a drone factory near Tallinn. The closure affects Narva, where obstacles now block the Friendship Bridge. About 760,000 crossings occurred at the border this year. Interior Minister Igor Taro said the frontier would reopen if Russia ended its war in Ukraine and aggressive actions against European countries. Prime Minister Kristen Michal called the closure a national security matter. Russian spokesperson Maria Zakharova accused Estonia of erecting a new Iron Curtain and warned of retaliation with political and diplomatic measures. Estonia may also shut Russian cross-border rail traffic. The closure halts movement across a border residents relied on for family visits, with ethnic Russians making up nearly a fifth of Estonia's population.",
+      "id": "international-politics-2",
+      "micro_summary": "Estonia closed its road and pedestrian border crossings with Russia for at least six months.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.842,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo"
+        },
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/ukraine-war-latest-estonia-russia-border-closure-europe-12541713"
+        }
+      ],
+      "summary": "Estonia closed its road and pedestrian border crossings with Russia for at least six months over national security concerns, with officials saying the border would reopen only if Russia ends its war in Ukraine and aggressive actions against European countries.",
+      "timestamp": "2026-11-30T17:23:18Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Spain's PP and anti-immigration Vox won more than 48.6% of the vote in an election with consequences for Europe. The result is the first in a series that could reshape the continent, with votes next year in France, Poland and Italy potentially leaving four of the EU's big five members led by far-right administrations. Analysts suggest this reflects a trend toward governments more skeptical of the EU and combative with Brussels. However, some note recent ousting of right-wing leaders in Hungary and Serbia, arguing voters rejected incompetence rather than embracing populism. Marine Le Pen, who polls suggest is favourite to win France's presidential election next summer, declared a patriotic wave is sweeping Europe, with her National Rally and Vox working together in the Patriots for Europe group for sovereign nations.",
+      "id": "international-politics-3",
+      "micro_summary": "Spain's PP and anti-immigration Vox won over 48.6% of the vote, signaling a rightward shift across Europe.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.833,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/spain-election-latest-conservatives-and-far-right-handed-victory-13616562"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/30/spain-elections-ending-eight-years-of-progress-pedro-sanchez"
+        }
+      ],
+      "summary": "Spain's PP and anti-immigration Vox won more than 48.6% of the vote in an election that could signal a rightward shift across Europe, with polls suggesting far-right parties may gain power in France, Poland and Italy next year.",
+      "timestamp": "2026-11-30T22:03:35Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "First Lady Melania Trump unveiled the White House Christmas decorations titled 'America in Bloom,' a garden-inspired reimagining celebrating the nation's natural beauty and 250 years of independence through faith, freedom, service, and imagination. The State Floor features American flora, with the Green Room displaying preserved flowers, the East Room showcasing green presents with white ribbons, the Blue Room housing an 18-foot tree topped with a golden eagle and hundreds of golden stars honoring Gold Star Families, and the Red Room featuring a holographic Christmas tree with BE BEST ornaments. During a tour for children from foster care and military families, Mrs. Trump demonstrated the holographic tree by turning off the lights. The children made Christingles and decorated honey jars, while the decorations highlighted the Fostering the Future initiative.",
+      "id": "international-politics-4",
+      "micro_summary": "First Lady Melania Trump unveils America in Bloom White House Christmas decorations featuring a holographic tree.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.825,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/us/news/2026/11/30/melania-trump-special-tree-for-white-house-christmas/"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/11/30/politics/melania-trump-white-house-holiday-decor"
+        },
+        {
+          "publisher": "The White House (.gov)",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/"
+        }
+      ],
+      "summary": "First Lady Melania Trump unveiled 'America in Bloom' White House Christmas decorations featuring a holographic tree, an 18-foot tree, and displays honoring Gold Star Families and children from foster care and military families.",
+      "timestamp": "2026-11-30T18:14:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "Pakistani astronaut Muhammad Zeeshan Ali safely returned to Earth on Monday after completing a five-day mission aboard China's Tiangong space station, becoming the first foreign astronaut to travel on China's space program. The 40-year-old Pakistan Air Force pilot and payload specialist landed at the Dongfeng Landing Site in Inner Mongolia just before dawn aboard the Shenzhou-23 capsule, alongside two Chinese astronauts. Ali conducted four joint China-Pakistan experiments in life sciences and materials science during his time in orbit. The mission, which launched from the Jiuquan Satellite Launch Center, marks a landmark moment for Pakistan's science ambitions and Beijing's space diplomacy efforts. China is targeting a 2030 lunar mission and aims to build an international research station on the moon's south pole, while promoting Tiangong as a hub for international cooperation as the International Space Station faces possible retirement by 2030. Pakistan's Prime Minister Shehbaz Sharif hailed the mission as a proud new chapter in Pakistan-China friendship.",
+      "id": "international-science-2",
+      "micro_summary": "Pakistani astronaut Muhammad Zeeshan Ali returned to Earth after five days on China's Tiangong space station.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.752,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/nov/25/china-sends-first-pakistani-astronaut-into-space"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/11/30/china/china-tiangong-space-station-hosts-pakistan-astronaut-intl-hnk"
+        }
+      ],
+      "summary": "Pakistan's first astronaut Muhammad Zeeshan Ali returned to Earth Monday after a five-day mission aboard China's Tiangong space station, becoming the first foreigner to fly on a Chinese space mission as part of the Shenzhou-23 capsule landing in Inner Mongolia.",
+      "timestamp": "2026-11-30T08:14:13Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Allan Border warned Australian selectors against 'cheapening the shirt' following a 3-1 deficit to England in a T20 series, part of a difficult 2026 that includes a 7-8 ODI record, 3-3 in Tests after a 2-1 loss to South Africa, and 6-8 in T20Is. Sunday's seven-run loss at the SCG marked a seventh bilateral series loss in 10 since a 4-1 Ashes win. Border criticized the second-string T20 side, noting only captain Mitchell Marsh and Adam Zampa remained from the February T20 World Cup squad. Meanwhile, Corey Rocchiccioli received a surprise call-up to the Test squad against New Zealand, with the first Test at Perth Stadium where he took six wickets and scored a maiden Sheffield Shield century. The 29-year-old off-spinner, who has taken 46, 38 and 38 wickets in his past three first-class campaigns and sits fourth with 18 wickets this season, is not guaranteed a debut.",
+      "id": "international-sports-1",
+      "micro_summary": "Allan Border criticizes Australian selectors while Corey Rocchiccioli joins Test squad amid 3-1 series deficit.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.863,
+      "sources": [
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-01/cricket-corey-rocchiccioli-bunnings-keeper-test-squad-lyon/107445370"
+        },
+        {
+          "publisher": "Fox Sports",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/allan-border-slams-australian-selectors-over-controversial-calls/1l9xrnk76n4cw1kk0b4wuodteu"
+        },
+        {
+          "publisher": "cricket.com.au",
+          "url": "https://www.cricket.com.au/news/4616629/corey-rocchiccioli-nathan-lyon-australia-test-squad-perth-series-new-zealand-western-australia"
+        }
+      ],
+      "summary": "Allan Border warned against selectors cheapening the shirt after Australia's 3-1 T20 series deficit to England, while Corey Rocchiccioli was called into the Test squad against New Zealand despite not being guaranteed a debut.",
+      "timestamp": "2026-11-30T20:47:36Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Javokhir Sindarov defeated World Champion Gukesh Dommaraju with the black pieces in game six of the Salesforce FIDE World Championship 2026 on Monday, taking a 4-2 lead in the match. The game lasted just 25 moves after Sindarov played a stunning exchange sacrifice directly out of the opening to launch an attack. With a one-point lead entering the game, Sindarov chose a surprising line rather than the solid Petroff Defense, explaining that the team had prepared the line specifically for one or two games. After a rest day, game seven will be played on Wednesday, December 2, at 9 a.m. ET / 15:00 CET / 7:30 p.m. IST, with Gukesh holding the black pieces. Since 2008, every game-six winner has gone on to become world champion, with five out of five examples following this pattern across ten matches.",
+      "id": "international-sports-2",
+      "micro_summary": "Javokhir Sindarov leads Gukesh Dommaraju 4-2 after winning game six of the World Championship.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.842,
+      "sources": [
+        {
+          "publisher": "Chess News | ChessBase",
+          "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5"
+        },
+        {
+          "publisher": "Chess.com",
+          "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/nov/30/world-chess-championship-game-6-gukesh-sindarov-win"
+        }
+      ],
+      "summary": "Javokhir Sindarov defeated World Champion Gukesh Dommaraju with the black pieces in game six of the Salesforce FIDE World Championship 2026, taking a 4-2 lead after a 25-move game featuring an exchange sacrifice. Game seven is Wednesday.",
+      "timestamp": "2026-11-30T20:37:30Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Seattle Seahawks head coach Mike Macdonald addressed the state of his team's struggling offense on Monday, a day after the defending Super Bowl champions blew a 14-point lead in a 20-17 loss to the NFC West rival San Francisco 49ers. The defeat dropped Seattle's record to 6-5 and saw the offense shut out for the entire second half. During his appearance, Macdonald answered questions about starting quarterback Sam Darnold, first-year offensive coordinator Brian Fleury, and the offense as a whole. He described feeling \"angry\" and \"sick to your stomach\" about the loss but also expressed resolve, stating he was \"ready to go\" and \"antsy\" to find ways to improve. Macdonald noted that while emotions were high, there was \"light at the tunnel\" and the team needed to move forward.",
+      "id": "international-sports-3",
+      "micro_summary": "Seahawks coach Mike Macdonald addressed the 20-17 loss to the 49ers after blowing a 14-point lead.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.834,
+      "sources": [
+        {
+          "publisher": "Seattle Sports",
+          "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-what-they-said-mike-macdonald-offense-changes"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50646900/macdonald-not-ready-make-qb-call-says-oc-fleury-safe"
+        },
+        {
+          "publisher": "The Seattle Times",
+          "url": "https://www.seattletimes.com/sports/seahawks/seahawks-offensive-issues-boil-down-to-3-key-questions-analysis/"
+        }
+      ],
+      "summary": "Seattle Seahawks head coach Mike Macdonald addressed the team's offense following a 20-17 loss to the San Francisco 49ers in which Seattle blew a 14-point lead and was shut out in the second half, dropping their record to 6-5.",
+      "timestamp": "2026-11-30T19:35:44Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Week 12 of the NFL season concludes with the Tampa Bay Buccaneers hosting the Carolina Panthers on Monday Night Football. The NFC South matchup carries significant playoff implications, as the division likely produces only one playoff team. Carolina enters at 5-5 overall and 2-1 in division play, leading Tampa Bay (3-7, 2-0 division) by two games. The Los Angeles Rams hold the final NFC playoff seed at 7-4, two games ahead of Carolina. A Carolina victory would extend their loss-column lead over Tampa Bay to three games, while a Tampa Bay win would pull them within one game and secure a tiebreaker advantage. Carolina's remaining schedule features three playoff teams in Minnesota, Cincinnati, and Pittsburgh, whereas Tampa Bay faces only the Rams as a potential playoff opponent, with all others holding losing records, leading analysts to favor Tampa Bay's path to the division title.",
+      "id": "international-sports-4",
+      "micro_summary": "Tampa Bay Buccaneers host Carolina Panthers in Week 12 Monday Night Football with NFC South playoff implications.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.834,
+      "sources": [
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50453286/nfl-week-12-odds-panthers-buccaneers-betting-preview-props"
+        },
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-does-panthers-220000186.html"
+        },
+        {
+          "publisher": "Democrat and Chronicle",
+          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/2026/11/30/nfl-games-today-monday-night-football-nov-30-2026-schedule/93015068007/"
+        }
+      ],
+      "summary": "The Tampa Bay Buccaneers host the Carolina Panthers in Week 12 Monday Night Football. Carolina leads the NFC South at 5-5 and holds a two-game lead over Tampa Bay (3-7), with the division's lone playoff berth at stake.",
+      "timestamp": "2026-11-30T15:00:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A 6.8-magnitude earthquake struck southern Mexico on Monday, November 30, at approximately 7:36am local time. The epicentre was located around 15 kilometres northeast of Arriaga in the state of Chiapas, at a depth of 112.4 kilometres. The tremor was followed by 12 aftershocks, the strongest measuring magnitude 4.0. Seismic warning sirens rang across Mexico City, prompting residents and officials including President Claudia Sheinbaum to evacuate buildings. Authorities reported minor structural damage in Chiapas, including to the Cathedral of Tuxtla Gutiérrez and a church in Larráinzar, along with road disruption. The Salina Cruz refinery in neighbouring Oaxaca temporarily suspended operations, with Catalytic Plants I and II taken offline and part of the facility experiencing power loss, though Pemex reported no damage to infrastructure. No deaths or injuries were reported.",
+      "id": "international-tragedies-1",
+      "micro_summary": "A 6.8-magnitude earthquake struck southern Mexico on Monday, causing minor damage and 12 aftershocks.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.829,
+      "sources": [
+        {
+          "publisher": "Daily Express",
+          "url": "https://www.express.co.uk/news/world/2270495/mexico-earthquake-live-chiapas"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea"
+        }
+      ],
+      "summary": "A 6.8-magnitude earthquake struck southern Mexico on Monday at 7:36am, 15km northeast of Arriaga, Chiapas, triggering 12 aftershocks and minor structural damage while temporarily suspending operations at the Salina Cruz refinery.",
+      "timestamp": "2026-11-30T17:28:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Russian doctor Ksenia Osintseva, 41, was mauled to death by a hippo in the coastal town of St Lucia, KwaZulu-Natal, South Africa, at around 11:05pm on Saturday. The attack occurred while she and her husband were walking back to their accommodation near the iSimangaliso Wetland Park, home to one of the country's largest hippo populations of almost 800 animals that regularly roam the town's streets at night. Emergency services spent 45 minutes attempting to revive Osintseva, a cardiac diagnostic specialist from Saratov, but she died at the scene from fatal injuries while her husband watched. Local wildlife authorities opened an inquest and urged visitors to maintain a safe distance of at least 30 metres from the territorial animals, which can weigh up to 1.5 tonnes and run at nearly 20mph. Hippos are estimated to kill around 500 people across Africa annually.",
+      "id": "international-tragedies-2",
+      "micro_summary": "Russian doctor Ksenia Osintseva, 41, was mauled to death by a hippo in South Africa while her husband watched.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.797,
+      "sources": [
+        {
+          "publisher": "AOL.co.uk",
+          "url": "https://www.aol.co.uk/articles/horror-hippo-mauls-female-tourist-110400000.html"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/11/30/russian-doctor-killed-by-hippo-after-stroking-calf-in-south/"
+        }
+      ],
+      "summary": "Russian doctor Ksenia Osintseva, 41, was killed by a hippo in St Lucia, South Africa, around 11:05pm while walking with her husband near their hotel close to iSimangaliso Wetland Park; police opened an inquest.",
+      "timestamp": "2026-11-30T11:29:40Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A 15-year-old boy remains in critical condition on life support at Gold Coast University Hospital after being savagely attacked by 13 teenagers outside a McDonald's in Surfers Paradise on Cavill Avenue in the early hours of Tuesday, November 24. The victim suffered fractures to his face and skull, a broken jaw, and significant bleeding on the brain, and doctors have placed him in an induced coma. Police prosecutors warned he could die or suffer permanent disability. Thirteen teenagers have been charged with acts intended to cause grievous bodily harm, including eight from Brisbane initially charged, three 17-year-olds, and two 18-year-olds, with the latest remanded in custody until December 17. Witnesses described the boy being surrounded, kicked, and stomped on while unconscious. More than 1,000 protesters gathered outside Southport Magistrates Court demanding harsher penalties for violent youth crime as new toughened bail laws took effect.",
+      "id": "international-tragedies-3",
+      "micro_summary": "A 15-year-old boy remains on life support after 13 teenagers allegedly attacked him outside a McDonald's in Surfers Paradise.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.795,
+      "sources": [
+        {
+          "publisher": "AOL.co.uk",
+          "url": "https://www.aol.co.uk/articles/boy-could-permanently-disabled-horror-181400000.html"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb"
+        },
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-11-30/qld-parents-protest-gold-coast-stomping-penalties/107441898"
+        }
+      ],
+      "summary": "A 15-year-old boy is in critical condition on life support after being attacked by 13 teenagers outside a McDonald's in Surfers Paradise, Gold Coast, leaving him with skull fractures and brain bleeding; 13 suspects have been charged.",
+      "timestamp": "2026-11-30T18:16:44Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A 5.0-magnitude earthquake struck near Los Angeles on Saturday morning at approximately 09:30 local time, with its epicenter located about three miles southwest of Manhattan Beach off the coast of California. The quake, the largest in densely populated Southern California since 2014, damaged households and businesses across the region, shattered windows at Los Angeles International Airport, and triggered automated safety systems at the Chevron refinery in El Segundo and the Torrance Refinery. More than 100 aftershocks have been recorded since the initial quake, including at least three with magnitudes greater than 4. While no significant injuries were reported, city inspectors identified multiple properties with severe to moderate damage. Authorities expect aftershocks to continue but diminish over the coming days, potentially persisting for a week or two.",
+      "id": "international-tragedies-4",
+      "micro_summary": "A 5.0-magnitude earthquake struck near Los Angeles on Saturday, triggering more than 100 aftershocks.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.724,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/more-than-100-aftershocks-recorded-following-earthquake-in-southern-california-13618321"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o"
+        },
+        {
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes"
+        }
+      ],
+      "summary": "A 5.0-magnitude earthquake struck off Manhattan Beach near Los Angeles Saturday morning, damaging buildings and shattering windows at LAX. More than 100 aftershocks have been recorded, including several above magnitude 4, with no significant injuries reported.",
+      "timestamp": "2026-11-30T13:53:45Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "India's real GDP grew 7.9 percent in the second quarter of FY 2026-27 covering July to September, while nominal GDP rose 12.5 percent. Real Gross Value Added increased 7.8 percent. The secondary sector led growth at 9.6 percent, followed by the tertiary sector at 8.8 percent, while the primary sector grew 1.2 percent. Within services, financial, real estate, IT and professional services recorded 11.8 percent growth. Gross Fixed Capital Formation grew 10.4 percent and Private Final Consumption Expenditure expanded 7.1 percent. Real GDP at constant prices reached Rs 81.39 lakh crore compared to Rs 75.41 lakh crore in the year-ago period. Prime Minister Narendra Modi described the growth as momentous and evidence that India remains a global bright spot.",
+      "id": "national-business-1",
+      "micro_summary": "India's economy grew 7.9 percent in the second quarter of FY 2026-27, driven by industry and services.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.543,
+      "sources": [
+        {
+          "publisher": "DD News",
+          "url": "https://ddnews.gov.in/en/india-continues-to-overcome-global-headwinds-eam-jaishankar-hails-7-9-gdp-growth-credits-pm-modis-leadership/"
+        },
+        {
+          "publisher": "Open Magazine",
+          "url": "https://openthemagazine.com/india/india-gdp-growth-at-79-what-drove-the-economy-in-q2-and-what-it-means-for-indians"
+        }
+      ],
+      "summary": "India's real GDP grew 7.9 percent in Q2 FY 2026-27, with nominal GDP up 12.5 percent and the secondary sector expanding 9.6 percent.",
+      "timestamp": "2026-11-30T17:57:13Z"
+    },
+    {
+      "ai": true,
+      "articles": 4,
+      "category": "entertainment",
+      "extended_summary": "Pakistan's Telecommunication Authority has directed Netflix to immediately suspend Indian films, television dramas, web series, documentaries and other entertainment content in Pakistan, while also barring the addition of new Indian titles until further notice. The regulator announced the move on November 30, demanding an explanation within three working days regarding why Indian-origin content remains accessible to Pakistani subscribers while Pakistani productions face restrictions in India. The action follows India's Information and Broadcasting Ministry asking Netflix to ensure Pakistani-origin content is not available in India, enforcing a May 8, 2025 advisory issued after the Pahalgam terror attack and Operation Sindoor. The dispute centers on Jo Bachay Hain Sang Samait Lo, Netflix's first Pakistani original series starring Fawad Khan and Mahira Khan, scheduled for a global premiere on December 4, which will not be released in India. The PTA argued the situation raises questions about reciprocity, equitable market access and non-discriminatory treatment between the two markets.",
+      "id": "national-entertainment-1",
+      "micro_summary": "Pakistan orders Netflix to suspend Indian films and shows amid cross-border content dispute.",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.758,
+      "sources": [
+        {
+          "publisher": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/world/2026/Nov/30/pakistan-seeks-curbs-on-indian-content-on-netflix-in-tit-for-tat-move-2"
+        },
+        {
+          "publisher": "Open Magazine",
+          "url": "https://openthemagazine.com/entertainment/pakistan-seeks-ban-on-indian-netflix-content-after-row-over-fawad-khans-jo-bachay-hain-sang-samait-lo"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/pakistan-seeks-netflix-curbs-on-indian-content-after-india-blocks-pakistani-series/articleshow/136299911.cms"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/entertainment/ott/story/pakistan-asks-netflix-to-block-indian-content-after-fawad-khan-mahira-show-jo-bachay-hain-sang-samait-lo-row-3050638-2026-11-30"
+        }
+      ],
+      "summary": "Pakistan's Telecommunication Authority has asked Netflix to suspend Indian films, dramas and web series in Pakistan and halt new Indian titles, citing unequal treatment after India restricted Pakistani content including the series Jo Bachay Hain Sang Samait Lo.",
+      "timestamp": "2026-11-30T15:42:44Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "Content India returns for its third edition from March 10–12, 2027, at Taj Lands' End in Mumbai. Organized by Dish TV in partnership with C21Media, the three-day leadership forum and marketplace aims to connect India's domestic entertainment industry with international stakeholders. Building on the participation of over 700 industry professionals at its 2026 edition, Content India 2027 is expected to bring together more than 1,000 industry leaders, including broadcasters, OTT platforms, studios, creators, technology innovators, impact investors and policymakers. The event will focus on twelve strategic opportunities spanning international co-productions, global content partnerships, cross-border intellectual property collaboration, AI and post-production innovation, and new funding models. The programme will feature keynote addresses, curated panel discussions, one-on-one business meetings, international content showcases and premium screenings, providing opportunities to exchange ideas and explore collaborations across markets.",
+      "id": "national-entertainment-2",
+      "micro_summary": "Content India 2027 returns March 10-12 in Mumbai expecting over 1,000 industry leaders for its third edition.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.57,
+      "sources": [
+        {
+          "publisher": "TRIPURA STAR NEWS",
+          "url": "https://www.tripurastarnews.com/content-india-2027-returns-for-its-third-edition-bringing-global-entertainment-leaders-together-to-unlock-new-content-opportunities/"
+        },
+        {
+          "publisher": "Indian Broadcasting World",
+          "url": "https://www.indianbroadcastingworld.com/content-india-2027-to-bring-global/"
+        }
+      ],
+      "summary": "Content India 2027, the third edition of the leadership forum organized by Dish TV and C21Media, will take place March 10-12 at Taj Lands' End in Mumbai, expecting over 1,000 industry professionals to explore content partnerships and co-productions.",
+      "timestamp": "2026-11-30T18:51:28Z"
+    },
+    {
+      "ai": true,
+      "articles": 4,
+      "category": "politics",
+      "extended_summary": "India's government tabled a revised bill to expand the lower house of Parliament by 50%, increasing seats from 543 to approximately 815, while advancing plans to reserve one-third of seats for women. Law Minister Arjun Ram Meghwal introduced the legislation on Monday during a three-day special session. The bill is linked to delimitation, or redrawing electoral boundaries based on population figures, with changes aimed for the 2029 national election. The revised version guarantees a 50% seat increase for every state and territory, keeping each state's share broadly unchanged for 25 years, while raising maximum state assembly seats from 500 to 650. Boundaries within states would be redrawn using 2011 census figures. The government's first attempt failed in April. Opposition parties fear population-based redrawing could shift power toward northern states and favor the ruling Bharatiya Janata Party, charges the government denies.",
+      "id": "national-politics-1",
+      "micro_summary": "India's parliament debates bill to expand lower house 50% to 815 seats and reserve 33% for women.",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.78,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c3y0xk5488v9o"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women"
+        },
+        {
+          "publisher": "PBS",
+          "url": "https://www.pbs.org/newshour/amp/world/what-modis-plan-for-a-bigger-parliament-could-mean-for-india"
+        },
+        {
+          "publisher": "Modern Diplomacy",
+          "url": "https://moderndiplomacy.eu/2026/11/30/why-modi-wants-to-expand-indias-parliament-and-reserve-more-seats-for-women/"
+        }
+      ],
+      "summary": "India's government tabled a revised bill to increase lower house seats by 50% from 543 to around 815 and implement a 33% women's quota, amid opposition protests during a special parliamentary session.",
+      "timestamp": "2026-11-30T19:20:09Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "Pune Openers Tanisha Singh and Dinesh Vrinda struck fluent half-centuries en route to a brilliant century stand to power India-A to a comfortable 69-run win over England-A in the first unofficial women's T20 International in Pune on Monday (November 30, 2026). Asked to bat, India-A rode on Tanisha (85 off 56 balls) and Vrinda (70 off 34), who stitched a match-winning 140-run stand for the opening wicket in just 75 balls to set the platform for the home team's imposing 210 for 3 in 20 overs. While Tanisha decorated her innings with 17 boundaries, Vrinda hit seven fours and five sixes. Skipper Anushka Sharma also played a good hand with a 23-ball 40, studded with three boundaries and as many sixes. Nikki Prasad remained unbeaten on 11 off six balls. For England A, left-arm spinner Charis Pavely (1/30), off-spinner Mady Villiers (1/33) and slow left-arm orthodox bowler Tilly Corteen-Coleman (1/41)",
+      "id": "national-sports-1",
+      "micro_summary": "Openers Tanisha, Vrinda fire as India-A beat England-A by 69 runs in women's unofficial T20.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.608,
+      "sources": [
+        {
+          "publisher": "The Hindu",
+          "url": "https://www.thehindu.com/sport/cricket/openers-tanisha-vrinda-fire-as-india-a-beat-england-a-by-69-runs-in-womens-unofficial-t20/article71762886.ece"
+        },
+        {
+          "publisher": "ThePrint",
+          "url": "https://theprint.in/sport/openers-tanisha-vrinda-fire-as-india-a-beat-england-a-by-69-runs-in-womens-unofficial-t20/3113410/?amp"
+        }
+      ],
+      "summary": "Openers Tanisha, Vrinda fire as India-A beat England-A by 69 runs in women's unofficial T20. While Tanisha decorated her innings with 17 boundaries, Vrinda hit seven fours and five sixes.",
+      "timestamp": "2026-11-30T22:34:01Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "News On AIR | September 22, 2026 9:00 PM The Indian Women’s Cricket team reasserted its continental dominance by clinching a second successive gold medal at the Asian Games, thrashing Sri Lanka by 147 runs in the final at Nisshin in Japan today. Opting to bat, India posted 216 for the loss of three wickets in the stipulated 20 overs, the highest total in Asian Games history, riding on Smriti Mandhana’s 79 runs off 45 balls and Richa Ghosh’s 48 off 22. In reply, Sri Lanka were bowled out for just 69 in 15.4 overs. This is India’s first gold medal at the ongoing Asiad and overall seventh medal. Prime Minister Narendra Modi congratulated the Women’s Cricket Team on the feat. Calling it a splendid triumph for Indian cricket, Mr Modi said that this victory also brings India its first Gold of this edition of the Games. In a social",
+      "id": "national-sports-2",
+      "micro_summary": "Cricket match squads - Pakistan vs India, Gold Medal Match, Asian Games 2026, Asian Games 2026.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.595,
+      "sources": [
+        {
+          "publisher": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-match-squads/171070/pak-vs-ind-gold-medal-match-asian-games-2026"
+        },
+        {
+          "publisher": "News On AIR",
+          "url": "https://newsonair.gov.in/asian-games-indian-womens-cricket-team-wins-countrys-first-gold-in-aichi-nagoya-medal-tally-rises-to-7/"
+        }
+      ],
+      "summary": "Cricket match squads - Pakistan vs India, Gold Medal Match, Asian Games 2026, Asian Games 2026.",
+      "timestamp": "2026-11-30T15:02:52Z"
+    },
+    {
+      "ai": true,
+      "articles": 8,
+      "category": "tragedies",
+      "extended_summary": "Air India Flight AI-171 crashed in Ahmedabad on June 12, 2025, while en route to London Gatwick, killing 260 people. The Federation of Indian Pilots has urged the Aircraft Accident Investigation Bureau to examine a previously undisclosed electrical and fire incident involving the same Boeing 787-8 aircraft, registration VT-ANB, that occurred on January 9, 2022. During that incident, the aircraft's aft avionics compartment showed apparent burning, soot, charring and thermal damage around a P-100 panel. Although technical snags were reportedly cleared through computer resets and flight-deck indications returned to normal, the captain declined to accept the aircraft after viewing photographs of the damage. The pilots' body submitted photographs and journey-logbook records to the investigation, seeking to determine whether the 2022 electrical defects connect to the systems or failure mechanisms identified in the AI-171 crash probe.",
+      "id": "national-tragedies-1",
+      "micro_summary": "Air India Flight AI-171 crashed in Ahmedabad killing 260 people as pilots urge probe into a 2022 electrical fire incident.",
+      "publishers": 8,
+      "scope": "national",
+      "score": 0.891,
+      "sources": [
+        {
+          "publisher": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/india/2026/Nov/30/pilots-body-flags-2023-electrical-fire-incident-on-ahmedabad-crash-aircraft-to-aaib"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/india/story/air-india-plane-crash-boeing-ahmedabad-fip-electrical-failure-pilots-body-probe-3050671-2026-11-30"
+        },
+        {
+          "publisher": "Business Standard",
+          "url": "https://www.business-standard.com/industry/aviation/ahmedabad-plane-crash-pilots-body-seeks-review-of-aircraft-s-tech-history-126113001216_1.html"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/ai171-crash-pilots-body-urges-aaib-to-probe-aircrafts-reported-2022-electrical-fire-incident/articleshow/136299450.cms"
+        },
+        {
+          "publisher": "Telegraph India",
+          "url": "https://www.telegraphindia.com/india/federation-of-indian-pilots-asks-aircraft-accident-investigation-bureau-to-examine-boeing-787s-full-technical-history-in-ai171-crash-probe/cid/2192081"
+        },
+        {
+          "publisher": "Moneycontrol.com",
+          "url": "https://www.moneycontrol.com/news/business/air-india-ai-171-crash-pilots-body-flags-2022-electrical-fire-incident-involving-same-boeing-787-to-aaib-14092053.html"
+        }
+      ],
+      "summary": "Air India Flight AI-171 crashed in Ahmedabad on June 12, 2025, killing 260 people. The Federation of Indian Pilots has asked investigators to examine a January 2022 electrical fire incident involving the same Boeing 787-8 aircraft VT-ANB.",
+      "timestamp": "2026-11-30T19:43:03Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "The accident occurred in the state's Satna district when a bus collided head-on with a dump truck carrying stone aggregates, senior district official Satish Kumar S told reporters. “So far, 26 deaths have been reported, and 12 people are injured and currently undergoing treatment,” he said, adding that the truck fell onto the bus, leading to higher casualties. The state's Deputy Chief Minister Rajendra Shukla said the injured had been taken to hospitals and were undergoing treatment.",
+      "id": "national-tragedies-2",
+      "micro_summary": "26 killed, 12 injured in road accident in central India.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.55,
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "url": "https://aa.com.tr/en/asia-pacific/26-killed-12-injured-in-road-accident-in-central-india/4142676"
+        },
+        {
+          "publisher": "Tasnim",
+          "url": "https://www.tasnimnews.ir/en/news/2026/11/30/3761892/26-killed-12-injured-in-road-accident-in-central-india/amp"
+        }
+      ],
+      "summary": "26 killed, 12 injured in road accident in central India. The state's Deputy Chief Minister Rajendra Shukla said the injured had been taken to hospitals and were undergoing treatment.",
+      "timestamp": "2026-11-30T11:26:52Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "A magnitude 6.8 earthquake with its epicenter in Arriaga, a municipality in the state of Chiapas near the Pacific coast, shook southern Mexico and parts of Mexico City Monday. The quake, located about 500 kilometers from the capital, was strongly felt in San Cristobal de las Casas and triggered earthquake alerts that prompted residents to leave homes and offices. No damage or casualties were immediately reported in Mexico, Guatemala, or Honduras, though several buildings in Guatemala's capital were evacuated and the tremor was felt in Honduran cities including San Pedro Sula. President Claudia Sheinbaum confirmed at a press conference that there was no damage so far. Mexico lies at the junction of five tectonic plates, making it one of the world's most seismically active countries. The country's alert system broadcast warnings through loudspeakers and cell phones, providing up to 100 seconds of warning depending on distance from the epicenter.",
+      "id": "national-tragedies-3",
+      "micro_summary": "A magnitude 6.8 earthquake struck southern Mexico with epicenter in Chiapas, causing no immediate damage or casualties.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.504,
+      "sources": [
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/world-news/6-8-magnitude-earthquake-hits-southern-mexico-no-damage-reported-12397911"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/amp/world/story/68-magnitude-earthquake-rattles-southern-mexico-epicentre-near-chiapas-3050579-2026-11-30"
+        }
+      ],
+      "summary": "A magnitude 6.8 earthquake with epicenter in Arriaga, Chiapas, shook southern Mexico and Mexico City Monday, with no immediate damage or casualties reported. The quake was felt in Guatemala and Honduras, where buildings were evacuated.",
+      "timestamp": "2026-11-30T14:57:29Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "A magnitude 7.5 earthquake struck near Alaska's Aleutian Islands on Sunday local time, with its epicentre in the Rat Islands region near Attu Station at coordinates approximately 51.62 degrees N and 176.99 degrees W. The tremor occurred at a depth of 31 kilometres at approximately 03:07 UTC. A tsunami warning was issued for coastal areas between Samalga Pass and Attu, though it was later lifted. Social media reports indicated sirens sounded in parts of Washington state. No casualties, injuries, or damage were confirmed in initial reports. Officials confirmed the tremor posed no tsunami threat to India or the Indian Ocean region, noting the Rat Islands are uninhabited volcanic islands thousands of kilometres away.",
+      "id": "national-tragedies-4",
+      "micro_summary": "A 7.5 magnitude earthquake struck Alaska's Aleutian Islands, triggering a tsunami warning later lifted.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.456,
+      "sources": [
+        {
+          "publisher": "Telangana Today",
+          "url": "https://telanganatoday.com/no-tsunami-threat-to-india-incois"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/world/story/75-magnitude-earthquake-strikes-off-alaska-tsunami-warning-issued-3050015-2026-11-30"
+        }
+      ],
+      "summary": "A magnitude 7.5 earthquake struck near Alaska's Aleutian Islands at a depth of 31 kilometres, prompting a tsunami warning for coastal areas that was later lifted. No casualties or damage were confirmed.",
+      "timestamp": "2026-11-30T06:18:50Z"
+    }
+  ]
+}
