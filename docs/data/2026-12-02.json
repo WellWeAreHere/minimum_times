@@ -2,628 +2,725 @@
   "date": "2026-12-02",
   "events": [
     {
-      "ai": true,
+      "ai": false,
       "articles": 5,
       "category": "business",
-      "extended_summary": "Nvidia CEO Jensen Huang testified for nearly 12 hours behind closed doors before US lawmakers on Capitol Hill, denying he provided sensitive information to Alice Huang, a former executive at Singapore-based customer Megaspeed who is alleged to have worked with Chinese intelligence. Republican Congressman Brian Mast and Representative Brian Moolenaar criticized Huang's testimony as evasive and not credible, citing frequent use of \"I don't recall\" and \"I don't know,\" and questioning his claim of ignorance about Megaspeed's placement on an internal do-not-sell list given the volume of sales and his personal relationship with Alice Huang. China rejected the spying allegations as \"groundless speculation.\" After the hearing, Nvidia released a statement affirming Huang's appearance reflected the company's commitment to transparency and engagement with the government regarding national security and US technology leadership.",
+      "extended_summary": "Iran is threatening to attack oil moving through tankers, export terminals, and pipelines across the Persian Gulf if the United States continues blocking Iranian crude shipments. A detour around the Strait of Hormuz, apparently, would be no guarantee of safety.&ldquo;If we don't export oil, no one else can export oil,&rdquo; Mohammad Baqer Qalibaf, Iran's parliament speaker and chief negotiator, said Tuesday at a press conference in Tehran, according to the semi-official Fars news agency.Qalibaf specifically mentioned attacking oil aboard ships, at docks, and in pipelines. Saudi Arabia, for example, has been moving some of its crude through its East-West Pipeline to a Red Sea export terminal, avoiding the Strait of Hormuz altogether. But while tankers can change course to avoid dangerous waters, an oil pipeline doesn't have that luxury.Washington restored its naval blockade of Iranian oil shipments in July after an interim agreement to end the war fell apart. Iran's",
       "id": "international-business-1",
-      "micro_summary": "Nvidia CEO Jensen Huang testified for nearly 12 hours before Congress amid spying allegations.",
+      "micro_summary": "Iran Threatens Oil Pipelines and Export Terminals Across the Gulf.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.86,
+      "score": 0.72,
       "sources": [
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+          "publisher": "Crude Oil Prices Today | OilPrice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html"
         },
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
         },
         {
           "publisher": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+          "url": "https://www.reuters.com/world/middle-east/iran-will-soon-carry-out-plans-counter-us-blockade-guards-navy-official-says-2026-12-01/"
         }
       ],
-      "summary": "Nvidia CEO Jensen Huang testified for nearly 12 hours before US Congress, denying he shared sensitive information with a suspected Chinese spy, while Republican lawmakers criticized his testimony as evasive and not credible.",
-      "timestamp": "2026-12-02T04:45:43Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "business",
-      "extended_summary": "An official inspects the partially submerged tanker - the rescue operation is expected to be challenging A tanker carrying up to 7,000 tonnes of diesel which capsized off the holiday island of Ibiza on Thursday will be towed to the port of Cartagena, officials in Spain say. All 17 of the Malta-registered Med Emre's crew members were rescued but the chief engineer later died in hospital. Six people were treated for minor injuries. There had been concerns of a major oil spillage in the western Mediterranean but an inspection showed that the ship's fuel tanks are intact. An investigation is under way into what happened. The vessel had been travelling from Algeciras near Gibraltar to Barcelona and is expected to arrive in Cartagena on Monday in what is being seen as a challenging rescue operation. In a statement on Friday, the Spanish transport ministry said the tanker would be towed",
-      "id": "international-business-2",
-      "micro_summary": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million.",
-      "publishers": 4,
-      "scope": "international",
-      "score": 0.566,
-      "sources": [
-        {
-          "publisher": "Autonocion.com",
-          "url": "https://www.autonocion.com/us/8267-ton-tanker-towed-upside-down/"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo"
-        },
-        {
-          "publisher": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/spain-approves-salvage-plan-to-tow-capsized-tanker"
-        }
-      ],
-      "summary": "An 8,267-ton tanker is being towed upside down across the Mediterranean at 1 to 2 knots with over 2.1 million gallons of diesel still in its tanks, toward the only nearby port deep enough for a hull that now needs",
-      "timestamp": "2026-12-01T17:30:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "entertainment",
-      "extended_summary": "Eight months after the first appearance of Ukraine's new radar plane in a grainy video that circulated on social media, the Ukrainian air force has released the first official photo of a Saab 340 in Ukrainian colors. The photo release comes more than two years after Sweden announced it would donate two of its twin-engine, propeller-driven Saab 340 airborne early warning (AEW) planes to Ukraine. Fitted with a top-mounted PS-890 electronically scanned radar, a Saab 340 can detect airborne targets as far away as 400 km. But like all AEW planes, the Saab 340—also known as the ASC 890—is also a target. Its radar shows up on enemy receivers like a bright strobe light in darkness, placing it firmly within the crosshairs of surface-to-air and air-to-air missiles. On the ground, it's even more vulnerable. Especially in Ukraine, where every air base, airport, and highway airstrip is within range of Russia's",
-      "id": "international-entertainment-1",
-      "micro_summary": "Ukraine Shows One Of Its Most Prized Weapons For The First Time.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.557,
-      "sources": [
-        {
-          "publisher": "TWZ",
-          "url": "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time"
-        },
-        {
-          "publisher": "Euromaidan Press",
-          "url": "https://euromaidanpress.com/2026/12/01/saab-340/"
-        },
-        {
-          "publisher": "Saab",
-          "url": "https://www.saab.com/newsroom/press-releases/2026/saab-receives-order-from-ukraine-for-giraffe-1x"
-        }
-      ],
-      "summary": "Ukraine Shows One Of Its Most Prized Weapons For The First Time. \"I am truly proud that Sweden and Saab can offer the Giraffe 1X radar system to Ukraine.",
-      "timestamp": "2026-11-30T19:05:08Z"
+      "summary": "Iran Threatens Oil Pipelines and Export Terminals Across the Gulf. Iran is threatening to attack oil moving through tankers, export terminals, and pipelines across the Persian Gulf if the United States continues blocking Iranian crude shipments.",
+      "timestamp": "2026-12-01T18:30:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "North Korean leader Kim Jong Un is conducting a state visit to Beijing, the first by a North Korean leader since 1982. During bilateral talks with Chinese President Xi Jinping, the two leaders agreed to further political and economic collaboration, with Xi pledging firm support for Kim's leadership and Kim expressing commitment to developing special strategic relations with China. The visit follows Xi's state visit to Pyongyang in June and comes as both nations coordinate their messaging ahead of Xi's planned meeting with Donald Trump in Florida later this month. Kim recently visited nuclear facilities before departing for Beijing, while security measures in the Chinese capital have been heightened, including around the North Korean embassy and his motorcade.",
+      "extended_summary": "Conservative leader Kemi Badenoch accused Labour of \"evil\" education reforms during a heated exchange at Prime Minister's Questions, claiming the plans would \"destroy the life chances of a generation,\" particularly white working class boys. She accused Education Secretary Andy Burnham of \"dumbing down\" the curriculum after Labour unveiled sweeping GCSE reforms including a 10 per cent cut in overall exam time, prioritisation of vocational qualifications, and scrapping compulsory spelling tests for primary school students. Badenoch also criticised Education Secretary Lucy Powell, noting she had misspelt \"GCSE\" and questioning the decision to scrap spelling tests. Burnham defended the changes, stating nobody was \"downgrading spelling and grammar\" and that he passionately believed in the reforms. The Prime Minister accused the Conservatives of overseeing an education system that excluded some children. The exchange also touched on Burnham's \"candidate's covenant\" and asylum seeker housing at a former RAF base in Linton-on-Ouse.",
       "id": "international-politics-1",
-      "micro_summary": "Kim Jong Un makes first North Korean state visit to China since 1982 to strengthen ties with Xi Jinping.",
+      "micro_summary": "Kemi Badenoch called Labour's GCSE reforms \"evil\" during Prime Minister's Questions, accusing them of harming working class children.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.869,
-      "sources": [
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
-        },
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin"
-        },
-        {
-          "publisher": "Sky News",
-          "url": "https://news.sky.com/story/kim-jong-un-arrives-in-china-for-first-state-visit-13618596"
-        }
-      ],
-      "summary": "North Korean leader Kim Jong Un is in Beijing for his first state visit to China since 1982, where he and President Xi Jinping agreed to deepen political and economic collaboration and pledged mutual support.",
-      "timestamp": "2026-12-02T05:04:02Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "Israeli extremists set fire to churches in West Bank Israeli extremists have set fire to two Palestinian churches in the occupied West Bank, heavily damaging one of them, witnesses said. In both cases, Hebrew graffiti was daubed on walls, with slogans including \"revenge\" and \"religious war\". It is not clear who carried out the attacks, which took place with settler violence recently reaching an all-time high. Israeli security forces said they were investigating. US Ambassador to Israel Mike Huckabee said the attacks \"by Israeli terrorists\" were \"despicable.\" Israel's caretaker Prime Minister Benjamin Netanyahu and his main rival Gadi Eisenkot both condemned the attacks, one of which targeted the only entirely Christian village in the West Bank. Footage checked by BBC Verify showed black smoke pouring from the Melkite Greek Catholic church in Taybeh, east of Ramallah – the only entirely Christian village in the West Bank. At the church hours",
-      "id": "international-politics-2",
-      "micro_summary": "Settlers wage ‘religious war’ in dying days of Netanyahu era.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.866,
+      "score": 0.859,
       "sources": [
         {
           "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/world-news/2026/12/02/settlers-religious-war-west-bank-israel-netanyahu/"
+          "url": "https://www.telegraph.co.uk/politics/2026/12/02/andy-burnham-pmqs-latest-badenoch-labour-tory/"
         },
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+          "url": "https://www.bbc.com/news/live/c65y195543v8t"
         },
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+          "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse"
         }
       ],
-      "summary": "Settlers wage ‘religious war’ in dying days of Netanyahu era. Israeli extremists set fire to churches in West Bank Israeli extremists have set fire to two Palestinian churches in the occupied West Bank, heavily damaging one of them, witnesses said.",
-      "timestamp": "2026-12-02T05:00:00Z"
+      "summary": "Conservative leader Kemi Badenoch labelled Labour's education reforms \"evil\" at Prime Minister's Questions, claiming they would destroy life chances for working class children. The plans cut exam time by 10 per cent and scrap compulsory spelling tests.",
+      "timestamp": "2026-12-02T12:50:35Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "Thousands of Hezbollah supporters have blocked roads across Lebanon’s capital, Beirut, setting fire to tyres and paralysing much of the city, after the government referred a case involving a seized shipment of the group’s weapons to a special court for national security crimes. A soldier was struck by a car amid Tuesday’s unrest and later died of his injuries, according to the Lebanese army. A security official told The Associated Press news agency that the driver was not a protester. The decision to send the case to the Judicial Council marks the first time Lebanese authorities have taken such a step against Hezbollah, the Iran-backed Shia armed group that for years held decisive sway over the country’s politics. The council’s rulings cannot be appealed, and the referral could open the way to the prosecution of senior Hezbollah officials. Hezbollah accused the government of carrying out an “American-Israeli decision” that “constitutes",
-      "id": "international-politics-3",
-      "micro_summary": "Protests in Beirut as Lebanon refers Hezbollah arms case to security court.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.849,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council"
-        },
-        {
-          "publisher": "CNN",
-          "url": "https://www.cnn.com/2026/12/01/middleeast/beirut-hezbollah-explosives-case-intl-latam"
-        },
-        {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/lebanese-government-refers-explosives-smuggling-case-judicial-council-state-news-2026-12-01/"
-        }
-      ],
-      "summary": "Protests in Beirut as Lebanon refers Hezbollah arms case to security court.",
-      "timestamp": "2026-12-02T03:37:29Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Kieran Foran released Manly halfback Jamal Fogarty with two years remaining on his $2 million contract amid salary cap concerns, marking a significant move as the coach reshapes the playing squad. Foran took over from Anthony Seibold, who was sacked after the team's 0-3 start to the 2026 season. Under Foran, Manly won seven of their next eight games and sat third heading into the Round 15 bye, but the team won only three games after that to finish ninth and miss the finals. The coach has signed a three-year extension until the end of 2029 and is working to put his fingerprints on the squad while breaking away from his predecessor's legacy.",
-      "id": "international-sports-1",
-      "micro_summary": "Kieran Foran released halfback Jamal Fogarty with two years left on his $2 million deal.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.856,
-      "sources": [
-        {
-          "publisher": "CODE Sports",
-          "url": "https://www.codesports.com.au/nrl/manly-sea-eagles-set-to-part-ways-with-star-playmaker-jamal-fogarty-on-eve-of-the-2027-nrl-preseason/news-story/45818fd3585151e844a7e6326339232e"
-        },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com.au/nrl/story/_/id/50651962/nrl-manly-release-jamal-fogarty-one-year"
-        },
-        {
-          "publisher": "Fox Sports",
-          "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/training-wheels-on-five-burning-issues-manly-must-face-ahead-of-2027-state-of-play/1n1ns6jthvc8210nwxstihvqoh"
-        }
-      ],
-      "summary": "Manly coach Kieran Foran released halfback Jamal Fogarty with two years remaining on his $2 million contract amid salary cap concerns, marking a key move as he reshapes the squad after taking over from Anthony Seibold following a 0-3 start.",
-      "timestamp": "2026-12-02T05:30:46Z"
-    },
-    {
-      "ai": false,
-      "articles": 10,
-      "category": "sports",
-      "extended_summary": "Tiger Woods has not played a competitive golf tournament since July 2024 Tiger Woods says he is \"on the good side right now\" mentally as he prepares to return to competitive golf for the first time since being arrested in March and charged with driving under the influence. Woods, 50, will play at a PGA Tour event for the first time in more than two years when he hosts the Hero World Challenge, which starts on Thursday in the Bahamas. The 15-time major champion clipped a truck and rolled his car in March. He was charged with reckless driving and accepted a five-year driving ban in September following a plea agreement. The former long-time world number one was also found with two white pills in his pocket, which were identified as hydrocodone - an opioid used to treat pain. Speaking in a news conference for the first time since the",
-      "id": "international-sports-2",
-      "micro_summary": "Tiger Woods on 'good side' of recovery, ready for Hero World Challenge.",
-      "publishers": 9,
-      "scope": "international",
-      "score": 0.855,
-      "sources": [
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/golf/story/_/id/50654462/tiger-woods-good-side-recovery-ready-return"
-        },
-        {
-          "publisher": "PGA Tour",
-          "url": "https://www.pgatour.com/article/news/expert-picks/2026/12/01/hero-world-challenge-expert-fantasy-advice-tips-picks-prop-bets-lineups-albany-gc"
-        },
-        {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7827696/2026/12/01/tiger-woods-pga-tour-champions-tour-2027-comeback/"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/sport/golf/articles/ckz74nwdwjx9o"
-        },
-        {
-          "publisher": "Sky Sports",
-          "url": "https://www.skysports.com/golf/news/13618644/tiger-woods-makes-pga-tour-comeback-what-to-expect-how-he-could-perform-and-what-it-could-mean-for-his-2027-schedule"
-        }
-      ],
-      "summary": "Tiger Woods on 'good side' of recovery, ready for Hero World Challenge.",
-      "timestamp": "2026-12-01T17:48:30Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Brisbane Heat defeated the Melbourne Renegades in a WBBL|12 Knockout final super over at Junction Oval. Sixteen-year-old leg-spinner Aya Stafford, a late call-up who had only played two previous games, took 4-19 including the wickets of Sophie Molineux and Hayley Matthews. Fellow youngster Lucy Hamilton, 20, bowled the super over, taking 1-2 after Molineux restricted the Heat to 3-8, with the over described as 'perfect.' The victory sends the Heat to the challenger final in Perth against the Scorchers, with the winner advancing to the final against the Sydney Sixers at North Sydney Oval. Stafford, who was playing backyard cricket when called up, has represented Japan in 10 T20Is and played for Australia's under-19 team.",
-      "id": "international-sports-3",
-      "micro_summary": "16-year-old Aya Stafford took 4-19 as Brisbane Heat beat Melbourne Renegades in a WBBL super over.",
+      "extended_summary": "",
+      "id": "international-politics-2",
+      "micro_summary": "",
       "publishers": 5,
       "scope": "international",
       "score": 0.848,
       "sources": [
         {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-02/cricket-aya-stafford-brisbane-heat-renegades-wbbl-result/107450994"
+          "publisher": "The Sun",
+          "url": "https://www.thesun.co.uk/news/41234617/wargame-reveals-russian-invasion-nato-fail/"
         },
-        {
-          "publisher": "cricket.com.au",
-          "url": "https://www.cricket.com.au/news/4617572/aya-stafford-four-wickets-16-years-old-japan-brisbane-heat-wbbl12-womens-big-bash-highlights-knockout-final-renegades"
-        },
-        {
-          "publisher": "Fox Sports",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-brisbane-heat-def-melbourne-renegades-wbbl-knockout/dzpigu3lc8qh1gwixgk2urrix"
-        }
-      ],
-      "summary": "Brisbane Heat defeated Melbourne Renegades in a WBBL|12 Knockout final super over, with 16-year-old Aya Stafford taking 4-19 and Lucy Hamilton bowling 1-2 in the decider. The Heat advance to face the Scorchers in Perth.",
-      "timestamp": "2026-12-02T01:31:18Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Alessio Russo was on target as England hit the crossbar twice and had a goal disallowed in the first half England are on the brink of qualification for the 2027 Women's World Cup after a comfortable victory over Ukraine in the first leg of their play-off final. Sarina Wiegman's side had to be patient at the Pinatar Arena in Murcia, Spain, but eventually got the goals they needed to give themselves a cushion for Saturday's second leg. Ukraine were resilient in the first half as substitute goalkeeper Kateryna Samson - replacing the injured Kateryna Boklach 31 minutes in - made numerous saves. Manchester United midfielder Ella Toone, handed a start despite initially missing out on selection last month, hit the crossbar, before Keira Walsh also had a powerful strike tipped on to the woodwork by Boklach. There was a disallowed goal for Arsenal striker Alessia Russo as she was deemed",
-      "id": "international-sports-4",
-      "micro_summary": "England close on Women’s World Cup after Stanway double in Ukraine playoff.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.844,
-      "sources": [
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report"
+          "url": "https://www.theguardian.com/world/2026/dec/02/russia-estonia-nato-war-simulation"
         },
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/sport/football/live/c6rmg4eje2v1t"
-        },
-        {
-          "publisher": "Sky Sports",
-          "url": "https://www.skysports.com/football/ukraine-women-vs-england-women/live/578866"
+          "publisher": "The International Institute for Strategic Studies",
+          "url": "https://www.iiss.org/research-paper/2026/12/testing-preparedness-and-forward-defence-in-europe-a-2029-scenario/"
         }
       ],
-      "summary": "England close on Women’s World Cup after Stanway double in Ukraine playoff. England goalscorer Georgia Stanway to ITV on being the Lionesses top scorer in qualifying with eight goals:&nbsp;\"That's a surprise.",
-      "timestamp": "2026-12-02T02:30:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "Watch: Storm brings torrential rain and flash flooding to southern California At least one person is presumed dead as a powerful, slow-moving winter storm pummelled southern California. Thousands were left without electricity and mudslides and flash floods were reported across Los Angeles and Ventura counties on Tuesday in what officials dubbed a once-in-a-decade storm. Some residents were forced to evacuate and others were rescued from floodwaters by crews in boats and helicopters. A 72-year-old man was feared dead after he was swept from his Ventura County home in powerful flash floods. Some parts of southern California saw more than a month's worth of rain in just 24 hours, the US National Weather Service said. \"Ventura County got hit really hard,\" Lisa Phillips, a meteorologist with the National Weather Service, told the BBC. \"But some areas - including Los Angeles County - have fared a bit better.\" She noted Ventura County,",
-      "id": "international-tragedies-1",
-      "micro_summary": "'Gnarly' storm causes flash flooding and rescues across southern California.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.834,
-      "sources": [
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o"
-        },
-        {
-          "publisher": "CNN",
-          "url": "https://www.cnn.com/2026/12/01/weather/live-news/los-angeles-storm-floods-latest"
-        },
-        {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/us/news/2026/12/02/los-angeles-california-mexico-storm-flood-deaths/"
-        }
-      ],
-      "summary": "'Gnarly' storm causes flash flooding and rescues across southern California. Watch: Storm brings torrential rain and flash flooding to southern California At least one person is presumed dead as a powerful, slow-moving winter storm pummelled southern California.",
-      "timestamp": "2026-12-02T02:32:01Z"
+      "summary": "",
+      "timestamp": "2026-12-02T10:47:00Z"
     },
     {
       "ai": true,
       "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "A boat carrying 395 migrants capsized off the coast of Mauritania near Nouadhibou while en route from Bargny, Senegal, to Spain's Canary Islands, killing at least 224 people with only 171 survivors. The vessel departed from the coastal town of Bargny in Senegal's Dakar region on Tuesday. The disaster marks the latest in a series of deadly Atlantic crossings, as departures from Senegal have surged amid economic crisis, high youth unemployment and dwindling fishing stocks. More than 8,200 migrants reached the Canary Islands in the first 12 days of November, triple the total for all of November last year, while 24,364 arrived between January 1 and November 15 compared with 14,690 the previous year. Senegal's President Bassirou Diomaye Faye has threatened to crack down on smugglers organizing the crossings, and the navy rescued or intercepted 1,424 people on November 16 and 17.",
-      "id": "international-tragedies-2",
-      "micro_summary": "A boat carrying 395 migrants capsized off Mauritania, killing at least 224 people en route from Senegal to Spain.",
+      "category": "politics",
+      "extended_summary": "The US Department of Defense is in the final stages of reviewing a new Arctic strategy that would replace the previous administration's cooperative framework with a more adversarial approach. The draft plan pressures Canada, the United Kingdom and other NATO members to ramp up security spending in blunt terms, including demands that Canada increase its contribution to North American defense, the UK boost spending on maritime security between Greenland, Iceland and the UK, and Denmark increase investments in Greenland's defense. The strategy aims to counter Russian and Chinese influence and includes plans to upgrade the Pituffik military base in Greenland and establish additional operational sites. Alaska is assigned a key role, with its military command planned for renaming as the Arctic Command. The plan has been shared with allies and is expected to be published by the end of 2026, though it could change before release.",
+      "id": "international-politics-3",
+      "micro_summary": "The US is finalizing an Arctic strategy pressuring allies to increase defense spending and counter Russia and China.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.835,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo"
+        },
+        {
+          "publisher": "Українські Національні Новини (УНН)",
+          "url": "https://unn.ua/en/news/the-pentagon-is-preparing-a-new-arctic-strategy-that-could-strain-us-relations-with-its-nato-allies"
+        },
+        {
+          "publisher": "UA.NEWS",
+          "url": "https://ua.news/en/dovkolo-svitu/pentagon-ssha-rozgliadaie-novu-arktichnu-strategiiu-dlia-soiuznikiv-bbc-news"
+        }
+      ],
+      "summary": "The US Department of Defense is finalizing a new Arctic strategy that pressures Canada, the UK and NATO allies to increase security spending, upgrades Greenland's Pituffik base, and counters Russian and Chinese influence, replacing the previous administration's cooperative framework.",
+      "timestamp": "2026-12-02T10:18:44Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "China tested a space-based kinetic weapon system in late October in low-Earth orbit, capable of attacking another satellite with a missile or physical projectile. The event demonstrates that space is broadly treated as a warfighting domain and emphasizes the development of weapons capabilities that threaten US national security interests. Beijing maintains it advocates the peaceful use of outer space and opposes weaponization and an arms race in space. US President Donald Trump stated the government was looking into the development while noting the US also tests weapons in space. In September, the US admitted for the first time that it had tested an on-orbit weapon to safeguard forces. The rivalry extends to lunar exploration, with the US planning the Artemis IV mission for 2028 and China aiming for a crewed Moon mission by 2030.",
+      "id": "international-science-1",
+      "micro_summary": "China tested a space-based kinetic weapon system in late October capable of attacking satellites.",
       "publishers": 5,
       "scope": "international",
       "score": 0.775,
       "sources": [
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do"
         },
         {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump"
         },
         {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/world/africa/over-100-dead-sinking-migrant-boat-off-mauritanias-coast-sources-say-2026-12-01/"
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says"
         }
       ],
-      "summary": "A boat carrying 395 migrants from Senegal capsized off Mauritania near Nouadhibou, killing at least 224 people while en route to Spain's Canary Islands.",
-      "timestamp": "2026-12-01T16:35:00Z"
+      "summary": "China tested a space-based kinetic weapon system in late October capable of attacking satellites with a missile or projectile, as space is increasingly treated as a warfighting domain while Beijing denies weaponizing it.",
+      "timestamp": "2026-12-02T04:17:13Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "More than 100 bodies have reportedly been discovered in shallow graves in a major city. Officials in Cape Town, South Africa, say a total of 122 bodies were discovered in different locations over the course of a week and investigations are underway. Police say the first bodies were recovered from a shallow grave at Welmoed Cemetery in Kuils River on November 20, 2026. Further investigations led authorities to Maitland, a suburb of Cape Town, where a further six bodies were discovered in another shallow grave on Thursday, November 26. Further investigations led police to a storage facility in the City of Cape Town, where 112 bodies were subsequently discovered. An official said: \"The investigation led us to a storage facility within the city of Cape Town where we discovered 112 bodies which are the subject of investigation. \"Identification process is underway. I can indicate that so far it's a total",
+      "id": "international-science-2",
+      "micro_summary": "Horror as more than 112 bodies discovered in storage facility.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.775,
+      "sources": [
+        {
+          "publisher": "AOL.co.uk",
+          "url": "https://www.aol.co.uk/articles/horror-more-112-bodies-discovered-103700000.html"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo"
+        },
+        {
+          "publisher": "Jacaranda FM",
+          "url": "https://www.jacarandafm.com/news/news/wc-police-probe-leads-to-discovery-of-over-100-bodies/"
+        }
+      ],
+      "summary": "Horror as more than 112 bodies discovered in storage facility. Further investigations led police to a storage facility in the City of Cape Town, where 112 bodies were subsequently discovered.",
+      "timestamp": "2026-12-02T12:14:06Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "Turkish-American mathematician Levent Alpöge announced in November that he used an unreleased version of Anthropic's Claude chatbot to solve the Riemann hypothesis, a problem that had baffled experts for over 160 years. The Clay Mathematics Institute, which offers $1m for solving any of its seven Millennium Prize Problems selected in 2000, is now debating whether to award the prize given the AI's central role. Institute president Martin Bridson stated that conversations are ongoing and the prize rules were drawn up in a pre-AI era, describing the situation as unprecedented. Alpöge, who works for Anthropic, said the system often outpaced him during the research. The Riemann hypothesis concerns patterns in prime numbers and has implications for cryptography and computer science. Separately, another Millennium Problem, the Navier-Stokes equation, was potentially solved using AI in September by OpenAI, though that claim has received less verification.",
+      "id": "international-science-3",
+      "micro_summary": "Levent Alpöge used AI to solve the Riemann hypothesis, leaving the $1m prize award undecided.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.627,
+      "sources": [
+        {
+          "publisher": "Singal-Minded | Substack",
+          "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo"
+        },
+        {
+          "publisher": "New Scientist",
+          "url": "https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/"
+        }
+      ],
+      "summary": "Turkish-American mathematician Levent Alpöge used an unreleased AI chatbot to solve the 160-year-old Riemann hypothesis in November, prompting the Clay Mathematics Institute to debate whether to award the $1m Millennium Prize given the AI's central role.",
+      "timestamp": "2026-12-01T16:38:51Z"
+    },
+    {
+      "ai": false,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Major League Baseball commissioner Rob Manfred The start of the 2027 Major League Baseball season is in doubt, with a lockout under way after owners and the players' union failed to agree on a new collective bargaining agreement. The previous CBA - essentially a contract between the league and its players - ended at 00:00 EST (05:00 GMT) on Wednesday, with a proposed salary cap the main point of contention. Until a deal is reached, players cannot contact their teams or use their facilities. \"Our latest negotiation took place today and there are no further meetings scheduled this evening. As a result, MLB will initiate a lockout,\" MLB commissioner Rob Manfred wrote in a letter to fans. \"This step is designed to motivate the parties to move towards each other at the bargaining table.\" This is baseball's 10th work stoppage since 1972 and the first since the winter of 2021-22",
+      "id": "international-sports-1",
+      "micro_summary": "In letter to fans, Rob Manfred makes it official: the lockout is coming.",
+      "publishers": 7,
+      "scope": "international",
+      "score": 0.924,
+      "sources": [
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7829472/2026/12/01/mlb-lockout-rob-manfred-letter/"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap"
+        },
+        {
+          "publisher": "CBS Sports",
+          "url": "https://www.cbssports.com/mlb/news/mlb-lockout-what-can-still-happen/"
+        },
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/71823af1-a8e8-4fce-a02a-bde8a842e266?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/baseball/articles/cwp9dk7eyxkjo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/02/mlb-players-owners-lockout-baseball-cba"
+        }
+      ],
+      "summary": "In letter to fans, Rob Manfred makes it official: the lockout is coming. As a result, MLB will initiate a lockout,\" MLB commissioner Rob Manfred wrote in a letter to fans.",
+      "timestamp": "2026-12-02T13:01:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Jason Wilcox has left his job as director of football at Manchester United Amid the whirlwind that has enveloped Manchester United over the past six weeks, the exit of Jason Wilcox could perhaps be one of the most significant moves of all. At most clubs, the departure of a director of football would be a big deal but at Manchester United, it comes wrapped in the whole direction of the club. Wilcox was the first major appointment of the INEOS era, coming in from Southampton within two months of Sir Jim Ratcliffe's purchase of a significant minority stake. The 55-year-old's background at Manchester City meant he was a choice backed by chief executive Omar Berrada, who didn't complete his own gardening leave from City until two months after Wilcox arrived. When Ratcliffe rejected some of the candidates put forward to replace Erik ten Hag as manager in October 2024, it",
+      "id": "international-sports-2",
+      "micro_summary": "Man Utd director of football search: Jordi Cruyff, Paul Mitchell and Michael Emenalo among names considered to replace Jason Wilcox.",
+      "publishers": 8,
+      "scope": "international",
+      "score": 0.893,
+      "sources": [
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13619080/man-utd-director-of-football-search-jordi-cruyff-paul-mitchell-and-michael-emenalo-among-names-considered-to-replace-jason-wilcox"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-manchester-united-football-daily-newsletter"
+        },
+        {
+          "publisher": "London Evening Standard",
+          "url": "https://www.standard.co.uk/sport/football/man-utd-transfer-news-paul-mitchell-pochettino-b1307337.html"
+        },
+        {
+          "publisher": "Manchester United",
+          "url": "https://www.manutd.com/en/news/club-statement-jason-wilcox-departs-role-at-man-united"
+        }
+      ],
+      "summary": "Man Utd director of football search: Jordi Cruyff, Paul Mitchell and Michael Emenalo among names considered to replace Jason Wilcox. Paul Mitchell has emerged as an early candidate to replace Jason Wilcox as director of football at Manchester United.",
+      "timestamp": "2026-12-02T13:13:48Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Mitchell Marsh scored 105 from 58 balls to lead Australia to a 33-run victory over England in the fifth T20 international in Canberra. Australia posted 164 all out in 19.4 overs after collapsing from 143-2, losing their last eight wickets for 21 runs. England's chase faltered dramatically as they slumped to 12-5 in 4.1 overs, the first time they lost five wickets inside the powerplay. Sam Curran top-scored with 44 and shared a 50-run seventh-wicket stand with Liam Dawson, but England were bowled out for 131 in 19.2 overs. The defeat gave England a 3-2 series victory, following their 2-1 ODI series win. Marsh's innings marked his second consecutive T20 century and accounted for 35% of Australia's runs throughout the series.",
+      "id": "international-sports-3",
+      "micro_summary": "Mitchell Marsh's 105 leads Australia to 33-run victory over England in fifth T20.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.854,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cm89488gk7z3o"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/cricket/news/13619095/australia-beat-england-by-33-runs-in-consolation-t20-win-after-mitch-marsh-century-and-batting-collapse-from-tourists"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/02/australia-v-england-fifth-and-final-mens-t20-cricket-international-live"
+        }
+      ],
+      "summary": "Australia defeated England by 33 runs in the fifth T20 in Canberra, with Mitchell Marsh scoring 105 from 58 balls as the hosts collapsed to 164 all out and England fell to 131.",
+      "timestamp": "2026-12-02T12:04:31Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Story audio is generated using AI Pieter Coetzé broke the 100m backstroke world record as he captured the first world short-course championship crown of his career in Beijing on Wednesday. The 22-year-old, the reigning long-course world champion in this event, led from the start to comfortably beat Hungary’s world-record-holder, Hubert Kos, also the Olympic 200m backstroke champion. Coetzé became the first man to dip under 48 seconds as he touched in 47.89sec with Kos, who held the previous 48.16 mark, a distant second in 48.36. This was the Tuks student’s second world record after taking the 50m mark during the recent World Cup series, where he dominated the 50m, 100m and 200m races. “The World Cups gave me a lot of confidence and this hyped me up a lot because I knew Hubert would be next to me, and especially in the race I was watching, and knowing that the",
+      "id": "international-sports-4",
+      "micro_summary": "SA’s Coetze smashes 100m backstroke world record as first man under 48 seconds.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.847,
+      "sources": [
+        {
+          "publisher": "News24",
+          "url": "https://www.news24.com/sport/other-sport/watersport/sas-coetze-smashes-100m-backstroke-world-record-as-first-man-under-48-seconds-20261202-0806"
+        },
+        {
+          "publisher": "EWN",
+          "url": "https://www.ewn.co.za/south-africa-breaks-3-african-records-on-opening-day-in-beijing/"
+        },
+        {
+          "publisher": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/sport/2026-12-02-pieter-coetze-strikes-gold-in-beijing/"
+        }
+      ],
+      "summary": "SA’s Coetze smashes 100m backstroke world record as first man under 48 seconds.",
+      "timestamp": "2026-12-02T13:50:53Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A storm battered southern California and Mexico with torrential rains on Tuesday, triggering flash floods that swept away a 72-year-old man northwest of Los Angeles. The search shifted from rescue to body recovery after his Ventura County home was inundated. Ventura County was worst-hit with 9 inches of rain in one day, submerging cars in Thousand Oaks and leaving thousands without power. Millions remained under flood warnings as officials ordered evacuations from landslide-prone areas razed by wildfires. In Tijuana, crews received over 100 calls for help, though no deaths were recorded there Tuesday; one man died Monday in Rosario. The storm reached Las Vegas and dumped snow in Nevada, while Death Valley recorded its wettest day ever with just over 2 inches. Crews rescued five people and two dogs stranded nearly six hours in the Santa Clara River, with two hospitalized and three refusing treatment. Another man and dog were airlifted from a Santa Clarita riverbed after nearly six hours.",
+      "id": "international-tragedies-1",
+      "micro_summary": "A 72-year-old man died in Ventura County floods as storms brought 9 inches of rain to southern California.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.775,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/us/news/2026/12/02/los-angeles-california-mexico-storm-flood-deaths/"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/live/cx62plj5rl7vt"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage"
+        }
+      ],
+      "summary": "A storm battered southern California and Mexico with torrential rains, killing a 72-year-old man in Ventura County where 9 inches fell in one day, while crews rescued five people and two dogs from floodwaters and millions faced evacuation orders.",
+      "timestamp": "2026-12-02T04:50:00Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "Houthis said they were responsible for an attack on an oil facility south of Riyadh on 3 October, one of a growing number Ten days after fleeing his home in Yemen's capital, Sanaa, Abu Khalil is selling socks on the streets of Riyadh. \"I walked out of Sanaa, I crossed the front line,\" he says, adding that he \"hitched a ride into Saudi Arabia\". Families in Yemen are \"struggling to provide for [their] children\", he says, as he tries to earn enough to send some money home. He asks us not to use his full name because his wife and four children are still in Sanaa, and he is frightened of what might happen to them if he is identified speaking out against the Houthis. \"I ran away from the Houthis but I couldn't bring my family with me. May God protect them,\" he says. Backed by Iran, the armed",
-      "id": "international-tragedies-3",
-      "micro_summary": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers.",
-      "publishers": 4,
+      "extended_summary": "The man said he had purposely chosen a station without platform screen doors, similar to the one in this file photo A Chinese student will be charged with murder after he pushed a Japanese woman onto the railway tracks in Tokyo, where she was killed by an oncoming train. Zhang Yuxuan, 20, shoved Haruka Yanase with both hands onto the tracks at Bakurocho station on Monday evening while the 19-year-old was waiting for the train, CCTV footage showed. Zhang was arrested at the scene. He told investigators he'd hoped to be able to see his mother, who is in China, by doing \"something serious enough to receive the death penalty\". Earlier that day, he'd spoken to his mother over the phone and threatened to \"jump and kill myself\" if she would not visit him, Japanese media cited the police saying. \"Do whatever you want,\" his mother reportedly replied, before hanging",
+      "id": "international-tragedies-2",
+      "micro_summary": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks.",
+      "publishers": 5,
       "scope": "international",
-      "score": 0.714,
+      "score": 0.762,
       "sources": [
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo"
         },
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/somali/live/c6ly745kv71qt"
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/bulletin/news/bakurocho-train-station-woman-death-b3094526.html"
+        },
+        {
+          "publisher": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/station-push-platform-doors/"
         }
       ],
-      "summary": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers. \"I walked out of Sanaa, I crossed the front line,\" he says, adding that he \"hitched a ride into Saudi Arabia\".",
-      "timestamp": "2026-12-02T02:30:00Z"
+      "summary": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks.",
+      "timestamp": "2026-12-02T07:19:41Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "At the invitation of economist Gabriel Zucman, over a hundred academics gathered in Paris for a summit \"against the international oligarchy\". In a manifesto, the participants – including Joseph Stiglitz, Paul Krugman, Daron Acemoğlu and Thomas Piketty – describe the super-rich as a threat to democracy and call among other things for a minimum tax on billionaires and the protection of independent media. The signatories of the Paris Manifesto have recognised something crucial, Habertürk praises: “On the one hand, there are those who own hundreds of properties; on the other hand, those who have to spend half their salary on rent. ... For years now, we have interpreted this as 'inequality'. Income distribution, the Gini coefficient and tedious graphics. But the manifesto from Paris says something different. It's not just about money any more. It's about who holds the power. ... Because at a certain point, that much money doesn't",
+      "id": "international-tragedies-3",
+      "micro_summary": "In Paris, leftwing economists feel they are winning the battle.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.704,
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/091616f2-1584-438d-8c47-8c7a485a0833"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time"
+        },
+        {
+          "publisher": "eurotopics.net",
+          "url": "https://www.eurotopics.net/en/368145/what-does-the-paris-manifesto-against-oligarchy-tell-us"
+        }
+      ],
+      "summary": "In Paris, leftwing economists feel they are winning the battle. But the manifesto from Paris says something different.",
+      "timestamp": "2026-12-02T11:14:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "President Donald Trump's plan to alleviate a domestic fuel crisis by importing sanctioned Russian diesel has collapsed after the last of four tankers turned away from the American coast. The Malta-flagged Agioi Fanendes, carrying approximately 40,000 tonnes of diesel, had waited roughly three weeks about 400 nautical miles off the US east coast before sailing toward an undisclosed destination on December 1. The vessel was the final shipment under an agreement with Russian President Vladimir Putin to supply 300,000 tonnes of diesel to lower prices amid the war on Iran, but none of the cargo reached US ports. The other three tankers had already redirected to Brazil and Egypt. US companies refused to accept the shipments due to sanctions imposed after Russia's invasion of Ukraine and concerns about financial penalties and public relations, leaving the deal without any completed deliveries.",
+      "id": "international-tragedies-4",
+      "micro_summary": "Trump's plan to import 300,000 tonnes of Russian diesel collapsed as the last tanker turned away from the US coast.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.686,
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "UNITED24 Media",
+          "url": "https://united24media.com/world/last-tanker-with-russian-diesel-turns-away-from-us-coast-leaving-fuel-deal-with-zero-deliveries-24888"
+        },
+        {
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/us/2026/12/02/trumps-diesel-deal-with-putin-collapses-as-last-tanker-turns-away-from-us-coast/"
+        }
+      ],
+      "summary": "The final tanker carrying Russian diesel turned away from the US coast after waiting weeks, leaving President Trump's agreement to supply 300,000 tonnes of fuel without a single completed delivery to American ports.",
+      "timestamp": "2026-12-02T05:02:05Z"
     },
     {
       "ai": true,
       "articles": 4,
       "category": "business",
-      "extended_summary": "Indian stock markets declined for a second consecutive session on Wednesday, December 2, with the Sensex falling 1,193.79 points, or 1.41%, to 83,289.29, while the Nifty 50 dropped 320.65 points, or 1.24%, to 25,572.60. IT stocks led the sell-off, with TCS falling 2.89%, but selling spread across banking, financial services, auto, FMCG and oil and gas sectors. Investors lost approximately Rs 6.58 lakh crore in market wealth, as the total market capitalisation of BSE-listed companies fell from Rs 5,20,89,833.61 crore to Rs 5,14,32,224.63 crore. The decline followed Tuesday's losses and came after a strong November rally, with investors reassessing global interest-rate risks, rising crude prices and the outlook for domestic monetary policy ahead of the Reserve Bank of India's decision scheduled for December 4.",
+      "extended_summary": "Indian stock markets declined for a second consecutive session on December 2, with the Sensex falling 1,193.79 points (1.41%) to 83,289.29 and the Nifty 50 dropping 320.65 points (1.24%) to 25,572.60. IT stocks led the sell-off, with TCS down 2.89%, while banking, financial services, auto, FMCG and oil and gas shares also declined. Investors lost approximately Rs 6.58 lakh crore in market wealth, with BSE-listed companies' total market capitalisation falling from Rs 5,20,89,833.61 crore to Rs 5,14,32,224.63 crore. The decline followed Tuesday's losses and a strong November rally where indices gained 12-14%. Caution prevailed ahead of the Reserve Bank of India's monetary policy decision scheduled for December 4, with concerns over potential rate hikes amid 7.9% GDP growth in the July-September quarter, rising crude prices and global interest-rate risks.",
       "id": "national-business-1",
-      "micro_summary": "The Sensex plunged 1,193 points on December 2 as investors turned cautious ahead of the RBI policy decision.",
+      "micro_summary": "Sensex plunged 1,193 points on December 2 as investors awaited RBI's monetary policy decision.",
       "publishers": 3,
       "scope": "national",
-      "score": 0.738,
+      "score": 0.593,
       "sources": [
         {
           "publisher": "The Times of India",
           "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-crash-today-why-bse-sensex-nifty-are-down-on-december-02-2026-top-reasons-us-fed-rate-crude-oil-prices/articleshow/136358309.cms"
         },
         {
-          "publisher": "India Today",
-          "url": "https://www.indiatoday.in/business/story/sensex-crash-1000-points-nifty-fall-it-banking-stocks-slide-ahead-of-rbi-mpc-policy-3051791-2026-12-02"
-        },
-        {
           "publisher": "NDTV",
           "url": "https://www.ndtv.com/business-news/share-market-crash-sensex-down-1000-points-why-is-stock-market-falling-today-12405215"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/business/story/sensex-crash-1000-points-nifty-fall-it-banking-stocks-slide-ahead-of-rbi-mpc-policy-3051791-2026-12-02"
         }
       ],
-      "summary": "Indian benchmark indices extended losses for a second session on December 2, with the Sensex falling 1,193.79 points to 83,289.29 and the Nifty dropping 320.65 points to 25,572.60 as investors awaited the RBI's monetary policy decision.",
+      "summary": "Indian benchmark indices extended losses for a second session on December 2, with the Sensex falling 1,193.79 points to 83,289.29 and the Nifty dropping 320.65 points to 25,572.60 as investors turned cautious ahead of the RBI's policy decision.",
       "timestamp": "2026-12-02T04:51:22Z"
     },
     {
       "ai": false,
       "articles": 2,
       "category": "business",
-      "extended_summary": "ANI | Updated: Dec 02, 2026 10:43 IST New Delhi [India], December 2 (ANI): Confederation of All India Traders (CAIT) Secretary General and BJP MP Praveen Khandelwal on Wednesday welcomed the passage of the Women's Reservation and Delimitation Bills in the Lok Sabha. He said that ensuring greater representation of women in legislative institutions would strengthen India's democratic framework, economic policymaking and the country's journey towards becoming a developed nation.Calling the passage of the Bills a \"historic and proud milestone\" in India's democratic journey, Khandelwal said the legislation was a decisive step towards fulfilling Prime Minister Narendra Modi's commitment to Nari Shakti Vandan by providing 33 per cent reservation for women in Parliament and State Legislatures.Expressing happiness on behalf of the trading community across the country, Khandelwal said that under the leadership of Prime Minister Modi, India was entering a new era of women's empowerment, which would further strengthen women's",
+      "extended_summary": "Jio Platforms and US-based IT consulting firm Accenture are joining hands to build artificial intelligence products for businesses. The two companies will invest $480 million in an equally owned venture focused on developing autonomous products that can carry out tasks with limited human intervention, reported Reuters.The partnership marks Jio&#039;s first major investment since its market debut.The two companies will make an initial investment of $240 million each in the joint venture. The new business is expected to become operational by the middle or later part of 2027.The venture will first build autonomous products for companies within Reliance Industries, Jio&#039;s parent group before adapting them for use by other customers.The aim is to build enterprise-focused AI products that can be used at scale across different industries.US AND EUROPE TO BE THE FIRST MARKETSThe joint venture will initially focus on customers in the United States and Europe, the companies said.Senthil Ramani, who",
       "id": "national-business-2",
-      "micro_summary": "'Nari Shakti' to strengthen India's economy: Trade community welcomes passage of Women's Reservation Bills in Lok Sabha.",
+      "micro_summary": "Jio joins hands with Accenture to launch $480 million AI venture.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.58,
-      "sources": [
-        {
-          "publisher": "PM India",
-          "url": "https://www.pmindia.gov.in/en/news_updates/pm-hails-passage-of-landmark-bills-in-lok-sabha-calls-it-fulfillment-of-aspirations-pending-for-30-40-years/"
-        },
-        {
-          "publisher": "ANI News",
-          "url": "https://www.aninews.in/news/national/general-news/nari-shakti-to-strengthen-indias-economy-trade-community-welcomes-passage-of-womens-reservation-bills-in-lok-sabha20261202104306"
-        }
-      ],
-      "summary": "'Nari Shakti' to strengthen India's economy: Trade community welcomes passage of Women's Reservation Bills in Lok Sabha.",
-      "timestamp": "2026-12-02T05:13:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 2,
-      "category": "business",
-      "extended_summary": "Warren Buffett, the legendary investor, died on December 1 at the age of 96, leaving behind a legacy built on identifying businesses with strong fundamentals and holding them for the long term. Among the lesser-known chapters of his association with India was a visit to a manufacturing facility in Bengaluru in March 2011, when he travelled to the country for a company that few Indians outside the industrial sector would recognise: TaeguTec India. \"The reason I am here is because of TaeguTec,\" Buffett told CNBC-TV18 in an interview during his India visit on March 23, 2011. More than 15 years later, TaeguTec India continues to operate in the specialised metalworking tools business. Its revenue has nearly doubled over the decade to FY25, while its net profit has more than doubled, according to financial data from Tracxn. Incorporated on October 27, 1999, as a private limited company, TaeguTec India operates from",
-      "id": "national-business-3",
-      "micro_summary": "Warren Buffett once travelled to India for this little-known company; here's how it is doing today.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.563,
-      "sources": [
-        {
-          "publisher": "Moneycontrol.com",
-          "url": "https://www.moneycontrol.com/news/business/markets/warren-buffett-travelled-to-india-in-2011-for-taegutec-company-berkshire-hathaway-acquisition-heres-how-it-is-doing-today-14093628.html"
-        },
-        {
-          "publisher": "Open Magazine",
-          "url": "https://openthemagazine.com/business/warren-buffett-wanted-one-big-bet-in-india-why-didnt-he-make-it"
-        }
-      ],
-      "summary": "Warren Buffett once travelled to India for this little-known company; here's how it is doing today. On the morning of March 23, 2011, Warren Buffett walked onto the shop floor at TaeguTec India in Bommasandra, on the edge of Bengaluru.",
-      "timestamp": "2026-12-02T05:36:14Z"
-    },
-    {
-      "ai": false,
-      "articles": 2,
-      "category": "entertainment",
-      "extended_summary": "The All Indian Cine Workers Association (AICWA) has hit back at the Pakistan Telecommunication Authority (PTA) after the regulator urged Netflix to stop streaming Indian films and shows in Pakistan. Dismissing the move, the film body said suspending Indian titles would make no difference to India and reiterated its stand that blood and business cannot go hand in hand.Reacting to the PTA’s appeal, AICWA issued a strongly worded statement and wrote, “Suspend what you want. It makes no difference to Bharat (sic)!&quot; The association maintained that blocking Indian content in Pakistan would have little impact on the Indian film industry, pointing out that India is one of Netflix’s major markets while describing Pakistan’s market as tiny in comparison.AICWA also rejected the PTA’s claim of discriminatory treatment against Pakistani content in India. Refusing to equate commercial exchange with national security, the association said, “There can be no reciprocity between bloodshed and",
-      "id": "national-entertainment-2",
-      "micro_summary": "Indian film body tells Pakistan 'suspend what you want' amid Netflix row.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.623,
+      "score": 0.585,
       "sources": [
         {
           "publisher": "India Today",
-          "url": "https://www.indiatoday.in/entertainment/ott/story/indian-film-body-tells-pakistan-suspend-what-you-want-amid-netflix-row-jo-bachay-hain-sang-samait-lo-3051786-2026-12-02"
+          "url": "https://www.indiatoday.in/business/story/jio-joins-hands-with-accenture-to-launch-480-million-ai-venture-3052202-2026-12-02"
         },
         {
-          "publisher": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/no-difference-to-bharat-aicwa-reacts-after-pakistan-telecommunication-authority-pta-urges-netflix-to-stop-streaming-indian-content-following-ban-on-jo-bachay-hai-sang-samait-lo-in-india/articleshow/136334615.cms"
+          "publisher": "Euronext Markets: Real-time Stock Market Data | live",
+          "url": "https://live.euronext.com/en/financial-news/indias-jio-accenture-form-480-million-enterprise-ai-venture"
         }
       ],
-      "summary": "Indian film body tells Pakistan 'suspend what you want' amid Netflix row. The All Indian Cine Workers Association (AICWA) has reacted strongly after the Pakistan Telecommunication Authority (PTA) urged Netflix to stop streaming Indian films and shows in Pakistan.",
-      "timestamp": "2026-12-02T05:42:24Z"
+      "summary": "Jio joins hands with Accenture to launch $480 million AI venture.",
+      "timestamp": "2026-12-02T12:50:28Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "India's share of global stock market value climbed to a 12-month high of 3.6% following a November rally that increased the value of listed companies to approximately $5.7 trillion. The roughly 13% rise in headline indexes marked the best monthly performance in over six years, driven by returning foreign investors who purchased $15.16 billion in Indian shares during the month. This gain elevated India to fifth place in global rankings, behind the United States at $79.7 trillion, China at $13.1 trillion, Japan at $8.3 trillion, and Hong Kong at $6.8 trillion, while overtaking South Korea and Taiwan. India's market capitalization increased by about $565 billion during November, though it underperformed the global market capitalization surge of 8.2% with its own 5.9% gain. Despite the strong month, Indian shares declined early Wednesday as the Sensex fell 1200 points and the Nifty slipped below 25,600.",
+      "id": "national-business-3",
+      "micro_summary": "India's global stock market share reached 3.6%, a 12-month high, as November gains lifted listed value to $5.7 trillion.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.57,
+      "sources": [
+        {
+          "publisher": "PRESS Insider",
+          "url": "https://pressinsider.com/business/india-share-global-market-cap-12-month-high/"
+        },
+        {
+          "publisher": "Outlook Money",
+          "url": "https://www.outlookmoney.com/invest/india-global-market-cap-fifth-rank-equity-markets-november-2026"
+        }
+      ],
+      "summary": "India's share of global stock market value rose to a 12-month high of 3.6% in November, lifting listed companies to about $5.7 trillion and securing fifth place globally behind the US, China, Japan and Hong Kong.",
+      "timestamp": "2026-12-02T13:31:10Z"
     },
     {
       "ai": true,
       "articles": 2,
       "category": "entertainment",
-      "extended_summary": "Pakistani actor Sheheryar Munawar, who plays Abu Bakr in the hit drama \"Dar-e-Nijaat,\" criticized the Indian entertainment industry for sidelining Pakistani artists while using their creative work. In an Instagram post, he questioned this selective appreciation, stating the issue is economics rather than religion. Munawar also shared a video of Atif Aslam performing \"Dil Pe Zakham Khate Hain,\" a Nusrat Fateh Ali Khan composition featured in \"Dhurandhar The Revenge.\" His remarks come amid controversy over the proposed December 4 release of Pakistani series \"Jo Bachay Hain Sang Samait Lo\" on Netflix. Indian film workers' organizations protested and urged the government to block the series. India's Information and Broadcasting Ministry asked Netflix to ensure Pakistani content is not streamed in India per its May 8, 2025 advisory. In response, Pakistan's telecom regulator approached Netflix seeking restrictions on Indian content available in Pakistan.",
-      "id": "national-entertainment-3",
-      "micro_summary": "Sheheryar Munawar criticized India's entertainment industry for sidelining Pakistani artists amid a Netflix content dispute.",
+      "extended_summary": "OneNative Studio (ONS) has partnered with UK-based Beatchain as the exclusive India Growth Partner for Muzartdisco, marking its entry into independent music distribution. ONS will lead growth in India through artiste acquisition, content creation, performance marketing and brand partnerships, leveraging its creator-focused digital publication. Powered by Beatchain, Muzartdisco offers distribution across 165 countries on Spotify, Apple Music, Amazon Music and YouTube Music, plus AI promotion, analytics, royalty reporting, a WhatsApp AI assistant and UPI payouts. With over 73,000 sign-ups, the platform targets India's independent music sector, which reached 43% of digital consumption in 2025, up from 35% in 2023, though only 55% of authors earn a living from music despite 85% aspiring to.",
+      "id": "national-entertainment-1",
+      "micro_summary": "OneNative Studio partners with Beatchain to lead Muzartdisco's growth in India's independent music market.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.588,
+      "score": 0.649,
       "sources": [
         {
-          "publisher": "Moneycontrol.com",
-          "url": "https://www.moneycontrol.com/entertainment/dar-e-nijaat-actor-sheheryar-munawar-questions-indian-industry-s-approach-to-pakistani-artists-article-14093290.html"
+          "publisher": "Social Samosa",
+          "url": "https://www.socialsamosa.com/industry-updates/onenative-studio-india-growth-mandate-beatchains-muzartdisco-12860430"
         },
         {
-          "publisher": "The Pioneer",
-          "url": "https://dailypioneer.com/entertainment/dar-e-nijaat-actor-sheheryar-munawar-questions-indian-industrys-treatment-of-pakistani-artists"
+          "publisher": "Exchange4Media",
+          "url": "https://www.exchange4media.com/industry-briefing-news/onenative-studio-partners-with-uk-based-beatchain-to-scale-muzartdisco-in-india-160899.html"
         }
       ],
-      "summary": "Pakistani actor Sheheryar Munawar criticized the Indian entertainment industry for sidelining Pakistani artists while using their creative work, amid controversy over a proposed Pakistani Netflix series release in India and reciprocal content restrictions.",
-      "timestamp": "2026-12-02T04:56:43Z"
+      "summary": "OneNative Studio has partnered with UK-based Beatchain as the exclusive India Growth Partner for music distribution platform Muzartdisco, aiming to expand independent music distribution across 165 countries and support over 73,000 artistes with tools for promotion, analytics and royalty reporting.",
+      "timestamp": "2026-12-02T13:21:35Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "Indian films continue to find an audience in Pakistan, with Ranveer Singh-starrer Dhurandhar&nbsp;and Yami Gautam-led Haq&nbsp;emerging as two of the most-watched Indian films on streaming platform Netflix in the country in 2026.&nbsp;Dhurandhar leads the list of most-watched Indian films&nbsp;According to entertainment reports, Dhurandhar, directed by Aditya Dhar, has emerged as the biggest Indian film on Netflix Pakistan this year.&nbsp;Starring Ranveer Singh, the spy thriller's popularity across the border is particularly interesting given its subject..Presented by Jio Studios and produced by B62 Studios, the film served as the first part of a spy saga. Dhurandhar chronicles a long-running Indian intelligence mission in which an undercover operative adopts the identity of a Baloch man, Hamza Ali Mazari (Ranveer Singh), and infiltrates Pakistan’s criminal underworld with the objective to dismantle a terror network targeting India.&nbsp;Netflix co-CEO Ted Sarandos has also acknowledged the film's global success. Speaking at&nbsp;an event&nbsp;earlier this year, he revealed that",
+      "id": "national-entertainment-2",
+      "micro_summary": "Dhurandhar, Haq among Indian films winning over Netflix audiences in Pakistan.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.564,
+      "sources": [
+        {
+          "publisher": "IndulgExpress",
+          "url": "https://www.indulgexpress.com/entertainment/cinema/2026/Dec/02/dhurandhar-haq-among-indian-films-winning-over-netflix-audiences-in-pakistan"
+        },
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/dhurandhar-haq-among-most-watched-indian-films-on-netflix-pakistan-in-2026-12406476"
+        }
+      ],
+      "summary": "Dhurandhar, Haq among Indian films winning over Netflix audiences in Pakistan. Indian films have continued to draw viewers in Pakistan, with Ranveer Singh's Dhurandhar emerging as the most-watched Indian film on Netflix in the country this year.",
+      "timestamp": "2026-12-02T11:17:58Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "politics",
+      "extended_summary": "India's lower house of parliament has voted in favor of redrawing constituency boundaries and expanding the size of legislatures to reflect population changes. Below, you can review a roundup of the biggest headlines from India from December 1: That's all for today. We will be back tomorrow with more news from India! India's Parliamentary Affairs Minister Kiren Rijiju said each Indian lawmaker now represents an average of 2.7 million people, up from 1.7 million in 2004. By comparison, a member of the German Bundestag represents about 132,500 residents, and a British MP represents about 107,000. The proposed expansion aims to bring representation closer to population realities by reducing the number of people represented by each lawmaker. But opposition parties and critics fear Prime Minister Narendra Modi's government could use the exercise to advance its political interests. The bill increases seats in every state and territory by 50%. Opposition MP Shashi",
+      "id": "national-politics-1",
+      "micro_summary": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.561,
+      "sources": [
+        {
+          "publisher": "KPBS",
+          "url": "https://www.kpbs.org/news/international/2026/12/02/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+        },
+        {
+          "publisher": "DW.com",
+          "url": "https://www.dw.com/en/india-news-lawmakers-approve-bill-to-expand-parliament/live-80103006"
+        }
+      ],
+      "summary": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India. We will be back tomorrow with more news from India!",
+      "timestamp": "2026-12-02T12:59:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "science",
+      "extended_summary": "AI-generated representative image of an Indian finance professional analysing data on AI-powered systems, reflecting the challenges companies face in scaling artificial intelligence adoption. Indian companies may be accelerating their artificial intelligence ambitions, but their ability to translate investment into meaningful business outcomes remains constrained by two fundamental weaknesses: inadequate data readiness and a shortage of skilled professionals. As many as 60% of Indian tax and finance leaders identify insufficient AI-ready data as a significant barrier to advancing artificial intelligence, while 53% point to a lack of talent to build, deploy, maintain and govern AI systems, according to the 2026 EY Tax and Finance Operations (TFO) Survey. The findings highlight a growing disconnect between corporate ambitions and operational preparedness. Although 74% of Indian tax leaders identify leveraging data, generative AI and technology as a priority over the next two years, nearly half are struggling to put the foundations required for that",
+      "id": "national-science-1",
+      "micro_summary": "74% of Indian tax leaders prioritize data, GenAI and technology, but readiness gaps persist: EY Survey.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.646,
+      "sources": [
+        {
+          "publisher": "EY",
+          "url": "https://www.ey.com/en_in/newsroom/2026/12/74-percent-of-indian-tax-leaders-prioritize-data-genai-and-technology-but-readiness-gaps-persist"
+        },
+        {
+          "publisher": "The Federal",
+          "url": "https://thefederal.com/category/business/indias-ai-ambitions-run-into-data-and-talent-roadblocks-ey-survey-finds-264755"
+        }
+      ],
+      "summary": "74% of Indian tax leaders prioritize data, GenAI and technology, but readiness gaps persist: EY Survey.",
+      "timestamp": "2026-12-02T14:50:36Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "science",
+      "extended_summary": "The India AI Mission, Ministry of Electronics and Information Technology, in partnership with the National Cancer Grid and the NCG-KOITA Centre for Digital Oncology, has launched the second edition of the Cancer AI and Technology Challenge – CATCH 2.0. Its primary objective is to develop, clinically test, and implement artificial intelligence-based solutions in cancer care, diagnosis, and treatment. Proposals are invited from eligible organisations for the development, clinical validation, and deployment of artificial intelligence (AI)-based solutions to address challenges across the entire cancer care continuum. Building on the experience and results of the first edition, CATCH 2.0 aims to advance promising AI innovations toward clinical application and broader healthcare ecosystem adoption. The first edition, launched at the National Cancer Grid (NCG) Annual Meeting in August 2025, received 299 applications. Ten solutions were selected from these and awarded grant support of up to Rs 50 lakh each. The winners were announced",
+      "id": "national-science-2",
+      "micro_summary": "India AI Mission and National Cancer Grid launch CATCH 2.0 to accelerate AI-based innovation in cancer care.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.589,
+      "sources": [
+        {
+          "publisher": "BioSpectrum India",
+          "url": "https://www.biospectrumindia.com/news/22/28932/india-ai-mission-and-national-cancer-grid-launch-catch-2-0-to-accelerate-ai-based-innovation-in-cancer-care.html"
+        },
+        {
+          "publisher": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2344747&reg=1&lang=1"
+        }
+      ],
+      "summary": "India AI Mission and National Cancer Grid launch CATCH 2.0 to accelerate AI-based innovation in cancer care. The first edition, launched at the National Cancer Grid (NCG) Annual Meeting in August 2025, received 299 applications.",
+      "timestamp": "2026-12-02T14:03:46Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "The schedule for the inaugural ICC Women's Champions Trophy 2027 was revealed at a launch event in Mumbai on Wednesday. The six-team tournament featuring Australia, England, India, New Zealand, South Africa and Sri Lanka will be played in a round-robin format across 16 games over 15 days from 14-28 February at Brabourne Stadium in Mumbai and BCA Stadium in Vadodara. The top two teams will qualify for the final on 28 February in Mumbai. The tournament opens on 14 February in Vadodara with Australia versus New Zealand, while India and England begin their campaigns in Mumbai the same day. The event also saw the unveiling of the trophy, featuring three spiraling petals and a gold cricket ball, and the champions' jacket designed by Anamika Khanna. Ticket registration opened at 20h00 IST with physical sales starting Saturday, 5 December.",
+      "id": "national-sports-1",
+      "micro_summary": "Schedule revealed for inaugural six-team ICC Women's Champions Trophy 2027 in Mumbai.",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.778,
+      "sources": [
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/cricket/news/13619139/england-to-open-inaugural-icc-womens-champions-trophy-against-hosts-india-in-mumbai-on-february-14"
+        },
+        {
+          "publisher": "ICC",
+          "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+        },
+        {
+          "publisher": "www.olympics.com",
+          "url": "https://www.olympics.com/en/news/icc-women-champions-trophy-2027-cricket-schedule-match-list"
+        },
+        {
+          "publisher": "NDTV Sports",
+          "url": "https://sports.ndtv.com/cricket/india-to-open-inaugural-womens-champions-trophy-campaign-against-england-12408193"
+        }
+      ],
+      "summary": "The schedule for the inaugural ICC Women's Champions Trophy 2027 was unveiled in Mumbai, featuring six teams playing 16 matches from 14-28 February at Brabourne Stadium and BCA Stadium, with the final in Mumbai on 28 February.",
+      "timestamp": "2026-12-02T14:37:47Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "Telangana has completed 75 per cent of renovation work on sports infrastructure for the Khelo India Youth Games, scheduled to begin across the State on December 11. The Games are expected to feature around 7,500 athletes and 2,000 volunteers, with the government not seeking additional budgetary allocation. Sports Minister V. Srihari stated that no political interference in team selection will be entertained and athletes should represent the State purely on merit. Emphasis is being placed on avoiding wasteful expenditure, appointing coaches, and increasing their wages. Allegations of irregularities in selection processes for fencing and yoga will be investigated. The objective is to lure youth away from drugs and encourage sports participation. Sports Authority of Telangana chairman Shivasena Reddy said efforts would be made to meet the expectations of the Government of India, which allotted the Games to Telangana.",
+      "id": "national-sports-2",
+      "micro_summary": "Telangana completes 75 per cent of sports infrastructure renovation for Khelo India Youth Games starting December 11.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.527,
+      "sources": [
+        {
+          "publisher": "Telangana Today",
+          "url": "https://telanganatoday.com/telangana-readying-sports-infrastructure-for-khelo-india-youth-games-from-december-11"
+        },
+        {
+          "publisher": "Construction World",
+          "url": "https://www.constructionworld.in/policy-updates-and-economic-news/telangana-sports-infrastructure-gets-khelo-india-upgrade/101315"
+        }
+      ],
+      "summary": "Telangana has completed 75 per cent of sports infrastructure renovation for the Khelo India Youth Games beginning December 11, expecting 7,500 athletes and 2,000 volunteers without additional budgetary allocation.",
+      "timestamp": "2026-12-02T13:07:30Z"
     },
     {
       "ai": true,
       "articles": 3,
-      "category": "politics",
-      "extended_summary": "India's lower house of parliament approved legislation to expand the Lok Sabha from 543 to 816 seats and redraw constituency boundaries based on 2011 census data, passing with 363 votes in favor and 166 against. The bills, which require a two-thirds majority, also expand state legislatures by 50% and aim to implement a 2023 law reserving one-third of seats for women. Uttar Pradesh would see its legislature grow from 403 to 605 seats. The changes would remain in effect until 2051. Opposition parties expressed concerns that Prime Minister Narendra Modi's government could use the redistricting to advance its political interests, while the government argued the expansion addresses representation gaps, noting each lawmaker now represents 2.7 million people compared to 1.7 million in 2004. The bills must next pass the upper house. The vote followed a heated debate and allegations that an injured opposition MP was prevented from traveling to vote.",
-      "id": "national-politics-1",
-      "micro_summary": "India's lower house approved expanding parliament to 816 seats from 543 and redrawing electoral boundaries.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.605,
-      "sources": [
-        {
-          "publisher": "DW.com",
-          "url": "https://www.dw.com/en/india-news-lawmakers-approve-bill-to-expand-parliament/live-80103006"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmd91k1k1x98o"
-        }
-      ],
-      "summary": "India's lower house passed bills with 363 votes to 166 expanding parliament from 543 to 816 seats and redrawing boundaries based on 2011 census data, while opposition parties raised concerns about political manipulation.",
-      "timestamp": "2026-12-02T06:53:46Z"
-    },
-    {
-      "ai": true,
-      "articles": 2,
-      "category": "science",
-      "extended_summary": "Rakuten is pursuing a 30% improvement in employee productivity through artificial intelligence at its Bengaluru operations, positioning the India centre as a key hub for its global AI transformation. The centre, which supports around 40 businesses across the Rakuten group and employs close to 2,000 people, has already seen productivity improvements ranging from 25% to 40% in various areas. The company expects AI-led gains to translate into a 20-30% improvement in operating income while aiming to double operating income per employee. As part of CEO Hiroshi Mikitani's 'AI-nization' initiative, Rakuten has developed its own large language model, Rakuten AI, and is shifting focus from headcount growth to productivity and resource utilisation. India represents Rakuten's largest technology centre outside Japan, with teams owning critical platforms including the ID & Membership Platform and Rakuten Pay, while managing cloud infrastructure and round-the-clock operations for the group's 70+ businesses.",
-      "id": "national-science-1",
-      "micro_summary": "Rakuten targets 30% AI-driven productivity improvement at its Bengaluru hub supporting 40 group businesses.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.541,
-      "sources": [
-        {
-          "publisher": "TradingView",
-          "url": "https://www.tradingview.com/news/moodys:445e2eacac5a7:0-rakuten-india-seeks-bigger-role-in-group-s-global-tech-operations/"
-        },
-        {
-          "publisher": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/bengaluru-centre-to-drive-rakutens-global-ai-push-target-30-productivity-gains/articleshow/136361541.cms"
-        }
-      ],
-      "summary": "Rakuten is targeting a 30% improvement in employee productivity through AI at its Bengaluru technology hub, which supports around 40 group businesses and employs nearly 2,000 people, as part of its global 'AI-nization' transformation.",
-      "timestamp": "2026-12-02T06:04:00Z"
-    },
-    {
-      "ai": true,
-      "articles": 2,
-      "category": "sports",
-      "extended_summary": "Australia captain Pat Cummins is preparing his team for a five-Test Border-Gavaskar Trophy series in India beginning January 21 in Nagpur, describing it as statistically the hardest challenge in Test cricket and tougher than the Ashes. Australia has not won a Test series in India since 2004-05, and Cummins believes this tour could be the final opportunity for senior players including himself, Steve Smith and Mitchell Starc to conquer the country. The team lost the previous series 2-1 despite winning a Test in Indore. Cummins stated that winning five Tests in India would mean more to some players than retaining the Ashes, calling it the last big thing to tick off after retaining the Ashes in England. The captain is also navigating controversy regarding Usman Khawaja's revelations about the 2018 ball-tampering scandal, which Cummins has rejected as nonsense.",
-      "id": "national-sports-1",
-      "micro_summary": "Pat Cummins leads Australia into five-Test series in India seeking first series win since 2004-05.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.535,
-      "sources": [
-        {
-          "publisher": "India Today",
-          "url": "https://www.indiatoday.in/sports/cricket/story/bgt-tougher-than-ashes-pat-cummins-3051865-2026-12-02"
-        },
-        {
-          "publisher": "Rediff.com",
-          "url": "https://www.rediff.com/cricket/report/pat-cummins-says-winning-in-india-means-more-than-the-ashes/20261202.htm"
-        }
-      ],
-      "summary": "Australia captain Pat Cummins is preparing for a five-Test Border-Gavaskar Trophy series in India starting January 21 in Nagpur, calling it tougher than the Ashes and potentially the final chance for senior players to win there since 2004-05.",
-      "timestamp": "2026-12-02T06:30:54Z"
-    },
-    {
-      "ai": true,
-      "articles": 2,
-      "category": "sports",
-      "extended_summary": "India head coach Gautam Gambhir launched a scathing attack on critics who questioned his decision to omit in-form bowler Mohammed Siraj during the drawn Test series against New Zealand. The second Test in Christchurch ended in a draw after rain wiped out most of the fifth day, with India at 150-1 chasing 418, leaving the series level. Siraj, India's leading wicket-taker in the current World Test Championship cycle with 43 wickets in 11 matches, was left out of the pace attack. Commentators including Sunil Gavaskar and Harsha Bhogle had criticised the selections. Gambhir responded that their opinions held no value, questioning whether commentators came to maintain NRI status or had ever held a cricket bat. Earlier on the tour, India won the T20 series 3-2 and the one-day internationals 3-1. India are fourth in the WTC table.",
-      "id": "national-sports-2",
-      "micro_summary": "India coach Gautam Gambhir attacked critics over Mohammed Siraj's omission in the drawn New Zealand Test series.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.523,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/sport/cricket/articles/cw4gnkx9ynv9o"
-        }
-      ],
-      "summary": "India coach Gautam Gambhir hit back at critics after the second Test against New Zealand ended in a draw in Christchurch, defending his omission of leading wicket-taker Mohammed Siraj, who has 43 wickets in the WTC cycle.",
-      "timestamp": "2026-12-01T12:50:17Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
       "category": "tragedies",
-      "extended_summary": "Drawing a Test series with a team that is PERENNIALLY in transition. Some achievement, that!IMAGE: Ravi Shastri and Harsha Bhogle responded to Gautam Gambhirs dig at commentators during his post-series press conference in Christchurch on Tuesday. Photograph: BCCIKey PointsFormer head coach Ravi Shastri mocked Gautam Gambhir on X after India drew a Test series in New Zealand.Commentator Harsha Bhogle also shared a veiled social media response following Gambhirs aggressive press conference.Gambhir had earlier dismissed criticism from former players and commentators during a feisty post-series media interaction.&nbsp;Ravi Shastri took a dig at Gautam Gambhir after the drawn Test series against New Zealand, saying that his team is perennially in transition.Hats off to Head Coach India! Drawing a Test series with a team that is PERENNIALLY in transition. Some achievement, that! Experience optional, transition permanent. Well done! Shastri posted on X.The sarcastic post referred to Gambhirs oft-repeated assertions about the team being",
+      "extended_summary": "India head coach Gautam Gambhir faced widespread criticism following his outburst after the Test series against New Zealand, with two draws against the Black Caps ending India's chances of reaching next year's World Test Championship final. Gambhir used his post-match press conference in Christchurch to attack critics including Sunil Gavaskar and Harsha Bhogle, saying their opinions held no value. Under his tenure, India have recorded 10 defeats, five draws and just nine wins. Observers suggested appointing separate coaches for Test and white-ball cricket as backlash intensified. The team will next face Australia in a five-Test home series starting in January. Gambhir's selections, particularly leaving out Mohammed Siraj, came under scrutiny. His tenure runs until the 2027 ODI World Cup.",
       "id": "national-tragedies-1",
-      "micro_summary": "India coach Gautam Gambhir under fire for attack on former players.",
-      "publishers": 5,
+      "micro_summary": "Gautam Gambhir faces criticism after attacking critics following two draws against New Zealand that ended India's World Test Championship hopes.",
+      "publishers": 3,
       "scope": "national",
-      "score": 0.822,
+      "score": 0.734,
       "sources": [
         {
-          "publisher": "NDTV Sports",
-          "url": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/perennially-in-transition-ravi-shastri-mocks-gautam-gambhir-amid-nri-commentators-row-12404588"
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/sports/cricket/india-coach-gambhir-under-fire-attack-former-players-2026-12-02/"
         },
         {
-          "publisher": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/experience-optional-transition-permanent-ravi-shastri-has-his-say-after-gautam-gambhirs-india-draw-test-series-in-new-zealand/articleshow/136353168.cms"
+          "publisher": "The Business Standard",
+          "url": "https://www.tbsnews.net/sports/india-coach-gambhir-under-fire-pundits-hit-back-after-outburst-1621361"
+        },
+        {
+          "publisher": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/amp/sport/cricket/426395/india-coach-gambhir-under-fire-as-pundits-hit-back"
+        }
+      ],
+      "summary": "India head coach Gautam Gambhir faced widespread criticism after attacking critics following two draws against New Zealand, which ended India's World Test Championship final chances, amid scrutiny over his record of 10 defeats.",
+      "timestamp": "2026-12-02T13:55:41Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "tragedies",
+      "extended_summary": "India head coach Gautam Gambhir faced criticism and responded defiantly after the 0-0 drawn Test series against New Zealand, which damaged India's World Test Championship final hopes. Even a 5-0 victory over Australia in their remaining series may not secure qualification. India's bowling attack failed to take all 20 wickets in either Test, prompting former players to question the omission of Mohammed Siraj and Ravindra Jadeja. At a post-match press conference, Gambhir declared that former players' views had \"no value\" and offered nothing to Indian cricket, while praising captain Shubman Gill for dominating. He dismissed commentators, including those maintaining NRI status, stating they held no value in the dressing room. Though he named no individuals, his remarks were widely seen as targeting Sunil Gavaskar, Ravi Shastri, and Harsha Bhogle. Shastri responded sarcastically on social media, while Gavaskar declined to comment further. Gambhir defended the team's overall tour, noting India won the T20 and ODI series and drew the Tests despite being in a rebuilding phase.",
+      "id": "national-tragedies-2",
+      "micro_summary": "Gautam Gambhir criticized former cricketers after India's 0-0 Test series draw with New Zealand.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.65,
+      "sources": [
+        {
+          "publisher": "Daily Sabah",
+          "url": "https://www.dailysabah.com/sports/gambhir-hits-back-at-critics-after-indias-new-zealand-setback/news/amp"
         },
         {
           "publisher": "Emirates 24|7",
           "url": "https://www.emirates247.com/sports/india-coach-gautam-gambhir-under-fire-for-attack-on-former-players/8381"
         },
         {
-          "publisher": "The Straits Times",
-          "url": "https://www.straitstimes.com/sport/india-coach-gambhir-under-fire-for-attack-on-former-players"
-        },
-        {
-          "publisher": "Rediff.com",
-          "url": "https://m.rediff.com/amp/cricket/report/ravi-shastri-harsha-bhogle-fire-back-at-gautam-gambhir/20261202.htm"
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/trying-to-find-excuses-shastri-manjrekar-and-gavaskar-join-chorus-of-criticism-as-gautam-gambhir-comes-under-fire-from-all-quarters-after-hit-me-presser/articleshow/136360905.cms"
         }
       ],
-      "summary": "India coach Gautam Gambhir under fire for attack on former players. Some achievement, that!IMAGE: Ravi Shastri and Harsha Bhogle responded to Gautam Gambhirs dig at commentators during his post-series press conference in Christchurch on Tuesday.",
-      "timestamp": "2026-12-02T05:32:00Z"
-    },
-    {
-      "ai": true,
-      "articles": 2,
-      "category": "tragedies",
-      "extended_summary": "Congress MP Prashant Padole was injured in a car accident near Nagpur between 4:30am and 5am on Tuesday while traveling to Delhi to vote on the Delimitation Bill. His vehicle crashed into a tree after allegedly being cut off by an unidentified vehicle, leaving him with a head injury requiring 12 stitches. His chartered flight to Delhi was held up at Nagpur airport for over an hour, preventing him from reaching Parliament for the vote. Congress leaders alleged Air Traffic Control was deliberately blocking the departure, with Rahul Gandhi raising the matter in Lok Sabha and demanding remote voting. Home Minister Amit Shah denied any order to stop the MP, while airport sources cited technical reasons and missing clearances for the charter flight. Police deployment outside the hospital sparked protests, with opposition leaders alleging the aim was to prevent Padole from voting.",
-      "id": "national-tragedies-3",
-      "micro_summary": "Injured Congress MP Prashant Padole missed the delimitation vote after his flight was delayed at Nagpur airport.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.409,
-      "sources": [
-        {
-          "publisher": "NDTV",
-          "url": "https://www.ndtv.com/india-news/will-injured-congress-mp-prashant-padole-vote-on-delimitation-supreme-court-says-his-wish-12401108"
-        },
-        {
-          "publisher": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/01/parliament-bound-indian-congress-mp-injured-in-car-crash-en-route-to-airport-near-nagpur"
-        }
-      ],
-      "summary": "Congress MP Prashant Padole, injured in a car crash near Nagpur, failed to reach Parliament for the delimitation vote after his chartered flight was held up for over an hour due to clearance issues, sparking allegations of deliberate delay.",
-      "timestamp": "2026-12-01T10:12:00Z"
+      "summary": "India head coach Gautam Gambhir criticized former cricketers and commentators after the 0-0 drawn Test series in New Zealand, saying their views had no value and questioning selections that left out Mohammed Siraj and Ravindra Jadeja.",
+      "timestamp": "2026-12-02T11:07:17Z"
     }
   ]
 }
