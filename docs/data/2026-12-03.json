@@ -1,0 +1,699 @@
+{
+  "date": "2026-12-03",
+  "events": [
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "Russia’s government called Wednesday for state needs to take priority in fuel deliveries after Ukrainian drone strikes on refineries left gasoline production well below domestic demand. Deputy Prime Minister Alexander Novak, who oversees Russia’s energy sector, urged officials and oil companies to act quickly to secure supplies for the state. He also called for early intervention in regions at risk of shortages. Ukrainian drones struck half of Russia’s 34 major refineries in November. Gasoline output fell to about 2.5 million metric tons from 3.4 million in October, two industry sources told Reuters. One source said production was about 20% below what Russia typically consumes in November. Michael Bohnert, an analyst at the RAND Corporation, estimated that domestic production was falling short of demand by more than 40%, a gap more than twice as large as at the height of Russia’s late-summer fuel crisis. Russia processed an average of 3.2 million",
+      "id": "international-business-1",
+      "micro_summary": "Russia Seeks to Prioritize State Fuel Supplies After Refinery Strikes.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.651,
+      "sources": [
+        {
+          "publisher": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/02/russia-seeks-to-prioritize-state-fuel-supplies-after-refinery-strikes-a812432"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/energy/russian-gasoline-output-falls-24-november-drone-attacks-hit-refineries-sources-2026-12-02/"
+        },
+        {
+          "publisher": "Мілітарний",
+          "url": "https://militarnyi.com/en/news/nearly-entire-tank-farm-burned-down-after-two-strikes-on-novoshakhtinsk-oil-refinery/"
+        }
+      ],
+      "summary": "Russia Seeks to Prioritize State Fuel Supplies After Refinery Strikes. The tank farm at Russia’s Novoshakhtinsk Oil Refinery in the Rostov region has been almost completely destroyed following Ukrainian strikes.",
+      "timestamp": "2026-12-02T16:13:05Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "The European Union is preparing to ban imports of Russian liquefied natural gas under existing long-term contracts from January 1, 2027, ending a trade that generated €10.3 billion in revenue for Russia's Yamal project during the first 11 months of 2026. European ports received 18 cargoes carrying 1.30 million tonnes in November alone, valued at €1.56 billion, with France receiving 43 percent of EU imports, followed by Belgium, Spain and the Netherlands. Zeebrugge and Dunkerque each received 45 cargoes since January. Russia is seeking alternative buyers including Turkey and Vietnam, but Ukrainian attacks on shipping in the Mediterranean threaten these routes. The ban represents the largest blow to Russia's LNG business, which previously sent 80 percent of Yamal's output to Europe.",
+      "id": "international-business-2",
+      "micro_summary": "The EU will ban Russian LNG from January 1 after spending €10.3 billion on Yamal gas in 2026.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.645,
+      "sources": [
+        {
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+        },
+        {
+          "publisher": "Crude Oil Prices Today | OilPrice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Snaps-Up-44-of-Russian-LNG-Exports-Ahead-of-Landmark-Ban.html"
+        },
+        {
+          "publisher": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/russia-arctic-gas-exports-sanctions-ukraine-mediterranean/33911967.html"
+        }
+      ],
+      "summary": "The European Union will ban Russian liquefied natural gas imports from January 1, 2027, having spent €10.3 billion on Yamal project deliveries in the first 11 months of 2026, with France accounting for 43 percent of purchases.",
+      "timestamp": "2026-12-02T05:00:28Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "There was none of last April's fanfare, the Rose Garden reveal, the gameshow blue board or \"Liberation Day\" rhetoric surrounding Trump's tariff announcement this week. Instead there is something rather tentative about this latest exercise with talk of further negotiations. \"We expect to have a broad, even a plurilateral negotiation to talk about excess capacity and how to resolve it,\" US Trade Representative Jamieson Greer told CNBC. Around the world the view is that this week's announcement is an attempt to shore up the domestic legal underpinning of these tariffs, more than a fundamental change in the Trump trade agenda. The tariffs are also not due to come in until January or possibly February, after a period of consultation. There has already been eight months of process and hearings, and the rates announced are upper ceilings, often up for negotiation. It's quite the contrast to the overnight shock meted out",
+      "id": "international-business-3",
+      "micro_summary": "Vietnam races to secure US trade deal.",
+      "publishers": 2,
+      "scope": "international",
+      "score": 0.617,
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6r7g4e3yep1o"
+        }
+      ],
+      "summary": "Vietnam races to secure US trade deal. Around the world the view is that this week's announcement is an attempt to shore up the domestic legal underpinning of these tariffs, more than a fundamental change in the Trump trade agenda.",
+      "timestamp": "2026-12-03T03:27:12Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "Poland's markets are open and more heavily patrolled, weeks after the Krakow shooting Britain has issued a terrorism alert for holiday travelers visiting Christmas markets across Europe, including in Poland. Christmas markets, festive events, and other large public gatherings \"could be targets for terrorist attacks\" during the holiday season, the UK Foreign, Commonwealth and Development Office (FCDO) said on Tuesday. The Foreign Office added the warning to its travel advice for more than 40 European countries, including Poland, France, Germany, and Spain. Terrorism threat \"Terrorists are likely to try to carry out attacks in Poland,\" the British government stated on its website, urging travelers to stay alert and follow the advice of local authorities. The warning comes less than a month after a deadly mass shooting rattled the southern Polish city of Krakow. On November 7, a lone gunman opened fire at random in Krakow's Market Square, one of Poland's",
+      "id": "international-business-4",
+      "micro_summary": "UK warns Christmas markets in Cyprus ‘could be terrorist targets’.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.612,
+      "sources": [
+        {
+          "publisher": "Cyprus Mail",
+          "url": "https://cyprus-mail.com/2026/12/02/uk-warns-christmas-markets-in-cyprus-could-be-terrorist-targets"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/bulletin/news/uk-travel-advice-fcdo-terrorism-b3094637.html"
+        },
+        {
+          "publisher": "TVP World",
+          "url": "https://tvpworld.com/96830156/uk-foreign-office-warns-christmas-markets-across-europe-could-be-terror-targets"
+        }
+      ],
+      "summary": "UK warns Christmas markets in Cyprus ‘could be terrorist targets’.",
+      "timestamp": "2026-12-02T12:31:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "entertainment",
+      "extended_summary": "Estonia shut its border with Russia on Monday, cutting off one of the last land routes between the European Union and Russia. Soldiers and border guards put up concrete blocks and razor wire at southern crossings on Tuesday to completely block the border, which will remain closed for at least six months. The closure follows a suspected sabotage attack on an Estonian defence company that Tallinn blames on Moscow, amid fears the war in Ukraine could spread. On Monday, authorities closed the Friendship Bridge at Narva, the only remaining crossing near St Petersburg. The border had registered about 760,000 crossings this year, including 307,000 Russian nationals, 175,000 Estonian citizens and 54,000 Finnish passport holders. Travellers with family on both sides now face longer, costlier journeys through Latvia, Lithuania or Poland. Norway has no plans to close its border, while Latvia plans to boost controls without suspending travel.",
+      "id": "international-entertainment-1",
+      "micro_summary": "Estonia closed its border with Russia for at least six months following suspected sabotage.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.64,
+      "sources": [
+        {
+          "publisher": "TVP World",
+          "url": "https://tvpworld.com/96808928/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears"
+        },
+        {
+          "publisher": "The Times",
+          "url": "https://www.thetimes.com/comment/columnists/article/nimble-estonia-combat-russia-8mf2jr3d5"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/russia-norway-latvia-border-crossing-estonia-b3095210.html"
+        }
+      ],
+      "summary": "Estonia completely sealed its southern border crossings with Russia using concrete blocks and razor wire, closing one of the last EU-Russia land routes for at least six months after a suspected sabotage attack on a defence company.",
+      "timestamp": "2026-12-01T12:33:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Kim Jong-un made his first state visit to Beijing, his seventh trip to China since 2011 and the first by a North Korean leader since 1982, to strengthen ties with Xi Jinping. The visit came less than a week after North Korea suspended military support for Russia, having sent approximately 14,000 troops to fight alongside Russian forces. Kim sought to develop relations into \"the most special, sincere and durable strategic\" partnership. China, which accounts for 90 per cent of North Korea's trade and shares the only mutual defence treaty China has with any nation, greeted Kim with a 21-gun salute, military band and honour guard. Both sides stressed practical cooperation, including training party cadres and urban development, while Xi affirmed firm support for Kim's leadership. Seoul viewed the visit as an attempt to cement Chinese ties ahead of a possible US summit.",
+      "id": "international-politics-1",
+      "micro_summary": "Kim Jong-un made his first state visit to China to strengthen ties with Xi Jinping.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.861,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/kim-jong-un-visits-tianjins-historic-shopping-district-and-takes-night-cruise-as-china-trip-ends-13619446"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/02/kim-praises-special-bond-with-xi-after-pulling-plug-russia/"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin"
+        }
+      ],
+      "summary": "Kim Jong-un made his first state visit to Beijing to strengthen ties with Xi Jinping, seeking a durable strategic partnership less than a week after suspending military support for Russia.",
+      "timestamp": "2026-12-03T09:33:04Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "All six lawmakers in former Israeli Prime Minister Naftali Bennett's party abandoned him after he declared categorical opposition to Gadi Eisenkot's plan to form a minority government supported by the Arab-majority Joint List alliance. The defections, announced Thursday, complicate Eisenkot's efforts to build a governing coalition to replace Benjamin Netanyahu's administration. In a letter, the six members stated they would continue negotiations independently with Eisenkot to establish a new government. Eisenkot, a former military chief tasked by President Isaac Herzog with forming a government following the October 27 vote, controls 48 of parliament's 120 seats, while Netanyahu and his partners hold 46. Arab-led parties hold 19 seats and the ultra-Orthodox United Torah Judaism party holds seven. Facing a December 6 deadline, Eisenkot's aides indicated that if the Joint List, with 11 seats, and the Ra'am party join with UTJ abstaining, his bloc would win a confidence vote 48 to 46.",
+      "id": "international-politics-2",
+      "micro_summary": "All six of Naftali Bennett's lawmakers defected after he opposed Gadi Eisenkot's plan for an Arab-backed minority government.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.85,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
+        },
+        {
+          "publisher": "The Economist",
+          "url": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot"
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+        }
+      ],
+      "summary": "All six lawmakers in former Prime Minister Naftali Bennett's party defected after he opposed Gadi Eisenkot's plan to form a minority government backed by the Arab-led Joint List, with the defectors vowing to negotiate independently to replace Benjamin Netanyahu's administration.",
+      "timestamp": "2026-12-03T09:22:30Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Russia launched drone and missile attacks on Wednesday that killed at least 24 people across Ukraine while the German embassy became the latest diplomatic building hit in the capital. Ten people were killed in Russian attacks in the Kyiv region, according to authorities, and six in a strike on a bus station in Kharkiv that President Volodymyr Zelensky condemned as \"horrific\". Germany's Foreign Minister Johann Wadephul accused Russia's President Vladimir Putin of \"duplicity\" after confirming the damage to the German embassy in Kyiv. Moscow has intensified its aerial bombardment of Ukraine as winter sets in, launching repeated strikes on the country's energy network and critical road infrastructure. US-led efforts to broker a peace deal remain deadlocked, as the war closes on its fifth anniversary. \"All day today, the Russians have been terrorising Kyiv and the region with 'shahed' drones,\" Zelensky wrote on social media, referring to an Iranian-designed drone that",
+      "id": "international-politics-4",
+      "micro_summary": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.775,
+      "sources": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o"
+        }
+      ],
+      "summary": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv.",
+      "timestamp": "2026-12-02T16:30:06Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "Global average temperature reached 2.05 degrees Celsius above the 1850-1900 pre-industrial average in November 2026, marking the first time monthly temperatures exceeded 2 degrees Celsius above pre-industrial levels. The reading surpassed the previous monthly record of 1.78 degrees Celsius set in December 2023 and exceeded the upper threshold of the 2015 Paris Agreement, which aims to limit warming to 1.5 degrees Celsius. November 28 recorded the warmest day at 2.3 degrees Celsius above the benchmark. The first month to average 1 degree Celsius above pre-industrial levels occurred in 1990, taking 26 years to reach 1.5 degrees and only 10 more years to reach 2 degrees. Scientists attributed the exceptional temperatures to human-driven climate change and an unusually intense El Niño, warning that warming may be accelerating and that 2027 will likely bring increased climate-fueled extreme weather including storms, floods, heatwaves and droughts.",
+      "id": "international-science-1",
+      "micro_summary": "Global temperatures reached 2.05 degrees Celsius above pre-industrial levels for the first time in November 2026.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.847,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/climate-change-temperatures-break-records-and-hit-levels-not-expected-for-years-13619419"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era"
+        },
+        {
+          "publisher": "DW.com",
+          "url": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2c-temperature-line-in-november-years-sooner-than-expected/a-80124562"
+        }
+      ],
+      "summary": "Global average temperature reached 2.05 degrees Celsius above pre-industrial levels in November 2026, surpassing the previous record and exceeding Paris Agreement thresholds for the first time, driven by climate change and an intense El Niño.",
+      "timestamp": "2026-12-03T08:09:46Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "This year's El Niño phenomenon is now the strongest since records began, with sea temperatures in parts of the tropical Pacific reaching unprecedented levels. The event has scrambled weather patterns globally, causing severe flooding in Peru and drought in Central America while boosting global air temperatures to new records. In November, average temperatures reached 2.05C above pre-industrial levels of the late 1800s, marking the first time a month has exceeded the 2C threshold. The previous monthly high was 1.78C in December 2023. Sea surface temperatures in the central and eastern tropical Pacific have exceeded 3C above the long-term average and could rise to nearly 4C in December and January, surpassing previous major events from 1982, 1997 and 2015. The phenomenon is potentially still weeks from its peak and is expected to last well into 2027, with scientists warning more temperature records could follow.",
+      "id": "international-science-2",
+      "micro_summary": "El Niño is now the strongest on record, pushing November global temperatures to 2.05C above pre-industrial levels.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.836,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cklyexwdev96o"
+        },
+        {
+          "publisher": "New Scientist",
+          "url": "https://www.newscientist.com/article/2602084-super-el-nino-likely-to-continue-until-may-2027/"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds"
+        }
+      ],
+      "summary": "This year's El Niño is the strongest since records began, driving November global temperatures to 2.05C above pre-industrial levels for the first time and causing severe flooding in Peru and drought in Central America.",
+      "timestamp": "2026-12-03T09:49:12Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "The European Union approved a free digital travel app enabling authorities to verify travellers' documents before they enter or leave the Schengen Area. Both EU and non-EU nationals aged 16 and over can upload digital passport versions to border authorities in advance for remote preliminary checks, aiming to reduce waiting times. Travellers must still carry physical documents and may use traditional controls instead. Member states have two years from the regulation's entry into force to issue free digital credentials. The app also supports Entry/Exit System and ETIAS applications. Negotiators reached agreement on 1 December, reducing data retention from 24 to 12 hours with privacy safeguards by default. The app launches in coming years after formal endorsement.",
+      "id": "international-science-3",
+      "micro_summary": "The EU approved a free digital travel app to verify documents before Schengen border crossings.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.607,
+      "sources": [
+        {
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/02/eu-plans-to-launch-a-digital-travel-app-for-passports-to-speed-up-border-checks"
+        },
+        {
+          "publisher": "Majorca Daily Bulletin",
+          "url": "https://www.majorcadailybulletin.com/news/local/2026/12/01/147929/the-approves-the-creation-app-streamline-border-checks-within-the-schengen-area.html"
+        },
+        {
+          "publisher": "EU NEIGHBOURS east",
+          "url": "https://euneighbourseast.eu/news/latest-news/european-commission-welcomes-political-agreement-on-eu-digital-travel-system-for-easier-and-safer-travel/"
+        }
+      ],
+      "summary": "The European Union approved a free digital app allowing travellers to submit passport details to authorities before crossing Schengen borders, enabling remote verification and reducing wait times while physical documents remain mandatory.",
+      "timestamp": "2026-12-02T08:43:31Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Pro Ref has acknowledged to Manchester City that VAR should have recommended an on-field review for a handball by Arsenal striker Viktor Gyokeres during their 2-2 draw at Emirates Stadium. The incident occurred in the sixth minute of added time when Gyokeres blocked a goalbound header from City's Josko Gvardiol, but referee John Brooks did not award a penalty. Brooks told VAR Darren England the ball might have hit a hand, yet England chose not to send the referee to the monitor. City had written to Pro Ref requesting explanations for five incidents in the match, including the Gyokeres handball. The Key Match Incidents Panel considers the decision a clear error, marking the seventh VAR error of the season. City manager Enzo Maresca said the world needs an explanation for the decision.",
+      "id": "international-sports-1",
+      "micro_summary": "Manchester City told VAR should have reviewed Viktor Gyokeres handball in 2-2 draw with Arsenal.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.86,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cwq6ev29m383o"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var"
+        },
+        {
+          "publisher": "ITVX",
+          "url": "https://www.itv.com/news/london/2026-12-03/referee-organisation-admits-var-error-in-arsenal-handball-decision"
+        }
+      ],
+      "summary": "Pro Ref acknowledged to Manchester City that VAR should have recommended an on-field review for Viktor Gyokeres' handball in the sixth minute of added time during Arsenal's 2-2 draw with City at Emirates Stadium.",
+      "timestamp": "2026-12-03T09:23:40Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Rory McIlroy was the centre of attention at Kingston Heath. (Getty Images: Quinn Rooney) Having to wake up before the crack of dawn wasn't going to stop Ryan and his mate Greg from catching a glimpse of Rory McIlroy in the first round of the Australian Open. As soon as Kingston Heath's gates opened at 6am, AEDT, they were among a swarm of spectators who descended on the 10th hole to see the two-time defending Masters champion tee off an hour later. \"By 6:30, the crowd was starting to build,\" Ryan told ABC Sport. \"By 6:45, the gallery was packed.\" Under a sunny sky and with only a mild breeze to tame, McIlroy was the centre of attention as he strode the fairways. The world number two didn't intend to steal the limelight, as he was clearly enjoying the company of playing partners, British Open winner Ryan Fox and Australia's",
+      "id": "international-sports-2",
+      "micro_summary": "McIlroy admits to rustiness as Australian Open course bares its 'teeth'.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.854,
+      "sources": [
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-03/australian-open-golf-rory-mcilroy-kingston-heath/107454726"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com.au/golf/story/_/id/50674029/five-share-lead-australia-rory-mcilroy-trails-5"
+        },
+        {
+          "publisher": "SMH.com.au",
+          "url": "https://www.smh.com.au/sport/golf/bit-rusty-mcilroy-backing-himself-after-first-shot-had-kingston-heath-crowd-groaning-20261203-p61jdu.html"
+        }
+      ],
+      "summary": "McIlroy admits to rustiness as Australian Open course bares its 'teeth'.",
+      "timestamp": "2026-12-03T07:12:54Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Bryson DeChambeau makes his debut at the $6 million Nedbank Golf Challenge in honour of Gary Player at Sun City, his first start since joining the DP World Tour for the 2027 Race to Dubai season. The Gary Player Country Club has undergone sweeping changes, including a new opening hole that increased total yardage by 333 yards from 7,885 to 8,218 yards, making it the second longest course in DP World Tour history. DeChambeau, one of six Major champions in the field alongside defending champion Kristoffer Reitan and reigning US Open champion Wyndham Clark, believes placing the ball on the severely tilted greens will be key to winning. A 13-player South African contingent includes Casey Jarvis and Jayden Schaper, who secured 2027 PGA Tour cards, with Schaper teeing off alongside Clark and Justin Rose at 09:01 on Thursday, while Jarvis plays with DeChambeau and Reitan at 09:12.",
+      "id": "international-sports-3",
+      "micro_summary": "Bryson DeChambeau debuts at the $6 million Nedbank Golf Challenge on a course lengthened to 8,218 yards.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.84,
+      "sources": [
+        {
+          "publisher": "News24",
+          "url": "https://www.news24.com/sport/golf/live-2026-nedbank-golf-challenge-in-sun-city-20261203-0404"
+        },
+        {
+          "publisher": "EWN",
+          "url": "https://www.ewn.co.za/no-longer-just-hoping-how-a-new-generation-and-returning-icons-could-end-sa-s-nedbank-golf-challenge-drought/"
+        },
+        {
+          "publisher": "DP World Tour",
+          "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/bryson-dechambeau-excited-by-challenge-posed-by-ball-striker-s-paradise-gary-player-country-club-on-nedbank-golf-challenge-debut/"
+        }
+      ],
+      "summary": "Bryson DeChambeau makes his debut at the $6 million Nedbank Golf Challenge at Gary Player Country Club, where the course has been lengthened by 333 yards to 8,218 yards, making it the second longest in DP World Tour history.",
+      "timestamp": "2026-12-03T10:40:22Z"
+    },
+    {
+      "ai": true,
+      "articles": 15,
+      "category": "sports",
+      "extended_summary": "Bradley Barcola scored a 95th-minute winner to secure a 2-1 victory for Liverpool against Sunderland at Anfield. The 24-year-old France forward, who joined from Paris St-Germain for £123m in the summer, came off the bench midway through the second half and capitalized on a deflected Alexis Mac Allister strike in the 95th minute, taking one touch with his left foot before finishing with his right. The goal marked Barcola's first Premier League goal in his 11th top-flight appearance for the club. The victory moved Liverpool to third place in the table, five points behind leaders Arsenal. Sunderland disputed Liverpool's opening goal by Florian Wirtz, claiming the ball had gone out of play. Barcola became the sixth player whose first Premier League goal for Liverpool was a 90th-minute winner. Manager Andoni Iraola praised the moment for boosting the player's confidence.",
+      "id": "international-sports-4",
+      "micro_summary": "Bradley Barcola scored a 95th-minute winner to give Liverpool a 2-1 victory over Sunderland.",
+      "publishers": 7,
+      "scope": "international",
+      "score": 0.83,
+      "sources": [
+        {
+          "publisher": "Liverpool.com",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/barcola-isak-sunderland-talking-points-35001204"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cm36gzl6g5p1o"
+        },
+        {
+          "publisher": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland"
+        }
+      ],
+      "summary": "Bradley Barcola scored a 95th-minute winner for Liverpool in a 2-1 victory over Sunderland, marking his first Premier League goal in his 11th match since joining for £123m. The win moved Liverpool third in the table.",
+      "timestamp": "2026-12-03T09:33:54Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "An overcrowded wooden pirogue carrying migrants from the Senegalese coastal town of Bargny ran aground off the coast of Mauritania, leaving more than 100 people feared dead. Local officials believe 395 people were on board when the vessel departed on 21 November, with 224 believed to have died, though these figures remain unconfirmed. The boat reached the Mauritanian port city of Nouadhibou with 176 survivors, many sick, dehydrated and suffering from hypothermia after running out of food and water within days; some bodies were reportedly thrown overboard. A two-year-old child died upon arrival and another survivor later died in hospital. Community elders in Bargny have been visiting bereaved families, some of whom lost multiple relatives who had embarked secretly. Senegal's Prime Minister visited Bargny on 2 December to meet families and announced tougher legal action against smuggling networks, increased naval surveillance and a government programme to address the crisis.",
+      "id": "international-tragedies-1",
+      "micro_summary": "More than 100 feared dead after migrant boat from Senegal ran aground off Mauritania.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.774,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c63egdj4p3wqo"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/01/hundred-migrants-dead-boat-sinks-canaries-spain/"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal"
+        }
+      ],
+      "summary": "An overcrowded boat carrying migrants from Senegal ran aground off Mauritania, leaving more than 100 feared dead and 176 survivors in Nouadhibou after running out of food and water.",
+      "timestamp": "2026-12-03T07:16:28Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Ryo Jay Anan, 31, pleaded guilty in Brisbane Supreme Court to manslaughter and the serious assault of a person over 60 after a random attack that killed 87-year-old John Campbell Kerr on June 18, 2023. The former tennis prodigy attacked Kerr around 5:26am while the victim was walking on a path at Noosa Main Beach on Australia's Sunshine Coast, inflicting catastrophic injuries including broken chest bones, penetrative wounds through the heart muscle, a severed aorta, and likely strangulation. Shortly after, Anan punched another elderly man in the face. The charge was downgraded from murder after Anan was diagnosed with a schizoaffective disorder and found to have diminished responsibility. Anan had been released from custody just four days before the attack despite a referral for a prison mental health assessment that was never completed. Sentencing is scheduled for later this week.",
+      "id": "international-tragedies-2",
+      "micro_summary": "Ryo Anan, 31, pleaded guilty to manslaughter for killing 87-year-old John Kerr on a Noosa beach in 2023.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.753,
+      "sources": [
+        {
+          "publisher": "The Mirror",
+          "url": "https://www.mirror.co.uk/news/world-news/granddad-killed-random-attack-australia-37939828"
+        },
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-01/noosa-assault-downgraded-to-manslaughter/107447136"
+        },
+        {
+          "publisher": "Nine.com.au",
+          "url": "https://www.nine.com.au/australia-news/qld/random-killing-family-weeps-over-grandfather-attack-20261201-p61ixz.html"
+        }
+      ],
+      "summary": "Ryo Anan, 31, pleaded guilty to manslaughter and serious assault after killing 87-year-old John Kerr during a random attack on Noosa Main Beach in June 2023; the murder charge was downgraded due to his psychotic illness diagnosis.",
+      "timestamp": "2026-12-03T05:05:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A powerful El Niño-charged winter storm battered Southern California on Tuesday, December 1, 2026, prompting the National Weather Service to issue a rare Level 4 of 4 flash flood risk. The storm killed at least one person, a 72-year-old man presumed dead after being swept from his Ventura County home in a debris flow. More than 115 flood-related reports were recorded across the state, including seven debris flows. Rainfall reached 3 to 6 inches across Los Angeles County and up to 12 inches in south-facing foothills, with one Ventura County area receiving 8.99 inches. Approximately 29,000 customers lost power at the peak, and over 500 flights were delayed at Los Angeles International Airport while 27 were cancelled. Officials evacuated residents of about 200 homes in high-risk areas near recent burn scars, and emergency crews rescued several people from floodwaters using boats and helicopters.",
+      "id": "international-tragedies-3",
+      "micro_summary": "A powerful El Niño storm killed one person and triggered deadly flooding across Southern California on December 1, 2026.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.639,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o"
+        },
+        {
+          "publisher": "FOX Weather",
+          "url": "https://www.foxweather.com/weather-news/catastrophic-flooding-swamps-southern-california-dangerous-conditions-force-evacuations-water-rescues"
+        }
+      ],
+      "summary": "A powerful El Niño storm battered Southern California on December 1, 2026, killing one person and triggering life-threatening floods, mudslides and debris flows that forced evacuations, caused 29,000 power outages and delayed over 500 flights.",
+      "timestamp": "2026-12-02T02:32:01Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "The family&#8217;s skeletal remains were found inside their home (Picture: WFSB) A Connecticut mother promised her family, ‘We will not starve,’ as she and her son deteriorated inside their home, her husband already dead. The skeletal remains of Sally Anne Cash, 54, Paul Cash, 55, and their 22-year-old son, Brian Cash,&nbsp;were found at their Burlington home in June. Police believed the family may have been squatters, given that the home had been foreclosed earlier this year. Their cause of death is unclear, with authorities previously saying there is no sign of criminal activity or anything suspicious. But five pages of Sally&#8217;s diary have revealed that the Cashs spent months living in isolation. The pages, obtained by the local news outlet CT Insider, suggest Paul died before she and Brian did, by August last year. The diary pages contain several, at times, erratic entries (Picture: New Britain Superior Court CT) They",
+      "id": "international-tragedies-4",
+      "micro_summary": "Mum's tragic final diary entries as her family starved to death in their home.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.583,
+      "sources": [
+        {
+          "publisher": "Metro.co.uk",
+          "url": "https://metro.co.uk/2026/12/02/mums-tragic-final-diary-entries-family-starved-death-home-29831880/"
+        },
+        {
+          "publisher": "NBC Connecticut",
+          "url": "https://www.nbcconnecticut.com/news/local/diary-entries-reveal-new-information-about-skeletal-remains-of-family-found-in-burlington-home/3801587/"
+        },
+        {
+          "publisher": "Yahoo",
+          "url": "https://www.yahoo.com/news/us/articles/just-want-journal-offers-glimpse-134341336.html"
+        }
+      ],
+      "summary": "Mum's tragic final diary entries as her family starved to death in their home.",
+      "timestamp": "2026-12-02T10:40:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "entertainment",
+      "extended_summary": "Dhurandhar soundtracks and Arijit Singh dominated 2026 year-end music charts in India. 'Gehra Hua' from the 2025 film was the most-streamed song on Apple Music from 1 January to 11 November, with eight songs from the original soundtrack and five from the March sequel appearing in the top 100. Karan Aujla had 19 songs in the top 100, up from 15 last year. Singh was the top artist by streams on Apple Music and the most-streamed artist on Amazon Music's 2026 rankings, where he was also the most-requested voice on Alexa. Dhurandhar compositions swept four of the top five singles positions on Amazon Music, led by 'Gehra Hua,' and the film claimed the top two album spots. Punjabi music held the largest share with 41 tracks.",
+      "id": "national-entertainment-1",
+      "micro_summary": "Dhurandhar soundtrack and Arijit Singh dominated India's 2026 year-end music streaming charts.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.752,
+      "sources": [
+        {
+          "publisher": "Music Ally",
+          "url": "https://musically.com/2026/12/03/dhurandhar-soundtracks-karan-aujla-rule-apple-musics-2026-chart-for-india/"
+        },
+        {
+          "publisher": "IMDb",
+          "url": "https://www.imdb.com/news/ni66138218/?ref_=ttnw_art_perm"
+        },
+        {
+          "publisher": "The Hollywood Reporter India",
+          "url": "https://www.hollywoodreporterindia.com/features/insight/arijit-singh-dhurandhar-soundtrack-lead-amazon-music-indias-2026-year-end-rankings-ar-rahman-shashwat-sachdev-among-chart-toppers"
+        }
+      ],
+      "summary": "Dhurandhar soundtrack songs and Arijit Singh topped 2026 year-end charts across major Indian music platforms. 'Gehra Hua' was the most-streamed track, while Karan Aujla placed 19 songs in the top 100 and Singh led as the most-streamed artist.",
+      "timestamp": "2026-12-03T11:30:08Z"
+    },
+    {
+      "ai": false,
+      "articles": 4,
+      "category": "entertainment",
+      "extended_summary": "",
+      "id": "national-entertainment-2",
+      "micro_summary": "",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.703,
+      "sources": [
+        {
+          "publisher": "Storyboard18",
+          "url": "https://www.storyboard18.com/how-it-works/spotify-wrapped-2026-haryanvi-track-bairan-tops-india-charts-for-first-time-arijit-singh-retains-no-1-spot-ws-l-115974.htm"
+        },
+        {
+          "publisher": "MediaBrief",
+          "url": "https://mediabrief.com/spotify-wrapped-2026-arijit-singh-bairan-lead-india/"
+        },
+        {
+          "publisher": "The Hollywood Reporter India",
+          "url": "https://www.hollywoodreporterindia.com/features/insight/spotify-wrapped-2026-bairan-becomes-first-haryanvi-song-to-top-indias-chart-dhurandhar-arijit-singh-dominate"
+        },
+        {
+          "publisher": "MusiCulture",
+          "url": "https://www.musiculture.in/spotify-wrapped-2026-banjaare-bairan-india-most-streamed-song/"
+        }
+      ],
+      "summary": "",
+      "timestamp": "2026-12-03T08:45:06Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "entertainment",
+      "extended_summary": "Even as the controversy over Fawad Khan and Mahira Khan’s Pakistani series Jo Bachay Hain Sang Samait Lo puts the spotlight back on Pakistani entertainment content in India, the Federation of Western India Cine Employees (FWICE) has flagged multiple Pakistani television shows allegedly available on YouTube in the country. The federation has now approached Information and Broadcasting Minister Ashwini Vaishnaw, seeking stricter enforcement of the government’s May 2025 advisory restricting Pakistan-origin content. In a letter dated December 2, FWICE alleged that full-length Pakistani television serials continue to be freely accessible, recommended and monetised on YouTube, despite the Centre’s directive. Its submission lists 70 shows uploaded through channels associated with broadcasters such as HUM TV, ARY, Geo and Green TV. These include popular serials Pyare Afzal, Dil Lagi, Jaan Nisar, Gul-e-Rana and Bari Aapa. The latest representation comes days after Jo Bachay Hain Sang Samait Lo, Netflix’s first Pakistani original series",
+      "id": "national-entertainment-3",
+      "micro_summary": "Clean toilets before YouTube, Netflix: Hansal Mehta slams FWICE over Pak shows row.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.572,
+      "sources": [
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/amp/movies/bollywood/story/hansal-mehta-slams-fwice-pakistan-content-row-film-crew-conditions-clean-toilets-3052863-2026-12-03"
+        },
+        {
+          "publisher": "IndulgExpress",
+          "url": "https://www.indulgexpress.com/entertainment/cinema/2026/Dec/03/why-70-beloved-pakistani-dramas-could-vanish-from-your-youtube-feed-overnight"
+        }
+      ],
+      "summary": "Clean toilets before YouTube, Netflix: Hansal Mehta slams FWICE over Pak shows row. In a letter dated December 2, FWICE alleged that full-length Pakistani television serials continue to be freely accessible, recommended and monetised on YouTube, despite the Centre’s directive.",
+      "timestamp": "2026-12-03T09:13:35Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "Comedian Samay Raina named Vidhu Vinod Chopra's '12th Fail' as his favorite Indian film during a year-end Ask Me Anything on his Instagram Stories. Responding to a fan's question, he chose the Vikrant Massey-starrer, writing, \"All memes apart, 12th fail. Cried and felt so much watching that,\" followed by a red heart and a hug emoji. The film, released in October 2023, stars Medha Shankr as Shraddha Joshi, with whom Samay has been romantically linked; the pair appeared together on India's Got Latent Season 2, and fans speculated about their relationship after matching Switzerland holiday posts and a November Diwali photo at his Mumbai home where she was photographed alongside his mother, Sweety Raina. The movie collected more than Rs 50 crore net at the box office.",
+      "id": "national-entertainment-4",
+      "micro_summary": "Comedian Samay Raina named '12th Fail' his favorite Indian film in an Instagram AMA.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.53,
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/samay-raina-recalls-crying-while-watching-medha-shankrs-12th-fail-favourite-indian-film-10989547/"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/samay-raina-names-rumoured-girlfriend-medha-shankrs-12th-fail-his-favourite-indian-movie-cried-and-felt-so-much/articleshow/136405762.cms"
+        }
+      ],
+      "summary": "Comedian Samay Raina picked Vidhu Vinod Chopra's '12th Fail' as his favorite Indian film during a year-end Instagram AMA, saying he cried watching it.",
+      "timestamp": "2026-12-03T07:54:33Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "politics",
+      "extended_summary": "The Rajya Sabha on Thursday passed landmark legislation to supersize the Indian parliament and state assemblies, with 177 votes in favor and 65 against during a special sitting. The bill now has a nod from both houses of parliament. Prime Minister Narendra Modi addressed the floor of the upper chamber on Wednesday, after not speaking during the Lok Sabha debate earlier this week. Modi referred to his government's failed April attempt to get similar legislation cleared in the Lok Sabha. He said that his ruling National Democratic Alliance vowed after the setback to not sit idle but work to win over the hearts of every MP, and issued an appeal to all political parties.",
+      "id": "national-politics-1",
+      "micro_summary": "India's Rajya Sabha passed the delimitation bill with 177 votes in favor to expand parliament and state assemblies.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.605,
+      "sources": [
+        {
+          "publisher": "DW.com",
+          "url": "https://www.dw.com/en/india-rajya-sabha-approves-delimitation-bill-after-fiery-debate/live-80125171"
+        },
+        {
+          "publisher": "PM India",
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-addresses-rajya-sabha-during-the-special-sitting-of-parliament/"
+        }
+      ],
+      "summary": "The Rajya Sabha passed the delimitation bill with 177 votes in favor and 65 against during a special sitting, giving the legislation to expand India's parliament and state assemblies approval from both houses.",
+      "timestamp": "2026-12-03T09:34:19Z"
+    },
+    {
+      "ai": true,
+      "articles": 6,
+      "category": "science",
+      "extended_summary": "Anthropic is opening a dedicated applied frontier AI lab in India expected to become operational in early 2027. The lab will initially hire a small team of engineers based in Bengaluru and Delhi who will work closely with global teams and collaborate with central and state government agencies, research institutions, and non-profits. Initial projects will apply existing AI models to population-scale problems including improving citizen services, strengthening cyber defence, and supporting healthcare workers, farmers, and teachers through tools in their preferred local languages. Focus areas include rural healthcare access, agricultural efficiency in fertiliser and water use, and government services. Chief Global Affairs Officer Mariano-Florentino Cuéllar announced the plans during a three-day visit to India, meeting government leaders, scientists, and startups in Bengaluru and New Delhi, including MeitY Secretary S Krishnan, and participating in the Technology Dialogue at the Indian Institute of Science and the Global Technology Summit.",
+      "id": "national-science-1",
+      "micro_summary": "Anthropic plans to launch a dedicated applied AI lab in India in early 2027 for public-benefit projects.",
+      "publishers": 6,
+      "scope": "national",
+      "score": 0.84,
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/anthropic-to-set-up-ai-lab-in-india/articleshow/136415640.cms"
+        },
+        {
+          "publisher": "MediaNews4U",
+          "url": "https://www.medianews4u.com/anthropic-announces-india-ai-lab-to-advance-public-benefit-through-frontier-ai/"
+        },
+        {
+          "publisher": "YourStory.com",
+          "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india"
+        },
+        {
+          "publisher": "Moneycontrol.com",
+          "url": "https://www.moneycontrol.com/artificial-intelligence/anthropic-to-set-up-applied-frontier-ai-lab-in-india-with-a-focus-on-public-benefit-projects-article-14095116.html"
+        },
+        {
+          "publisher": "Rediff.com",
+          "url": "https://www.rediff.com/business/report/anthropic-to-set-up-frontier-ai-lab-in-india-by-early-2027/20261203.htm"
+        },
+        {
+          "publisher": "BusinessLine",
+          "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
+        }
+      ],
+      "summary": "Anthropic announced plans to establish an applied frontier AI lab in India, expected operational in early 2027, with engineers in Bengaluru and Delhi working with government agencies and non-profits on healthcare, agriculture, and citizen services in local languages.",
+      "timestamp": "2026-12-03T11:42:12Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "science",
+      "extended_summary": "Rapidise, an Indian deep tech Original Design Manufacturer, announced a strategic collaboration with Qualcomm Technologies to transition India from passive video surveillance to real-time, edge AI-based detection and response. The partnership combines Qualcomm's Dragonwing AI, compute and connectivity with Rapidise's local product engineering, surveillance expertise and India manufacturing to create intelligent safety solutions for municipalities, police forces and enterprises. The solution stack includes AI cameras, edge AI boxes, intelligent NVRs and integration with Integrated Command and Control Centres, connecting over 5G, 4G LTE and Wi-Fi. By analyzing video at the point of capture, the system enables real-time detection and response with lower bandwidth and storage costs, addressing women's safety, traffic congestion, crowd management and emergency response. All products are designed and manufactured in India.",
+      "id": "national-science-2",
+      "micro_summary": "Rapidise and Qualcomm partner to deploy real-time edge AI video surveillance across Indian cities.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.51,
+      "sources": [
+        {
+          "publisher": "electronics.economictimes.indiatimes.com",
+          "url": "https://electronics.economictimes.indiatimes.com/news/manufacturing/rapidise-partners-with-qualcomm-to-build-edge-ai-surveillance-in-india/136406419"
+        },
+        {
+          "publisher": "Express Computer",
+          "url": "https://www.expresscomputer.in/amp/news/rapidise-brings-real-time-edge-ai-powered-safety-to-indias-smart-cities-with-qualcomm/141991/"
+        }
+      ],
+      "summary": "Rapidise and Qualcomm Technologies announced a collaboration to shift Indian cities from passive video surveillance to real-time edge AI-based detection using Qualcomm Dragonwing platforms, enabling immediate incident response for municipalities and police.",
+      "timestamp": "2026-12-03T08:36:26Z"
+    }
+  ]
+}
