@@ -4,306 +4,715 @@
     {
       "ai": true,
       "articles": 5,
-      "category": "politics",
-      "extended_summary": "Norway's governing Labour Party has removed Jørgen Watne Frydnes as chair of the Nobel Peace Prize committee, marking the first time in the prize's 125-year history that a committee head has not had their term renewed. Frydnes, who joined the committee in 2021 and became chair in 2024 at age 39, will leave his post at the end of the year. The party nominated theologian and academic Sturla Johan Stålsett to succeed him from 2027. The decision has prompted warnings that the committee's independence could be threatened, particularly amid criticism from US President Donald Trump, who claimed on social media that the move proved the committee is politically controlled. Frydnes had faced scrutiny over his previous leadership of the Utøya organisation, which neared bankruptcy during his tenure. Former UN human rights chief Navi Pillay was awarded the 2026 peace prize in October, with the ceremony scheduled in Oslo next Thursday.",
-      "id": "international-politics-1",
-      "micro_summary": "Norway's Labour Party removes Nobel Peace Prize committee chair Jørgen Watne Frydnes, the first non-renewal in 125 years.",
+      "category": "business",
+      "extended_summary": "Ukraine has unlocked 1.79 billion euros ($1.95 billion) in EU defense loans to purchase military equipment, including the Franco-Italian SAMP/T NG missile defense system. The European Commission announced the disbursement on December 4. The funding will support procurement of drones, ammunition, and European-made air defense systems, with contracts for EU-manufactured products representing about 70% of the total. The SAMP/T NG variant is capable of intercepting Russian ballistic missiles, addressing a critical gap as Ukraine previously relied only on U.S.-made Patriot systems for ballistic missile defense. The announcement follows three consecutive days of Russian bombardment on Kyiv that killed at least 15 civilians and injured over 90 others. Ukraine has held a license to produce the SAMP/T system domestically since July. The payment is part of broader EU support to meet Ukraine's critical defense needs during the ongoing conflict.",
+      "id": "international-business-1",
+      "micro_summary": "Ukraine unlocked 1.79 billion euros in EU defense loans to buy SAMP/T NG missile systems capable of stopping ballistic missiles.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.813,
+      "score": 0.747,
       "sources": [
         {
-          "publisher": "Euronews.com",
-          "url": "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first"
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/"
         },
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw987n7qrqnyo"
+          "publisher": "Українська правда",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066060/"
         },
         {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+          "publisher": "Офіційне інтернет-представництво Президента України",
+          "url": "https://www.president.gov.ua/en/news/volodimir-zelenskij-proviv-rozmovu-z-ursuloyu-fon-der-lyayen-107649"
         }
       ],
-      "summary": "Norway's ruling Labour Party has decided not to renew the term of Nobel Peace Prize committee chair Jørgen Watne Frydnes, the first such removal in the prize's 125-year history, and nominated theologian Sturla Johan Stålsett as his successor from 2027.",
-      "timestamp": "2026-12-03T12:49:11Z"
+      "summary": "Ukraine has unlocked 1.79 billion euros in EU defense loans to purchase the Franco-Italian SAMP/T NG air defense system, which can intercept ballistic missiles, along with drones and ammunition, following recent Russian attacks on Kyiv.",
+      "timestamp": "2026-12-04T10:58:27Z"
     },
     {
-      "ai": false,
+      "ai": true,
       "articles": 5,
-      "category": "politics",
-      "extended_summary": "Spain's conservative leader Alberto Núñez Feijóo has said he wants to turn his party's election victory into a \"stable government whose objective is to govern and not hold on at all costs\" - an apparent dig at the outgoing administration. His People's Party (PP) won Sunday's vote but lacks an outright majority without the support of the anti-immigration party Vox. Feijóo made no mention of Vox, but said the PP had 72% of the seats it needed for a majority and would \"rise to the challenge\". Vox leader Santiago Abascal has already made clear that he intends to press for his party's basic demands, including a Spaniards-first policy, tax cuts and \"remigration\", which involves deporting migrants. The PP already works in coalition with Vox in four Spanish regions, but agreeing a national deal would be very different. The far right has not played a part in any Spanish government since",
-      "id": "international-politics-2",
-      "micro_summary": "Politics - The Economist.",
+      "category": "business",
+      "extended_summary": "Giorgia Meloni and Marine Le Pen are expected to set aside their rivalry and call a truce at Meloni's annual Atreju Christmas event in Rome's Circus Maximus. The meeting, bridged by Santiago Abascal and Marion Maréchal, aims to capitalize on right-wing gains across Europe and forge a new political axis. Since 2022, Meloni has led the European Right, while Le Pen is tipped to succeed Emmanuel Macron in April elections. Together with Abascal, whose Vox party may form a coalition in Spain, they represent a potential decisive shift to the Right across the EU. This alliance could rewrite Brussels's agenda on migration, green regulation and national sovereignty. The 10-day event combines political conferences with festive elements, providing a strategic backdrop for the rapprochement as all three leaders seek to maximize their tactical opportunity ahead of upcoming elections.",
+      "id": "international-business-2",
+      "micro_summary": "Giorgia Meloni and Marine Le Pen set aside rivalry to forge new European right-wing axis at Rome event.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.811,
+      "score": 0.683,
       "sources": [
         {
-          "publisher": "The Economist",
-          "url": "https://www.economist.com/the-world-this-week/2026/12/03/politics"
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/04/meloni-and-le-pen-mull-truce-to-reshape-europe/"
         },
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/02/spains-election-showed-democracy-at-work"
+          "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right"
         },
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm1ew48pzg1jo"
+          "publisher": "The Times",
+          "url": "https://www.thetimes.com/world/europe/article/meloni-le-pen-set-aside-rivalry-unite-europe-right-cjvnqdmlr"
         }
       ],
-      "summary": "Politics - The Economist. The far right has not played a part in any Spanish government since the death of dictator Francisco Franco in 1975.",
-      "timestamp": "2026-12-03T13:57:54Z"
+      "summary": "Giorgia Meloni and Marine Le Pen are expected to call a truce in their fraught relationship at Meloni's annual Atreju event in Rome, aiming to capitalize on right-wing gains and reshape Europe's agenda on migration, green regulation and sovereignty.",
+      "timestamp": "2026-12-04T06:00:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "The Kremlin summoned the British and French ambassadors after Russian state media promoted a fabricated transcript purporting to show UK Prime Minister Andy Burnham and French President Emmanuel Macron discussing prolonging the war in Ukraine until 2029, planning nuclear war, and seizing Russia's Kaliningrad exclave. The document, dated 2008 and posted by a user with 21 followers, contained spelling errors and derogatory remarks about Russians. Kremlin spokesman Dmitry Peskov demanded a response from London and Paris, claiming the text showed Western plans to tear away Crimea and Kaliningrad. Deputy security council chairman Dmitry Medvedev threatened a nuclear strike against Europe. Both the UK and France dismissed the transcript as fake, with France's foreign ministry mocking the 2008 date on social media. Russian television devoted considerable coverage to the purported conversation, which the Kremlin used to suggest European leaders were preparing for war rather than peace negotiations.",
-      "id": "international-politics-4",
-      "micro_summary": "The Kremlin summoned UK and French ambassadors over a fake transcript claiming leaders planned nuclear war and to seize Kaliningrad.",
+      "extended_summary": "Russia operates a multi-level recruitment network targeting foreign nationals to support its war effort through deceptive practices. In Africa, recruiters allegedly source young women from Uganda, Ethiopia, Kenya, Zimbabwe, the Democratic Republic of Congo, and Sri Lanka to work at the Alabuga Special Economic Zone 600 miles east of Moscow, where they assemble Geran-2 drones under the Alabuga Start programme. Leaked documents allegedly show at least 50 female foreign employees, with previous estimates suggesting over 1,000 African women recruited. Separately, Brazilian nationals have been lured with promises of $50,000 to $100,000 annual contracts for non-combat roles, only to be deployed to front lines in Crimea, Kursk, and Ukraine after signing documents granting recruiters control of their bank accounts. One recruit had nearly $25,000 withdrawn before suffering severe injuries, while at least three others never returned from missions. The UK sanctioned seven individuals and entities linked to the African scheme in May.",
+      "id": "international-politics-1",
+      "micro_summary": "Russia recruits foreign workers from Africa and Brazil through deceptive schemes to support its war effort.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.8,
+      "score": 0.858,
       "sources": [
         {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/world-news/2026/12/03/moscow-accuses-britain-of-plans-to-annex-part-of-russia/"
+          "publisher": "Daily Express",
+          "url": "https://www.express.co.uk/news/world/2271704/putin-issued-collapse-warning-boasted-figure-death-sentence-russia"
         },
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo"
+          "publisher": "UNITED24 Media",
+          "url": "https://united24media.com/war-in-ukraine/russias-war-recruiters-promise-brazilians-easy-money-then-send-them-to-war-and-steal-their-pay-24812"
         },
         {
-          "publisher": "Українська правда",
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065811/"
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/how-russia-recruits-african-soldiers-for-its-war-in-ukraine/"
         }
       ],
-      "summary": "Russia summoned British and French ambassadors, accusing them of plotting nuclear war and seizing Kaliningrad based on a fabricated transcript of a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron, dismissed by both nations as fake.",
-      "timestamp": "2026-12-03T16:16:00Z"
+      "summary": "Russia allegedly recruits young African women to assemble drones at the Alabuga complex and Brazilian men for military service, using deceptive promises of safe jobs and high salaries while sending them to combat zones and seizing their payments.",
+      "timestamp": "2026-12-04T14:39:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Israeli Prime Minister Benjamin Netanyahu sought backing from rival Gadi Eisenkot for an attack on Iran as early as this week during a two-hour meeting Sunday at the Kirya military headquarters in Tel Aviv to discuss a unity government. Netanyahu tried to convince Eisenkot to support the strike and offered a joint call with US President Donald Trump, but Eisenkot opposed unilateral action without US support. Netanyahu's office denied the details as \"completely false.\" Trump stated Friday that renewed Israeli strikes would \"certainly make sense,\" though he had earlier said Israel should not attack before forming a stable government and confirmed he had not given a green light. Iranian President Masoud Pezeshkian said Iran was ready for dialogue and peaceful resolution while emphasizing self-defense rights, as mediation remained stalled amid continued strikes on shipping in the Strait of Hormuz.",
+      "id": "international-politics-2",
+      "micro_summary": "Netanyahu sought Eisenkot's backing for an attack on Iran this week during unity talks.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.851,
+      "sources": [
+        {
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-917124"
+        },
+        {
+          "publisher": "Axios",
+          "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://edition.cnn.com/2026/11/30/middleeast/netanyahu-eisenkot-backing-iran-attack-intl"
+        }
+      ],
+      "summary": "Israeli Prime Minister Benjamin Netanyahu sought support from rival Gadi Eisenkot for an attack on Iran this week during government formation talks, while President Trump said renewed strikes would make sense but earlier insisted Israel wait for a stable government.",
+      "timestamp": "2026-12-04T14:38:01Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Arsenal manager Mikel Arteta has confirmed that 17-year-old midfielder Max Dowman will not be loaned out during the January transfer window, dismissing reports linking the England under-21 international to Championship clubs including Middlesbrough, Wolves, Southampton and West Ham. Dowman, who turns 17 on New Year's Eve and becomes eligible for a domestic loan, has made seven senior appearances for Arsenal this season, starting twice in the EFL Cup including a 4-2 victory at Ipswich where he scored twice and a sending off at Fleetwood Town that resulted in a three-match ban. He also appeared as a substitute in the 2-2 draw with Manchester City but remained on the bench during the 1-1 draw at Brentford, where Arteta chose Christos Tzolis instead. Arteta stated there were no fresh injury concerns ahead of the north London derby, with Bukayo Saka nearing a return and Martin Zubimendi potentially back next week. Dowman holds Guinness World Records as the youngest Premier League winner, goalscorer and Champions League player.",
+      "id": "international-politics-3",
+      "micro_summary": "Arsenal manager Mikel Arteta ruled out loaning 17-year-old Max Dowman in January despite Championship interest.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.841,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/c6pw4ng7kg15o"
+        },
+        {
+          "publisher": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/transfers/2026-2027/paper-round-max-dowman-christopher-vivell-newcastle-united_sto23360871/story.shtml"
+        },
+        {
+          "publisher": "Arseblog News",
+          "url": "https://arseblog.news/2026/12/dowman-nld-fitness-update/"
+        }
+      ],
+      "summary": "Arsenal manager Mikel Arteta dismissed suggestions that teenage midfielder Max Dowman could be loaned in January, stating there are no plans to do so despite interest from Championship clubs, as the 17-year-old remains in his plans for the season.",
+      "timestamp": "2026-12-04T16:00:12Z"
     },
     {
       "ai": false,
-      "articles": 2,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "The execution of Fort Hood attacker Nidal Hasan will now take place on Saturday, a US Army official said. In a memo, Acting Secretary of the Army Adam Telle said the execution would be scheduled for 14:00 EST (19:00 GMT) to allow for court proceedings and victims' families to travel. Hasan's lawyers appealed to the US Supreme Court to intervene on Wednesday after a court of appeals cleared the way for the execution of the former Army psychiatrist. Hasan's execution had been planned for Thursday at the same Texas base he attacked in 2009, leaving 13 unarmed soldiers dead. It is unclear whether the Supreme Court, the highest court in the US, will agree to hear Hasan's case or whether the execution will continue as planned. Hasan, a former US army psychiatrist, admitted to the mass shooting at the Texas base, killing 13 fellow soldiers and injuring about 30 others.",
+      "id": "international-politics-4",
+      "micro_summary": "The planned firing-squad execution of the Fort Hood shooter is senseless, needless cruelty.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.817,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/04/fort-hood-shooter-firing-squad"
+        },
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm3rg7gpewl7o"
+        }
+      ],
+      "summary": "The planned firing-squad execution of the Fort Hood shooter is senseless, needless cruelty. The execution of Fort Hood attacker Nidal Hasan will now take place on Saturday, a US Army official said.",
+      "timestamp": "2026-12-04T11:02:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
       "category": "science",
-      "extended_summary": "Imagine a hyper-modern house. Everything is automated: drawers that open by themselves, versatile and sophisticated household appliances, and rooms capable of adapting to the habits of those who live there. In the kitchen, a humanoid is talking to a middle-aged man, who is listening to the machine’s advice and suggestions. In a room a little further on, two robots are exchanging information and reaching a coordinated decision. The man is calm; he has no particular worries and is at ease with this anthropomorphic technology as he continues his conversation with his humanoid. Well, the middle-aged man you saw in the kitchen is your grandson, a few decades from now. We, who teach our machines to work every day, have an extraordinary opportunity to choose the rules that underpin the shaping of that future. Because humanoids will not merely be machines capable of performing tasks. They will become conversation partners, advisors,",
+      "extended_summary": "In just two decades, Earth lost 177 million hectares of natural forest. That's an area larger than the entire country of Libya. A team of scientists from institutions in China, the US, Russia, and Brazil has assessed how much natural forests have changed globally using years of satellite data. Alongside their results, published in Nature Communications, the researchers say \"global natural forest loss requires urgent attention\". A net area of 117.67 million hectares of tropical forest was lost between 2001 and 2020. \"In tropical regions, fire and human modification were the most prominent conditions associated with deforestation, while fragmentation and proximity to edges further concentrated losses,\" the team writes. Central America, the Malay Archipelago, and southern West Africa were revealed as hotspots where natural tropical forests have been converted to other tree-covered land with non-forest uses. The authors point out that while planted forests may retain tree cover, they are",
+      "id": "international-science-2",
+      "micro_summary": "Scientists Calculated How Much Forest The World Lost This Century, And It's a Shock.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.694,
+      "sources": [
+        {
+          "publisher": "ScienceAlert",
+          "url": "https://www.sciencealert.com/scientists-calculated-how-much-forest-the-world-lost-this-century-and-its-a-shock"
+        },
+        {
+          "publisher": "MLQ.ai",
+          "url": "https://mlq.ai/news/net-177-million-hectares-of-natural-forest-lost-in-2001-2020-study-finds/"
+        },
+        {
+          "publisher": "World Economic Forum",
+          "url": "https://www.weforum.org/publications/a-smart-mix-for-forest-protection-the-role-of-demand-side-measures-in-commodity-supply-chains"
+        }
+      ],
+      "summary": "Scientists Calculated How Much Forest The World Lost This Century, And It's a Shock. In just two decades, Earth lost 177 million hectares of natural forest.",
+      "timestamp": "2026-12-04T11:01:21Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "Conservative shadow minister Stuart Anderson asked what assessment had been made of the opportunities and risks of autonomous weapons systems. Luke Pollard, Minister for Defence Readiness and Industry, replied: “Autonomous weapons systems offer significant operational opportunities, including increasing military mass, reducing risk to our personnel and enabling forces to operate effectively in contested and denied environments. We will pursue these advantages responsibly, with context-appropriate human involvement and robust legal, safety and assurance safeguards.” He continued: “The UK position in relation to Autonomous Weapons Systems (AWS), including Lethal Autonomous Weapons Systems (LAWS), is clear that human responsibility and accountability must always be retained in decisions about the use of force, and that existing International Humanitarian Law (IHL) provides a robust framework for the regulation of hostilities. There must be context-appropriate human involvement in the use of weapons which identify, select and attack targets.” On the UN talks, Pollard said: “The UK",
       "id": "international-science-3",
       "micro_summary": "Killer robots are coming. Could they be a good thing?",
-      "publishers": 2,
+      "publishers": 5,
       "scope": "international",
-      "score": 0.535,
+      "score": 0.572,
       "sources": [
         {
           "publisher": "The Telegraph",
           "url": "https://www.telegraph.co.uk/news/2026/12/03/killer-robots-are-coming/"
         },
         {
-          "publisher": "Il Sole 24 ORE",
-          "url": "https://en.ilsole24ore.com/art/humanity-and-the-future-of-humanoids-AJ54W0aC"
+          "publisher": "UK Defence Journal",
+          "url": "https://ukdefencejournal.org.uk/britain-backs-work-on-new-instrument-for-autonomous-weapons/"
+        },
+        {
+          "publisher": "Red Bluff Daily News",
+          "url": "https://www.redbluffdailynews.com/2026/12/04/larry-wilson-saying-uncle-to-the-ai-killer-robots/"
         }
       ],
-      "summary": "Killer robots are coming. Could they be a good thing? In a room a little further on, two robots are exchanging information and reaching a coordinated decision.",
+      "summary": "Killer robots are coming. Could they be a good thing? Conservative shadow minister Stuart Anderson asked what assessment had been made of the opportunities and risks of autonomous weapons systems.",
       "timestamp": "2026-12-03T13:00:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Tiger Woods returned to competition Thursday at the Hero World Challenge at Albany GC in the Bahamas, his first PGA Tour-sanctioned event since the 2024 Open Championship after an 865-day absence. Woods shot 3-over 39 on the front nine, leaving him in last place among the 20-man field midway through the first round. He bogeyed the first, sixth, eighth and ninth holes, including a three-putt on the par-3 eighth, but birdied the par-5 third after a 361-yard tee shot, though he missed a 13-foot eagle putt. The unofficial event offers Official World Golf Ranking points, and Woods is a five-time winner. Speaking Tuesday, Woods acknowledged his remaining time competing against younger players is short.",
+      "extended_summary": "Major League Baseball locked out players at 12:01 a.m. ET Wednesday after negotiations failed, halting free-agent signings and trades while threatening the 2027 season. The players union unanimously approved a stipend program offering $225,000 to opted-in players, with $15,000 monthly payments in January through March and $30,000 monthly from April through September. The union reported $415 million in assets capable of funding payments through 2028, while the league has approximately $2.25 billion. All 1,200 members are eligible. President Trump said he would intervene at the right point if helpful but urged letting the sides fight, citing baseball's pursuit of a salary cap. The standoff follows six months of stalled talks over the league's first cap proposal in over 30 years, unlike the 99-day 2021 lockout.",
       "id": "international-sports-1",
-      "micro_summary": "Tiger Woods shot 3-over 39 and sits last in his return at the Hero World Challenge.",
+      "micro_summary": "MLB locked out players Wednesday as the union announced a $225,000 stipend program for members.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.886,
+      "score": 0.871,
       "sources": [
         {
-          "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-makes-his-return-to-the-course-after-865-day-absence-151938186.html"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/04/donald-trump-prepared-to-intervene-in-major-league-baseballs-labor-dispute"
         },
         {
           "publisher": "ESPN",
-          "url": "https://www.espn.com/golf/story/_/id/50664053/tiger-woods-tracker-2026-hero-world-challenge"
+          "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
         },
         {
-          "publisher": "Golf Channel",
-          "url": "https://www.golfchannel.com/pga-tour/news/tiger-woods-struggles-early-in-return-at-hero-world-challenge"
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/sports/mlb/trump-says-intervene-mlb-lockout-helps-rcna612844"
         }
       ],
-      "summary": "Tiger Woods returned to competition at the Hero World Challenge in the Bahamas, shooting 3-over 39 on the front nine to sit last among 20 players after bogeys on four holes including the opening tee shot.",
-      "timestamp": "2026-12-03T19:46:13Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "The NFL pressed pause on the bye weeks in Week 12, having every team play during Thanksgiving week. It marked a return to a full 16-game slate. Which made it easier to get to double-digit guesses gone right. I barely did. The record for the week was 10-6. For the year, the record is now 112-66-1. (The success rate is holding firm at 62.5 percent.) This week, four teams are off: Ravens, Raiders, Colts, Jets. That leaves 14 games. The seat-of-the-pants guesses as to each of them appear below. It’s 54-51 all over again, minus 60 total points — and a flip in the outcome. The Falcons have the potential on any given Sunday to bite a much better team. The Lions’ kneecaps should ultimately be safe, thanks to the erratic play of quarterback Michael Penix Jr. The weather likely will be an issue, and the Jaguars could easily win",
-      "id": "international-sports-2",
-      "micro_summary": "PFT’s Week 13 2026 NFL picks.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.866,
-      "sources": [
-        {
-          "publisher": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-picks"
-        },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
-        },
-        {
-          "publisher": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/"
-        }
-      ],
-      "summary": "PFT’s Week 13 2026 NFL picks. The NFL pressed pause on the bye weeks in Week 12, having every team play during Thanksgiving week.",
-      "timestamp": "2026-12-03T18:27:18Z"
+      "summary": "Major League Baseball locked out players at 12:01 a.m. ET Wednesday after failed negotiations, halting all club activity and threatening the 2027 season, while the players union unanimously approved a stipend program paying up to $225,000 to opted-in members.",
+      "timestamp": "2026-12-04T17:13:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Tottenham host Fulham in a Premier League fixture at Tottenham Hotspur Stadium on Thursday, December 3 at 8pm, with Roberto De Zerbi's side aiming for a sixth victory in seven league matches. Spurs began the season with a 3-0 defeat at Brentford but have since secured five wins in six league games, including 2-0 victories over Chelsea, Crystal Palace and Ipswich, a 3-1 win against Coventry, and a 5-1 EFL Cup victory over Charlton. Fulham have drawn at Liverpool, Aston Villa and Manchester City this term, with their only league wins coming against promoted Hull and Coventry, though Bournemouth ended their five-match unbeaten run on Sunday. De Zerbi has made 45 changes to his starting XI between games this season and is missing five attacking players through injury, including league top scorer James Maddison, whose condition requires assessment following a serious knee injury last season. The match carries added significance as Tottenham prepare for Sunday's North London Derby against Arsenal at the same venue.",
-      "id": "international-sports-3",
-      "micro_summary": "Tottenham aim for sixth win in seven Premier League matches hosting Fulham at Tottenham Hotspur Stadium.",
+      "extended_summary": "Lucas Bergvall's deflected strike earned Tottenham a 1-1 draw with Fulham. The substitute's shot diverted off Calvin Bassey on the hour mark to cancel Rodrigo Muniz's 21st-minute opener, Muniz's fourth goal in four league games. Manager Roberto De Zerbi rested James Maddison ahead of the Arsenal derby. Without Maddison, Spurs have won one of nine league matches this season versus four wins in four starts with him. Tottenham managed one shot on target from 12 attempts with an Expected Goals figure of 0.44, their lowest of the season. Fulham's Sander Berge missed an open goal after Antonin Kinsky misplaced a pass, while Spurs had a first-half goal disallowed for a push by Pedro Porro. The result lifts Spurs to eighth and Fulham to 16th, with Tottenham three games unbeaten.",
+      "id": "international-sports-2",
+      "micro_summary": "Lucas Bergvall's deflected strike earned Tottenham a 1-1 draw with Fulham.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.848,
+      "score": 0.867,
       "sources": [
         {
-          "publisher": "Racing Post",
-          "url": "https://www.racingpost.com/sport/football-tips/premier-league/tottenham-vs-fulham-odds-predictions-betting-tips-team-news-bet-builder-aJ0K57l25nUk/"
+          "publisher": "London Evening Standard",
+          "url": "https://www.standard.co.uk/sport/football/tottenham-xi-vs-arsenal-fc-confirmed-team-news-predicted-lineup-injury-latest-2026-north-london-derby-b1307653.html"
         },
         {
           "publisher": "BBC",
           "url": "https://www.bbc.co.uk/sport/football/live/cmkgkq10klqlt"
         },
         {
-          "publisher": "Tottenham Hotspur",
-          "url": "https://www.tottenhamhotspur.com/news/1269989/de-zerbi-on-james-maddison-absence"
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13618396/tottenham-1-1-fulham-lucas-bergvall-levels-after-rodrigo-muniz-finish-but-spurs-miss-rested-james-maddison"
         }
       ],
-      "summary": "Tottenham host Fulham in a Premier League match at Tottenham Hotspur Stadium on Thursday at 8pm, aiming for a sixth victory in seven league games while managing squad rotation ahead of Sunday's North London Derby against Arsenal.",
-      "timestamp": "2026-12-03T16:00:00Z"
+      "summary": "Lucas Bergvall's deflected second-half strike earned Tottenham a 1-1 draw with Fulham after Rodrigo Muniz gave the visitors a 21st-minute lead. James Maddison was rested, and Spurs managed only one shot on target in the match.",
+      "timestamp": "2026-12-04T18:01:18Z"
     },
     {
-      "ai": false,
+      "ai": true,
       "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "Watch: Moment Russian drone strikes near Kyiv Opera House At least 25 people have been killed across Ukraine in Russian drone strikes that also damaged the German embassy in Kyiv, officials have said. At least 10 people were killed in the Ukrainian capital on Wednesday, in what President Volodymyr Zelensky described as \"absolutely deliberate, brazen and vile Russian terror\". Germany said the embassy's facade was damaged but no-one was injured. A Russian drone also struck Ukraine's National Opera House during a rehearsal, killing a member of its orchestra and damaging the building's facade. Earlier on Wednesday, six people were killed and 34 injured in a Russian strike on the main bus terminal in Ukraine's second largest city of Kharkiv, officials said. Four deaths were also reported after Russian strikes on Ukraine's southern Zaporizhzhia region, and another three casualties in the Odesa region, also in the south. One person was killed",
-      "id": "international-tragedies-1",
-      "micro_summary": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv.",
-      "publishers": 4,
+      "category": "sports",
+      "extended_summary": "Manchester United's 2-1 defeat to Newcastle extended their winless run to a club-record 11 games and left them 19th in the Premier League with eight points from 13 matches. The loss was their third consecutive defeat under Mauricio Pochettino, who has overseen three Premier League losses with an aggregate score of 10-1. Following the match, the Opta supercomputer raised United's relegation probability from 36.2 to 39.4 per cent. The 13-time champions face Coventry City on Saturday, with the visitors seven points better off and having won three of their previous five matches. Relegation would mark the club's first drop to the second tier in 53 years.",
+      "id": "international-sports-3",
+      "micro_summary": "Manchester United face relegation after 2-1 loss to Newcastle extends winless run to 11 games.",
+      "publishers": 5,
       "scope": "international",
-      "score": 0.807,
+      "score": 0.85,
       "sources": [
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck879rx3ywxxo"
+          "publisher": "Manchester United",
+          "url": "https://www.manutd.com/en/news/team-news-manchester-united-v-coventry-city-december-2026"
         },
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13619517/will-man-utd-be-relegated-opta-and-sky-sports-supercomputers-rate-probability-of-going-down-before-coventry-clash"
+        },
+        {
+          "publisher": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/man-utd-predicted-lineup-vs-coventry-12-5-26"
         }
       ],
-      "summary": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv.",
-      "timestamp": "2026-12-03T16:49:43Z"
+      "summary": "Manchester United's 2-1 defeat to Newcastle extended their winless run to a club-record 11 games, leaving them 19th with eight points from 13 and a 39.4% relegation probability ahead of Saturday's match with Coventry.",
+      "timestamp": "2026-12-04T14:29:53Z"
+    },
+    {
+      "ai": true,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Lando Norris topped the second practice session at the Abu Dhabi Grand Prix, setting a lap time of 1:25.178 to edge Max Verstappen by 0.141 seconds at the Yas Marina Circuit. The result gives McLaren an early advantage over Red Bull in the season finale, with both teams tied on points in the fight for third place in the Constructors' Championship. Mercedes have already been crowned champions and Ferrari secured second. Norris's team-mate Oscar Piastri finished seventh after a track limits breach cost him his best time, while Verstappen's team-mate Isack Hadjar placed sixth. Mercedes driver George Russell was third fastest, 0.592 seconds off the pace, ahead of Ferrari's Charles Leclerc and world champion Kimi Antonelli. In race simulations later in the session, Verstappen held a slight advantage over Norris.",
+      "id": "international-sports-4",
+      "micro_summary": "Lando Norris topped Abu Dhabi Grand Prix second practice by 0.141 seconds over Max Verstappen.",
+      "publishers": 6,
+      "scope": "international",
+      "score": 0.849,
+      "sources": [
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/f1/news/13619831/abu-dhabi-gp-lando-norris-tops-max-verstappen-in-practice-two-as-mclaren-red-bull-battle-for-third-in-constructors-championship-hots-up"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/formula1/articles/cm3vgey1evpxo"
+        },
+        {
+          "publisher": "RacingNews365",
+          "url": "https://racingnews365.com/live-2026-f1-abu-dhabi-grand-prix-free-practice-2"
+        },
+        {
+          "publisher": "Formula 1",
+          "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
+        }
+      ],
+      "summary": "Lando Norris set the fastest time in Abu Dhabi Grand Prix second practice with a 1:25.178 lap, beating Max Verstappen by 0.141 seconds as McLaren and Red Bull remain tied in the Constructors' Championship battle for third.",
+      "timestamp": "2026-12-04T17:19:46Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "Iran's Islamic Revolutionary Guard Corps seized two commercial container ships, the MSC Francesca and the Epaminondas, in April as they attempted to exit the Persian Gulf through the Strait of Hormuz. The vessels, which fly Panamanian and Liberian flags and have ties to the Mediterranean Shipping Company, were the first commercial ships taken by Iran following the start of the war in late February. More than seven months later, the ships remain motionless in the waters south of Bandar Abbas with their crews aboard, performing repairs and waiting for contract replacements. Iran has seized five foreign vessels since the conflict began. The stranded ships represent the maritime dimension of the ongoing conflict, with commercial vessels in the strait facing near-daily attacks and Iranian forces reporting the highest levels of activity since the war started.",
-      "id": "international-tragedies-2",
-      "micro_summary": "Two commercial ships seized by Iran remain stranded in the Persian Gulf more than seven months after capture.",
+      "extended_summary": "Five people were killed in an explosion at a nuclear weapons research facility in the central Russian town of Sarov. The incident occurred on Thursday evening during planned works at an industrial site housing non-nuclear production facilities, where a powder charge self-detonated. The facility, located 370km south-east of Moscow, is Russia's principal establishment for nuclear weapons research and development and belongs to the All-Russian Scientific Research Institute of Experimental Physics, part of Rosatom. Officials stated there was no threat to people or the environment, radiation levels remained normal, and the fire was extinguished. The centre acknowledged 'serious consequences' but insisted the area had been localised. Sarov is a closed city with restricted access, making independent verification difficult. A spokesman said the incident was not related to a Ukrainian drone attack. The Kremlin confirmed casualties and stated the situation had been resolved.",
+      "id": "international-tragedies-1",
+      "micro_summary": "Five people died in an explosion at Russia's Sarov nuclear weapons research facility during maintenance work.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.779,
+      "score": 0.853,
       "sources": [
         {
-          "publisher": "Financial Times",
-          "url": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c8zx9325q13eo"
         },
         {
-          "publisher": "CNN",
-          "url": "https://www.cnn.com/2026/12/02/middleeast/iran-war-strait-of-hormuz-intl"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/news/2026/12/04/putin-may-be-covering-up-another-chernobyl/"
+        }
+      ],
+      "summary": "Five people were killed in an explosion at a nuclear research facility in Sarov, Russia, during planned maintenance at a non-nuclear production site. Officials said radiation levels remained normal and there was no threat to the environment.",
+      "timestamp": "2026-12-04T13:27:11Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "NATO foreign ministers met on Wednesday but failed to agree on a unified strategy to deter Russian hybrid warfare against Europe. Despite calls for a joint statement calling out Vladimir Putin's campaign, splits among the 32 member states prevented any agreement on wording or action. The discussions occurred against a backdrop of recent Russian aggression, including cruise missiles crashing in Poland on November 21, drones attacking commercial shipping in Romanian waters, an assassination plot in Denmark, and strikes damaging foreign embassies in Kyiv, including the German embassy on December 2. Poland proposed shooting down Russian drones and missiles over Ukrainian skies before they exit Ukrainian airspace, gaining support from US Secretary of State Marco Rubio, who stated that a country has the right to shoot down missiles fired at it. However, alliance chief Mark Rutte confirmed there was no consensus, with Germany notably opposing intervention beyond national borders, insisting on defending only allied territory.",
+      "id": "international-tragedies-3",
+      "micro_summary": "NATO foreign ministers failed to agree on a unified strategy against Russia's hybrid war or Poland's missile interception plan.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.728,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/04/natos-plans-to-confront-russia-unravel/"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261204-shooting-down-russian-drones-and-missiles-poland-threatens-intervention-in-ukrainian-airspace"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/polish-defence-chief-warns-nato-lacks-air-defence-handle-russia-threats-letter-2026-12-03/"
+        }
+      ],
+      "summary": "NATO foreign ministers failed to reach consensus on a joint statement condemning Russia's hybrid war or Poland's proposal to shoot down Russian missiles over Ukraine, amid recent attacks including missiles landing in Poland and strikes on embassies in Kyiv.",
+      "timestamp": "2026-12-04T07:00:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Russian forces launched deadly strikes on Kyiv that killed at least 10 people on Thursday, marking the third day of heavy attacks on the capital. A strike on a shopping centre in the Obolon district accounted for four deaths, while separate attacks in Zaporizhzhia killed six. The previous day, at least 24 people died in attacks across Ukraine that damaged the German embassy. Ukraine responded by firing hundreds of drones into Russia, with Moscow claiming to have shot down 918 across more than 20 regions. Russian forces also struck two cargo vessels in the Black Sea south and southwest of Odesa. Germany announced it would send more IRIS-T SLM air defence missiles to Ukraine and summoned the Russian ambassador, with Defence Minister Boris Pistorius calling the embassy strike dangerous and provocative. A UN spokesperson called the attacks some of the most intense on Kyiv since 2022.",
+      "id": "international-tragedies-4",
+      "micro_summary": "Russian strikes on Kyiv killed at least 10 people during intensified aerial bombardment across Ukraine.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.726,
+      "sources": [
+        {
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/03/german-defence-minister-warns-putin-after-drone-strike-near-kyiv-embassy"
+        },
+        {
+          "publisher": "The Economist",
+          "url": "https://www.economist.com/europe/2026/12/03/russia-failing-on-the-front-lines-hits-ukraines-cities-instead"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
+        }
+      ],
+      "summary": "Russian missile and drone strikes on Kyiv killed at least 10 people, including four at a shopping centre, while damaging the German embassy and killing 24 others across Ukraine the previous day; Ukraine responded with hundreds of drones into Russia.",
+      "timestamp": "2026-12-03T14:39:06Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "business",
+      "extended_summary": "The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month. The hike to 6% was 25 basis points higher than expectations of economists polled by Reuters, with strong economic growth allowing the RBI room to tighten policy. The last time the policy rate was at 6% was in April 2025.\"Inflationary pressures are becoming more entrenched and broad-based,\" Sanjay Malhotra, RBI governor, said in his address on Friday, adding that the rise was primarily owed to higher food and fuel prices. The central bank on Friday revised its headline inflation estimates, forecasting it to \"remain above or close to 6% over the next three quarters.\" RBI expects retail inflation for this year at 5.3%, rising to 6.3% in the third quarter but moderating to 6.1% in the fourth quarter.",
+      "id": "national-business-1",
+      "micro_summary": "India central bank hikes policy rate to 6.00% on inflation risks.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.728,
+      "sources": [
+        {
+          "publisher": "ICIS",
+          "url": "https://www.icis.com/explore/resources/news/2026/12/04/11244647/india-central-bank-hikes-policy-rate-to-6-00-on-inflation-risks"
         },
         {
           "publisher": "WSJ",
-          "url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd"
-        }
-      ],
-      "summary": "Iran's Revolutionary Guard seized two container ships, the MSC Francesca and Epaminondas, in April as they attempted to leave the Strait of Hormuz, and they remain stranded with their crews after more than seven months.",
-      "timestamp": "2026-12-03T05:00:05Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "A 41-year-old woman has been found guilty at the Central Criminal Court of the murder of Scarlett Faulkner. A 17-year-old girl who attacked Scarlett Faulkner with an iron bar was also convicted of murder. The family of the deceased said “justice has been served” and that the family has been left “heartbroken” by her loss. They held up pictures of the deceased on the steps of the courthouse, and wore T-shirts with “Justice for Scarlett Faulkner” written on the backs. The woman was charged with murder based on joint enterprise while the 17-year-old had admitted manslaughter but denied murder. Scarlett Faulkner (28) died on April 13th last, three weeks after she suffered a catastrophic brain injury in an incident at Birdhill in Co Tipperary on March 21st. The prosecution case was that the woman and girl were both involved in a plan to hunt down and harm the deceased after",
-      "id": "international-tragedies-4",
-      "micro_summary": "The brutal roadside killing of Scarlett Faulkner.",
-      "publishers": 4,
-      "scope": "international",
-      "score": 0.702,
-      "sources": [
-        {
-          "publisher": "RTE.ie",
-          "url": "https://www.rte.ie/news/2026/1203/1601603-scarlett-faulkner-murder/"
+          "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d"
         },
         {
-          "publisher": "The Irish Times",
-          "url": "https://www.irishtimes.com/crime-law/courts/2026/12/03/judge-to-accept-majority-decision-in-scarlett-faulkner-case-as-jury-fails-to-reach-unanimous-verdict/"
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
         }
       ],
-      "summary": "The brutal roadside killing of Scarlett Faulkner. A 41-year-old woman has been found guilty at the Central Criminal Court of the murder of Scarlett Faulkner.",
-      "timestamp": "2026-12-03T16:04:53Z"
+      "summary": "India central bank hikes policy rate to 6.00% on inflation risks.",
+      "timestamp": "2026-12-04T14:15:00Z"
     },
     {
-      "ai": false,
-      "articles": 2,
-      "category": "entertainment",
-      "extended_summary": "“Ramayana: Rise of a Legend” has vaulted over $200 million at the global box office, becoming the fourth-highest-grossing Indian film of all time, according to Deadline. The Prime Focus Studios and Sony production has amassed $200.77 million worldwide, placing it behind “Dangal”, “Baahubali 2: The Conclusion” and “Pushpa 2: The Rule”. The film follows Prince Rama, bound by sacrifice, and Ravana, an immortal king driven by vengeance, whose fates are intertwined by an ancient prophecy. The film has earned $134.32 million in India, accounting for 67 percent of its global haul. Its North American collection stands at $31.56 million, making it the highest-grossing Indian film in that market, ahead of “Dhurandhar: The Revenge”. Deadline reports that the film has also set all-time box office records for an Indian production in 26 markets. These include the UK, where it has collected $6.7 million, as well as Thailand, Indonesia, Nepal, the Netherlands",
-      "id": "national-entertainment-3",
-      "micro_summary": "‘Ramayana: Rise of a Legend’ storms past $200mn.",
+      "ai": true,
+      "articles": 3,
+      "category": "business",
+      "extended_summary": "The Indian central bank raised its benchmark repo rate by 50 basis points to 6%, a larger-than-expected move as inflation rose above the tolerance band. The increase, the largest single rate hike since September 2022, exceeded the 25-basis-point rise anticipated by about 90% of 61 economists polled. Policymakers also raised the FY27 growth forecast to 7.5%, using strong domestic momentum to tighten firmly without derailing private investment recovery. Sustained monetary tightening is expected to increase borrowing costs and weigh on consumption and investment sentiment, with higher home loan rates potentially moderating housing demand in the affordable segment. The move pre-empts expected rate action from the US Fed and supports a stable rupee outlook. Analysts expect the central bank to pause in February to assess inflation, oil prices, and the winter harvest, though the calibrated tightening stance keeps the door open to one more hike.",
+      "id": "national-business-2",
+      "micro_summary": "The Indian central bank raised its benchmark repo rate by 50 basis points to 6% to contain inflation.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.526,
+      "score": 0.554,
       "sources": [
         {
-          "publisher": "bdnews24.com",
-          "url": "https://bdnews24.com/entertainment/cykx3ww490"
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-2026-12-04/"
         },
         {
-          "publisher": "Facebook",
-          "url": "https://www.facebook.com/deadline/posts/ramayana-rise-of-a-legend-has-crossed-200-million-at-the-global-box-office-and-i/1510634974270171/"
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/india-raises-policy-rate-surprise-044638277.html"
         }
       ],
-      "summary": "‘Ramayana: Rise of a Legend’ storms past $200mn. “Ramayana: Rise of a Legend” has vaulted over $200 million at the global box office, becoming the fourth-highest-grossing Indian film of all time, according to Deadline.",
-      "timestamp": "2026-12-03T13:18:00Z"
+      "summary": "The Indian central bank raised its benchmark repo rate by an unexpected 50 basis points to 6%, the largest hike since September 2022, as inflation rose above the tolerance band, while raising the FY27 growth forecast to 7.5%.",
+      "timestamp": "2026-12-04T07:58:44Z"
+    },
+    {
+      "ai": false,
+      "articles": 4,
+      "category": "entertainment",
+      "extended_summary": "Bollywood actor Imran Khan has something to share with his fans, and they won't have to wait too long to find out what it is. The actor, who returned to the spotlight this year after staying away from films for nearly a decade, recently took to Instagram to share a cryptic post hinting at an announcement next week. In a series of slides, Imran Khan expressed gratitude to everyone who has showered him with love and support. \"As the year draws to an end.\" he began, before adding, \"I'd like to give thanks for all the love I have received from so many.\" He went on to explain how much the affection meant to him, writing, \"If only you knew how much it means to me. How much I value it.\" The actor then hinted that he had channelled those feelings into something creative. \"I took that feeling and used",
+      "id": "national-entertainment-1",
+      "micro_summary": "Bollywood actor Imran Khan teases new project amid ‘Leave India’ legal row.",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.739,
+      "sources": [
+        {
+          "publisher": "Telegraph India",
+          "url": "https://www.telegraphindia.com/entertainment/bollywood-actor-imran-khan-teases-new-project-amid-leave-india-legal-row/cid/2192738"
+        },
+        {
+          "publisher": "The Indian Express",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/imran-khans-cryptic-post-after-he-was-asked-to-leave-india-i-took-that-feeling-made-something-10991550/"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/movies/celebrities/story/imran-khan-teases-new-project-ahead-of-adhure-hum-adhure-tum-netflix-release-3054038-2026-12-04"
+        },
+        {
+          "publisher": "Gulf News",
+          "url": "https://gulfnews.com/entertainment/bollywood/imran-khan-thanks-fans-after-leave-india-notice-row-teases-new-project-announcement-1.500771193"
+        }
+      ],
+      "summary": "Bollywood actor Imran Khan teases new project amid ‘Leave India’ legal row. Amid leave India legal row, Bollywood actor Imran Khan thanked his fans for their ‘love and support’ with a social media post, also hinting at his new project.",
+      "timestamp": "2026-12-04T13:15:58Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "YouTube has released its 2026 year-end rankings of the most popular songs in India, based on in-country views of official music videos, lyric videos and art tracks for songs that debuted in 2026 or saw significant year-over-year growth. The top 10 features six languages, with Hindi hits 'Shararat' and 'Gehra Hua' from the Bollywood film Dhurandhar occupying the top two spots. Haryanvi music performed strongly with three entries, including Banjaare's 'Bairan' at third place, alongside two Tamil tracks, a Malayalam remix 'Kalyani', and Punjabi song 'Jaiye Sajana'. The separate Shorts chart is topped by 'Dil Lagana Mana Hai' by siblings Kishore and Krish Mondal, and includes international viral tracks such as Brazilian phonk hits 'No Batidao' and 'Montagem Pegadora' plus 'Headlights' by Alok and Alan Walker. Kishore Mondal is also the only musician in YouTube's top ten Creators list for India.",
+      "id": "national-entertainment-2",
+      "micro_summary": "YouTube names 2026 top Indian songs across six languages, led by Bollywood hits.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.635,
+      "sources": [
+        {
+          "publisher": "RouteNote",
+          "url": "https://routenote.com/radar/youtube-indias-top-10-songs-of-2026-span-six-different-languages/"
+        },
+        {
+          "publisher": "Music Ally",
+          "url": "https://musically.com/2026/12/04/six-languages-feature-in-youtubes-top-ten-songs-of-2026-in-india/"
+        }
+      ],
+      "summary": "YouTube revealed its 2026 most popular songs in India, featuring six languages with Hindi film tracks 'Shararat' and 'Gehra Hua' at the top and Haryanvi hit 'Bairan' at third.",
+      "timestamp": "2026-12-04T12:55:15Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "Ramayana collected ₹4.50 crore net on day 29 across 7,741 shows, with Hindi contributing ₹2.90 crore from 6,028 shows, Kannada ₹40 lakh, Tamil ₹60 lakh, Telugu ₹10 lakh and Malayalam ₹50 lakh. After 29 days, India net stood at ₹1,054.35 crore and domestic gross at ₹1,258.95 crore. Worldwide gross reached ₹1,881.45 crore, including ₹622.50 crore overseas. The film surpassed Dhurandhar 2 and Pushpa 2 worldwide excluding China to become the highest-grossing Indian film in that category, but trails Dhurandhar 2's ₹1,149.30 crore India net by ₹95 crore and Pushpa 2's ₹1,234.10 crore by nearly ₹180 crore. Directed by Nitesh Tiwari on a ₹4,000 crore budget, it features Ranbir Kapoor, Sai Pallavi, Yash, Sunny Deol, Ravi Dubey and Lara Dutta. New releases Maatrubhumi and Eetha entered theatres December 4.",
+      "id": "national-entertainment-4",
+      "micro_summary": "Ramayana collected ₹4.50 crore net on day 29, taking worldwide gross to ₹1,881.45 crore.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.484,
+      "sources": [
+        {
+          "publisher": "Storyboard18",
+          "url": "https://www.storyboard18.com/media-and-entertainment/ramayana-box-office-collection-day-29-film-slows-to-%E2%82%B94-5-crore-as-new-releases-challenge-its-run-ws-l-116064.htm"
+        },
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/ramayana-box-office-collection-day-29-ranbir-kapoors-film-slows-down-as-salman-khans-film-arrives-12415170"
+        }
+      ],
+      "summary": "Ramayana collected ₹4.50 crore net on day 29, bringing India net to ₹1,054.35 crore and worldwide gross to ₹1,881.45 crore, surpassing Dhurandhar 2 and Pushpa 2 globally while trailing them domestically.",
+      "timestamp": "2026-12-04T09:31:02Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "politics",
+      "extended_summary": "4 hours ago | advanced manufacturing | assembling nation | CII Advanced Manufacturing Summit 2026 | global manufacturing | India manufacturing hub | Indigenous Technologies | Jitendra Singh | Make in India Indigenous technologies, research and innovation driving India’s manufacturing transformation, says Union Minister at CII Advanced Manufacturing Summit 2026 Union Minister of State (Independent Charge) for Science and Technology and Earth Sciences, Dr. Jitendra Singh, on Friday said India is no longer merely an “assembling nation” but is emerging as a major global manufacturing and exporting hub, driven by indigenous technologies, research and innovation. Addressing the Advanced Manufacturing Summit 2026, organised by the Confederation of Indian Industry (CII) in New Delhi, the Minister said India’s technological progress over the past decade has brought the country to a crucial stage, enabling it to compete in next-generation manufacturing technologies. He urged industry leaders to move beyond conventional manufacturing and explore emerging",
+      "id": "national-politics-1",
+      "micro_summary": "India no longer an 'Assembling Nation'; Emerging as a Global Manufacturing Hub Driven by Indigenous Technologies and Innovation: Dr. Jitendra.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.5,
+      "sources": [
+        {
+          "publisher": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345679"
+        },
+        {
+          "publisher": "DD News",
+          "url": "https://ddnews.gov.in/en/india-moving-beyond-assembling-nation-tag-emerging-as-global-manufacturing-hub-jitendra-singh/"
+        }
+      ],
+      "summary": "India no longer an 'Assembling Nation'; Emerging as a Global Manufacturing Hub Driven by Indigenous Technologies and Innovation: Dr. Jitendra Singh at CII Advanced Manufacturing Summit 2026.",
+      "timestamp": "2026-12-04T13:27:58Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "science",
+      "extended_summary": "Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey on Friday outlined India's plans to strengthen its capital market infrastructure through technological upgrades, improved cyber resilience and greater adoption of tokenisation, while cautioning that artificial intelligence (AI) and quantum computing are emerging challenges for financial markets.",
+      "id": "national-science-1",
+      "micro_summary": "SEBI's Tuhin Kanta Pandey flags AI, cyber risks; outlines 10-year roadmap to future-proof India's capital ma..",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.614,
+      "sources": [
+        {
+          "publisher": "News On AIR",
+          "url": "https://newsonair.gov.in/india-strengthens-its-capital-market-through-ai-and-cyber-security-says-sebi-chairman/"
+        },
+        {
+          "publisher": "ETLegalWorld",
+          "url": "https://legal.economictimes.indiatimes.com/news/regulators/sebis-tuhin-kanta-pandey-flags-ai-cyber-risks-outlines-10-year-roadmap-to-future-proof-indias-capital-markets/136452609"
+        }
+      ],
+      "summary": "SEBI's Tuhin Kanta Pandey flags AI, cyber risks; outlines 10-year roadmap to future-proof India's capital ma..",
+      "timestamp": "2026-12-04T15:24:19Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "India announced separate 15-member squads for the upcoming home series against Sri Lanka, comprising three ODIs and three T20Is. Veteran all-rounder Ravindra Jadeja returns to the ODI setup after missing the New Zealand series, while 15-year-old Vaibhav Sooryavanshi retains his place in the T20I team. Sanju Samson and Axar Patel were dropped from the respective squads, while Jasprit Bumrah returns to the ODI pace attack alongside Mohammed Siraj. Shahbaz Ahmed and Prabhsimran Singh earned recalls to the T20I side. Shubman Gill will lead the ODI team and Shreyas Iyer the T20Is. The ODI series begins December 13 in Visakhapatnam, followed by matches in Bengaluru and Ahmedabad, with the T20I series starting December 22.",
+      "id": "national-sports-1",
+      "micro_summary": "India names Jadeja and Sooryavanshi in squads for six-match Sri Lanka series starting December 13.",
+      "publishers": 5,
+      "scope": "national",
+      "score": 0.751,
+      "sources": [
+        {
+          "publisher": "ICC",
+          "url": "https://www.icc-cricket.com/news/india-announce-white-ball-squads-for-sri-lanka-series"
+        },
+        {
+          "publisher": "Sportstar",
+          "url": "https://sportstar.thehindu.com/cricket/india-squad-sri-lanka-odi-t20i-series-2026/article71776343.ece"
+        },
+        {
+          "publisher": "Rajasthan Royals",
+          "url": "https://www.rajasthanroyals.com/latest-news/india-vs-sri-lanka-2026-odi-t20-squad-ravindra-jadeja-vaibhav-sooryavanshi"
+        },
+        {
+          "publisher": "NDTV Sports",
+          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/big-boost-for-vaibhav-sooryavanshi-as-india-make-massive-change-in-t20i-squad-for-sri-lanka-series-12418197"
+        },
+        {
+          "publisher": "Rediff.com",
+          "url": "https://www.rediff.com/cricket/report/sanju-samson-dropped-from-india-t20i-side-axar-loses-his-place-in-odi-squad-for-sri-lanka-series/20261204.htm"
+        }
+      ],
+      "summary": "India announced 15-member ODI and T20I squads for the home series against Sri Lanka, recalling Ravindra Jadeja to ODIs and retaining Vaibhav Sooryavanshi in T20Is while dropping Sanju Samson and Axar Patel.",
+      "timestamp": "2026-12-04T14:54:02Z"
     },
     {
       "ai": true,
       "articles": 2,
       "category": "sports",
-      "extended_summary": "Sri Lanka have announced their squads for an upcoming white-ball tour of India scheduled for December 2026, featuring three One Day Internationals and three Twenty20 Internationals as preparation for the ICC Men's Cricket World Cup 2027. Kusal Mendis will captain both the ODI and T20I sides. The ODI series begins on 13 December in Visakhapatnam, followed by matches on 16 December in Bengaluru and 19 December in Ahmedabad. The T20I leg follows with games on 22 December in Rajkot, 24 December in Cuttack, and 27 December in Pune. ODIs will be day-night fixtures while T20Is will be night games. Pathum Nissanka returns to the squads after missing the recent Pakistan tour due to a hamstring injury. Experienced spinner Wanindu Hasaranga has been recalled for the ODIs, his first appearance since September. Sonal Dinusha receives his maiden ODI call-up following impressive red-ball performances.",
-      "id": "national-sports-1",
-      "micro_summary": "Sri Lanka named squads for December 2026 India tour featuring three ODIs and three T20Is.",
+      "extended_summary": "KL Rahul has been appointed India's ODI vice-captain, replacing Shreyas Iyer, while Shubman Gill continues as captain. The change was announced with the white-ball squads for the New Zealand series. Iyer, who had led India to a 3-1 series win in New Zealand as stand-in captain and held the vice-captaincy since last year, remains in the ODI squad as a batter for the upcoming series against Sri Lanka and retains the T20I captaincy with Tilak Varma as deputy. The decision comes amid concerns over Iyer's recent form, having scored 286 runs in 13 innings at an average of 23.83 in 14 ODIs this year with only one half-century. Since becoming vice-captain, he has managed 358 runs in 17 matches at 25.57. Rahul, who has scored 719 runs at 65.36 since 2025, takes over the role.",
+      "id": "national-sports-2",
+      "micro_summary": "KL Rahul replaces Shreyas Iyer as India ODI vice-captain amid Iyer's poor batting form.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.54,
+      "score": 0.555,
       "sources": [
         {
-          "publisher": "ICC",
-          "url": "https://www.icc-cricket.com/news/sri-lanka-name-white-ball-squads-for-india-tour"
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/cricket/articles/shreyas-iyers-india-odi-vice-170926175.html"
         },
         {
-          "publisher": "Sri Lanka Cricket",
-          "url": "https://srilankacricket.lk/2026/12/sri-lanka-tour-of-india-2026-tour-schedule/"
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/india-vs-sri-lanka-shreyas-iyer-loses-odi-vice-captaincy-kl-rahul-takes-over/articleshow/136461802.cms"
         }
       ],
-      "summary": "Sri Lanka have named their squads for a December 2026 tour of India comprising three ODIs and three T20Is, with Kusal Mendis captaining both sides as preparation for the 2027 World Cup.",
-      "timestamp": "2026-12-03T10:37:30Z"
+      "summary": "KL Rahul has replaced Shreyas Iyer as India's ODI vice-captain, with Shubman Gill remaining captain. Iyer retains his T20I captaincy and stays in the ODI squad for the Sri Lanka series despite averaging 23.83 this year.",
+      "timestamp": "2026-12-04T17:38:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "tragedies",
+      "extended_summary": "Researchers at the Department of Earthquake Engineering, Indian Institute of Technology Roorkee, successfully recorded India's first direct six-component earthquake motions, capturing both translational and rotational ground movements generated by major earthquakes thousands of kilometres away. The instruments recorded seismic signals from major earthquakes in Venezuela and Japan on June 24. Unlike conventional seismometers measuring three perpendicular axes, rotational seismometers capture angular movement, providing richer wavefield details to distinguish seismic wave types, estimate propagation directions, and constrain subsurface velocity structures. Principal investigator Prof. Varun Kumar Singla stated the observations will gather empirical data to assess how rocking and twisting affect buildings and infrastructure during earthquakes. The next step involves deploying these seismometers at two sites in the Tehri Garhwal Himalaya, integrating them into the existing 18-station seismic network to investigate Himalayan earthquakes and their effects.",
+      "id": "national-tragedies-1",
+      "micro_summary": "IIT Roorkee researchers recorded India's first six-component earthquake motions from Venezuela and Japan on June 24.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.71,
+      "sources": [
+        {
+          "publisher": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345628&reg=48&lang=2"
+        },
+        {
+          "publisher": "News On AIR",
+          "url": "https://newsonair.gov.in/iit-roorkee-records-indias-first-six-component-earthquake-motions/"
+        },
+        {
+          "publisher": "Rediff.com",
+          "url": "https://www.rediff.com/news/report/iit-roorkee-records-indias-first-six-component-earthquake-motions/20261204.htm"
+        }
+      ],
+      "summary": "IIT Roorkee researchers recorded India's first direct six-component earthquake motions, capturing translational and rotational ground movements from major earthquakes in Venezuela and Japan on June 24, with plans to deploy instruments in the Tehri Garhwal Himalaya.",
+      "timestamp": "2026-12-04T12:36:49Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "Five people died in a fire at Russia's Federal Nuclear Centre in Sarov, a closed city in the Nizhny Novgorod region located 400 to 480 kilometres from Moscow. The centre confirmed an incident occurred at an industrial site housing non-nuclear production facilities, resulting in casualties among personnel. Emergency services stated the abnormal situation led to a fire that claimed the lives of five employees. Officials emphasized there is no threat to the public or the environment, and the site has been contained with no possibility of recurrence. The facility, formerly known as Arzamas-16, serves as the country's key centre for nuclear weapons research and development, though authorities stressed there is no danger to facilities containing fissile materials. The cause of the incident remains under investigation.",
+      "id": "national-tragedies-2",
+      "micro_summary": "Five people died in a fire at Russia's nuclear research centre in Sarov.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.502,
+      "sources": [
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/world-news/russia-nuclear-research-centre-fire-sarov-5-killed-in-fire-at-russias-main-nuclear-research-centre-12416787"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/world/story/five-dead-after-incident-at-russian-nuclear-research-centre-emergencies-ministry-says-3053793-2026-12-04"
+        }
+      ],
+      "summary": "A fire at Russia's nuclear research centre in Sarov killed five employees, officials said, adding the incident at a non-nuclear industrial site was contained with no threat to the public, environment, or fissile materials.",
+      "timestamp": "2026-12-04T09:15:48Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "Two people were killed and several others injured in a powerful explosion at a third-floor apartment in the Soorya Madhavam complex in Guruvayur, Thrissur district, Kerala, on Friday. The blast occurred in the bedroom of a flat located near the Sree Krishna temple, hurling two occupants through windows; both died at hospital. The explosion severely damaged walls on two floors, collapsed the lift, and shattered doors and windows in neighboring units. The flat was reportedly rented to visitors coming for temple darshan. Rescue efforts began before police and fire services arrived, shifting the injured to hospitals, with some in serious condition. The Kerala Chief Minister expressed condolences and assured close monitoring of the situation. Police suspect the explosion originated in the bedroom, where damage was most severe, and forensic examination is needed to determine the cause.",
+      "id": "national-tragedies-3",
+      "micro_summary": "Two people died and several were injured in a blast at a Guruvayur apartment complex on Friday.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.482,
+      "sources": [
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/india-news/2-killed-15-injured-in-blast-at-apartment-near-keralas-guruvayur-temple-12417205"
+        },
+        {
+          "publisher": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/guruvayur-blast-kerala-dead-several-injured-10991590/"
+        }
+      ],
+      "summary": "Two people were killed and several others injured in an explosion at a third-floor apartment in Guruvayur, Kerala, on Friday. The blast damaged neighboring flats and the lift, and the victims were thrown from windows.",
+      "timestamp": "2026-12-04T10:48:43Z"
     }
   ]
 }
