@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-05",
+  "events": [
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "Two weeks of fractious negotiations at the International Maritime Organization's headquarters in London have left shipping's decarbonisation ambitions delayed, with the Net-Zero Framework pushed back and regulations now expected to enter force in 2029 rather than 2027, with compliance requirements starting in 2030. A coalition of oil-producing nations led by Saudi Arabia, the US and Russia, joined by Panama and Turkey, succeeded in delaying the framework, while Tuvalu threatened to take the matter to the International Court of Justice. Previously agreed fuel-intensity targets and the two-tier compliance mechanism are up for renegotiation, and Saudi Arabia's proposal allowing non-compliant shipowners to invest in projects rather than pay into a global fund remains under consideration. Wind power was recognized as a zero-emission energy source for compliance purposes. The next opportunity to break the deadlock comes in spring 2027, by which point the IMO's 2030 emissions reduction target looks increasingly difficult to achieve.",
+      "id": "international-business-1",
+      "micro_summary": "IMO negotiations delay shipping's Net-Zero Framework to 2029 after two weeks of fractious talks in London.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.688,
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy"
+        },
+        {
+          "publisher": "Splash247",
+          "url": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/"
+        }
+      ],
+      "summary": "Two weeks of negotiations at the IMO in London have delayed shipping's Net-Zero Framework, pushing regulations from 2027 to 2029 and compliance to 2030, as oil-producing nations led by Saudi Arabia, the US and Russia blocked progress.",
+      "timestamp": "2026-12-04T05:00:13Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "entertainment",
+      "extended_summary": "Peta claims UK shoppers have been misled about coconut milk being free from animal labour, alleging major suppliers to UK supermarkets source coconuts from Thai farms where pig-tailed macaques—a threatened species—are chained and trained to harvest fruit. The animal rights group says its investigation traced the supply chain and found monkeys abducted from the wild, confined, and driven to distress while working, contradicting \"monkey-free\" labels on tins. Peta has called for a consumer ban on all canned coconut milk from Thailand and singled out Merit Food Products, a supplier previously recognized by the organization, for particular criticism. Merit Food Products stated it had not received verifiable evidence from Peta and urged direct engagement, committing to cease sourcing from farms if monkey labour is confirmed. Peta has campaigned against monkey labour for years, securing pledges from Waitrose and Morrisons to withdraw products, while acknowledging complex supply chains make eradication difficult.",
+      "id": "international-entertainment-1",
+      "micro_summary": "Peta claims UK coconut milk suppliers use chained monkeys despite \"monkey-free\" labels, urging a consumer ban on Thai products.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.784,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/monkey-labour-peta-consumer-ban-thai-canned-coconut-milk"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/04/chained-monkeys-used-to-harvest-coconuts-in-thailand/"
+        },
+        {
+          "publisher": "TVGuide.co.uk",
+          "url": "https://www.tvguide.co.uk/schedule/19d74895-358a-5513-a58c-3fbb94ff26fa/unreported-world-thailands-monkeys-chained-for-coconuts"
+        }
+      ],
+      "summary": "Peta alleges UK supermarkets' coconut milk suppliers use captive pig-tailed macaques to harvest coconuts despite \"monkey-free\" claims, calling for a ban on Thai canned coconut milk and criticizing Merit Food Products, which denies receiving verifiable evidence.",
+      "timestamp": "2026-12-04T18:49:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday while the pilot flew a mission near the strategic waterway off Iran's coast. The pilot was rescued by a US drone boat and is in great shape, though the exact cause remains unknown. The jet is believed shot down by a surface-to-air missile. Earlier Friday, US forces struck another Iranian sea drone attempting to lay mines in the strait, the second interception this week. The incident occurred amid stalled US-Iran negotiations over reopening the strait, part of a June preliminary agreement to end the war that began 28 February. Iran's top security official said seven conditions for reopening the Strait of Hormuz are non-negotiable. Over nine months of conflict, more than 80 US aircraft have been lost or damaged.",
+      "id": "international-politics-1",
+      "micro_summary": "An American F-16 pilot was rescued in great shape after his jet went down in the Strait of Hormuz.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.885,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+        }
+      ],
+      "summary": "An American F-16 went down in the Strait of Hormuz Friday; its pilot was rescued by a US drone boat in great shape, though the cause is unknown and the jet is believed shot down by a surface-to-air missile.",
+      "timestamp": "2026-12-05T00:56:25Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Russia has expanded military facilities along NATO's north-eastern flank following Finland and Sweden joining the Alliance. Construction is underway at five locations from Leningrad Oblast to the Arctic, including troop housing, equipment warehouses, and expanded training grounds. Near Novaya Vilga, more than 170 km from the Finnish border, forest is being cleared over an area the size of 116 football pitches. A new garrison site there shows at least 13 structures, likely apartment buildings, intended for the newly formed 44th Army Corps. Large-scale forest clearing is also underway near Petrozavodsk for a new railway brigade. Satellite images also show new facilities near the Estonian border, including activity near Luga that analysts suggest could allow an attack on Estonia without the visible buildup seen in 2021. Russian officials had stated they would take countermeasures when Finland joined NATO in 2023.",
+      "id": "international-politics-2",
+      "micro_summary": "Russia expands military facilities along NATO's northeastern flank with construction at five sites near Finnish and Estonian borders.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.831,
+      "sources": [
+        {
+          "publisher": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/04/open-source-analysts-have-found-that-russia-is-building-roads-and-clearing-forests-and-old-airfields-near-its-borders-with-estonia-and-finland-here-s-what-satellite-images-can-and-can-t-tell-us"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/russia-expands-military-sites-near-finland-tensions-with-europe-mount-2026-12-04/"
+        },
+        {
+          "publisher": "Українська правда",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066033/"
+        }
+      ],
+      "summary": "Russia expands military facilities at five sites near Finnish and Estonian borders, clearing forest the size of 116 football pitches near Novaya Vilga and building troop housing as satellite imagery shows new garrisons following NATO expansion.",
+      "timestamp": "2026-12-04T19:17:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Excavations at the former mother and baby institution in Tuam, County Galway, have uncovered 21 additional coffined infant remains, bringing the total to 130. The discoveries, made between October and November, were found on the western edge of the site. Significant quantities of disarticulated human remains were also recovered from a machine-excavated pit that disturbed at least six burials and from the foundation of a modern wall thought to have disturbed 10 burials. The institution operated from 1925 to 1961 and came to attention in 2014 after 796 death certificates were found without burial records. The excavation, led by the Office of the Director of Authorised Intervention, Tuam, has reached six metres depth at a well on the site. Work will pause during the Christmas period. An appeal for DNA samples from relatives has collected 89 samples to aid identification.",
+      "id": "international-politics-3",
+      "micro_summary": "Excavations at Tuam mother and baby home have uncovered 21 more infant remains, bringing the total to 130.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.805,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6jrezve7yw5o"
+        },
+        {
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/ireland/2026/12/04/remains-of-another-21-infants-found-at-former-mother-and-baby-home-site-in-tuam/"
+        },
+        {
+          "publisher": "Irish Independent",
+          "url": "https://www.independent.ie/county/galway/21-further-coffined-infant-remains-uncovered-in-tuam-mother-and-baby-home-excavation-bringing-total-to-130/a/165548048.html"
+        }
+      ],
+      "summary": "Excavations at the former Tuam mother and baby institution in County Galway have recovered 21 additional coffined infant remains, bringing the total to 130, alongside significant quantities of disarticulated human remains.",
+      "timestamp": "2026-12-04T13:37:02Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "A survey interviewed nearly 5,000 people aged 18 to 24 across 16 African countries and found 52% are likely to leave within three years, down 10 points from 62% in 2024. The share with no intention of leaving rose from 23% to 33%. China is the preferred destination for 16% of those considering emigration, up from 13% and one point behind Western Europe, while the US leads at 45%. Young people in Ghana, Liberia and Nigeria are most likely to consider moving abroad. The survey found a decline in those intending to settle permanently, with 78% believing they will have a better life than their parents and 80% expecting improved living standards. Motivations shifted from fleeing adversity, cited by 50% down from 58%, toward education, cited by 44% up from 39%, while economic reasons are cited by 49%.",
+      "id": "international-science-3",
+      "micro_summary": "A survey finds 52% of young Africans likely to emigrate, down 10 points from 2024.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.654,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cvze7jj07lexo"
+        },
+        {
+          "publisher": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-ties-europe-in-african-youth-migrant-appeal-survey-finds"
+        },
+        {
+          "publisher": "EL PAÍS English",
+          "url": "https://english.elpais.com/international/2026-12-03/young-africans-challenge-europes-migration-narrative-fewer-plan-to-leave-more-intend-to-return.html"
+        }
+      ],
+      "summary": "A survey of nearly 5,000 young Africans across 16 countries found 52% are likely to leave within three years, down from 62% in 2024, while 16% name China as their preferred destination, up from 13%.",
+      "timestamp": "2026-12-04T09:59:28Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "Greek archaeologist Calliope Limneos-Papakosta claims that a monumental structure uncovered in Shallalat Gardens, a public park in Alexandria, Egypt, is the Sema, the burial complex where Alexander the Great was interred after his death in 323 B.C. The structure measures approximately 41 by 37 meters with foundations surviving to a height of about two meters, surrounded by a wall and located next to an ancient royal road. Coins and pottery found in a foundation deposit indicate construction during the reign of Ptolemy IV Philopator, circa 225 to 204 B.C. The building features a central open void between parallel foundation walls interpreted as a burial chamber. Egypt's Ministry of Tourism and Antiquities announced the discovery in November but treats the claim cautiously, noting that a committee found the foundations could support a substantial funerary building but has not confirmed it as Alexander's tomb. No human remains or inscriptions naming Alexander have been found.",
+      "id": "international-science-4",
+      "micro_summary": "Archaeologist claims discovery of Alexander the Great's burial complex in Alexandria measuring 41 by 37 meters.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.576,
+      "sources": [
+        {
+          "publisher": "GreekReporter.com",
+          "url": "https://greekreporter.com/2026/12/03/alexander-the-great-tomb-greek-archaeologist-alexandria/"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/bulletin/news/alexander-the-great-tomb-alexandre-sema-b3095321.html"
+        },
+        {
+          "publisher": "Live Science",
+          "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims"
+        }
+      ],
+      "summary": "An archaeologist claims a 41-by-37-meter structure in Alexandria's Shallalat Gardens is Alexander the Great's burial complex, the Sema, though Egyptian authorities say the identification requires further evidence.",
+      "timestamp": "2026-12-03T03:58:23Z"
+    },
+    {
+      "ai": false,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Mauricio Pochettino needs Manchester United to beat Coventry City on Saturday. The new manager has suffered three straight Premier League defeats since being appointed Michael Carrick’s successor last month and even victory in Coventry’s first league visit to Old Trafford in 25 years wouldn’t be enough by itself to escape the relegation zone, with the Red Devils in danger of being cut adrift. Pochettino also risks setting a new low as the first United manager to lose his first four league matches in 138 years of playing in organized league competition. Almost this exact Manchester United squad finished third in last season’s Premier League, taking more points over the final 17 matches than even champions Arsenal. Even accounting the loss of Casemiro, the lengthy injury absence of Benjamin Šeško and added matches because of the Champions League, the drop has been disproportionate. United shouldn’t so suddenly be this bad. It",
+      "id": "international-sports-1",
+      "micro_summary": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry.",
+      "publishers": 8,
+      "scope": "international",
+      "score": 0.912,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-not-in-best-mental-state-before-must-win-visit-of-coventry"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.co.uk/football/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13618389/newcastle-2-1-man-utd-mauricio-pochettino-loses-third-league-game-as-harvey-barnes-strikes-twice"
+        },
+        {
+          "publisher": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/mauricio-pochettino-pinpoints-man-utd-biggest-problem-no-time-fix"
+        }
+      ],
+      "summary": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry. Mauricio Pochettino needs Manchester United to beat Coventry City on Saturday.",
+      "timestamp": "2026-12-04T21:03:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Lani Pallister made it three wins from three individual events at the Water Cube. (Supplied: Swimming Australia/Delly Carr) Lani Pallister claimed her third individual gold medal by winning the 1,500m freestyle at the World Short Course Championships in Beijing. Pallister finished just outside Katie Ledecky's world record. Pallister will race in the 200m freestyle on Sunday. Lani Pallister has completed another golden treble at the World Short Course Championships in Beijing, but says she is not finished yet. The 24-year-old still wasn't quite satisfied after adding the 1,500 metre crown to her 400m and 800m freestyle crowns on Friday night (Saturday AEDT) as she just missed out on making it a world record hat-trick following her landmark swims earlier in the week in the lightning-fast Water Cube pool. But she was still in a league of her own, winning in 15 minutes 9.27 seconds to take over four seconds off",
+      "id": "international-sports-2",
+      "micro_summary": "Lani Pallister left frustrated after golden freestyle hat-trick: ‘I was chasing history’.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.878,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/05/lani-pallister-short-course-championships-swimming-1500m-freestyle-gold"
+        },
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-05/lani-pallister-wins-1500m-free-in-beijing/107465106"
+        },
+        {
+          "publisher": "The Canberra Times",
+          "url": "https://www.canberratimes.com.au/story/9403635/not-many-tougher-lani-goes-again-after-golden-treble/"
+        }
+      ],
+      "summary": "Lani Pallister left frustrated after golden freestyle hat-trick: ‘I was chasing history’. Lani Pallister has completed another golden treble at the World Short Course Championships in Beijing, but says she is not finished yet.",
+      "timestamp": "2026-12-05T00:02:58Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "West Ham failed to win for the seventh time in eight Championship games after a 1-1 draw against 10-man Sheffield United. The Hammers were without captain Jarrod Bowen for the first time since January 26, 2025, due to a calf strain sidelining him for the rest of the year. Sheffield United took the lead through Patrick Bamford from Ben Brereton Diaz despite offside suspicions. West Ham equalised nine minutes after halftime when Tomas Soucek forced Arne Engels' cross past goalkeeper Michael Cooper. With 20 minutes remaining, Sheffield United captain Japhet Tanganga received a red card after a clash with Taty Castellanos. Down to ten men, the Blades held on for the draw, leaving both sides one point adrift of the play-off places. West Ham created just 0.12 xG in the first half without scoring a winner.",
+      "id": "international-sports-3",
+      "micro_summary": "West Ham drew 1-1 with Sheffield United in Championship clash without injured captain Jarrod Bowen.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.876,
+      "sources": [
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13612822/sheffield-united-1-1-west-ham"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c9dr1zyz2r42t"
+        },
+        {
+          "publisher": "West Ham United",
+          "url": "https://www.whufc.com/en/news/match-report-or-soucek-scores-in-feisty-draw-at-sheffield-united"
+        }
+      ],
+      "summary": "West Ham drew 1-1 with 10-man Sheffield United in the Championship, extending their winless run to seven of eight games without injured captain Jarrod Bowen, while Japhet Tanganga was sent off for the visitors.",
+      "timestamp": "2026-12-05T01:03:33Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Lucas Herbert shot a 5-under 66 in the third round at the Australian Open at Kingston Heath to move into the top 20 in the clubhouse, featuring two eagles on the 8th and 10th holes. Chile's Joaquin Niemann leads the tournament at -8 after 36 holes, with Australia's Marc Leishman one shot behind at -7 as the leading Australian. Cameron Smith carded a 1-over 72 in his second round to sit at 2-over for the tournament. Min Woo Lee is 2-under through four holes of the third round, while Rory McIlroy remains 2-under after two rounds. Adam Wallin and Kevin Yu also signed for 5-under rounds, and Alex Noren is 5-under through 12 holes. Anthony Quayle sits at -5 and Cameron John at -4. Weather conditions at Kingston Heath were favorable with gentle winds around 10km/h and temperatures near 20C.",
+      "id": "international-sports-4",
+      "micro_summary": "Lucas Herbert shot 5-under 66 to reach top 20 at Australian Open while Joaquin Niemann leads at -8.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.875,
+      "sources": [
+        {
+          "publisher": "Nine.com.au",
+          "url": "https://www.nine.com.au/sport/golf/australian-open-live-scores-day-three-leaderboard-tee-times-results-highlights-20261205-p61k1f.html"
+        },
+        {
+          "publisher": "Fox Sports",
+          "url": "https://www.foxsports.com.au/en-AU/news/golf/australian-open-golf-2026-third-round-leaderboard-live-scores-blog-tee-times-how-to-watch-updates-latest-news-video/1m61jb9orsziwzaebk4s4l3vk"
+        },
+        {
+          "publisher": "The Australian",
+          "url": "https://www.theaustralian.com.au/sport/golf/australian-open-at-kingston-heath-golf-club-day-2-live/live-coverage/7d3fbb519e20813af29e7ef847930afe"
+        }
+      ],
+      "summary": "Lucas Herbert carded a 5-under 66 in the third round at the Australian Open to shoot into the top 20, while Chile's Joaquin Niemann leads at -8 and Marc Leishman sits one shot back at -7.",
+      "timestamp": "2026-12-05T00:52:31Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Heavy rain and strong winds caused severe flooding across displacement camps in Gaza on Wednesday, killing five-year-old Samir al-Najjar and forcing more than 4,900 families to abandon their shelters for the second time in a month. The boy drowned in an agricultural pond near Khan Younis that filled with rainwater. Sixty-seven camps and sites were inundated, with over half of the displaced families in the southern governorates of Khan Younis and Rafah. Nasser hospital suspended its internal medicine emergency department after its tent was swamped, and three others suffered minor injuries when a roof collapsed in Gaza City. Authorities pumped floodwater and cleared sewers. The Winter Emergency Committee declared sites disaster zones, noting that 65 percent of Gaza's 2.1 million population lives in tents. Floodwaters mixed with wastewater from destroyed sewage systems. At least three children have died since early November storms.",
+      "id": "international-tragedies-2",
+      "micro_summary": "Five-year-old boy drowns as floods displace 4,900 families in Gaza camps.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.746,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero"
+        },
+        {
+          "publisher": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/we-pray-every-night-storms-soak-region-again-flooding-gazas-sprawling-tent-camps/"
+        }
+      ],
+      "summary": "Heavy rain and winds flooded 67 displacement camps in Gaza, killing five-year-old Samir al-Najjar and displacing over 4,900 families for the second time in a month, while hospital services were suspended.",
+      "timestamp": "2026-12-04T09:34:23Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A Hong Kong court on Friday sentenced Alex Kwong, his father Kwong Kau and his brother Anthony Kwong to life in prison for the murder of 28-year-old socialite and influencer Abby Choi. Choi was killed on February 21, 2023, with a hammer bearing Alex Kwong's DNA, and her dismembered remains were discovered in soup pots and a refrigerator at a village house. The defendants had pleaded not guilty to murder but admitted to preventing lawful burial. Prosecutors cited financial disputes over a luxury property Choi had paid HK$60 million toward. Judge Brian Keith described the killing as butchery rather than murder, noting it left four children without a mother and shocked Hong Kong, where violent crime is rare.",
+      "id": "international-tragedies-3",
+      "micro_summary": "Abby Choi's ex-husband and two former in-laws received life sentences for her 2023 murder in Hong Kong.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.744,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw987pe0mj3go"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois"
+        }
+      ],
+      "summary": "A Hong Kong court sentenced Abby Choi's ex-husband Alex Kwong, father-in-law Kwong Kau and brother-in-law Anthony Kwong to life in prison for her February 2023 murder, in which her dismembered body was found in soup pots and a refrigerator.",
+      "timestamp": "2026-12-04T08:26:18Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Than Nhon, a 59-year-old farmer, was taking his grandchild to school around noon Wednesday in Da Nang when he saw motorcyclist Nguyen Dinh Dinh crash into a lowered level crossing barrier in Tam Anh commune, throwing the man unconscious onto the tracks. With a 12-carriage train weighing over 460 tonnes approaching, Nhon abandoned his motorcycle and dragged the rider to safety by his shirt. The rescue sent Nhon tumbling backwards onto the concrete with the motorcyclist on top. One second later, the train passed close enough to knock the man's shoes off, though the driver had applied emergency brakes. Nhon held the injured man as carriages passed before recognizing him as a longtime friend. Dinh was hospitalized with three broken ribs and a head wound but was out of danger. Railway officials recommended Vietnam Railways Corporation formally recognize Nhon for his bravery.",
+      "id": "international-tragedies-4",
+      "micro_summary": "A Vietnamese farmer pulled an unconscious motorcyclist from railway tracks one second before a 460-tonne train passed.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.721,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/04/semi-conscious-motorcyclist-saved-from-oncoming-train/"
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html"
+        },
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-04/vietnam-motorcyclist-rescued-from-railway-tracks-one-second/107464266"
+        }
+      ],
+      "summary": "A 59-year-old Vietnamese farmer dragged an unconscious motorcyclist from railway tracks in Da Nang one second before a 460-tonne passenger train passed, saving a longtime friend who suffered three broken ribs.",
+      "timestamp": "2026-12-04T08:23:00Z"
+    }
+  ]
+}
