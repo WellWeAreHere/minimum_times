@@ -5,383 +5,548 @@
       "ai": true,
       "articles": 5,
       "category": "business",
-      "extended_summary": "Two weeks of fractious negotiations at the International Maritime Organization's headquarters in London have left shipping's decarbonisation ambitions delayed, with the Net-Zero Framework pushed back and regulations now expected to enter force in 2029 rather than 2027, with compliance requirements starting in 2030. A coalition of oil-producing nations led by Saudi Arabia, the US and Russia, joined by Panama and Turkey, succeeded in delaying the framework, while Tuvalu threatened to take the matter to the International Court of Justice. Previously agreed fuel-intensity targets and the two-tier compliance mechanism are up for renegotiation, and Saudi Arabia's proposal allowing non-compliant shipowners to invest in projects rather than pay into a global fund remains under consideration. Wind power was recognized as a zero-emission energy source for compliance purposes. The next opportunity to break the deadlock comes in spring 2027, by which point the IMO's 2030 emissions reduction target looks increasingly difficult to achieve.",
+      "extended_summary": "Germany has introduced a proposal to guarantee long-term financial support for Ukraine under the EU's next seven-year budget for 2028 through 2034. The plan aims to secure funding beyond the €100 billion already earmarked, which diplomats warn will be insufficient given Russia's ongoing war. The proposal uses the EU budget headroom—the gap between maximum spending and legal contribution limits—to channel tens of billions in extra aid annually. This headroom maintains Brussels' AAA credit rating and allows emergency fundraising. While not unlimited due to the cap, it would act as a credit line with no expiration date. The Netherlands, Nordic countries, European Commission, Spain, Poland, and Baltic states support the initiative, while Belgium and Ireland favor a structured system instead.",
       "id": "international-business-1",
-      "micro_summary": "IMO negotiations delay shipping's Net-Zero Framework to 2029 after two weeks of fractious talks in London.",
-      "publishers": 4,
+      "micro_summary": "Germany proposes using EU budget headroom to secure Ukraine aid beyond €100 billion through 2034.",
+      "publishers": 5,
       "scope": "international",
-      "score": 0.688,
+      "score": 0.597,
       "sources": [
         {
-          "publisher": "Financial Times",
-          "url": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1"
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/04/germany-has-a-bold-plan-to-lock-in-eu-support-for-ukraine-but-will-it-work"
         },
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy"
+          "publisher": "WSJ",
+          "url": "https://www.wsj.com/world/europe/a-fight-over-money-is-pitting-europes-past-against-its-future-92f31b17"
         },
         {
-          "publisher": "Splash247",
-          "url": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/"
+          "publisher": "UNITED24 Media",
+          "url": "https://united24media.com/world/germany-pushes-plan-to-veto-proof-eu-funding-for-ukraine-beyond-2028-24965"
         }
       ],
-      "summary": "Two weeks of negotiations at the IMO in London have delayed shipping's Net-Zero Framework, pushing regulations from 2027 to 2029 and compliance to 2030, as oil-producing nations led by Saudi Arabia, the US and Russia blocked progress.",
-      "timestamp": "2026-12-04T05:00:13Z"
+      "summary": "Germany has proposed using EU budget headroom to guarantee Ukraine funding beyond the €100 billion earmarked for 2028-2034, protecting aid from political shifts and ensuring tens of billions in annual support despite the cap on available headroom.",
+      "timestamp": "2026-12-04T06:00:18Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "entertainment",
-      "extended_summary": "Peta claims UK shoppers have been misled about coconut milk being free from animal labour, alleging major suppliers to UK supermarkets source coconuts from Thai farms where pig-tailed macaques—a threatened species—are chained and trained to harvest fruit. The animal rights group says its investigation traced the supply chain and found monkeys abducted from the wild, confined, and driven to distress while working, contradicting \"monkey-free\" labels on tins. Peta has called for a consumer ban on all canned coconut milk from Thailand and singled out Merit Food Products, a supplier previously recognized by the organization, for particular criticism. Merit Food Products stated it had not received verifiable evidence from Peta and urged direct engagement, committing to cease sourcing from farms if monkey labour is confirmed. Peta has campaigned against monkey labour for years, securing pledges from Waitrose and Morrisons to withdraw products, while acknowledging complex supply chains make eradication difficult.",
+      "extended_summary": "On November 22, Ukrainian naval drones attacked the Libyan port of Benghazi, sinking the Russian corvette Merkury and destroying a Ka-27 combat helicopter while killing two Libyan naval officers. Seven Ukrainian-made sea drones were deployed in the operation, which also damaged the sanctioned cargo ship MV Angara and is believed to have sunk the Russian military RoRo cargo ship Baltic Leader in the Mediterranean near Libya. The Merkury, commissioned in 2023, was one of Russia's newest warships. Following the strikes, a convoy of Russian vessels including the cargo ships Maia 1, Lady R, and Lady D along with the frigate Admiral Golovko was photographed retreating from the Mediterranean through Gibraltar toward the Baltic. Russia's Foreign Ministry accused Albania of launching the drones from its coast and summoned the Albanian and Libyan ambassadors, while Albania denied any involvement. The attacks occurred more than 1,200 miles from the battlefield in Ukraine.",
       "id": "international-entertainment-1",
-      "micro_summary": "Peta claims UK coconut milk suppliers use chained monkeys despite \"monkey-free\" labels, urging a consumer ban on Thai products.",
+      "micro_summary": "Ukrainian naval drones sank Russian warship Merkury in Benghazi on November 22.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.784,
+      "score": 0.717,
       "sources": [
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/04/monkey-labour-peta-consumer-ban-thai-canned-coconut-milk"
+          "publisher": "The i Paper",
+          "url": "https://inews.co.uk/news/pictures-show-putins-panic-ukraines-drone-attacks-4948879"
         },
         {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/world-news/2026/12/04/chained-monkeys-used-to-harvest-coconuts-in-thailand/"
+          "publisher": "The Maritime Executive",
+          "url": "https://maritime-executive.com/article/russia-asserts-ukraine-launched-drone-attack-on-libyan-port-from-albania"
         },
         {
-          "publisher": "TVGuide.co.uk",
-          "url": "https://www.tvguide.co.uk/schedule/19d74895-358a-5513-a58c-3fbb94ff26fa/unreported-world-thailands-monkeys-chained-for-coconuts"
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/"
         }
       ],
-      "summary": "Peta alleges UK supermarkets' coconut milk suppliers use captive pig-tailed macaques to harvest coconuts despite \"monkey-free\" claims, calling for a ban on Thai canned coconut milk and criticizing Merit Food Products, which denies receiving verifiable evidence.",
-      "timestamp": "2026-12-04T18:49:00Z"
+      "summary": "Ukrainian naval drones sank the Russian corvette Merkury and damaged another vessel in Benghazi on November 22, killing two Libyan officers, while a Russian convoy retreated from the Mediterranean.",
+      "timestamp": "2026-12-05T15:00:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday while the pilot flew a mission near the strategic waterway off Iran's coast. The pilot was rescued by a US drone boat and is in great shape, though the exact cause remains unknown. The jet is believed shot down by a surface-to-air missile. Earlier Friday, US forces struck another Iranian sea drone attempting to lay mines in the strait, the second interception this week. The incident occurred amid stalled US-Iran negotiations over reopening the strait, part of a June preliminary agreement to end the war that began 28 February. Iran's top security official said seven conditions for reopening the Strait of Hormuz are non-negotiable. Over nine months of conflict, more than 80 US aircraft have been lost or damaged.",
+      "extended_summary": "Nidal Hasan is set to be executed by firing squad at 13:00 local time (19:00 GMT) on Saturday at Fort Hood, Texas, the same military base where he killed 13 unarmed soldiers and injured more than 30 others in 2009. The US Supreme Court denied a request to delay the execution in an unsigned order released Friday, and a federal district judge in Kansas rejected an emergency motion early Saturday, stating Hasan failed to show a significant possibility of success. The execution, approved by President Donald Trump in October, will be the first by firing squad in the US military since 1945. The American Civil Liberties Union, representing Hasan, condemned the Supreme Court's decision, arguing it bypassed legal process. US Solicitor General D John Sauer had argued that delaying the execution would disrupt military preparations and delay justice for victims' families.",
       "id": "international-politics-1",
-      "micro_summary": "An American F-16 pilot was rescued in great shape after his jet went down in the Strait of Hormuz.",
+      "micro_summary": "Nidal Hasan will be executed by firing squad Saturday at Fort Hood after the Supreme Court denied a delay request.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.885,
+      "score": 0.837,
       "sources": [
-        {
-          "publisher": "Sky News",
-          "url": "https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876"
-        },
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
         },
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
-        }
-      ],
-      "summary": "An American F-16 went down in the Strait of Hormuz Friday; its pilot was rescued by a US drone boat in great shape, though the cause is unknown and the jet is believed shot down by a surface-to-air missile.",
-      "timestamp": "2026-12-05T00:56:25Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "Russia has expanded military facilities along NATO's north-eastern flank following Finland and Sweden joining the Alliance. Construction is underway at five locations from Leningrad Oblast to the Arctic, including troop housing, equipment warehouses, and expanded training grounds. Near Novaya Vilga, more than 170 km from the Finnish border, forest is being cleared over an area the size of 116 football pitches. A new garrison site there shows at least 13 structures, likely apartment buildings, intended for the newly formed 44th Army Corps. Large-scale forest clearing is also underway near Petrozavodsk for a new railway brigade. Satellite images also show new facilities near the Estonian border, including activity near Luga that analysts suggest could allow an attack on Estonia without the visible buildup seen in 2021. Russian officials had stated they would take countermeasures when Finland joined NATO in 2023.",
-      "id": "international-politics-2",
-      "micro_summary": "Russia expands military facilities along NATO's northeastern flank with construction at five sites near Finnish and Estonian borders.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.831,
-      "sources": [
-        {
-          "publisher": "Meduza",
-          "url": "https://meduza.io/en/feature/2026/12/04/open-source-analysts-have-found-that-russia-is-building-roads-and-clearing-forests-and-old-airfields-near-its-borders-with-estonia-and-finland-here-s-what-satellite-images-can-and-can-t-tell-us"
-        },
-        {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/russia-expands-military-sites-near-finland-tensions-with-europe-mount-2026-12-04/"
-        },
-        {
-          "publisher": "Українська правда",
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066033/"
-        }
-      ],
-      "summary": "Russia expands military facilities at five sites near Finnish and Estonian borders, clearing forest the size of 116 football pitches near Novaya Vilga and building troop housing as satellite imagery shows new garrisons following NATO expansion.",
-      "timestamp": "2026-12-04T19:17:00Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "Excavations at the former mother and baby institution in Tuam, County Galway, have uncovered 21 additional coffined infant remains, bringing the total to 130. The discoveries, made between October and November, were found on the western edge of the site. Significant quantities of disarticulated human remains were also recovered from a machine-excavated pit that disturbed at least six burials and from the foundation of a modern wall thought to have disturbed 10 burials. The institution operated from 1925 to 1961 and came to attention in 2014 after 796 death certificates were found without burial records. The excavation, led by the Office of the Director of Authorised Intervention, Tuam, has reached six metres depth at a well on the site. Work will pause during the Christmas period. An appeal for DNA samples from relatives has collected 89 samples to aid identification.",
-      "id": "international-politics-3",
-      "micro_summary": "Excavations at Tuam mother and baby home have uncovered 21 more infant remains, bringing the total to 130.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.805,
-      "sources": [
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6jrezve7yw5o"
-        },
-        {
-          "publisher": "The Irish Times",
-          "url": "https://www.irishtimes.com/ireland/2026/12/04/remains-of-another-21-infants-found-at-former-mother-and-baby-home-site-in-tuam/"
-        },
-        {
-          "publisher": "Irish Independent",
-          "url": "https://www.independent.ie/county/galway/21-further-coffined-infant-remains-uncovered-in-tuam-mother-and-baby-home-excavation-bringing-total-to-130/a/165548048.html"
-        }
-      ],
-      "summary": "Excavations at the former Tuam mother and baby institution in County Galway have recovered 21 additional coffined infant remains, bringing the total to 130, alongside significant quantities of disarticulated human remains.",
-      "timestamp": "2026-12-04T13:37:02Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "science",
-      "extended_summary": "A survey interviewed nearly 5,000 people aged 18 to 24 across 16 African countries and found 52% are likely to leave within three years, down 10 points from 62% in 2024. The share with no intention of leaving rose from 23% to 33%. China is the preferred destination for 16% of those considering emigration, up from 13% and one point behind Western Europe, while the US leads at 45%. Young people in Ghana, Liberia and Nigeria are most likely to consider moving abroad. The survey found a decline in those intending to settle permanently, with 78% believing they will have a better life than their parents and 80% expecting improved living standards. Motivations shifted from fleeing adversity, cited by 50% down from 58%, toward education, cited by 44% up from 39%, while economic reasons are cited by 49%.",
-      "id": "international-science-3",
-      "micro_summary": "A survey finds 52% of young Africans likely to emigrate, down 10 points from 2024.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.654,
-      "sources": [
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cvze7jj07lexo"
-        },
-        {
-          "publisher": "Bloomberg.com",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-ties-europe-in-african-youth-migrant-appeal-survey-finds"
-        },
-        {
-          "publisher": "EL PAÍS English",
-          "url": "https://english.elpais.com/international/2026-12-03/young-africans-challenge-europes-migration-narrative-fewer-plan-to-leave-more-intend-to-return.html"
-        }
-      ],
-      "summary": "A survey of nearly 5,000 young Africans across 16 countries found 52% are likely to leave within three years, down from 62% in 2024, while 16% name China as their preferred destination, up from 13%.",
-      "timestamp": "2026-12-04T09:59:28Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "science",
-      "extended_summary": "Greek archaeologist Calliope Limneos-Papakosta claims that a monumental structure uncovered in Shallalat Gardens, a public park in Alexandria, Egypt, is the Sema, the burial complex where Alexander the Great was interred after his death in 323 B.C. The structure measures approximately 41 by 37 meters with foundations surviving to a height of about two meters, surrounded by a wall and located next to an ancient royal road. Coins and pottery found in a foundation deposit indicate construction during the reign of Ptolemy IV Philopator, circa 225 to 204 B.C. The building features a central open void between parallel foundation walls interpreted as a burial chamber. Egypt's Ministry of Tourism and Antiquities announced the discovery in November but treats the claim cautiously, noting that a committee found the foundations could support a substantial funerary building but has not confirmed it as Alexander's tomb. No human remains or inscriptions naming Alexander have been found.",
-      "id": "international-science-4",
-      "micro_summary": "Archaeologist claims discovery of Alexander the Great's burial complex in Alexandria measuring 41 by 37 meters.",
-      "publishers": 4,
-      "scope": "international",
-      "score": 0.576,
-      "sources": [
-        {
-          "publisher": "GreekReporter.com",
-          "url": "https://greekreporter.com/2026/12/03/alexander-the-great-tomb-greek-archaeologist-alexandria/"
+          "url": "https://www.bbc.com/news/articles/ckr5g7840j06o"
         },
         {
           "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/bulletin/news/alexander-the-great-tomb-alexandre-sema-b3095321.html"
-        },
-        {
-          "publisher": "Live Science",
-          "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims"
+          "url": "https://www.independent.co.uk/news/people-texas-b3097370.html"
         }
       ],
-      "summary": "An archaeologist claims a 41-by-37-meter structure in Alexandria's Shallalat Gardens is Alexander the Great's burial complex, the Sema, though Egyptian authorities say the identification requires further evidence.",
-      "timestamp": "2026-12-03T03:58:23Z"
-    },
-    {
-      "ai": false,
-      "articles": 10,
-      "category": "sports",
-      "extended_summary": "Mauricio Pochettino needs Manchester United to beat Coventry City on Saturday. The new manager has suffered three straight Premier League defeats since being appointed Michael Carrick’s successor last month and even victory in Coventry’s first league visit to Old Trafford in 25 years wouldn’t be enough by itself to escape the relegation zone, with the Red Devils in danger of being cut adrift. Pochettino also risks setting a new low as the first United manager to lose his first four league matches in 138 years of playing in organized league competition. Almost this exact Manchester United squad finished third in last season’s Premier League, taking more points over the final 17 matches than even champions Arsenal. Even accounting the loss of Casemiro, the lengthy injury absence of Benjamin Šeško and added matches because of the Champions League, the drop has been disproportionate. United shouldn’t so suddenly be this bad. It",
-      "id": "international-sports-1",
-      "micro_summary": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry.",
-      "publishers": 8,
-      "scope": "international",
-      "score": 0.912,
-      "sources": [
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-not-in-best-mental-state-before-must-win-visit-of-coventry"
-        },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.co.uk/football/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january"
-        },
-        {
-          "publisher": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/13618389/newcastle-2-1-man-utd-mauricio-pochettino-loses-third-league-game-as-harvey-barnes-strikes-twice"
-        },
-        {
-          "publisher": "Sports Illustrated",
-          "url": "https://www.si.com/soccer/mauricio-pochettino-pinpoints-man-utd-biggest-problem-no-time-fix"
-        }
-      ],
-      "summary": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry. Mauricio Pochettino needs Manchester United to beat Coventry City on Saturday.",
-      "timestamp": "2026-12-04T21:03:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Lani Pallister made it three wins from three individual events at the Water Cube. (Supplied: Swimming Australia/Delly Carr) Lani Pallister claimed her third individual gold medal by winning the 1,500m freestyle at the World Short Course Championships in Beijing. Pallister finished just outside Katie Ledecky's world record. Pallister will race in the 200m freestyle on Sunday. Lani Pallister has completed another golden treble at the World Short Course Championships in Beijing, but says she is not finished yet. The 24-year-old still wasn't quite satisfied after adding the 1,500 metre crown to her 400m and 800m freestyle crowns on Friday night (Saturday AEDT) as she just missed out on making it a world record hat-trick following her landmark swims earlier in the week in the lightning-fast Water Cube pool. But she was still in a league of her own, winning in 15 minutes 9.27 seconds to take over four seconds off",
-      "id": "international-sports-2",
-      "micro_summary": "Lani Pallister left frustrated after golden freestyle hat-trick: ‘I was chasing history’.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.878,
-      "sources": [
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/sport/2026/dec/05/lani-pallister-short-course-championships-swimming-1500m-freestyle-gold"
-        },
-        {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-05/lani-pallister-wins-1500m-free-in-beijing/107465106"
-        },
-        {
-          "publisher": "The Canberra Times",
-          "url": "https://www.canberratimes.com.au/story/9403635/not-many-tougher-lani-goes-again-after-golden-treble/"
-        }
-      ],
-      "summary": "Lani Pallister left frustrated after golden freestyle hat-trick: ‘I was chasing history’. Lani Pallister has completed another golden treble at the World Short Course Championships in Beijing, but says she is not finished yet.",
-      "timestamp": "2026-12-05T00:02:58Z"
+      "summary": "Nidal Hasan faces execution by firing squad at 13:00 Saturday at Fort Hood, Texas, after courts rejected delays. The first US military firing squad since 1945 follows his 2009 killing of 13 soldiers.",
+      "timestamp": "2026-12-05T11:02:00Z"
     },
     {
       "ai": true,
       "articles": 5,
-      "category": "sports",
-      "extended_summary": "West Ham failed to win for the seventh time in eight Championship games after a 1-1 draw against 10-man Sheffield United. The Hammers were without captain Jarrod Bowen for the first time since January 26, 2025, due to a calf strain sidelining him for the rest of the year. Sheffield United took the lead through Patrick Bamford from Ben Brereton Diaz despite offside suspicions. West Ham equalised nine minutes after halftime when Tomas Soucek forced Arne Engels' cross past goalkeeper Michael Cooper. With 20 minutes remaining, Sheffield United captain Japhet Tanganga received a red card after a clash with Taty Castellanos. Down to ten men, the Blades held on for the draw, leaving both sides one point adrift of the play-off places. West Ham created just 0.12 xG in the first half without scoring a winner.",
-      "id": "international-sports-3",
-      "micro_summary": "West Ham drew 1-1 with Sheffield United in Championship clash without injured captain Jarrod Bowen.",
+      "category": "politics",
+      "extended_summary": "Canadian pilot Steven Edwin Mylrea flew a small seaplane over densely populated Havana, dropping anti-communist leaflets titled \"The Declaration of Independence of the Cuban People\" that called for free speech and free elections, along with beef jerky and small packages. The 37-year-old, accompanied by his dog Mexicali, returned to the Florida Keys where he was questioned by authorities. Cuban President Miguel Díaz-Canel condemned the incident as a \"clear counter-revolutionary provocation\" and a \"flagrant violation of Cuban airspace\" that compromised the country's security and territorial integrity, while the foreign ministry stated the incursion \"cannot go unpunished.\" A Cuban military jet appeared to fly low overhead shortly after the flight. The incident occurred amid heightened tensions between the US and Cuba, with the Trump administration having tightened sanctions and imposed a near-total fuel blockade. The US State Department denied any involvement in the Friday incident.",
+      "id": "international-politics-2",
+      "micro_summary": "Canadian pilot Steven Mylrea dropped anti-government leaflets over Havana, prompting Cuba to condemn the airspace violation.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.876,
+      "score": 0.836,
       "sources": [
         {
-          "publisher": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/13612822/sheffield-united-1-1-west-ham"
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/pilot-cuba-havana-freedom-leaflets-b3097279.html"
         },
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c9dr1zyz2r42t"
+          "url": "https://www.bbc.com/news/articles/cm894q94xy08o"
         },
         {
-          "publisher": "West Ham United",
-          "url": "https://www.whufc.com/en/news/match-report-or-soucek-scores-in-feisty-draw-at-sheffield-united"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot"
         }
       ],
-      "summary": "West Ham drew 1-1 with 10-man Sheffield United in the Championship, extending their winless run to seven of eight games without injured captain Jarrod Bowen, while Japhet Tanganga was sent off for the visitors.",
-      "timestamp": "2026-12-05T01:03:33Z"
+      "summary": "Canadian Steven Edwin Mylrea flew a seaplane over Havana dropping anti-communist leaflets calling for free elections and government overthrow, along with beef jerky, prompting President Díaz-Canel to condemn the \"counter-revolutionary provocation\" and Cuba to vow punishment.",
+      "timestamp": "2026-12-05T12:55:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Donald Trump has appointed Mike Waltz, the current US ambassador to the United Nations, as his next White House press secretary, with the role beginning January 1. Waltz, 52, previously served as national security adviser for five months in 2025 before being removed after mistakenly adding a journalist to an unsecured group chat where senior officials discussed sensitive military strikes on Yemen. Trump then moved Waltz to the UN ambassador position. The president announced the appointment, stating he had no doubt Waltz would be outstanding in the role. Waltz, a retired Army colonel and former Green Beret who served 27 years in the military, previously represented Florida in Congress for three terms. He is married to Julia Nesheiwat and has children. The press secretary position has seen recent turnover, with the previous appointee resigning after five days.",
+      "id": "international-politics-3",
+      "micro_summary": "Mike Waltz, current UN ambassador, appointed White House press secretary starting January 1 after previous role leak scandal.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.817,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cwvg2vqem094o"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/us/politics/2026/12/05/trump-picks-mike-waltz-un-ambassador-press-secretary/"
+        }
+      ],
+      "summary": "Donald Trump appointed UN Ambassador Mike Waltz as White House press secretary effective January 1, replacing recent appointees. Waltz served as national security adviser until May 2025 when he was removed after sharing sensitive military plans in a group chat.",
+      "timestamp": "2026-12-05T08:43:43Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Spain's recent general election saw the far-right party Vox surge, positioning it to join the new national government alongside the right-wing People's Party (PP), marking the first time the far right has entered national government since dictator Francisco Franco died in 1975. The PP, led by Alberto Núñez Feijóo, won the most votes and seats, while Vox, led by Santiago Abascal, made the biggest advance. The parties of the Left lost a total of a million votes, while the parties of the Right gained about three million. Following the election, just 2 per cent of EU citizens now live under socialist governments. Spain had been the Left's last major hold-out in Europe, and the result marks a significant rightward shift in the country that was long considered an exception to the electoral rise of the European far right due to its memory of the 1939-1975 dictatorship.",
+      "id": "international-politics-4",
+      "micro_summary": "Spain's far-right Vox party surged in elections, likely joining government with PP for first time since 1975.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.813,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/news/2026/12/05/spain-exposed-folly-britain-divided-right/"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election"
+        },
+        {
+          "publisher": "The Conversation",
+          "url": "https://theconversation.com/spains-far-right-surge-nostalgia-for-the-franco-dictatorship-is-no-longer-a-barrier-to-power-298076"
+        }
+      ],
+      "summary": "Spain's general election saw the far-right Vox surge and the People's Party win most seats, with Vox likely joining the national government for the first time since Franco's death in 1975, while left parties lost a million votes.",
+      "timestamp": "2026-12-05T12:00:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Manchester United's Premier League match against Coventry City kicked off at 16:35 GMT, an hour and 35 minutes later than the scheduled 15:00 GMT start, after protesters blocked the team bus from leaving the Carrington training ground. Large numbers of fans, many wearing balaclavas, blocked exit routes for over two hours. The team bus departed around 15:30 and arrived at Old Trafford at 15:40, led by a police riot van. Head coach Mauricio Pochettino attempted to speak with protesters at security gates. Organisers RetroReds1878 called it a protest against club ownership. Bruno Fernandes apologized to Coventry. United were bottom of the table when the game started, while Crystal Palace were winning 3-0 at Aston Villa. Coventry entered on 15 points, seven more than United. Both coaches described the delay as not ideal preparation.",
+      "id": "international-sports-1",
+      "micro_summary": "Manchester United's Premier League game against Coventry started at 16:35 GMT after fans blocked the team bus from leaving.",
+      "publishers": 8,
+      "scope": "international",
+      "score": 0.969,
+      "sources": [
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7838171/2026/12/05/manchester-united-training-ground-protest-police/"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live?page=with:block-6b144e938f08000492ceef3b"
+        },
+        {
+          "publisher": "SuperSport",
+          "url": "https://supersport.com/football/news/06d9d692-05cd-4191-81b5-51d16af5ced6/man-utd-s-premier-league-match-against-coventry-delayed-by-fan-protest"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cqn0de2xn63wo"
+        }
+      ],
+      "summary": "Manchester United's Premier League match against Coventry City kicked off at 16:35 GMT, an hour and 35 minutes late, after protesters blocked the team bus from leaving the Carrington training ground for over two hours, with police clearing a path.",
+      "timestamp": "2026-12-05T17:36:31Z"
+    },
+    {
+      "ai": true,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Chelsea defeated Liverpool 3-0 at Stamford Bridge, handing manager Andoni Iraola his first away league defeat since taking charge of the club. The result ended Liverpool's unbeaten away run in the Premier League that had extended back to last year, including Iraola's time at Bournemouth. Bradley Barcola was sent off after receiving a second yellow card in nine minutes, reducing Liverpool to ten men. Moises Caicedo opened the scoring with a header from Pedro Neto's corner, Emmanuel Emegha added the second, and Estevao sealed the victory with a late finish. Iraola described the first half as the worst of his tenure, while Alexander Isak managed only 15 touches before being substituted in the 64th minute. Chelsea manager Xabi Alonso praised his side's complete performance.",
+      "id": "international-sports-2",
+      "micro_summary": "Chelsea beat 10-man Liverpool 3-0 with Bradley Barcola sent off at Stamford Bridge.",
+      "publishers": 7,
+      "scope": "international",
+      "score": 0.917,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50693083/chelsea-liverpool-premier-league-xabi-alonso-iraola"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/c3pw40qpy217o"
+        }
+      ],
+      "summary": "Chelsea beat Liverpool 3-0 at Stamford Bridge, inflicting Andoni Iraola's first Premier League away defeat as manager. Bradley Barcola was sent off for a second yellow card, and Moises Caicedo, Emmanuel Emegha and Estevao scored the goals.",
+      "timestamp": "2026-12-05T16:23:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Lucas Herbert shot a 5-under 66 in the third round at the Australian Open at Kingston Heath to move into the top 20 in the clubhouse, featuring two eagles on the 8th and 10th holes. Chile's Joaquin Niemann leads the tournament at -8 after 36 holes, with Australia's Marc Leishman one shot behind at -7 as the leading Australian. Cameron Smith carded a 1-over 72 in his second round to sit at 2-over for the tournament. Min Woo Lee is 2-under through four holes of the third round, while Rory McIlroy remains 2-under after two rounds. Adam Wallin and Kevin Yu also signed for 5-under rounds, and Alex Noren is 5-under through 12 holes. Anthony Quayle sits at -5 and Cameron John at -4. Weather conditions at Kingston Heath were favorable with gentle winds around 10km/h and temperatures near 20C.",
-      "id": "international-sports-4",
-      "micro_summary": "Lucas Herbert shot 5-under 66 to reach top 20 at Australian Open while Joaquin Niemann leads at -8.",
+      "extended_summary": "The Hollywoodbets Sharks defeated the DHL Stormers 38-24 in a Vodacom United Rugby Championship coastal derby at Hollywoodbets Kings Park in Durban. The Sharks led 21-12 at half-time after tries by 19-year-old fullback Zekhethelo Siyaya and flanker Vincent Tshituka within the opening ten minutes. Siyaya scored a 60-metre solo try in the fourth minute after fielding a kick and beating five defenders, then helped set up Tshituka's first try. Edwill van der Merwe added a third try before half-time. Tshituka scored twice, including a bonus-point try two minutes after the restart, while Manu Tshituka scored late to seal the win. The Stormers replied with tries by JJ Kotze, Mfundo Ndhlovu and Louw Nel. The victory moved the Sharks to second place on the table.",
+      "id": "international-sports-3",
+      "micro_summary": "Zekhethelo Siyaya stars as Sharks beat Stormers 38-24 in URC derby at Kings Park.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.875,
+      "score": 0.868,
       "sources": [
         {
-          "publisher": "Nine.com.au",
-          "url": "https://www.nine.com.au/sport/golf/australian-open-live-scores-day-three-leaderboard-tee-times-results-highlights-20261205-p61k1f.html"
+          "publisher": "News24",
+          "url": "https://www.news24.com/sport/rugby/urc/live-urc-sharks-v-stormers-20261205-0692"
         },
         {
-          "publisher": "Fox Sports",
-          "url": "https://www.foxsports.com.au/en-AU/news/golf/australian-open-golf-2026-third-round-leaderboard-live-scores-blog-tee-times-how-to-watch-updates-latest-news-video/1m61jb9orsziwzaebk4s4l3vk"
+          "publisher": "supersport.com",
+          "url": "https://supersport.com/rugby/news/8c9a7bf5-3adf-4059-bf3e-a321d7398a2b/coastal-bragging-rights-siyaya-lights-up-kings-park-as-sharks-down-stormers"
         },
         {
-          "publisher": "The Australian",
-          "url": "https://www.theaustralian.com.au/sport/golf/australian-open-at-kingston-heath-golf-club-day-2-live/live-coverage/7d3fbb519e20813af29e7ef847930afe"
+          "publisher": "SA Rugby magazine",
+          "url": "https://www.sarugbymag.co.za/watch-siyayas-sensational-try/"
         }
       ],
-      "summary": "Lucas Herbert carded a 5-under 66 in the third round at the Australian Open to shoot into the top 20, while Chile's Joaquin Niemann leads at -8 and Marc Leishman sits one shot back at -7.",
-      "timestamp": "2026-12-05T00:52:31Z"
+      "summary": "Hollywoodbets Sharks defeated DHL Stormers 38-24 in a Vodacom URC derby at Kings Park, with 19-year-old Zekhethelo Siyaya scoring a 60-metre solo try and setting up another as Durban retained coastal bragging rights.",
+      "timestamp": "2026-12-05T15:37:20Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "Heavy rain and strong winds caused severe flooding across displacement camps in Gaza on Wednesday, killing five-year-old Samir al-Najjar and forcing more than 4,900 families to abandon their shelters for the second time in a month. The boy drowned in an agricultural pond near Khan Younis that filled with rainwater. Sixty-seven camps and sites were inundated, with over half of the displaced families in the southern governorates of Khan Younis and Rafah. Nasser hospital suspended its internal medicine emergency department after its tent was swamped, and three others suffered minor injuries when a roof collapsed in Gaza City. Authorities pumped floodwater and cleared sewers. The Winter Emergency Committee declared sites disaster zones, noting that 65 percent of Gaza's 2.1 million population lives in tents. Floodwaters mixed with wastewater from destroyed sewage systems. At least three children have died since early November storms.",
-      "id": "international-tragedies-2",
-      "micro_summary": "Five-year-old boy drowns as floods displace 4,900 families in Gaza camps.",
+      "extended_summary": "A Russian drone crashed into families gathered around a Christmas tree in Artists Square in Zaporizhzhia on Saturday, injuring five people including a two-year-old girl and her infant brother. President Volodymyr Zelensky described the midday strike as deliberate, vile and utterly cynical, accusing Moscow of targeting civilians. Video footage showed people waving Ukrainian flags around the tree before the drone struck. Regional police said families had gathered to view the tree when Molniya drones were launched at them. Zelensky condemned those who regard Russia as friendly, stating they are aiming weapons at children and are terrorists, urging the international community to respond. The strike occurred as Moscow intensified aerial bombardment of Ukraine, including overnight attacks that killed four people and targeted Kyiv and the Dnipro. Over the past three days, officials reported 33 people killed and 217 injured across Kyiv, Kharkiv and Zaporizhzhia.",
+      "id": "international-tragedies-1",
+      "micro_summary": "A Russian drone injured five people including a two-year-old girl and infant brother at a Zaporizhzhia Christmas tree.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.746,
+      "score": 0.868,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/05/russian-drone-hits-ukrainian-children-christmas-gathering/"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
+        },
+        {
+          "publisher": "UNITED24 Media",
+          "url": "https://united24media.com/war-in-ukraine/russia-targets-christmas-tree-gathering-in-ukraine-injuring-two-year-old-girl-and-her-baby-brother-24979"
+        }
+      ],
+      "summary": "A Russian drone crashed into families gathered around a Christmas tree in Zaporizhzhia's Artists Square on Saturday, injuring five people including a two-year-old girl and her infant brother, President Volodymyr Zelensky said, calling the strike deliberate and cynical.",
+      "timestamp": "2026-12-05T16:51:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A United States F-16 fighter jet went down near the Strait of Hormuz on Friday, with US forces rescuing the pilot following an emergency ejection near the coast of Oman. The pilot remains in good condition, and the exact cause is under investigation. Conflicting accounts emerged: Iranian military officials claimed the jet was shot down by another US F-16, while US officials said it was believed downed by a surface-to-air missile. Iran initially reported its air defenses downed the jet but later retracted the claim. US President Donald Trump said the pilot was in great shape but the cause remains unknown. The incident occurred amid heightened tensions in the waterway, where three tankers were attacked on Friday and Saturday, following the collapse of a preliminary US-Iran agreement to end the war and reopen the strait.",
+      "id": "international-tragedies-2",
+      "micro_summary": "A US F-16 crashed near the Strait of Hormuz and its pilot was rescued in good condition.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.843,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
+        },
+        {
+          "publisher": "WSJ",
+          "url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+        }
+      ],
+      "summary": "A US F-16 crashed near the Strait of Hormuz Friday after an emergency ejection near Oman, and US forces rescued the pilot in good condition while the cause remains under investigation.",
+      "timestamp": "2026-12-05T12:28:39Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Heavy rain and strong winds flooded displacement camps across Gaza for the second time in a month, killing five-year-old Samir al-Najjar, who drowned in an agricultural pond near Khan Younis. More than 4,900 families were displaced as 67 camps and sites were inundated, with over half in the southern governorates of Khan Younis and Rafah. Nasser hospital in Khan Younis suspended emergency services after its tent was swamped. Three other people suffered minor injuries when a building roof partially collapsed in Gaza City. Approximately 65% of Gaza's 2.1 million population lives in tents or makeshift shelters, where overnight temperatures dropped to 13 degrees Celsius. The World Health Organization warned of 570 meningitis cases since mid-October amid unsanitary conditions.",
+      "id": "international-tragedies-3",
+      "micro_summary": "Five-year-old Palestinian boy drowns as floods displace 4,900 families in Gaza camps.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.817,
       "sources": [
         {
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza"
+          "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease"
         },
         {
           "publisher": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero"
         },
         {
-          "publisher": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/we-pray-every-night-storms-soak-region-again-flooding-gazas-sprawling-tent-camps/"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/news/gallery/2026/dec/02/el-nino-storms-and-gaza-weather-photos-of-the-day-wednesday"
         }
       ],
-      "summary": "Heavy rain and winds flooded 67 displacement camps in Gaza, killing five-year-old Samir al-Najjar and displacing over 4,900 families for the second time in a month, while hospital services were suspended.",
-      "timestamp": "2026-12-04T09:34:23Z"
+      "summary": "Heavy rain flooded 67 displacement camps in Gaza, killing a five-year-old boy and displacing over 4,900 families, while hospitals suspended services and 65% of the population remains in tents.",
+      "timestamp": "2026-12-05T12:09:40Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "A Hong Kong court on Friday sentenced Alex Kwong, his father Kwong Kau and his brother Anthony Kwong to life in prison for the murder of 28-year-old socialite and influencer Abby Choi. Choi was killed on February 21, 2023, with a hammer bearing Alex Kwong's DNA, and her dismembered remains were discovered in soup pots and a refrigerator at a village house. The defendants had pleaded not guilty to murder but admitted to preventing lawful burial. Prosecutors cited financial disputes over a luxury property Choi had paid HK$60 million toward. Judge Brian Keith described the killing as butchery rather than murder, noting it left four children without a mother and shocked Hong Kong, where violent crime is rare.",
-      "id": "international-tragedies-3",
-      "micro_summary": "Abby Choi's ex-husband and two former in-laws received life sentences for her 2023 murder in Hong Kong.",
+      "extended_summary": "Liang Jie Cai, a 42-year-old Chinese chef, died on Friday from injuries sustained in an attack nine days earlier at the Fort Hamilton Parkway station in Brooklyn. The incident occurred on November 25 after Cai finished a restaurant shift and boarded a northbound D train. Three teenagers allegedly followed him off the train and assaulted him on the platform, causing severe head trauma and facial injuries. A 17-year-old suspect was indicted on second-degree attempted murder, and prosecutors plan to seek a second-degree murder charge. Two other suspects, a 12-year-old boy and a 15-year-old girl, were also arrested; the 12-year-old faces attempted murder and assault charges in Family Court, while the 15-year-old faces gang assault and assault charges. Cai's family announced his death and stated they would donate his organs.",
+      "id": "international-tragedies-4",
+      "micro_summary": "A 42-year-old Chinese chef died nine days after being beaten by teenagers on a Brooklyn subway.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.744,
+      "score": 0.777,
       "sources": [
         {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw987pe0mj3go"
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/liang-jie-cai-death-new-york-chef-china-subway-b3097268.html"
         },
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois"
-        }
-      ],
-      "summary": "A Hong Kong court sentenced Abby Choi's ex-husband Alex Kwong, father-in-law Kwong Kau and brother-in-law Anthony Kwong to life in prison for her February 2023 murder, in which her dismembered body was found in soup pots and a refrigerator.",
-      "timestamp": "2026-12-04T08:26:18Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "Than Nhon, a 59-year-old farmer, was taking his grandchild to school around noon Wednesday in Da Nang when he saw motorcyclist Nguyen Dinh Dinh crash into a lowered level crossing barrier in Tam Anh commune, throwing the man unconscious onto the tracks. With a 12-carriage train weighing over 460 tonnes approaching, Nhon abandoned his motorcycle and dragged the rider to safety by his shirt. The rescue sent Nhon tumbling backwards onto the concrete with the motorcyclist on top. One second later, the train passed close enough to knock the man's shoes off, though the driver had applied emergency brakes. Nhon held the injured man as carriages passed before recognizing him as a longtime friend. Dinh was hospitalized with three broken ribs and a head wound but was out of danger. Railway officials recommended Vietnam Railways Corporation formally recognize Nhon for his bravery.",
-      "id": "international-tragedies-4",
-      "micro_summary": "A Vietnamese farmer pulled an unconscious motorcyclist from railway tracks one second before a 460-tonne train passed.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.721,
-      "sources": [
-        {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/world-news/2026/12/04/semi-conscious-motorcyclist-saved-from-oncoming-train/"
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack"
         },
         {
           "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html"
-        },
-        {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-04/vietnam-motorcyclist-rescued-from-railway-tracks-one-second/107464266"
+          "url": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html"
         }
       ],
-      "summary": "A 59-year-old Vietnamese farmer dragged an unconscious motorcyclist from railway tracks in Da Nang one second before a 460-tonne passenger train passed, saving a longtime friend who suffered three broken ribs.",
-      "timestamp": "2026-12-04T08:23:00Z"
+      "summary": "Chinese chef Liang Jie Cai, 42, died nine days after being attacked by three teenagers at a Brooklyn subway station on November 25. Prosecutors will seek murder charges against a 17-year-old suspect.",
+      "timestamp": "2026-12-05T11:37:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "Six acclaimed Australian films will screen across six Indian cities from December 7 to 12, 2026, as part of G'Day Namaste, the Australian Government's showcase of contemporary Australia in India. The Australian Film Showcase will feature 'Lion', 'Strictly Ballroom', 'The Sapphires', 'The Dish', 'Memoir of a Snail' and 'My Melbourne' in New Delhi, Mumbai, Chennai, Bengaluru, Kolkata and Kohima at venues including PVR cinemas and the Hornbill Festival at Kisama Heritage Village in Nagaland. Oscar-nominated 'Lion', starring Dev Patel and Nicole Kidman, tells the true story of Saroo Brierley, who was separated from his family in India as a child and later adopted in Australia. 'My Melbourne', an anthology of four stories, features Indian filmmakers Kabir Khan, Imtiaz Ali, Rima Das and Onir exploring identity in contemporary Melbourne. Australian High Commissioner Philip Green said the showcase reflects Australia's diversity and highlights growing connections between the Australian and Indian film industries.",
+      "id": "national-entertainment-1",
+      "micro_summary": "Six Australian films will screen in six Indian cities from December 7-12, 2026 as part of G'Day Namaste.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.625,
+      "sources": [
+        {
+          "publisher": "Awaz The Voice",
+          "url": "https://www.awazthevoice.in/entertainment-news/australian-films-to-screen-across-india-at-g-day-namaste-72094.html"
+        },
+        {
+          "publisher": "EdexLive",
+          "url": "https://www.edexlive.com/news/oscar-nominated-lion-other-acclaimed-australian-films-to-be-screened-in-six-cities-in-india"
+        }
+      ],
+      "summary": "Six acclaimed Australian films including 'Lion' and 'My Melbourne' will screen in New Delhi, Mumbai, Chennai, Bengaluru, Kolkata and Kohima from December 7-12, 2026, as part of the G'Day Namaste showcase highlighting Australian cinema and India-Australia cultural connections.",
+      "timestamp": "2026-12-05T16:25:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "Ranveer Singh's action thriller Dhurandhar completes one year of theatrical release on December 5. Directed by Aditya Dhar, the film became the highest-grossing Hindi-language film in India after surpassing Pushpa 2: The Rule, and the first A-rated Indian film to cross Rs 1,000 crore globally. It was the first Bollywood film to enter the Rs 800-crore club, crossing the mark on its 30th day and earning Rs 830 crore net domestically. The film set the record for the fastest to reach Rs 500 crore in 16 days. It established personal records for Ranveer Singh, including biggest opening day with Rs 28 crore, weekend with Rs 103 crore, week with Rs 207.25 crore, and single day with Rs 58.20 crore. Dhurandhar became the highest-grossing film for director Aditya Dhar and most of its cast, and the highest-grossing Indian film of 2025.",
+      "id": "national-entertainment-2",
+      "micro_summary": "Ranveer Singh's Dhurandhar completes one year in theatres after becoming the highest-grossing Hindi film and crossing Rs 1,000 crore globally.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.567,
+      "sources": [
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/dhurandhar-completes-1-year-revisiting-all-the-box-office-records-broken-by-ranveer-singhs-film-12420918"
+        },
+        {
+          "publisher": "Khaama Press",
+          "url": "https://www.khaama.com/dhurandhar-first-anniversary-box-office-records/"
+        }
+      ],
+      "summary": "Ranveer Singh's Dhurandhar completes one year of release on December 5. The Aditya Dhar film became the highest-grossing Hindi film, first A-rated Indian film to cross Rs 1,000 crore globally, and first Bollywood film in the Rs 800-crore club.",
+      "timestamp": "2026-12-05T10:52:23Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "Pakistan's Telecommunication Authority has demanded Netflix remove Indian films, dramas, web series and documentaries from its platform in Pakistan, citing concerns about reciprocity after India blocked the Pakistani series Jo Bachay Hain Sang Samait Lo. The series premiered internationally on December 4, 2026, but remains unavailable to Indian subscribers following opposition from the All Indian Cine Workers Association and a Ministry of Information and Broadcasting advisory. The dispute escalated amid tensions following a May 2025 military confrontation and an April 2025 attack in Pahalgam that killed 26 people. Adapted from a 2013 novel and featuring Fawad Khan, Mahira Khan, Sanam Saeed and Ahad Raza Mir, the series explores love, loss and generational trauma across three generations.",
+      "id": "national-entertainment-3",
+      "micro_summary": "Pakistan demands Netflix remove Indian content after India blocks Pakistani series Jo Bachay Hain Sang Samait Lo.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.477,
+      "sources": [
+        {
+          "publisher": "bdnews24.com",
+          "url": "https://bdnews24.com/entertainment/5e54v39xnn"
+        },
+        {
+          "publisher": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/pakistan-netflix-content-dispute"
+        }
+      ],
+      "summary": "Pakistan's telecommunications regulator has demanded Netflix withdraw Indian films, dramas and web series from its platform in Pakistan after India blocked the Pakistani series Jo Bachay Hain Sang Samait Lo, which premiered internationally on December 4, 2026.",
+      "timestamp": "2026-12-05T05:20:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "sports",
+      "extended_summary": "General ticket sales for the ICC Women's Champions Trophy 2027 went live on Saturday, 5 December at 4:30 PM IST (11 AM GMT), following an exclusive window for pre-registered fans. The round-robin tournament runs from 14 to 28 February at Brabourne Stadium in Mumbai and BCA Stadium in Vadodara, with the final scheduled for 28 February at Brabourne Stadium. Six teams will compete: Australia, England, India, New Zealand, South Africa and Sri Lanka. Tickets start at INR 99 for non-India matches and INR 149 for India matches, with dynamic pricing based on demand. Each individual may purchase a maximum of 10 tickets, and special Buddy Tickets are available in packs of two and four. Final ticket details will be announced later.",
+      "id": "national-sports-1",
+      "micro_summary": "General tickets for the ICC Women's Champions Trophy 2027 went on sale December 5 starting at INR 99.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.578,
+      "sources": [
+        {
+          "publisher": "ICC",
+          "url": "https://www.icc-cricket.com/news/tickets-set-to-go-live-for-icc-women-s-champions-trophy-2027"
+        },
+        {
+          "publisher": "Olympics",
+          "url": "https://www.olympics.com/en/news/icc-women-champions-trophy-2027-how-where-to-buy-tickets"
+        }
+      ],
+      "summary": "General ticket sales for the ICC Women's Champions Trophy 2027 began Saturday at 4:30 PM IST, with prices starting at INR 99 for non-India matches and INR 149 for India matches at Mumbai and Vadodara venues.",
+      "timestamp": "2026-12-05T11:01:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "India A completed a 3-0 clean sweep of the women's T20 series against England A with an eight-wicket victory in the third match, chasing down a target of 196 runs with 22 balls to spare in 16.2 overs. Vrinda Dinesh starred with 83 runs off 27 deliveries, reaching her half-century in 18 balls and hitting 11 sixes, while Tanisha Singh guided the chase with an unbeaten 74 off 44 balls. The openers shared a 129-run partnership in just 8.5 overs. Earlier, England A had posted 195 for five, anchored by Emma Jones's unbeaten 86 off 33 balls. Captain Anushka Sharma contributed to a 55-run second-wicket stand with Tanisha before the result was sealed.",
+      "id": "national-sports-2",
+      "micro_summary": "India A defeated England A by eight wickets chasing 196 to complete a 3-0 series sweep.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.523,
+      "sources": [
+        {
+          "publisher": "Rediff.com",
+          "url": "https://www.rediff.com/cricket/report/india-a-women-dominate-england-a-with-clean-sweep-in-t20-series/20261205.htm"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/vrinda-dinesh-tanisha-singh-power-india-a-to-3-0-series-sweep-with-eight-wicket-win-over-england-a/articleshow/136485569.cms"
+        }
+      ],
+      "summary": "India A chased down 196 to defeat England A by eight wickets with 22 balls to spare, completing a 3-0 series sweep as Vrinda Dinesh scored 83 off 27 balls and Tanisha Singh remained unbeaten on 74.",
+      "timestamp": "2026-12-05T16:52:24Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "tragedies",
+      "extended_summary": "An explosion at a third-floor flat in Soorya Madhavam apartments near the Sree Krishna Temple in Guruvayur, Kerala, killed three people on Friday. The victims were flat owner Usha Nair and her brothers Sethumadhavan and Rajagopalan. Two occupants of a neighboring flat were injured. Police P Vijayan said the blast was prima facie suspected to have been caused by accumulated piped natural gas, describing it as a high-impact explosion that damaged doors and windows. A 21-member investigation team has been formed under Thrissur City Police Commissioner Nakul Rajendra Deshmukh, with DIG Narayanan T supervising. While an LPG cylinder was found at the site, there was no prima facie indication it caused the explosion. Police have not ruled out lapses by the gas supply company and are examining the need for fire and safety audits in apartments using piped natural gas.",
+      "id": "national-tragedies-1",
+      "micro_summary": "Three people died in a piped natural gas explosion at a Kerala apartment near the Sree Krishna Temple.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.648,
+      "sources": [
+        {
+          "publisher": "Deccan Herald",
+          "url": "https://www.deccanherald.com/india/keralam/guruvayur-blast-emergency-safety-audit-ordered-at-apartment-complex-4243601"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/india/kerala/story/guruvayur-flat-explosion-piped-natural-gas-suspected-three-siblings-killed-ptag-3054418-2026-12-05"
+        },
+        {
+          "publisher": "ThePrint",
+          "url": "https://theprint.in/india/guruvayur-flat-explosion-prima-facie-caused-by-png-says-adgp-vijayan/3118265/?amp"
+        }
+      ],
+      "summary": "Three people were killed and two injured in an explosion at a third-floor flat in Soorya Madhavam apartments near the Sree Krishna Temple in Guruvayur, Kerala, on Friday. Police suspect piped natural gas accumulation caused the blast.",
+      "timestamp": "2026-12-05T17:53:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "Four members of an Indian expat family residing in the UAE for over 30 years were killed in a road accident in Saudi Arabia while returning from Umrah. The crash occurred near Al Khabra in the Buraidah region as the group traveled toward Riyadh. The deceased were identified as nine-year-old Ahmed Mohammed Rashid, six-month-old Khalid Firoz, six-year-old Anas Abdul Rahman, and Sabina, a domestic worker from Thiruvananthapuram. The family was associated with Aseef Mohammed of Nedumangad, Thiruvananthapuram, and had traveled from Ajman to Saudi Arabia for the pilgrimage. Eight other passengers sustained injuries, with three in critical condition. The bodies of the four deceased were kept at the mortuary of Bukhairiyah Hospital.",
+      "id": "national-tragedies-2",
+      "micro_summary": "Four members of an Indian expat family, including three children, died in a Saudi Arabia road accident returning from Umrah.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.59,
+      "sources": [
+        {
+          "publisher": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/saudi/umrah-tragedy-indian-expat-family-from-uae-loses-four-members-in-saudi-crash-1.500772251"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/four-from-thiruvananthapuram-including-three-children-killed-in-saudi-road-accident/articleshow/136483427.cms"
+        }
+      ],
+      "summary": "Four members of an Indian expat family from the UAE, including three children, were killed in a road accident near Al Khabra in Saudi Arabia while returning from Umrah. Eight others were injured, three critically.",
+      "timestamp": "2026-12-05T14:27:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "A truck caught fire inside a tunnel in Ningde, Fujian province, southeastern China, around midnight Friday, killing 26 people. The blaze began when the truck's tires ignited about 600 meters from the tunnel exit. The driver detached the cab from the trailer and drove out, leaving the burning trailer behind. The flames ignited plastic goods and woven bags in the trailer, generating heavy smoke that trapped 26 people, mainly passengers on a bus behind the truck. Twenty-two victims died at the scene and four died later in hospital. The truck driver has been detained. The vehicle carried a license plate from Guangdong province. Rescue teams evacuated those trapped as authorities investigated the incident.",
+      "id": "national-tragedies-3",
+      "micro_summary": "A truck fire in a Fujian tunnel killed 26 people after the driver abandoned the burning trailer.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.447,
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/china/22-dead-after-fire-breaks-out-in-chinas-traffic-tunnel/articleshow/136468869.cms"
+        },
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/world-news/china-jikeng-tunnel-fire-22-killed-after-truck-catches-fire-in-tunnel-in-chinas-shenyang-haikou-expressway-12420078"
+        }
+      ],
+      "summary": "A truck caught fire in a tunnel in Ningde, Fujian province, around midnight, killing 26 people. The driver detached the cab and fled, leaving the burning trailer that trapped a bus behind it.",
+      "timestamp": "2026-12-05T02:13:00Z"
     }
   ]
 }
