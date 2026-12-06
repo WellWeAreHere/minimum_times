@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-06",
+  "events": [
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "The 1,098-carat Botswana Star rough diamond, discovered by Debswana at the Jwaneng mine in 2021, will be displayed in its raw form in New York from December 4 to 8 before traveling to other cities worldwide. Specialists will study the stone before Diacore cuts and polishes it between June and September 2027, potentially producing three large diamonds including one weighing more than 200 carats alongside several smaller stones. The finished gemstones will embark on a second international tour before the principal stone is offered for sale at auction in Geneva in November 2027. The raw stone measures 74 mm in length, 57 mm in width and 28 mm in thickness, and was formed more than 100 miles beneath the Earth's surface billions of years ago. Debswana, which operates the Jwaneng mine, is jointly owned by the Botswana government and De Beers. No official price estimate has been announced.",
+      "id": "international-business-1",
+      "micro_summary": "The 1,098-carat Botswana Star diamond will be cut into three large gems including one over 200 carats for 2027 auction.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.582,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6j4rlg0ln0jo"
+        },
+        {
+          "publisher": "Business Insider Africa",
+          "url": "https://africa.businessinsider.com/local/markets/one-of-the-worlds-largest-rough-diamonds-the-botswana-star-set-for-multi-million/e8hv6v8"
+        },
+        {
+          "publisher": "Forbes",
+          "url": "https://www.forbes.com/sites/anthonydemarco/2026/12/02/christies-de-beers-to-bring-1098-carat-botswana-star-to-market/"
+        }
+      ],
+      "summary": "The 1,098-carat Botswana Star rough diamond, discovered in 2021 at Jwaneng mine, will be displayed in New York before Diacore cuts it in 2027 into three large stones including one over 200 carats, auctioned in Geneva in November 2027.",
+      "timestamp": "2026-12-04T14:55:25Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "The US military executed former Army Major Nidal Hasan by firing squad at Fort Hood, Texas, on Saturday, 17 years after he killed 13 personnel and injured 30 in a 2009 shooting. Hasan, 56, was pronounced dead at 13:17. The firing squad comprised 14 soldiers: four fired live rounds, nine fired blanks, and one officer in charge, including one female. Hasan was seated in an execution chair and hooded before the squad fired. Fifty-five victims and family members witnessed the execution alongside military personnel and two journalists. The Supreme Court refused appeals to halt it. President Donald Trump, who approved the firing squad, called it an act of justice. Hasan was sentenced to death in 2013 for 13 counts of premeditated murder and 32 counts of attempted murder. This was the first US military execution since 1961 and the first military firing squad since 1945.",
+      "id": "international-politics-1",
+      "micro_summary": "Nidal Hasan was executed by US military firing squad at Fort Hood for the 2009 shooting that killed 13 soldiers.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.871,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cv8e0507432jo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth"
+        }
+      ],
+      "summary": "The US military executed former Army psychiatrist Nidal Hasan by firing squad at Fort Hood, Texas, 17 years after he killed 13 people and wounded over 30 in a 2009 mass shooting, marking the first military execution since 1961.",
+      "timestamp": "2026-12-05T22:22:24Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Hezbollah supporters blocked key roads around Beirut for a fifth day on Saturday as the group's Secretary-General Naim Qassem announced a political campaign to defend the movement's \"existence\" against the Lebanese government. The protests, which began Tuesday, were triggered by the government's decision to refer a case concerning 780kg of explosives belonging to Hezbollah to the Judicial Council, a special court for state security offences whose decisions cannot be appealed. The referral follows an October military court decision charging 13 men with trafficking the explosives. Qassem stated in a televised speech that Hezbollah would defend itself through political action and demonstrations, though he said the group had no intention of attacking the Lebanese army. Prime Minister Nawaf Salam reported that at least 80 security personnel and army troops had been injured in the protests since Tuesday. Hezbollah's two ministers walked out of a cabinet meeting on Tuesday when the decision was discussed, but the government remains determined to continue with the case.",
+      "id": "international-politics-2",
+      "micro_summary": "Hezbollah protests enter fifth day as leader vows to defend group over 780kg explosives case.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.818,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cklyezl0e366o"
+        }
+      ],
+      "summary": "Hezbollah supporters blocked roads around Beirut for a fifth day as Secretary-General Naim Qassem announced a campaign to defend the group's existence against the government's decision to refer a case involving 780kg of Hezbollah explosives to the Judicial Council.",
+      "timestamp": "2026-12-05T23:37:30Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "Sally Anne Cash, 54, her husband Paul Cash, 55, and their son Brian Cash, 22, were discovered dead in their home on Stanwich Lane in Burlington, Connecticut, in June 2026. Edward Marchion, 71, found the bodies after purchasing the property at a foreclosure auction. The three were found in sleeping bags wearing multiple layers of clothing. Years earlier, delivery driver Nate Hefele had regularly delivered cleaning supplies to the house twice weekly from Halloween through November 2023, during which he noticed a foul smell resembling death and reported his concerns to police, requesting a welfare check, but never received a response. A diary found at the property detailed the family's struggles with hunger, with entries from August 30, 2025, and October 12, 2025, describing starvation and desperation. The state medical examiner believes Paul died before Sally and Brian.",
+      "id": "international-science-1",
+      "micro_summary": "A Connecticut family of three was found dead in June 2026 after a delivery driver's earlier warning went unanswered.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.721,
+      "sources": [
+        {
+          "publisher": "The Mirror",
+          "url": "https://www.mirror.co.uk/news/us-news/amazon-drivers-chilling-warning-ignored-37947751"
+        },
+        {
+          "publisher": "NBC Connecticut",
+          "url": "https://www.nbcconnecticut.com/news/local/diary-entries-reveal-new-information-about-skeletal-remains-of-family-found-in-burlington-home/3801587/"
+        },
+        {
+          "publisher": "Bored Panda",
+          "url": "https://www.boredpanda.com/connecticut-mom-kept-starvation-diary-ordered-cleaning-products-amazon/"
+        }
+      ],
+      "summary": "Sally Anne Cash, 54, Paul Cash, 55, and Brian Cash, 22, were found dead in their Burlington home in June 2026 after a delivery driver's earlier report of a foul smell went unanswered.",
+      "timestamp": "2026-12-05T11:15:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "China conducted the first publicly known test of a space-based missile defense capability in October, when a satellite named Shiyan-33 fired a weapon from low-Earth orbit to intercept a ground-launched missile in mid-flight. US Pacific Command commander Adm. Samuel Paparo confirmed the unprecedented test, stating it was the first employment of a weapon from space and describing it as brazen. China attempted to obscure the test by conducting a surface-to-air launch simultaneously. US officials have not disclosed whether the intercept was successful. The demonstration vaults Beijing ahead of Washington in the race to militarize space. Air Force Secretary Troy Meink noted China is delivering capabilities at a surprising pace. Chinese officials maintain they oppose the weaponization of space and advocate for its peaceful use. The test occurs as the US develops its own space-based interceptor systems, including the Golden Dome missile shield, and has acknowledged deploying on-orbit space control weapons.",
+      "id": "international-science-2",
+      "micro_summary": "China tested a space-based missile defense weapon from orbit in October, the first such publicly known test.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.711,
+      "sources": [
+        {
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/12/02/politics/pentagon-says-china-tested-new-space-weapon"
+        }
+      ],
+      "summary": "China conducted the first publicly known test of a space-based missile defense system in October, firing a weapon from a satellite in low-Earth orbit to intercept a ground-launched missile, US officials confirmed.",
+      "timestamp": "2026-12-05T20:24:32Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "No. 1 Georgia and No. 3 Texas will meet in the 2026 SEC Championship Game on Saturday, Dec. 5, at 4 p.m. ET at Mercedes-Benz Stadium in Atlanta, with the game airing live on ABC. This marks the 35th and final edition of the conference championship before the College Football Playoff expands. Georgia enters with an 11-1 record and the SEC's most explosive offense, averaging 42.9 points and nearly 465 yards per game. The Bulldogs are 3-0 against Texas since the Longhorns joined the conference in 2024, including a victory in the 2024 SEC title game, and seek their third consecutive SEC championship and fifth under head coach Kirby Smart. Texas, at 10-2, clinched its spot after defeating Texas A&M on Nov. 27 and looks to capture its first SEC championship in program history. The Longhorns are 5-0 against AP Top 25 opponents this season and have beaten every ranked team they have faced.",
+      "id": "international-sports-2",
+      "micro_summary": "No. 1 Georgia faces No. 3 Texas in the 2026 SEC Championship Game on Dec. 5 at Mercedes-Benz Stadium.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.887,
+      "sources": [
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/live/college-football-conference-championship-scores-live-updates-miami-vs-wake-forest-texas-vs-georgia-and-more-152347502.html"
+        },
+        {
+          "publisher": "NCAA.com",
+          "url": "https://www.ncaa.com/news/football/article/2026-11-29/2026-sec-championship-game-date-time-tv-channel-history"
+        },
+        {
+          "publisher": "Fox News",
+          "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-up-1000-fancash-when-betting-texas-vs-georgia"
+        }
+      ],
+      "summary": "No. 1 Georgia (11-1) faces No. 3 Texas (10-2) in the 2026 SEC Championship Game on Dec. 5 at 4 p.m. ET at Mercedes-Benz Stadium in Atlanta, airing on ABC, in the 35th and final edition before the Playoff expands.",
+      "timestamp": "2026-12-06T00:22:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "UFC Saudi Arabia centers on two major matchups in the middleweight and welterweight divisions. In the main event, former two-time UFC champion Israel Adesanya, who has lost four consecutive fights since leaving his longtime gym City Kickboxing, faces Roman Kopylov after Shara Magomedov withdrew on just two days' notice. The co-main event features former Bellator champion Yaroslav Amosov, positioned at the back end of the official UFC welterweight rankings, against Ian Machado Garry, the division's No. 1 contender and latest title challenger. The card also features international prospects, including Chokheli, who earned a split decision victory over Dulatov after recovering from relentless pressure.",
+      "id": "international-sports-3",
+      "micro_summary": "UFC Saudi Arabia features Israel Adesanya versus Roman Kopylov and Yaroslav Amosov versus Ian Machado Garry.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.865,
+      "sources": [
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/boxing/story/_/id/50696412/kopylov-shrugs-short-notice-cruise-adesanya"
+        },
+        {
+          "publisher": "UFC.com",
+          "url": "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+        },
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-israel-adesanya-vs-roman-kopylov-210956832.html"
+        }
+      ],
+      "summary": "UFC Saudi Arabia showcases a main event pitting former champion Israel Adesanya against Roman Kopylov, who replaced Shara Magomedov, and a co-main featuring Yaroslav Amosov against Ian Machado Garry.",
+      "timestamp": "2026-12-05T22:47:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 15,
+      "category": "sports",
+      "extended_summary": "Isack Hadjar claimed his maiden Formula 1 pole position at the season-closing Abu Dhabi Grand Prix, dominating qualifying by setting the fastest time in all three sessions. The 22-year-old Red Bull driver finished ahead of Mercedes' Kimi Antonelli and George Russell, with team-mate Max Verstappen fourth. The Hadjar-Antonelli front row marks the youngest in F1 history with an average age of 21 years old. Hadjar achieved the pole without a tow, having been sent out at the front of the queue ahead of Verstappen in the final session. Lewis Hamilton praised Hadjar's performance, calling him a nice lad with much potential and expressing pride in his growth. Hadjar becomes the seventh different pole-sitter this season and starts Sunday's race from pole position at 1pm.",
+      "id": "international-sports-4",
+      "micro_summary": "Isack Hadjar claimed his maiden Formula 1 pole position at the Abu Dhabi Grand Prix.",
+      "publishers": 8,
+      "scope": "international",
+      "score": 0.846,
+      "sources": [
+        {
+          "publisher": "Autosport",
+          "url": "https://www.autosport.com/f1/news/how-antonelli-almost-upset-hadjars-abu-dhabi-pole-party/10880798/"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/formula1/articles/c6vg2jdj55q4o"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/f1/story/_/id/50673273/isack-hadjar-red-bull-abu-dhabi-grand-prix-formula-1"
+        },
+        {
+          "publisher": "Formula 1",
+          "url": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/f1/news/13620182/abu-dhabi-gp-will-isack-hadjar-convert-pole-position-into-maiden-formula-1-victory-at-yas-marina-circuit"
+        },
+        {
+          "publisher": "The Race",
+          "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-qualifying-winners-losers/"
+        }
+      ],
+      "summary": "Isack Hadjar secured his first Formula 1 pole position at the season-closing Abu Dhabi Grand Prix, outpacing Red Bull team-mate Max Verstappen and Mercedes drivers Kimi Antonelli and George Russell.",
+      "timestamp": "2026-12-05T18:09:12Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Militants attacked the Reko Diq copper mining project in Pakistan's Balochistan region, killing three foreign nationals, one Australian and two South Africans, and five Pakistanis, while wounding 14 others. The Balochistan Liberation Front claimed responsibility, stating it had taken 46 hostages. Seven attackers were killed during a rescue operation that also killed one soldier and evacuated over 1,000 employees. Barrick Mining Corporation, which co-owns the mine with the Pakistani government, confirmed four employees and four contractors were among the dead and suspended operations. The site lies approximately 310 miles west of Quetta near the borders with Iran and Afghanistan. Pakistan accused India of sponsoring the attack, a claim New Delhi denied as baseless. Australian officials confirmed other affected Australians were safe.",
+      "id": "international-tragedies-1",
+      "micro_summary": "Eight people were killed in a militant attack on Pakistan's Reko Diq copper mine.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.849,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"
+        },
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214"
+        }
+      ],
+      "summary": "Militants attacked the Reko Diq copper mining project in Balochistan, killing three foreign nationals and five Pakistanis, wounding 14, and taking hostages before seven attackers were killed in a rescue operation that evacuated over 1,000 employees.",
+      "timestamp": "2026-12-06T00:09:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "The Indian Music Experience Museum in Bengaluru opened its doors for free as part of its Shukravarada Katte programme, held alongside Bengaluru Jatre celebrations, to mark World Disability Day on December 3. The museum organized interactive sessions on sign language and Braille, inviting visitors to learn how people with hearing and visual impairments communicate. Participants were introduced to sign-language alphabets, practiced spelling out their names, and learned to sing the Happy Birthday song using hand gestures. They also received an introduction to Braille and how it is written. The initiative aimed to make inclusion a shared experience and encourage visitors to understand the everyday challenges faced by people with disabilities. Visitors reported unique experiences, with some noting they had never learned sign language before and found singing the birthday song in sign language particularly meaningful.",
+      "id": "national-entertainment-1",
+      "micro_summary": "The Indian Music Experience Museum in Bengaluru hosted free sign language and Braille sessions for World Disability Day.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.626,
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/indian-music-experience-museum-hosts-sign-language-and-braille-sessions-in-bengaluru-for-world-disability-day/articleshow/136487076.cms"
+        },
+        {
+          "publisher": "شبكة تواصل الإخبارية",
+          "url": "https://twaslnews1.twaslnews.com/8923198/"
+        }
+      ],
+      "summary": "The Indian Music Experience Museum in Bengaluru offered free interactive sessions on sign language and Braille to mark World Disability Day, where visitors learned to spell names and sing Happy Birthday using hand gestures.",
+      "timestamp": "2026-12-05T20:11:49Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "A major fire broke out in a godown at Dana Bunder in south Mumbai on Saturday evening. The blaze was reported near Gomukh hotel at 7:54 pm and was initially classified as a Level-I call before being upgraded to Level-II at 8:15 pm. At least eight fire engines and other firefighting vehicles were deployed to douse the flames in the structure used to store parcels and goods. The fire was brought under control and doused by 10 pm, after which cooling operations began at the site. No one was injured in the incident, though the extent of property damage is still being ascertained. Personnel from the Mumbai Fire Brigade, police, BEST, the Public Works Department, 108 ambulance service and the civic ward were mobilised for the operation. The cause of the fire is currently under investigation.",
+      "id": "national-tragedies-1",
+      "micro_summary": "A major fire broke out in a south Mumbai godown on Saturday, injuring no one.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.625,
+      "sources": [
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/india-news/major-fire-in-south-mumbai-godown-put-out-after-2-hours-12423121"
+        },
+        {
+          "publisher": "ThePrint",
+          "url": "https://theprint.in/india/south-mumbai-godown-fire-doused-after-2-hours-no-one-hurt-cooling-ops-underway/3118781/?amp"
+        }
+      ],
+      "summary": "A major fire broke out in a godown at Dana Bunder in south Mumbai on Saturday at 7:54 pm, was doused by 10 pm after being upgraded to Level-II, with eight fire engines deployed and no injuries reported.",
+      "timestamp": "2026-12-05T17:39:07Z"
+    }
+  ]
+}
