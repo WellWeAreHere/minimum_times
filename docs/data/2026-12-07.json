@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-07",
+  "events": [
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "entertainment",
+      "extended_summary": "Shining a 'First Light' on the Burgas 2027 stage design Bulgarian nature and sunrise inspire the stage design for the 71st Eurovision Song Contest Sunday 06 December marked a special day for the residents of our next Host City. The people of Burgas celebrated its patron saint St Nicholas (Nikulden) and Bulgarian broadcaster BNT was in town to unveil the first design renders of the 71st Eurovision Song Contest stage. The concept of the stage, shared by Chief Executive Producer of Burgas 2027 Marvin Dietmann, is First Light, drawing inspiration from the sunrise over Bulgaria's Black Sea coast, as well as the country's natural landscapes. The stage concept has been created by Florian Wieder, who has designed ten Eurovision Song Contest stages in the past, most recently for Vienna 2026. The idea behind the design, in Florian's own words: “The stage brings Bulgaria’s landscape to life in a single wave",
+      "id": "international-entertainment-1",
+      "micro_summary": "Stage design for Eurovision 2027 revealed.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.624,
+      "sources": [
+        {
+          "publisher": "Eurovisionworld",
+          "url": "https://eurovisionworld.com/esc/stage-design-for-eurovision-2027-revealed"
+        },
+        {
+          "publisher": "Eurovision.tv",
+          "url": "https://www.eurovision.com/stories/stage-design-previewed-for-burgas-2027/"
+        },
+        {
+          "publisher": "Eurovoix",
+          "url": "https://eurovoix.com/2026/12/05/eurovision-2027-bnt-launches-search-for-dancers/"
+        }
+      ],
+      "summary": "Stage design for Eurovision 2027 revealed. Bulgarian broadcaster BNT has revealed the stage design and lighting for the Eurovision Song Contest 2027.",
+      "timestamp": "2026-12-06T12:08:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Gadi Eisenkot called Israel's president to form an \"emergency government,\" initiating a process that could remove Benjamin Netanyahu's government from power. The announcement came even as coalition negotiations continued, following what Eisenkot called \"a new low\" in political conduct. For weeks, Netanyahu had pressured Eisenkot's new coalition, arguing that a minority government reliant on Israel's Arab parties for external support posed a risk to national security. Likud stated that Eisenkot's government would be \"controlled by his partners, who support terrorism and are enemies of the state.\" The argument resonated with some in Eisenkot's own party, and up to the announcement, there were rumors of divisions and possible defections. The past four weeks of negotiations saw turbulence within the coalition over the dramatic departure of one party leader and ongoing attempts to bring in ultra-Orthodox lawmakers, which some feared could contradict election promises on the military draft.",
+      "id": "international-politics-1",
+      "micro_summary": "Gadi Eisenkot called Israel's president to form an emergency government that could remove Benjamin Netanyahu from power.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.832,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/live/ckq6e0vd7469t"
+        },
+        {
+          "publisher": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/not-absolutely-sure-he-has-a-majority-eisenkot-decides-its-now-or-never/"
+        }
+      ],
+      "summary": "Gadi Eisenkot called Israel's president to form an emergency government, setting in motion a process that could remove Benjamin Netanyahu's government from power, while Likud claimed the coalition would be controlled by partners who support terrorism.",
+      "timestamp": "2026-12-06T23:45:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Gambian President Adama Barrow has won a third term in office after narrowly beating his main opposition rival. The 61-year-old former property developer has led the small West African nation since 2017, when he ended the 22-year authoritarian rule of Yahya Jammeh. Barrow garnered just 39.3% of the vote with Ousainu Darboe trailing on 34.5%, results from the Independent Election Commission show. Turnout was nearly 70% among the Gambia's 1.1 million registered voters. The cost of living, unreliable electricity supply and unemployment, especially among younger Gambians, were key issues during the campaign. Barrow's decision to seek a third term drew criticism. He had pledged in 2016 to introduce a two-term limit to prevent a rule similar to Jammeh's happening again, but two efforts to change the constitution both failed in the Gambia's parliament. Barrow told news agency Reuters that, were he elected again, he would campaign \"vigorously\" for a term",
+      "id": "international-politics-2",
+      "micro_summary": "Gambia election: Adama Barrow wins third term in tight vote.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.83,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cxq6ejrddn1vo"
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html"
+        },
+        {
+          "publisher": "The Economist",
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/06/6978f9aa-360a-4c13-9a84-c8a2640e0315"
+        }
+      ],
+      "summary": "Gambia election: Adama Barrow wins third term in tight vote. Gambian President Adama Barrow has won a third term in office after narrowly beating his main opposition rival.",
+      "timestamp": "2026-12-06T18:53:33Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "A cheering crowd greeted French hard-right leader Marine Le Pen as she took to the stage in Rome as one of the headline speakers at Atreju, the annual political festival organised by Italian Prime Minister Giorgia Meloni. \"It is an immense pleasure for me to speak at Atreju today and deliver a speech on the rebirth of Europe,\" Le Pen told the audience in Rome's Circus Maximus, at an event that has grown well beyond its origins as a gathering of Italy's nationalist right. Le Pen, a one-time ally of Meloni, was applauded by the Italian prime minister from the front row, after the two met privately ahead of the event. The National Rally leader's presence reflects Atreju's growing importance as a meeting point for Europe's conservative and nationalist movements, as well as the Italian prime minister's ambition to play a leading role within them. Le Pen called for a",
+      "id": "international-politics-3",
+      "micro_summary": "France’s Le Pen meets Italy’s Meloni with eyes on European alliance.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.816,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c83vge4n64qyo"
+        },
+        {
+          "publisher": "The Economist",
+          "url": "https://www.economist.com/europe/2026/12/06/why-a-president-marine-le-pen-could-cripple-the-eu"
+        }
+      ],
+      "summary": "France’s Le Pen meets Italy’s Meloni with eyes on European alliance. Le Pen called for a European Renaissance, recalling that the original cultural transformation had begun in Italy, its \"cradle\".",
+      "timestamp": "2026-12-06T19:52:20Z"
+    },
+    {
+      "ai": true,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Tottenham Hotspur and Arsenal drew 1-1 in the north London derby at Tottenham Hotspur. Mohammed Kudus gave the hosts the lead in the 37th minute with an acrobatic left-foot volley from Andrew Robertson's cross, moments after David Raya saved from Sandro Tonali. Arsenal equalized in the 74th minute when Gabriel headed home Declan Rice's free-kick. The result extends Tottenham's unbeaten run to four games and marks their first point from the derby since September 2023. Arsenal remain top of the Premier League table with a four-point lead. Spurs were the superior side and nearly won when Pedro Porro struck the woodwork twice in the closing minutes, but could not secure a first derby victory since May 2022.",
+      "id": "international-sports-2",
+      "micro_summary": "Tottenham drew 1-1 with Arsenal in the north London derby after Kudus and Gabriel traded goals.",
+      "publishers": 9,
+      "scope": "international",
+      "score": 0.881,
+      "sources": [
+        {
+          "publisher": "NBC Sports",
+          "url": "https://www.nbcsports.com/soccer/news/how-did-mikel-arteta-react-to-north-london-derby-draw-as-arsenal-drop-points-for-fifth-straight-game"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50705818/arsenal-tottenham-north-london-derby-draw"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13620960/spurs-1-1-arsenal-jamie-redknapp-says-tottenham-behaving-like-a-big-club-as-roberto-de-zerbi-sees-signs-of-a-top-team"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report"
+        }
+      ],
+      "summary": "Tottenham and Arsenal played out a 1-1 draw in the north London derby. Mohammed Kudus gave Spurs the lead in the first half before Gabriel's late header earned Arsenal a point, extending Tottenham's unbeaten run to four games.",
+      "timestamp": "2026-12-06T21:38:10Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Updated December 6, 2026 - 9.44pm. First published at 9.31pm Travis Head has pleaded with the West Australian public to not boo the national team in the first Test against New Zealand, as the sandpaper saga threatens to trigger ugly scenes in Perth. The vehement stand West Australian cricketer Cameron Bancroft has taken against Test captain Pat Cummins and other members of the team involved in the 2018 sandpaper scandal has sparked fears the locals may turn on the national side. Travis Head speaking to media in Perth. Paul Kane/Getty Images Bancroft insisted in a 4500-word statement published in The West Australian last month that the entire Australian team knew of the plot to use sandpaper on the ball in South Africa. Usman Khawaja, David Warner and Chadd Sayers sit on the same side of the debate. Cummins, Mitchell Starc, Josh Hazlewood and Nathan Lyon – the first three of",
+      "id": "international-sports-4",
+      "micro_summary": "‘I feel helpless’: Ponting’s stark Sandpapergate admission ahead of NZ Test.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.848,
+      "sources": [
+        {
+          "publisher": "Herald Sun",
+          "url": "https://www.heraldsun.com.au/news/victoria/ricky-ponting-says-sandpapergate-is-aussie-crickets-unwinnable-war/news-story/31eca371af57b5b9ddfe6e1babe4fb2b"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/07/australia-prepare-for-boos-perth-cricket-test-cameron-bancroft"
+        },
+        {
+          "publisher": "Nine.com.au",
+          "url": "https://www.nine.com.au/sport/cricket/news-australia-new-zealand-first-test-travis-head-plea-boos-wa-perth-fans-sandpaper-scandal-pat-cummins-20261207-p61k9y.html"
+        }
+      ],
+      "summary": "‘I feel helpless’: Ponting’s stark Sandpapergate admission ahead of NZ Test. Cummins, Mitchell Starc, Josh Hazlewood and Nathan Lyon – the first three of which are in the current Test squad – deny that was the case.",
+      "timestamp": "2026-12-07T00:34:29Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A Houthi drone struck the Al Faisaliah Tower in central Riyadh on Sunday, causing minor damage to the east-facing facade of the 267m skyscraper. Saudi authorities reported no injuries in the attack, which occurred days after a separate strike damaged a nearby building and injured four people. The tower, designed by Norman Foster and the country's first skyscraper, houses a hotel, shopping centre and observation platform. Houthi military spokesman Yahya Saree described the strike as a precise targeting operation in response to Saudi military actions in Yemen. The Saudi civil defence agency attributed the attack to a drone launched by the Houthi militia. Police cordoned off the area around the landmark building, allowing only ambulances to approach. The Gulf Cooperation Council secretary-general condemned the strike as an act of terrorism. The Houthis have recently targeted other Saudi landmarks including the Public Investment Fund Tower and Aramco headquarters.",
+      "id": "international-tragedies-2",
+      "micro_summary": "A Houthi drone struck Riyadh's Al Faisaliah Tower on Sunday causing minor damage and no injuries.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.794,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/06/houthis-strike-norman-foster-designed-skyscraper-in-saudi-c/"
+        }
+      ],
+      "summary": "A Houthi drone struck Riyadh's 267m Al Faisaliah Tower on Sunday, causing minor damage to its facade with no injuries reported, in the second high-rise attack in days on the Saudi capital.",
+      "timestamp": "2026-12-06T20:26:28Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "Honda Cars India is developing a new 1.5-litre flex-fuel engine, reportedly codenamed AP2i, that could be paired with hybrid technology for an upcoming midsize SUV. The in-house developed powertrain would combine ethanol-compatible engine technology with hybrid electrification, potentially supporting higher ethanol blends including E85. The company is evaluating local sourcing of hybrid batteries and greater localisation to improve cost competitiveness. Honda Cars India President and CEO Toshiyuki Yanagisawa confirmed the company is evaluating flex-fuel hybrid technology introduction in India. The upcoming SUV is expected to use a flexible architecture supporting multiple powertrains including hybrid, CNG and potentially battery-electric technology, and could also underpin a future MPV. Honda is targeting more than 10 new models in India by 2030, with SUVs central to expansion, aiming to strengthen presence in a segment dominated by the Hyundai Creta, Kia Seltos, Maruti Suzuki Grand Vitara and Toyota Urban Cruiser Hyryder.",
+      "id": "national-business-1",
+      "micro_summary": "Honda Cars India is developing a 1.5-litre flex-fuel hybrid engine for an upcoming midsize SUV codenamed AP2i.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.523,
+      "sources": [
+        {
+          "publisher": "ET Auto",
+          "url": "https://auto.economictimes.indiatimes.com/news/industry/honda-weighs-flex-fuel-hybrid-vehicles-for-india-in-bid-to-expand-powertrain-options/136497269"
+        },
+        {
+          "publisher": "Autopunditz",
+          "url": "https://www.autopunditz.com/post/honda-1-5-flex-fuel-hybrid-midsize-suv-india"
+        }
+      ],
+      "summary": "Honda Cars India is developing a 1.5-litre flex-fuel engine codenamed AP2i that combines ethanol compatibility with hybrid technology for an upcoming midsize SUV, targeting over 10 new models in India by 2030.",
+      "timestamp": "2026-12-06T19:47:45Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "For the first time in Indian entertainment history, a special screening of the Pakistani drama Dar-e-Nijaat was held in Delhi, while two similar screenings planned in Bengaluru were stopped by police. The trailer of Jo Bachay Hain Sang Samait Lo, the first Pakistani series on Netflix, has crossed three million views, prompting film industry associations and the Shiv Sena to call for a ban. The Ministry of Information and Broadcasting has asked Netflix to adhere to the government advisory dated May 8, 2025, ensuring Pakistan-origin content is not streamed in India. This marks a reversal of decades-long cultural traffic, when Bollywood films dominated Pakistan through smuggled copies while Pakistan's film industry struggled. Pakistani television subsequently emerged as a creative force, with serials like Tanhaiyaan and Ankahi gaining popularity in India. Today, Pakistani dramas challenge Bollywood's traditional soft power as Indian audiences increasingly embrace these productions.",
+      "id": "national-entertainment-2",
+      "micro_summary": "Pakistani drama Dar-e-Nijaat screened in Delhi for first time while Netflix series gets three million views amid ban calls.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.521,
+      "sources": [
+        {
+          "publisher": "MillenniumPost",
+          "url": "https://www.millenniumpost.in/entertainment/time-for-bollywood-to-reinvent-itself-685862"
+        },
+        {
+          "publisher": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/pakistani-dramas-challenge-bollywood"
+        }
+      ],
+      "summary": "Pakistani drama Dar-e-Nijaat screened in Delhi for the first time while Bengaluru events were stopped. Netflix series Jo Bachay Hain Sang Samait Lo crossed three million views amid ban calls and government advisories against Pakistan content.",
+      "timestamp": "2026-12-06T08:18:59Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "The Central Board of Film Certification muted all spoken mentions of the name Ambedkar, blurred the character's uniform nameplate, and removed an image of Dr BR Ambedkar's signature from the Tamil film Makkal Kaavalan, which released in theatres on December 4. The film, directed by Santhosh Kumar and starring Manikandan as S Ambethkar, a principled trainee sub-inspector who faces oppression and violence due to his name in a caste-divided village, received its censor certificate just hours before release. Manikandan stated at a press meet that the makers fought to retain the name but complied with the board's guidelines to avoid further delay, noting that the cuts disrupted the viewing experience. The film, co-produced by Pa Ranjith's Neelam Studios, explores identity erasure and dominant-caste resistance. VCK MP D Ravikumar demanded an investigation into the cuts, calling the removal of Ambedkar's signature a grave dishonour to the Father of the Indian Constitution.",
+      "id": "national-entertainment-3",
+      "micro_summary": "The CBFC muted the name Ambedkar in Tamil film Makkal Kaavalan starring Manikandan before its December 4 release.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.494,
+      "sources": [
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/movies/regional-cinema/story/makkal-kaavalan-cbfc-row-ambedkar-name-muted-manikandan-tamil-film-3055155-2026-12-06"
+        },
+        {
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/makkal-kaavalan-star-manikandan-reacts-to-cbfc-decision-over-removal-of-the-name-ambedkar-in-the-film-says-makers-tried-their-best-before-release-101796556716773.html"
+        }
+      ],
+      "summary": "The Central Board of Film Certification muted the name Ambedkar and removed related imagery from Tamil film Makkal Kaavalan, starring Manikandan as a trainee sub-inspector facing caste discrimination, released December 4 after receiving certification hours earlier.",
+      "timestamp": "2026-12-06T12:10:47Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "R Madhavan marked the first anniversary of Dhurandhar by sharing a video thanking audiences and the cast and crew for the franchise's success. The actor, who portrays Ajay Sanyal, Director of the Intelligence Bureau, recalled that the team felt nervous and unsure before the December 2025 release. Dhurandhar was followed by Dhurandhar: The Revenge in March 2026. Together, the two films collected over Rs 3,000 crore worldwide, with the sequel becoming the first Bollywood film to cross Rs 1,000 crore at the domestic box office. Madhavan's character, inspired by National Security Advisor Ajit Doval, serves as the strategist behind a covert operation in Pakistan, recruiting and guiding Ranveer Singh's character Hamza. The actor credited the global audience for turning the franchise into one of the biggest successes of his career.",
+      "id": "national-entertainment-4",
+      "micro_summary": "R Madhavan marks one year of Dhurandhar as franchise crosses Rs 3,000 crore worldwide.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.477,
+      "sources": [
+        {
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/r-madhavan-recalls-team-being-nervous-absolutely-unsure-before-dhurandhars-release-thanks-audience-for-films-smooth-journey-and-success-101796559248824.html"
+        },
+        {
+          "publisher": "News18",
+          "url": "https://www.news18.com/movies/bollywood/r-madhavan-recalls-being-nervous-and-absolutely-unsure-before-dhurandhar-release-as-film-turns-one-ws-kl-10455410.html"
+        }
+      ],
+      "summary": "R Madhavan marked one year since Dhurandhar's December 2025 release, thanking fans for making the franchise a success. The two films, including Dhurandhar: The Revenge, collected over Rs 3,000 crore worldwide.",
+      "timestamp": "2026-12-06T15:33:13Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "politics",
+      "extended_summary": "Union Textiles Minister Giriraj Singh visited the 'Bharat Tex 2027' pavilion at the India International Textile Machinery Exhibition 2026 held at the India Expo Centre and Mart in Greater Noida on December 6, 2026. Addressing a CEO conclave, he stated that India's leadership in textile technology will give a new direction to the global textile industry. The Minister highlighted the country's growing focus on technical textiles, man-made fibres, advanced materials, digitalisation and sustainable manufacturing. He urged global textile machinery manufacturers to invest in technology, research and manufacturing in India. Singh also emphasised the vision of moving beyond 'Make in India' towards 'Make in India for the World'. The exhibition brought together global buyers, manufacturers, exporters and industry leaders on a common platform to promote trade, investment and international collaboration.",
+      "id": "national-politics-1",
+      "micro_summary": "Textiles Minister Giriraj Singh urged global manufacturers to invest in India at the Greater Noida textile exhibition.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.552,
+      "sources": [
+        {
+          "publisher": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346260&reg=1&lang=1"
+        },
+        {
+          "publisher": "News On AIR",
+          "url": "https://newsonair.gov.in/textiles-minister-giriraj-singh-highlights-indias-leadership-in-textile-technology/"
+        }
+      ],
+      "summary": "Textiles Minister Giriraj Singh visited the Bharat Tex 2027 pavilion at the India International Textile Machinery Exhibition 2026 in Greater Noida, urging global manufacturers to invest in India and promoting 'Make in India for the World'.",
+      "timestamp": "2026-12-06T15:15:49Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "science",
+      "extended_summary": "India has achieved 1,000 kilometres of quantum-secure communication in approximately three years, reaching half of the 2,000-kilometre target set for eight years under the National Quantum Mission launched in 2023 with an approved outlay of Rs 6,003.65 crore. Union Minister Jitendra Singh announced the milestone while launching the second phase of countrywide Quantum Technology Teaching Laboratories from IIT-Jammu, expanding the network to 46 institutions across India following the addition of 23 labs in New Delhi on December 5. The mission aims to establish indigenous capabilities in quantum technology, including Post-Quantum Cryptography solutions essential for technological sovereignty and cybersecurity preparedness. Quantum technologies are emerging as transformative across communication, healthcare, defence, cybersecurity, finance, and manufacturing sectors, positioning India as a global leader in frontier science.",
+      "id": "national-science-1",
+      "micro_summary": "India achieves 1,000 kilometres of quantum-secure communication in three years under the National Quantum Mission.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.515,
+      "sources": [
+        {
+          "publisher": "Rediff.com",
+          "url": "https://www.rediff.com/news/report/india-achieves-1000-km-quantum-secure-communication-milestone/20261206.htm"
+        },
+        {
+          "publisher": "News On AIR",
+          "url": "https://newsonair.gov.in/govt-launches-23-more-quantum-teaching-labs-across-india/"
+        }
+      ],
+      "summary": "India has achieved 1,000 kilometres of quantum-secure communication in three years, half the eight-year target, and launched the second phase of Quantum Technology Teaching Laboratories expanding the network to 46 institutions nationwide.",
+      "timestamp": "2026-12-06T16:06:20Z"
+    }
+  ]
+}
