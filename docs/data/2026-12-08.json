@@ -2,42 +2,15 @@
   "date": "2026-12-08",
   "events": [
     {
-      "ai": true,
-      "articles": 5,
-      "category": "business",
-      "extended_summary": "The Trump administration has rolled out a new round of tariffs targeting America's major trading partners, bringing the total to approximately 8,600 over the past year. Unlike previous duties imposed by executive order without review, these were managed by the U.S. Trade Representative's Office through formal investigation, excluding Mexico. The tariffs target unfair trade practices and industrial infrastructure built for exporting to the United States. Meanwhile, Democrats, who gained ground in midterms partly due to voter frustration with rising costs from import taxes, are advancing bipartisan legislation to limit presidential authority to impose tariffs or repeal specific statutes. 62% of Americans favor repealing the tariffs, including nearly one-third of Republicans. While some Democrats advocate eliminating broad tariffs, others support targeted duties on China, with Senator-elect Sherrod Brown backing short-term tariffs to level the playing field. The Biden administration previously maintained $300 billion in tariffs on China and increased duties on electric vehicles, semiconductors, and critical minerals.",
-      "id": "international-business-1",
-      "micro_summary": "Democrats push to limit Trump's tariffs while the administration imposes 8,600 new duties on trading partners.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.852,
-      "sources": [
-        {
-          "publisher": "The Economist",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs"
-        },
-        {
-          "publisher": "MS NOW",
-          "url": "https://www.ms.now/opinion/democrats-trump-tarriffs-canada-china"
-        },
-        {
-          "publisher": "Zeihan on Geopolitics",
-          "url": "https://zeihan.com/america-is-rewriting-the-rules-of-global-trade/"
-        }
-      ],
-      "summary": "The Trump administration imposed about 8,600 tariffs on trading partners via formal review, while Democrats advance bills to limit executive authority citing 62% support for repeal and targeted duties on China.",
-      "timestamp": "2026-12-07T21:49:59Z"
-    },
-    {
       "ai": false,
       "articles": 5,
       "category": "business",
-      "extended_summary": "The tanker attacks near the Strait of Hormuz have expanded to areas outside the chokepoint and offshore Fujairah in the United Arab Emirates UAE, in what could be the next big threat to oil exports from the Gulf region. Thanks to its strategic position on the east coast of the UAE and outside the Strait of Hormuz, Fujairah has become the key export port for crude and fuels not only from the UAE but also from the entire Persian Gulf region. The area is key to the shuttle-shipments with which producers have been passing oil through Hormuz in recent months. Thanks to these shuttle shipments and ship-to-ship STS transfers in waters in the Gulf of Oman, Middle Eastern producers have materially raised their crude oil exports since August, bringing volumes to nearly pre-war levels on some days. But the recent attacks on tankers near Fujairah threaten to unravel the success",
-      "id": "international-business-2",
+      "extended_summary": "Attacks on tankers leaving the Gulf have become a near-daily event in the waters off Oman’s Musandam Peninsula, a rugged stretch of coast that has long served traders and smugglers moving goods across the Strait of Hormuz to Iran. An investigation by the Reuters news agency published on Friday found that attackers are using the cover of swarms of smugglers’ speedboats near the town of Khasab, Oman, to fire on ships or fix explosives to their hulls. The attacks target the southern exit route that the US Navy has been steering ships towards since a United States-Iran ceasefire collapsed in July. Iran does not usually claim attacks on ships in the strait. Its Islamic Revolutionary Guard Corps (IRGC) has instead reported that a string of tankers it describes as “violating” its rules had caught fire after hitting what it says are naval mines off Musandam. Here is what we know",
+      "id": "international-business-1",
       "micro_summary": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.69,
+      "score": 0.649,
       "sources": [
         {
           "publisher": "Bloomberg.com",
@@ -45,42 +18,15 @@
         },
         {
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
+          "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships"
         },
         {
-          "publisher": "Crude Oil Prices Today | OilPrice.com",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html"
+          "publisher": "TradeWinds News",
+          "url": "https://www.tradewindsnews.com/tankers/iranian-attacks-on-hormuz-shuttle-hub-threaten-to-shake-up-vlcc-market/2-1-2084832"
         }
       ],
-      "summary": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade. But the recent attacks on tankers near Fujairah threaten to unravel the success of the STS transfers and reduce Middle East oil supply once again.",
+      "summary": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade. Iran does not usually claim attacks on ships in the strait.",
       "timestamp": "2026-12-07T04:57:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "business",
-      "extended_summary": "Russia&rsquo;s LNG exporters have raised their shipments to Asia via the Northern Sea Route in the June-November window in 2026, as Yamal LNG hiked volumes by a third and Arctic LNG 2 shipments jumped 1.8 times, Russian business daily Kommersant reported on Friday, quoting ship-tracking data by Kpler.&nbsp; The LNG shipments to Asia via the Arctic for this year ended with Novatek&rsquo;s Yamal LNG boosting volumes by one third to 2.63 million tons, and the sanctioned Arctic LNG 2 raising shipments 1.8-fold to 1.54 million tons, according to the data. Going forward, shipments from Yamal LNG via transshipment in Kamchatka in Russia&rsquo;s Far East and the addition of LNG carriers could increase Yamal LNG seasonal shipments to the east to 5 million tons in 2027, analysts told Kommersant. Novatek&rsquo;s Yamal LNG must look to the east anyway, as the EU ban on Russian LNG imports extends to existing long-term contracts",
-      "id": "international-business-3",
-      "micro_summary": "How Ready Is Europe To Phase Out Russian LNG By January 2027?",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.581,
-      "sources": [
-        {
-          "publisher": "Forbes",
-          "url": "https://www.forbes.com/sites/marktemnycky/2026/12/06/how-ready-is-europe-to-phase-out-russian-lng-by-january-2027/"
-        },
-        {
-          "publisher": "Crude Oil Prices Today | OilPrice.com",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Ramps-Up-Arctic-LNG-Shipments-to-Asia-Ahead-of-EU-Ban.html"
-        },
-        {
-          "publisher": "Riviera Maritime Media",
-          "url": "https://www.rivieramm.com/news-content-hub/eu-remains-yamal-lngs-biggest-market-ahead-of-import-ban-90753"
-        }
-      ],
-      "summary": "How Ready Is Europe To Phase Out Russian LNG By January 2027? Novatek&rsquo;s Yamal LNG must look to the east anyway, as the EU ban on Russian LNG imports extends to existing long-term contracts on January 1, 2027.",
-      "timestamp": "2026-12-06T11:12:04Z"
     },
     {
       "ai": false,
@@ -91,7 +37,7 @@
       "micro_summary": "UK Foreign Office supports new world map which shows true size of Africa.",
       "publishers": 4,
       "scope": "international",
-      "score": 0.657,
+      "score": 0.64,
       "sources": [
         {
           "publisher": "The Independent",
@@ -102,77 +48,158 @@
           "url": "https://www.telegraph.co.uk/news/2026/12/06/foreign-office-adopts-new-map-that-shrinks-britain1/"
         },
         {
-          "publisher": "Daily Mail",
-          "url": "https://www.dailymail.com/news/article-16348895/Foreign-Office-map-shrinks-Britain-criticised-utter-fluff.html"
+          "publisher": "The San Diego Voice & Viewpoint",
+          "url": "https://sdvoice.info/who-mapped-africa-debunking-the-myth-that-europeans-alone-plotted-africa/"
         }
       ],
-      "summary": "UK Foreign Office supports new world map which shows true size of Africa. The Foreign Office has been criticised after adopting a new map of the world that shrinks Britain.",
+      "summary": "UK Foreign Office supports new world map which shows true size of Africa. The Equal Earth projection map shows Britain and the United States as smaller than on the Mercator map, while Africa remains unchanged as it straddles the equator.",
       "timestamp": "2026-12-07T12:56:00Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "President Donald Trump has threatened to withdraw American troops stationed across Europe, Asia and Africa and to cut all foreign aid to Ukraine if Democrats force a US government shutdown. The president made the threat in a post, stating that if Democrats force a shutdown, the US would be forced to move troops from Asia, Europe including Ukraine and NATO, Africa and other parts of the world, and would not be in a position to give further foreign aid including to Ukraine. The US government could shut down as soon as Saturday, December 12, if Republicans and Democrats in Congress do not pass funding legislation by midnight Friday. Republicans need at least seven Democrats in the Senate to overcome the 60-vote threshold. Democrats are pushing to stop funding the Iran war while Republicans propose increased defence spending. Trump also stated he would like $1.5 trillion for military investment.",
-      "id": "international-politics-1",
-      "micro_summary": "President Trump threatened to withdraw US troops from Europe and cut Ukraine aid if Democrats force a government shutdown.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.836,
-      "sources": [
-        {
-          "publisher": "Euronews.com",
-          "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
-        },
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
-        },
-        {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/us/news/2026/12/07/trump-threatens-to-pull-troops/"
-        }
-      ],
-      "summary": "President Trump warned he would pull American troops from Europe, Asia and Africa and cut foreign aid to Ukraine if Democrats force a US government shutdown, which could begin Saturday if Congress fails to pass funding legislation by Friday midnight.",
-      "timestamp": "2026-12-07T20:39:01Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "Ukrainian President Volodymyr Zelensky accused Washington of exerting undue pressure on Kyiv and falling for Vladimir Putin's \"bad acting\" regarding peace talks. He stated he does not consider Donald Trump a friend, saying \"No, I'm not sure he is,\" after Trump declared Putin his friend at a summit in China. Zelensky claimed the US administration consciously decided to push Ukraine more than Russia in negotiations because \"the Russians are stronger.\" He noted that Trump's envoys Jared Kushner and Steve Witkoff had described Putin as a \"grandmaster of politics\" and a \"humanitarian.\" US-Ukraine relations are at a low ebb over disputes regarding funding, weapons, intelligence sharing and internet support. Zelensky added that his wife is his real friend, stating \"In politics, I don't see real friends,\" while insisting ordinary Americans remain staunch supporters of Ukraine.",
-      "id": "international-politics-2",
-      "micro_summary": "Zelensky accuses US of pressuring Ukraine more than Russia and says Trump is not his friend.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.831,
-      "sources": [
-        {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/world-news/2026/12/07/zelensky-trump-is-not-my-friend/"
-        },
-        {
-          "publisher": "Chatham House",
-          "url": "https://www.chathamhouse.org/2026/12/ukraines-president-zelenskyy-urges-us-support-ukraine-and-not-be-afraid"
-        },
-        {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/london-zelenskiy-says-russia-wants-destroy-uks-financial-centre-2026-12-07/"
-        }
-      ],
-      "summary": "Ukrainian President Volodymyr Zelensky accused the US of exerting more pressure on Kyiv than Moscow in peace negotiations and stated Donald Trump is not his friend, while claiming Washington fell for Vladimir Putin's 'bad acting' on peace talks.",
-      "timestamp": "2026-12-07T17:00:00Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "A German court has sentenced a German-Iranian man known as “White Tiger” to nine and-a-half years in jail for murder and other crimes tied to an online campaign of cyber-grooming and virtual sexual abuse of children. Partially identified as Shahriar J, the defendant was found guilty on Monday of having driven a 13-year-old transgender youth living near the US city of Seattle to suicide in January 2022, an act the victim livestreamed. The verdict announced by the Hamburg Regional Court has not yet come into force and the defendant has appealed on a point of law, a statement by ⁠⁠the court said. “With today’s verdict, a defendant has been convicted of murder ⁠⁠in Germany for the first time, even though the victim was on a different continent from the defendant at the time of the crime,” the statement said. The ruling establishes a precedent that could be significant for other",
+      "extended_summary": "Funding for the federal government expires at midnight on Friday Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. With just days to go until funding for the federal government runs out absent an extension from Congress, President Donald Trump is threatening to punish America’s allies if Democrats in Congress don’t agree to give him a blank check for continuing the war he started against Iran 10 months ago. Raging on Truth Social, Trump said the United States would be “forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World” if Democrats “force a shutdown” by refusing to vote to extend government funding before a short-term extension passed by Congress before the midterm elections expires on Frioday. He added that the U.S. would “not be in a position to give any further",
+      "id": "international-politics-1",
+      "micro_summary": "Donald Trump threatens to cut military aid to Ukraine if US government shuts down.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.854,
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ukraine-nato-iran-war-democrats-government-shutdown-b3098484.html"
+        }
+      ],
+      "summary": "Donald Trump threatens to cut military aid to Ukraine if US government shuts down. He added that the U.S. would “not be in a position to give any further Foreign Aid, including to Ukraine” in the event of a shutdown.",
+      "timestamp": "2026-12-08T02:09:35Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Media tycoon Vincent Bolloré was attacked by a man who called him ‘thief’ at Paris court Hans van Leeuwen is the Telegraph's International Economics Editor. He joined the Telegraph in 2025 after almost three decades working as a journalist and political adviser in London, Sydney, Canberra and Hanoi. He can be reached at hans.vanleeuwen@telegraph.co.uk A French billionaire backer of Marine Le Pen was slapped in the face by a protester on Monday as he entered court to face corruption charges. Vincent Bolloré, the media tycoon who is the biggest shareholder in broadcaster Canal+, was at the Paris court for a two-week trial on charges of bribing a foreign public official and complicity in breach of trust. On entering court, Mr Bolloré was attacked by the protester, later identified as Michel Bosio, who then shouted: “You are a thief! You stole from Michel Rocard!” Two police officers then escorted Mr Bosio",
+      "id": "international-politics-2",
+      "micro_summary": "Billionaire Le Pen backer slapped by protester on first day of corruption trial.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.799,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/business/2026/12/07/billionaire-le-pen-backer-slapped-by-protester-corruption/"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/africa/french-billionaire-vincent-bollore-stands-trial-corruption-charges-2026-12-07/"
+        },
+        {
+          "publisher": "Le Monde.fr",
+          "url": "https://www.lemonde.fr/en/france/article/2026/12/07/man-slaps-billionaire-bollore-before-corruption-trial_6797518_7.html"
+        }
+      ],
+      "summary": "Billionaire Le Pen backer slapped by protester on first day of corruption trial.",
+      "timestamp": "2026-12-07T15:55:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Opposition leader Gadi Eisenkot says he is ready to form the next Israeli government, putting him a step closer to replacing Benjamin Netanyahu as prime minister. The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiating with other parties to broaden his coalition. Eisenkot's declaration, hours before a deadline to gather the necessary support was due to expire, puts him on a path to forming a minority government. To become prime minister, Eisenkot needs a simple majority in a vote in the Israeli parliament, with Israeli media reporting this will not happen earlier than Thursday. Netanyahu's party urged MPs to reject his minority government. Winning this vote - which must be held by next Sunday - would require the support of Israel's Arab parties or several of the far-right or ultra-Orthodox parties that have previously supported Netanyahu. This does not necessarily mean",
       "id": "international-politics-3",
+      "micro_summary": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.796,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6z9d0gqe2pno"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics"
+        }
+      ],
+      "summary": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges. Opposition leader Gadi Eisenkot says he is ready to form the next Israeli government, putting him a step closer to replacing Benjamin Netanyahu as prime minister.",
+      "timestamp": "2026-12-07T18:06:26Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "See more of our coverage in your search results. A shaken Brooklyn mom Sunday described to The Post how a routine trip to the mall turned into a nightmare when a cowardly brute suddenly smacked her 1-year-old daughter before walking off with a smirk. The 30-year-old mother, who asked not to be identified, recalled how she was with her tot at the Kings Plaza Shopping Center in Mill Basin in the borough around 1:30 p.m. Saturday when the tiny girl waddled up to a man sitting on a public couch looking at his phone. The cruel man then smacked the toddler in the face and sent her flying to the ground, her mom said. “I was sitting there normally, where you go to relax. And [the baby], like any child, like all kids, was running around over there,‘’ the mom said in Spanish. “He hit her, and he left,‘’ the",
+      "id": "international-politics-4",
+      "micro_summary": "Man caught on camera randomly slapping a baby girl to the ground.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.786,
+      "sources": [
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/bulletin/news/kings-plaza-shopping-center-baby-b3098136.html"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/new-york-child-punched-mall-manhunt"
+        },
+        {
+          "publisher": "New York Post",
+          "url": "https://nypost.com/2026/12/06/us-news/nyc-mom-describes-moment-brute-attacked-her-1-year-old-at-the-mall/"
+        }
+      ],
+      "summary": "Man caught on camera randomly slapping a baby girl to the ground.",
+      "timestamp": "2026-12-07T15:15:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "Jessica Lancini, a 44-year-old former psychiatrist serving 30 years for the 2019 fatal stabbing of her ex-husband, escaped from the high-tech Haren prison near Brussels on Sunday. During an unsupervised visit with her partner and two daughters, Lancini swapped clothes and places with her 15-year-old eldest daughter, then walked out with other family members while leaving her daughter behind. The teenager is now being questioned. Lancini remains on the run and faces up to three years in prison for escape, an offence added to the Belgian penal code this year. Her appeal against the murder conviction was rejected last week. Her mother, Élisabeth Simaz, received a 14-year sentence for manslaughter for luring the victim. A prison staff union claimed the escape resulted from understaffing and excessive automation, and the Justice Ministry has ordered an investigation.",
+      "id": "international-science-1",
+      "micro_summary": "Jessica Lancini escaped from Belgian prison after swapping clothes with her 15-year-old daughter.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.862,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw23j99l87y8o"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
+        }
+      ],
+      "summary": "Jessica Lancini, serving 30 years for murder, escaped from a Belgian prison near Brussels by swapping clothes with her 15-year-old daughter during an unsupervised visit. The daughter was left behind and questioned; Lancini remains at large.",
+      "timestamp": "2026-12-08T03:40:21Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "Warning: This article contains details some readers may find distressing A German court has sentenced a 22-year-old man to nine and a half years in prison for murder and other crimes tied to an online campaign of cyber-grooming and virtual sexual abuse of children in countries including the UK. The German-Iranian national operating online as “White Tiger” faced charges involving more than 30 children and teenagers in countries including Britain, Canada and the US, the German news agency dpa reported. The Hamburg Regional Court said in a statement that it convicted him of murder, attempted murder, aggravated rape, rape, dangerous bodily harm and child sexual abuse without physical contact. Prosecutors had sought ten years in prison, the maximum possible penalty because the crimes occurred between 2021 and 2023 when the suspect was “predominantly” a minor, the court statement said. However, the court reserved the right to order preventive detention after",
+      "id": "international-science-2",
       "micro_summary": "Key member of sadistic online network sentenced for murder in cyber grooming case.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.82,
+      "score": 0.661,
       "sources": [
         {
           "publisher": "Sky News",
@@ -183,8 +210,8 @@
           "url": "https://www.bbc.com/news/articles/cjx2rvdd3w3yo"
         },
         {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case"
+          "publisher": "ITVX",
+          "url": "https://www.itv.com/news/2026-12-07/man-jailed-in-germany-for-online-child-abuse-in-uk-and-other-countries"
         }
       ],
       "summary": "Key member of sadistic online network sentenced for murder in cyber grooming case.",
@@ -193,283 +220,121 @@
     {
       "ai": false,
       "articles": 5,
-      "category": "politics",
-      "extended_summary": "TikTok settlement reached earlier this year after social media giant was accused of violating children’s online safety protections Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. The Trump administration took $300 million from a TikTok legal settlement to fund President Donald Trump’s White House ballroom, his 250-foot arch, and other passion projects in Washington, D.C., according to reports. In August, the Justice Department reached a $400 million settlement with the social media giant following a lawsuit that accused the company of violating children’s online safety protections. TikTok paid the government $300 million up front in the “unusual” arrangement, and the administration funneled the money into Trump’s passion projects that included the $600 million White House ballroom and the 250-foot “triumphal” arch, according toThe New York Times and The Washington Post. The money was directed into an Interior Department account, which",
-      "id": "international-politics-4",
-      "micro_summary": "Trump took $300M TikTok settlement to fund his 250-foot arch and ballroom: reports.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.816,
-      "sources": [
-        {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-tiktok-settlement-ballroom-dc-projects-b3098041.html"
-        },
-        {
-          "publisher": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/"
-        },
-        {
-          "publisher": "Vox",
-          "url": "https://www.vox.com/politics/513531/trump-tiktok-ballroom-arch-dc-construction"
-        }
-      ],
-      "summary": "Trump took $300M TikTok settlement to fund his 250-foot arch and ballroom: reports.",
-      "timestamp": "2026-12-07T13:56:00Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "science",
-      "extended_summary": "Jessica Lancini, a 44-year-old former psychiatrist serving 30 years for the 2019 murder of her ex-husband, escaped from the Haren prison near Brussels on Sunday by swapping clothes and places with her 15-year-old daughter during an unsupervised family visit. The pair looked very similar, and the swap was meticulously planned, allowing Lancini to walk out with other family members while leaving her daughter behind. The teenager is now being questioned. Lancini remains on the run and faces up to three years in prison for escape, an offence added to the Belgian penal code this year. Her appeal against the murder conviction was rejected last week. Her mother, Élisabeth Simaz, was also convicted for luring the victim and received a 14-year sentence for manslaughter. A prison staff union claimed the escape resulted from understaffing and excessive automation, and the Justice Ministry has ordered an investigation.",
-      "id": "international-science-1",
-      "micro_summary": "Convicted murderer Jessica Lancini escaped a Belgian prison by swapping clothes with her 15-year-old daughter.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.865,
-      "sources": [
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw23j99l87y8o"
-        },
-        {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/world/mother-swaps-with-15-year-old-daughter-belgian-prison-escape-media-reports-2026-12-07/"
-        }
-      ],
-      "summary": "Jessica Lancini, serving 30 years for murder, escaped from a prison near Brussels on Sunday by swapping clothes with her 15-year-old daughter during an unsupervised visit, walking out while leaving her daughter behind. She remains at large.",
-      "timestamp": "2026-12-07T20:25:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "science",
-      "extended_summary": "NATO Secretary-General Mark Rutte said Monday the alliance was taking seriously the risks posed by advances in artificial intelligence to the security of encryption systems. U.S. security agencies last week called for rapid upgrades to encryption systems after artificial intelligence companies shared discoveries that could weaken the cryptographic protocols underpinning them. \"As NATO, for us of course AI is everywhere and it is crucial and we have to stay ahead of it,\" Rutte told a group of journalists, including from AFP. \"We take this very seriously,\" he added. While cybersecurity was already top of mind, the recent warnings gave the alliance \"extra impetus to make sure that we stay ahead\", he said. Encryption scrambles data so that only the intended recipient can read it. Its most complex methods underpin crucial privacy technologies in online banking, messaging apps and more.",
-      "id": "international-science-2",
-      "micro_summary": "AI could break Nato’s encryption sooner than feared, chief warns.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.775,
-      "sources": [
-        {
-          "publisher": "Financial Times",
-          "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1"
-        },
-        {
-          "publisher": "Daily Sabah",
-          "url": "https://www.dailysabah.com/world/nato-takes-ai-threat-to-encryption-systems-seriously-rutte/news"
-        },
-        {
-          "publisher": "Resilience Media",
-          "url": "https://resiliencemedia.co/an-interview-with-pierre-vandier-natos-top-technology-commander-on-palantir-grey-zone-threats-and-china/"
-        }
-      ],
-      "summary": "AI could break Nato’s encryption sooner than feared, chief warns. The war in Ukraine, growing grey zone attacks, the threat of conflict expanding, and the rapidly evolving role of technology are spurring a moment of reckoning at NATO.",
-      "timestamp": "2026-12-07T16:00:14Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "science",
-      "extended_summary": "Blaise Metreweli, Chief of MI6, reportedly told a private security source that her primary concern was the growth of the far right rather than Russia or Islamist terrorism. This contrasts with MI5's October 2024 statement that Islamist extremism constitutes 75 per cent of its counter-terrorism caseload. The far right falls under MI5's domestic remit, while MI6 addresses foreign threats. Metreweli subsequently addressed the Doha Forum in Qatar, where she made no reference to the far right, instead quoting Sufi mystic Rumi and describing the Middle East as a second home. Critics questioned the choice of Qatar as a venue given its hosting of Hamas, Muslim Brotherhood and Taliban figures. The episode prompted debate over whether the serving MI6 Chief should make high-profile public interventions.",
-      "id": "international-science-3",
-      "micro_summary": "MI6 Chief Blaise Metreweli reportedly identified far-right growth as her top security concern, not Islamist terrorism.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.73,
-      "sources": [
-        {
-          "publisher": "The Spectator",
-          "url": "https://spectator.com/article/the-problem-with-mi6s-public-appearances/"
-        },
-        {
-          "publisher": "The Times",
-          "url": "https://www.thetimes.com/comment/columnists/article/secret-service-soft-islamism-76fkh8z0s"
-        },
-        {
-          "publisher": "UnHerd",
-          "url": "https://unherd.com/newsroom/why-is-mi6-so-afraid-of-the-far-right/"
-        }
-      ],
-      "summary": "MI6 Chief Blaise Metreweli reportedly told a private source that the far right, not Russia or Islamist terrorism, was her greatest concern, though her subsequent Doha Forum speech omitted the topic amid criticism of the Qatar venue.",
-      "timestamp": "2026-12-07T11:05:41Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "science",
-      "extended_summary": "Russian drone attacks across Kyiv and the surrounding region killed at least eight people and damaged Germany's embassy in the Ukrainian capital. In response, Germany is preparing to expand its military support by providing Ukraine with targeting intelligence for strikes against military targets deep inside Russia. The Federal Intelligence Service (BND) has established a specialized targeting unit with more than a dozen positions and plans to deploy intelligence personnel to Ukraine to work alongside local drone and cyber units. This marks a shift from previous assistance, which was limited to Russian military targets inside Ukraine. The expansion follows new intelligence legislation set to take effect January 1, granting German intelligence services greater powers to conduct covert operations abroad and combat espionage, terrorism, and sabotage. BND President Martin Jaeger has warned that Russia is waging a \"shadow war\" against Germany, while the Kremlin stated that direct German involvement in targeting sites inside Russia would give the matter particular significance.",
-      "id": "international-science-4",
-      "micro_summary": "At least eight died in Kyiv drone attacks as Germany prepares to help Ukraine strike targets inside Russia.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.701,
-      "sources": [
-        {
-          "publisher": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/"
-        },
-        {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/germany-ukraine-russia-spy-intelligence-unit-b3097951.html"
-        },
-        {
-          "publisher": "Fox News",
-          "url": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it"
-        }
-      ],
-      "summary": "Russian drone attacks killed at least eight people in Kyiv and damaged Germany's embassy, as Berlin prepares to share targeting intelligence for strikes inside Russia under new legislation effective January 1, expanding beyond previous support limited to targets within Ukraine.",
-      "timestamp": "2026-12-07T09:52:28Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
       "category": "sports",
-      "extended_summary": "Melbourne City vice-chairman Simon Pearce will be investigated by English soccer's Independent Football Regulator after being named 860 times in a probe into Manchester City. A three-man panel found the Sydney-based official \"lied consistently and repeatedly\" and was \"a wholly unreliable witness,\" describing him as the \"principal guiding hand\" behind a disguised funding scheme using \"sham\" commercial deals. The alleged £900 million ($1.8 billion) scheme artificially inflated revenue from 2009 to 2018 to circumvent fair-play rules. The regulator commenced formal suitability assessments, and if Pearce is banned from operating in England, it would be embarrassing for the Australian Professional Leagues and Melbourne City. Manchester City has denied any wrongdoing, with an appeal set to be heard shortly.",
+      "extended_summary": "Mal Meninga has avoided the sack after being charged with drink driving. (Getty Images: Paul Kane) Mal Meninga has been spared the humiliation of having his contract torn up before Perth's first NRL game after the Bears coach failed a roadside breath test last weekend. The Bears announced on Tuesday Meninga had been slapped with a $40,000 fine by the club for the \"negative impact\" of his off-field indiscretion. The 66-year-old was pulled over by WA Police on Saturday and recorded a roadside reading of 0.081. \"It was a gross error of judgment and one that I deeply regret,\" Meninga said in a statement. Meninga will coach Perth for their first two seasons in the NRL. (Supplied: Perth Bears) \"I take full responsibility for my actions and accept the sanction imposed on me by the club.\" Meninga is yet to appear before court while the NRL, which owns the Bears,",
       "id": "international-sports-1",
-      "micro_summary": "Simon Pearce named 860 times in Manchester City probe faces investigation by English soccer's Independent Football Regulator.",
+      "micro_summary": "Perth Bears announce sanction for Mal Meninga.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.875,
+      "score": 0.881,
       "sources": [
         {
           "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-08/australian-official-simon-pearce-named-in-manchester-city-report/107472900"
+          "url": "https://www.abc.net.au/news/2026-12-08/perth-bears-mal-meninga-coach-drink-driving/107475584"
         },
         {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com.au/football/story/_/id/50712517/roberto-mancini-man-city-premier-league"
+          "publisher": "The West Australian",
+          "url": "https://thewest.com.au/sport/rugby-league/mal-meninga-spared-the-axe-fined-by-perth-bears-after-nrl-legend-was-charged-with-drink-driving-on-weekend-c-23268755"
         },
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/football/blog/2026/dec/08/verdict-on-man-city-director-simon-pearce-raises-big-questions-for-australian-football"
+          "publisher": "Fox Sports",
+          "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/bears-coach-mal-meninga-drink-driving/1utpf0rseshbi1cee08lhbqzjg"
         }
       ],
-      "summary": "Melbourne City vice-chairman Simon Pearce will be investigated by English soccer's Independent Football Regulator after being named 860 times in a Manchester City financial probe where a panel found he lied consistently and repeatedly.",
-      "timestamp": "2026-12-07T21:18:40Z"
+      "summary": "Perth Bears announce sanction for Mal Meninga. Mal Meninga has survived as Perth Bears coach, with the club fining the NRL legend $40,000 after he was charged with drink-driving at the weekend.",
+      "timestamp": "2026-12-08T05:18:07Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "The 2026-27 bowl season is here and is longer than ever. The first bowl game kicks off on Dec. 15 and the national championship game is on Jan. 25. Here's every matchup after the 2026 regular season. Kennesaw State (6-6) vs. Tulsa (7-5) North Texas (8-5) vs. Buffalo (9-4) Fresno State (6-6) vs. South Alabama (7-5) UConn (7-5) vs. Florida Atlantic (8-4) No. 9 Indiana (11-2) at No. 8 BYU (10-2) No. 11 Iowa (10-2) at No. 6 Tennessee (10-2) No. 12 Boise State (11-2) at No. 5 Texas (10-3) No. 10 Texas Tech (11-2) at No. 7 Miami (11-2) Appalachian State (7-5) vs. Middle Tennessee (7-5) Western Michigan (8-4) vs. Texas State (7-5) Delaware (6-6) vs. Miami (OH) (8-4) Georgia Southern (9-4) vs. Toledo (11-2) Washington (8-4) vs. Arizona State (6-6) Louisiana (9-3) vs. Jacksonville State (10-3) Air Force (9-3) vs. UTSA (11-2) Oregon State (7-5) vs. Stanford (7-5)",
+      "extended_summary": "The Cowboys were just the opponent the Seahawks needed to get right. They smoked Dallas, scoring on their first five possessions and seven of eight for the game to win easily, 36-10. The Seahawks moved to 7-5 in a much-needed win to keep pace for the final wild-card spot. The Cowboys fell to 5-8 and extinguished any slim hope of winning the NFC East. The reigning Offensive Player of the Year, Jaxon Smith-Njigba, caught only two passes for 32 yards, his lowest production of the season, but the Seahawks rushed for 208 yards. The Seahawks had 56 total plays, 336 yards and one punt. Tight end AJ Barner scored twice on 1-yard sneaks from under center, and Zach Charbonnet scored twice on runs of 2 yards. Jason Myers kicked field goals of 19, 36 and 42, but he did miss an extra point. Charbonnet ran for 111 yards on 23",
       "id": "international-sports-2",
-      "micro_summary": "2026-27 college football bowl schedule: Games, dates, times and matchups for every bowl game.",
+      "micro_summary": "Monday Night Football: Seahawks embarrass Cowboys 36-10.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.854,
+      "score": 0.873,
       "sources": [
         {
-          "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/article/college-football-2026-27-bowl-schedule-games-dates-times-and-matchups-for-every-bowl-game-194925130.html"
+          "publisher": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-seahawks-embarrass-cowboys-36-10"
+        },
+        {
+          "publisher": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261207_DAL@SEA/"
+        },
+        {
+          "publisher": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+          "url": "https://www.dallascowboys.com/news/don-t-forget-these-5-no-td-on-dallas-2nd-drive"
+        }
+      ],
+      "summary": "Monday Night Football: Seahawks embarrass Cowboys 36-10. SEATTLE (AP) Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seattle Seahawks routed the Dallas Cowboys 36-10 on Monday night.",
+      "timestamp": "2026-12-08T04:12:35Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Alabama head football coach Kalen DeBoer said Monday he has no interest in leaving the University of Alabama, amid reports linking him to Michigan’s coaching vacancy. “I have no interest in leaving the University of Alabama for any other job. I’ve not had any conversations with other schools and remain fully committed to being the head coach of the Crimson Tide,” DeBoer said in a statement. “As I’ve said before, my family and I are very happy in Tuscaloosa and are grateful for the support we have from President Mohler, Greg Byrne and the Board of Trustees. Since our last game, the focus has been entirely on identifying ways to improve our program and position Alabama and our student-athletes for long-term success.” &gt;&gt; YOUR NEIGHBORHOOD: Community coverage from WVTM 13 On Sunday, Dec. 6, the University of Michigan fired head football coach Kyle Whittingham following a 6-6 season. Reports indicate",
+      "id": "international-sports-3",
+      "micro_summary": "How Michigan's pursuit of Alabama's Kalen DeBoer fell apart and what it means for all parties moving forward.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.856,
+      "sources": [
+        {
+          "publisher": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/michigan-coaching-job-pursuit-of-kalen-deboer-fell-apart-why/"
         },
         {
           "publisher": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions"
+          "url": "https://www.espn.com/college-football/story/_/id/50717546/kalen-deboer-confirms-staying-alabama"
         },
         {
-          "publisher": "College Football Playoff",
-          "url": "https://collegefootballplayoff.com/news/2026/12/3/pick-your-path"
+          "publisher": "WVTM Channel 13",
+          "url": "https://www.wvtm13.com/article/alabama-head-coach-kalen-deboer-future-michigan/74631186"
         }
       ],
-      "summary": "2026-27 college football bowl schedule: Games, dates, times and matchups for every bowl game. The first bowl game kicks off on Dec.",
-      "timestamp": "2026-12-07T19:49:25Z"
+      "summary": "How Michigan's pursuit of Alabama's Kalen DeBoer fell apart and what it means for all parties moving forward.",
+      "timestamp": "2026-12-08T03:18:00Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "sports",
       "extended_summary": "The FA Cup has been contested since the 1871-72 season Manchester United have been drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties. The tie will see United boss Mauricio Pochettino return to Stamford Bridge for the first time since leaving Chelsea in May 2024. Holders Manchester City have been handed a tricky away trip to League Two outfit Exeter City, while record 14-time winners Arsenal head to third-tier Bradford City. Nottingham Forest host Liverpool and Championship side Blackburn Rovers will face Newcastle United at Ewood Park, with Tottenham drawn away to League One side Mansfield Town. Non-league Barrow, seventh in the National League, were handed an away tie against 1987 FA Cup winners Coventry City. Seventh-tier Guiseley will head to Crewe Alexandra if they overcome Notts County in their second-round tie on Monday evening. Sunderland will host North East",
-      "id": "international-sports-3",
-      "micro_summary": "Man Utd drawn away to Chelsea in FA Cup third round.",
+      "id": "international-sports-4",
+      "micro_summary": "Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.851,
+      "score": 0.843,
       "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea"
+        },
         {
           "publisher": "BBC",
           "url": "https://www.bbc.com/sport/football/articles/cm792j5y2vdvo"
-        },
-        {
-          "publisher": "Sheffield United FC",
-          "url": "https://www.sufc.co.uk/news/2026/december/07/cup-draw/"
         },
         {
           "publisher": "Arsenal.com",
           "url": "https://www.arsenal.com/news/arsenal-to-play-bradford-city-in-fa-cup-third-round-anL624x6gJcm"
         }
       ],
-      "summary": "Man Utd drawn away to Chelsea in FA Cup third round.",
-      "timestamp": "2026-12-07T19:26:12Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Former South Africa international footballer Thando Mngomeni has been found murdered in Johannesburg, local police said on Monday. Mngomeni, 43, was found naked with stab wounds along a street in the city on Monday afternoon, police added, hours after he reportedly left his home on Sunday night to visit a friend and failed to return. His wife is said to have raised the alarm after being unable to reach him, according to local media reports. Police confirmed they were investigating a murder case but no arrests have been made. South Africa has one of the highest murder rates in the world, with about 60 murders reported a day according to the latest crime statistics. Mngomeni, a former midfielder for Bafana Bafana, South Africa's national team, also played for local clubs including Mamelodi Sundowns and Bidvest Wits. Police, in a statement released on Monday, said \"investigations are ongoing to establish the",
-      "id": "international-sports-4",
-      "micro_summary": "Former South African football star found murdered in Johannesburg.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.846,
-      "sources": [
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckg5r44qr111o"
-        },
-        {
-          "publisher": "eNCA",
-          "url": "https://www.enca.com/news/former-bafana-bafana-player-identified-after-body-discovery-malibongwe-drive"
-        },
-        {
-          "publisher": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-07-former-soccer-star-thando-mngomeni-found-dead-stabbed-at-roadside/"
-        }
-      ],
-      "summary": "Former South African football star found murdered in Johannesburg. Former South Africa international footballer Thando Mngomeni has been found murdered in Johannesburg, local police said on Monday.",
-      "timestamp": "2026-12-07T17:16:57Z"
+      "summary": "Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw.",
+      "timestamp": "2026-12-07T23:58:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "Liang Jie Cai, a 42-year-old Chinese chef and Brooklyn resident, died Friday from blunt force injuries to the head sustained during an attack on a northbound D train on November 25 around 9:20 p.m. Police say three juveniles—a 12-year-old boy now 13, a 17-year-old boy, and a 15-year-old girl—approached him, punched and kicked him, causing him to fall. Surveillance video shows one suspect stomping on his head on the platform at Fort Hamilton Parkway. He was hospitalized for over a week, left paralyzed, and died after being declared brain dead. The 17-year-old faces second-degree murder, manslaughter and assault charges in adult court. The 13-year-old faces two counts of second-degree murder under two legal theories plus manslaughter. The 15-year-old girl's charges were reduced to attempted assault, theft of services and menacing. Prosecutors have not ruled out hate crime charges. Thousands protested across the Brooklyn Bridge demanding justice and accountability for attacks against Asian Americans.",
-      "id": "international-tragedies-1",
-      "micro_summary": "A 42-year-old chef died after a subway beating by three teens; two boys face second-degree murder charges.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.851,
-      "sources": [
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cj5y175vxe9ko"
-        },
-        {
-          "publisher": "CNN",
-          "url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know"
-        },
-        {
-          "publisher": "The Brooklyn District Attorney's Office",
-          "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
-        }
-      ],
-      "summary": "Liang Jie Cai, a 42-year-old Brooklyn chef, died Friday from injuries sustained in a November 25 subway attack by three juveniles. A 17-year-old and a 13-year-old face second-degree murder charges, while a 15-year-old girl faces reduced charges.",
-      "timestamp": "2026-12-07T19:03:43Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "Torrential rain and strong winds have flooded or damaged more than 100,000 tents sheltering displaced Palestinians in Gaza in the past week, local authorities said, declaring over 1,000 displacement sites disaster areas. The inundation of around 103,600 tents has so far affected more than 220,000 people across the territory, they added. The Palestinian Ministry of Local Government called on governments and international organisations worldwide to open humanitarian corridors to allow in heavy machinery, water pumps and fuel, and urged rapid delivery of mobile homes, prefabricated shelters ‌and construction materials. Reuters footage showed ⁠displaced Palestinians reinforcing their tents with sand and others tightening ropes, as strong winds shook the worn-out shelters. Repeatedly moved around the enclave, many tents have weakened after being dismantled and reassembled multiple times. \"Displaced people in the Gaza Strip are facing death beneath the rain, and the world must assume its humanitarian and legal responsibilities before it",
+      "extended_summary": "Heavy rain and strong winds flooded or damaged 103,600 tents sheltering displaced Palestinians in Gaza, affecting more than 220,000 people and prompting authorities to declare over 1,000 displacement sites disaster areas. Six hours after giving birth to her fourth child, a 20-year-old mother returned to her tent at the al-Mina displacement camp in Gaza City to find it submerged in rainwater, with mattresses soaked and her three other children wet and freezing. The family had nowhere dry to sleep and sought refuge in a neighbor's tent that offered only slightly better protection. The mother, who had more than 10 stitches from childbirth and severe back pain, expressed fear that her four-day-old son would become ill from the cold. The UN migration agency had previously warned of deaths from hypothermia after a nine-month-old baby died from cold. More than two million people remain confined to roughly a third of the enclave in tents and damaged buildings.",
       "id": "international-tragedies-2",
-      "micro_summary": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians.",
+      "micro_summary": "Torrential rain flooded 103,600 tents in Gaza, affecting 220,000 people including a mother six hours after giving birth.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.781,
+      "score": 0.746,
       "sources": [
         {
           "publisher": "The Guardian",
@@ -484,23 +349,81 @@
           "url": "https://www.rte.ie/news/2026/1207/1601989-gaza-flooding/"
         }
       ],
-      "summary": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians.",
-      "timestamp": "2026-12-07T18:27:00Z"
+      "summary": "Heavy rain flooded over 100,000 tents in Gaza, affecting more than 220,000 displaced people. A 20-year-old mother returned to her flooded tent six hours after giving birth to find her family's belongings soaked and nowhere dry to sleep.",
+      "timestamp": "2026-12-07T18:07:00Z"
     },
     {
-      "ai": true,
-      "articles": 6,
-      "category": "entertainment",
-      "extended_summary": "The Bombay High Court has continued interim protection for Bollywood actor Imran Khan, a 43-year-old US citizen and OCI cardholder, preventing authorities from acting on a Leave India notice issued after his alleged participation in a Mumbai protest against Chief Election Commissioner Gyanesh Kumar regarding the Special Intensive Revision of electoral rolls. A division bench comprising Chief Justice Mahesh Tripathi and Justice Advait Sethna directed the Maharashtra government to submit an affidavit detailing the status of the investigation into the FIR registered against Khan. The court questioned whether investigators had established his specific complicity and criminal intent, stating there must be evidence he instigated a serious offense. The Centre defended the notice as lawful and independent of the state police probe. The matter will be heard again after the Christmas vacation.",
-      "id": "national-entertainment-1",
-      "micro_summary": "Bombay High Court shields 43-year-old actor Imran Khan from Leave India notice pending probe review.",
-      "publishers": 6,
-      "scope": "national",
-      "score": 0.827,
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "The search for the long-missing Malaysia Airlines plane MH370 has resumed, the Malaysian government has said, as families of victims expressed hope that one of aviation's greatest mysteries would finally be solved. Numerous attempts to find MH370 have been unsuccessful. The current search, led by exploration firm Ocean Infinity, resumed on Sunday in the southern Indian Ocean. Flight MH370, a Boeing 777, was carrying 239 people when it disappeared in 2014 while travelling from Kuala Lumpur to Beijing, sparking the largest search in aviation history. \"We remain hopeful that this renewed search effort will bring us closer to the answers we have all been waiting for,\" the families said on Saturday. On Monday, Malaysia's transport ministry secretary-general Jana Santhiran Muniayan said the search would take place in several stages, and would last about 60 days in total, according to state news agency Bernama. Earlier this year, Malaysia agreed to give",
+      "id": "international-tragedies-3",
+      "micro_summary": "Search for missing Malaysia Airlines Flight MH370 resumes.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.73,
       "sources": [
         {
-          "publisher": "News On AIR",
-          "url": "https://newsonair.gov.in/bombay-hc-extends-interim-relief-to-actor-imran-khan-in-leave-india-notice-case/"
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmz9d05ypvzqo"
+        },
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/search-for-malaysia-airlines-flight-mh370-resumes-12-years-after-disappearance-13621082"
+        }
+      ],
+      "summary": "Search for missing Malaysia Airlines Flight MH370 resumes. The search for missing Malaysia Airlines Flight MH370 has resumed, families of the victims say, bringing new hope that the mystery shrouding its disappearance may be solved after more than a decade.",
+      "timestamp": "2026-12-07T17:31:40Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "",
+      "id": "international-tragedies-4",
+      "micro_summary": "",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.726,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/pilot-who-dropped-leaflets-havana-apparently-florida-everglades-after-crash-2026-12-07/"
+        }
+      ],
+      "summary": "",
+      "timestamp": "2026-12-07T23:53:41Z"
+    },
+    {
+      "ai": false,
+      "articles": 8,
+      "category": "entertainment",
+      "extended_summary": "The Bombay High Court has continued to protect Bollywood actor Imran Khan, a US citizen and Overseas Citizen of India (OCI) cardholder, from a government notice directing him to leave India. The court has questioned the investigation into his alleged role in a protest against Chief Election Commissioner Gyanesh Kumar and asked Maharashtra authorities to explain the progress of the case. On Monday, December 7, a division bench comprising Chief Justice Mahesh Tripathi and Justice Advait Sethna directed the Maharashtra government to submit an affidavit detailing the status of the investigation into the First Information Report (FIR) registered against the 43-year-old actor. Khan is challenging the 'Leave India' notice issued after he participated in a protest in Mumbai last month over the Special Intensive Revision (SIR) of electoral rolls. The court continued its interim protection, keeping the notice in abeyance. This means the notice cannot currently be acted upon while",
+      "id": "national-entertainment-1",
+      "micro_summary": "Apology not enough, Imran Khan should be asked to leave India: BJP.",
+      "publishers": 7,
+      "scope": "national",
+      "score": 0.894,
+      "sources": [
+        {
+          "publisher": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/08/apology-not-enough-imran-khan-should-be-asked-to-leave-india-bjp"
+        },
+        {
+          "publisher": "Vartha Bharati",
+          "url": "https://english.varthabharati.in/india/bjp-leader-demands-actor-imran-khan-leave-india-says-apology-insufficient-2296853"
         },
         {
           "publisher": "NDTV",
@@ -517,26 +440,26 @@
         {
           "publisher": "Law Trend",
           "url": "https://lawtrend.in/bombay-high-court-extends-protection-to-imran-khan-against-leave-india-notice-after-actor-files-apology/"
-        },
-        {
-          "publisher": "India Weekly",
-          "url": "https://www.indiaweekly.biz/imran-khan-leave-india-notice-bombay-high-court/"
         }
       ],
-      "summary": "The Bombay High Court continued interim protection for Bollywood actor Imran Khan against a Leave India notice, directing Maharashtra to file an affidavit on the FIR probe into his alleged protest role, with the case resuming after Christmas.",
-      "timestamp": "2026-12-07T18:24:26Z"
+      "summary": "Apology not enough, Imran Khan should be asked to leave India: BJP.",
+      "timestamp": "2026-12-08T05:29:36Z"
     },
     {
       "ai": true,
       "articles": 3,
       "category": "entertainment",
-      "extended_summary": "Zee Music Company concluded 2026 with more than 400 releases across independent and film music, expanding its catalogue across over 12 Indian languages while six songs crossed one billion YouTube views. The label strengthened partnerships with independent artists including Adnan Sami, QARAN, Noor Chahal, Mitta Ror, Ishani Dave, Regho B, Meet Bros, Amit Gupta and Deep Money, releasing tracks such as Lipstick, Ishq Tamasha, Qinniya Soni and Mere Wargi. Regional collaborations included Bhojpuri performers Pawan Singh, Khesari Lal Yadav and Ritesh Pandey, Haryanvi artists Khasa Aala Chahar and Bintu Pabra, and composer duo Ajay-Atul. Marathi film projects included Phulwara, Bandhu, Bol Bol Rani and Tambadachi Manjula. Zee Music South expanded across Telugu, Tamil, Malayalam and Kannada markets while strengthening global distribution networks.",
+      "extended_summary": "Zee Music Company concluded 2026 with more than 400 releases spanning independent and film music across over 12 Indian languages. Six of its music videos crossed one billion views on YouTube. The label strengthened its artist-first strategy through collaborations with independent musicians including Adnan Sami, QARAN, Noor Chahal, Mitta Ror, Ishani Dave, Regho B, Meet Bros, Amit Gupta and Deep Money, releasing tracks such as Lipstick, Ishq Tamasha, Qinniya Soni and Mere Wargi. Regional partnerships expanded with Bhojpuri artists Pawan Singh, Khesari Lal Yadav and Ritesh Pandey; Haryanvi performers Khasa Aala Chahar and Bintu Pabra; composer duo Ajay-Atul; and South Indian composers Thaman S., G.V. Prakash Kumar, Ravi Basrur and Jakes Bejoy. Marathi film projects included Phulwara, Bandhu, Bol Bol Rani and Tambadachi Manjula, supporting the company's goal of distributing Indian music globally.",
       "id": "national-entertainment-2",
-      "micro_summary": "Zee Music Company ended 2026 with over 400 releases and six songs surpassing one billion YouTube views.",
+      "micro_summary": "Zee Music Company ended 2026 with over 400 releases and six songs crossing one billion YouTube views.",
       "publishers": 3,
       "scope": "national",
-      "score": 0.593,
+      "score": 0.66,
       "sources": [
+        {
+          "publisher": "EventFAQs",
+          "url": "https://in.eventfaqs.com/2026/12/08/zee-music-company-records-400-releases-across-12-indian-languages-in-2026/"
+        },
         {
           "publisher": "MediaNews4U",
           "url": "https://www.medianews4u.com/zee-music-company-clocks-400-releases-in-2026-strengthens-its-multilingual-music-strategy/"
@@ -544,102 +467,125 @@
         {
           "publisher": "Indian Television Dot Com",
           "url": "https://indiantelevision.com/iworld/zee-music-company-records-over-400-releases-across-12-languages-in-2026/"
-        },
-        {
-          "publisher": "Indian Broadcasting World",
-          "url": "https://www.indianbroadcastingworld.com/zee-music-company-reco/"
         }
       ],
-      "summary": "Zee Music Company concluded 2026 with more than 400 releases across 12 Indian languages, six songs crossing one billion YouTube views, and expanded partnerships with independent and regional artists.",
-      "timestamp": "2026-12-07T11:45:57Z"
+      "summary": "Zee Music Company concluded 2026 with over 400 releases across 12 Indian languages, six music videos exceeding one billion YouTube views, and expanded partnerships with independent and regional artists.",
+      "timestamp": "2026-12-08T05:42:05Z"
     },
     {
-      "ai": true,
+      "ai": false,
       "articles": 3,
       "category": "entertainment",
-      "extended_summary": "Nitesh Tiwari's Ramayana collected Rs 8.55 crore net in India on its fifth Sunday, its 32nd day, across 3,608 screens. The collection pushed its domestic net total past Rs 1,000 crore to Rs 1,072.45 crore, making it the second Hindi film to achieve this after Dhurandhar 2. Overseas markets added Rs 3 crore, lifting the worldwide gross to Rs 1,911.45 crore and the international haul to Rs 631 crore, placing it second only to Dangal in the Rs 1,900 crore worldwide club. The film outperformed Salman Khan's Maatrubhumi, which earned Rs 7.75 crore on its opening Sunday despite playing on 9,097 screens. Ramayana is the only non-sequel among the four Indian films to cross Rs 1,000 crore net domestically. Starring Ranbir Kapoor, Sai Pallavi and Yash, the film is within Rs 90 crore of the Rs 2,000 crore worldwide milestone.",
+      "extended_summary": "It’s a double win for Nitesh Tiwari at the box office. His latest film, Ramayana: Part One, has crossed the Rs 1,900 crore mark in worldwide collections, becoming only the second Indian film to achieve the feat after his own 2016 blockbuster Dangal, starring Aamir Khan. According to Sacnilk, Ramayana has grossed Rs 1,911.45 crore worldwide on its 32nd day, putting Tiwari behind two of the biggest box office successes in Indian cinema, both directed by him. For More: Ranbir Kapoor’s Ramayana Becomes Nitesh Tiwari’s Second Rs 1,900 Crore Film After Aamir Khan’s Dangal Maddock Films has unveiled the teaser of Jaan Hai Tu Meri, bringing a fresh on-screen pairing to the big screen. Starring Vedang Raina and introducing Naomika Saran in her Bollywood debut, the upcoming film promises a love story that goes beyond romance, with elements of obsession, heartbreak, drama and action. Directed by Jagdeep Sidhu and produced",
       "id": "national-entertainment-3",
-      "micro_summary": "Ramayana crosses Rs 1,900 crore worldwide and Rs 1,000 crore net in India on its 32nd day.",
+      "micro_summary": "Ramayana creates box office history! Ranbir Kapoor's film crosses Rs 1,900 crore worldwide, becomes only the second Indian film to.",
       "publishers": 3,
       "scope": "national",
-      "score": 0.545,
+      "score": 0.629,
       "sources": [
         {
-          "publisher": "Gulf News",
-          "url": "https://gulfnews.com/entertainment/ramayana-crosses-rs-19-billion-worldwide-second-film-after-dangal-to-hit-the-milestone-1.500773915"
+          "publisher": "MSN",
+          "url": "https://www.msn.com/en-in/entertainment/movies/ramayana-creates-box-office-history-ranbir-kapoor-s-film-crosses-rs-1-900-crore-worldwide-becomes-only-the-second-indian-film-to-reach-milestone/ar-AA2j3nWL"
         },
         {
-          "publisher": "Telegraph India",
-          "url": "https://www.telegraphindia.com/entertainment/nitesh-tiwaris-ramayana-becomes-second-indian-film-to-join-rs-1900-crore-club-globally/cid/2193122"
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-to-cross-rs-1900-crore-worldwide-in-5th-weekend-director-nitesh-tiwari-eyes-second-rs-2000-crore-film/articleshow/136492616.cms"
         },
         {
-          "publisher": "The Indian Express",
-          "url": "https://indianexpress.com/article/entertainment/bollywood/ramayana-box-office-collection-day-32-ranbir-kapoor-rs-1900-cr-salman-maatrubhumi-10994650/"
+          "publisher": "News18",
+          "url": "https://www.news18.com/movies/bollywood/ramayana-becomes-nitesh-tiwaris-second-rs-1900-crore-film-after-dangal-vedang-raina-naomika-sarans-jaan-hai-tu-meri-teaser-out-ws-kl-10456832.html"
         }
       ],
-      "summary": "Nitesh Tiwari's Ramayana collected Rs 8.55 crore on its fifth Sunday, crossing Rs 1,000 crore net domestically and Rs 1,900 crore worldwide, becoming the second Hindi film to reach both milestones.",
-      "timestamp": "2026-12-07T07:56:55Z"
-    },
-    {
-      "ai": true,
-      "articles": 2,
-      "category": "politics",
-      "extended_summary": "On December 7, 2026, India's Minister of Petroleum and Natural Gas Hardeep Singh Puri virtually co-chaired the first meeting of the renewed India-Canada Ministerial Energy Dialogue with Canada's Minister of Energy and Natural Resources Timothy Hodgson. The renewed Dialogue was launched on the sidelines of India Energy Week 2026 in Goa during Hodgson's participation. The Ministers welcomed renewed momentum in the bilateral relationship and reaffirmed that energy cooperation is a critical pillar of the India-Canada partnership, marking a step toward advancing the Strategic Energy Partnership while creating economic opportunities. They recognized the complementarity between India's rapidly growing energy requirements and Canada's energy resources, emphasizing that the partnership must evolve beyond a conventional buyer-seller relationship toward long-term trade, reciprocal investment, technology partnerships, innovation and joint ventures. Both sides agreed to increase engagement between companies from both countries and collaborate in multilateral fora to advance energy security, transition and affordability.",
-      "id": "national-politics-1",
-      "micro_summary": "India and Canada co-chaired the first renewed Ministerial Energy Dialogue meeting to advance strategic energy partnership.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.612,
-      "sources": [
-        {
-          "publisher": "News On AIR",
-          "url": "https://newsonair.gov.in/union-minister-hardeep-singh-puri-canadian-minister-co-chair-first-meeting-of-renewed-india-canada-energy-dialogue/"
-        },
-        {
-          "publisher": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346741&reg=3&lang=1"
-        }
-      ],
-      "summary": "India's Hardeep Singh Puri and Canada's Timothy Hodgson virtually co-chaired the first renewed India-Canada Ministerial Energy Dialogue during India Energy Week 2026 in Goa, reaffirming energy cooperation as a critical pillar and agreeing to expand trade and investment ties.",
-      "timestamp": "2026-12-07T16:36:16Z"
-    },
-    {
-      "ai": true,
-      "articles": 3,
-      "category": "sports",
-      "extended_summary": "Neymar Jr arrived in India on Monday, December 7, for his maiden visit to the country, travelling to Vantara, a 3,500-acre wildlife rescue and conservation centre in Jamnagar, Gujarat, founded by Anant Ambani. The 34-year-old Santos forward is scheduled to spend two days at the facility, which he reportedly became interested in after learning about its specialised veterinary care and animal rehabilitation programmes. No public fan events have been announced. Before arriving in India, Neymar attended the 2026 Abu Dhabi Grand Prix, where he met Indian cricket captain Shubman Gill. The Brazilian recently concluded his 2026 Serie A season with Santos, recording 10 goals and four assists in 19 appearances, including a brace in a 3-2 victory over Vitoria on November 29 and playing in a 4-0 win against Botafogo on December 3. His next match is scheduled for January 10, 2027.",
-      "id": "national-sports-1",
-      "micro_summary": "Neymar Jr arrived in India for his first visit to Vantara wildlife centre in Jamnagar.",
-      "publishers": 3,
-      "scope": "national",
-      "score": 0.672,
-      "sources": [
-        {
-          "publisher": "The Indian Express",
-          "url": "https://indianexpress.com/article/sports/football/neymar-maiden-india-visit-first-stop-at-vantara-10995793/"
-        },
-        {
-          "publisher": "Telegraph India",
-          "url": "https://www.telegraphindia.com/sports/football/brazilian-football-star-neymar-arrives-in-india-for-maiden-visit-makes-first-stop-at-anant-ambanis-vantara-in-jamnagar/cid/2193220"
-        },
-        {
-          "publisher": "India Today",
-          "url": "https://www.indiatoday.in/sports/football/story/neymar-jr-india-visit-jamnagar-anant-ambani-vantara-tour-3056207-2026-12-07"
-        }
-      ],
-      "summary": "Neymar Jr arrived in India on December 7 for his first visit, spending two days at Vantara wildlife conservation centre in Jamnagar, Gujarat, after meeting Shubman Gill at the Abu Dhabi Grand Prix.",
-      "timestamp": "2026-12-07T17:50:34Z"
+      "summary": "Ramayana creates box office history! Ranbir Kapoor's film crosses Rs 1,900 crore worldwide, becomes only the second Indian film to reach milestone.",
+      "timestamp": "2026-12-07T21:52:03Z"
     },
     {
       "ai": false,
       "articles": 4,
+      "category": "sports",
+      "extended_summary": "Indian teen cricket prodigy Vaibhav Sooryavanshi and his family met Union Home Minister Amit Shah in New Delhi, where the young record-breaking batsman received inspiring advice.IMAGE: Vaibhav Sooryavanshi, along with his family, met Home Minister Amit Shah in New Delhi on Monday. Photograph: Vaibhav Sooryavanshi/Instagram Key PointsTeen cricket prodigy Vaibhav Sooryavanshi met Union Home Minister Amit Shah in New Delhi along with his family.Amit Shah advised the 15-year-old cricketer to stay humble, maintain focus, and practice strict discipline.Sooryavanshi holds multiple world records in List A cricket, including a blistering 28-ball century.&nbsp;Indian teen cricketer Vaibhav Sooryavanshi and his family shared a special moment meeting Union Home Minister Amit Shah in New Delhi on Monday. The 15 year old cricketer expressed gratitude for the opportunity and the valuable advice he received during the interaction.Meeting With Amit ShahI am really grateful to be able to meet our Honourable Union Home Minister, Shri Amit",
+      "id": "national-sports-1",
+      "micro_summary": "'Stay humble, focus on cricket': Vaibhav Sooryavanshi reveals Amit Shah's advice after family meeting.",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.762,
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/stay-humble-focus-on-cricket-vaibhav-sooryavanshi-reveals-amit-shahs-advice-after-family-meeting/articleshow/136547719.cms"
+        },
+        {
+          "publisher": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/08/amit-shah-advices-vaibhav-sooryavanshi-to-stay-humble-stay-disciplined"
+        },
+        {
+          "publisher": "Rediff.com",
+          "url": "https://m.rediff.com/amp/cricket/report/vaibhav-sooryavanshi-meets-amit-shah-young-indian-cricketer-shares-memorable-experience/20261208.htm"
+        },
+        {
+          "publisher": "The Statesman",
+          "url": "https://www.thestatesman.com/sports/vaibhav-sooryavanshi-meets-amit-shah-receives-advice-on-cricket-and-discipline-1503671919.html"
+        }
+      ],
+      "summary": "'Stay humble, focus on cricket': Vaibhav Sooryavanshi reveals Amit Shah's advice after family meeting. He told me to stay humble, keep my focus on cricket and stay disciplined.",
+      "timestamp": "2026-12-08T05:23:40Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "Former England captain Heather Knight retired from professional cricket after her final WBBL appearance for Sydney Thunder against the Sixers. The 35-year-old confirmed her decision via Instagram after ending her international career. Knight finishes as England's most-capped player with 320 internationals, 8,017 runs and 84 wickets, captaining in 199 matches with 134 wins. She led England to the 2017 World Cup title and became the first English cricketer to score centuries in all three formats. In the WBBL, she played 111 matches for Hobart Hurricanes and Sydney Thunder, scoring 2,818 runs as the league's leading English run-scorer, and helped Thunder win the 2020-21 title. She scored 308 runs in her final 10 matches at a strike rate of 145.28. Knight has taken up a role as general manager for London Spirit.",
+      "id": "national-sports-2",
+      "micro_summary": "Heather Knight retired from professional cricket after her final WBBL match for Sydney Thunder, ending an 18-year career.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.579,
+      "sources": [
+        {
+          "publisher": "Sportstar",
+          "url": "https://sportstar.thehindu.com/cricket/womens-cricket/heather-knight-announces-retirement-professional-cricket/article71789920.ece"
+        },
+        {
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/cricket/heather-knight-retires-from-professional-cricket-after-illustrious-18-year-career-101796702210538.html"
+        }
+      ],
+      "summary": "Former England captain Heather Knight retired from professional cricket after her final WBBL appearance for Sydney Thunder against the Sixers, concluding an 18-year career as England's most-capped player with 320 internationals.",
+      "timestamp": "2026-12-08T04:16:26Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "Brazilian football superstar Neymar arrived in India on Monday, beginning his maiden visit to the country with a tour of Vantara, the wildlife rescue, rehabilitation and conservation centre in Jamnagar, Gujarat. The facility, led by Anant Ambani, is spread across 3,500 acres and is dedicated to animal rescue, specialised care, rehabilitation and long-term conservation efforts. The 34-year-old footballer offered a glimpse of his journey to India before landing, sharing a photograph from his flight on Instagram Stories. Accompanying the picture was an Indian flag emoji and the caption, “Let’s go\". Visuals of Neymar after landing in India have emerged online, drawing attention to his visit to the expansive wildlife facility. Brazilian football star Neymar Jr arrives in India for the first time, travelling to Jamnagar, Gujarat, to visit Anant Ambani’s wildlife conservation centre, Vantara. The 34-year-old is scheduled to spend two days at the facility on December 7 and 8,",
+      "id": "national-sports-3",
+      "micro_summary": "Why is Neymar visiting Vantara on his first India trip, and what do we know about the schedule so far?",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.534,
+      "sources": [
+        {
+          "publisher": "The Statesman",
+          "url": "https://www.thestatesman.com/sports/why-is-neymar-visiting-vantara-on-his-first-india-trip-and-what-do-we-know-about-the-schedule-so-far-1503671920.html"
+        },
+        {
+          "publisher": "News18",
+          "url": "https://www.news18.com/sports/football/football-superstar-neymar-lands-in-india-makes-first-stop-at-vantara-ws-klrt-10456949.html"
+        }
+      ],
+      "summary": "Why is Neymar visiting Vantara on his first India trip, and what do we know about the schedule so far? Neymar Jr has finally made it to India.",
+      "timestamp": "2026-12-08T02:58:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
       "category": "tragedies",
       "extended_summary": "Five Israeli children whose families live near Goa, India, were injured Monday in a road accident, some of them seriously. The children were returning from school in a rickshaw when it apparently collided with a private car and overturned. They were taken to Victor Hospital in Margao for medical treatment. The rickshaw driver was also seriously injured.",
       "id": "national-tragedies-1",
       "micro_summary": "Five Israeli children living in India injured in major traffic accident, rickshaw driver killed.",
-      "publishers": 3,
+      "publishers": 2,
       "scope": "national",
-      "score": 0.671,
+      "score": 0.493,
       "sources": [
         {
           "publisher": "The Jerusalem Post",
@@ -648,13 +594,9 @@
         {
           "publisher": "Ynetnews",
           "url": "https://www.ynetnews.com/travel/article/h1bvm74g7e"
-        },
-        {
-          "publisher": "Israel National News",
-          "url": "https://www.israelnationalnews.com/news/438082"
         }
       ],
-      "summary": "Five Israeli children living in India injured in major traffic accident, rickshaw driver killed. Five children from Israeli families living in Goa, India, were injured, some seriously, in a road accident on Monday on their way home from school.",
+      "summary": "Five Israeli children living in India injured in major traffic accident, rickshaw driver killed. Five Israeli children whose families live near Goa, India, were injured Monday in a road accident, some of them seriously.",
       "timestamp": "2026-12-07T19:33:44Z"
     }
   ]
