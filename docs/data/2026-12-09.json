@@ -5,39 +5,12 @@
       "ai": true,
       "articles": 5,
       "category": "business",
-      "extended_summary": "New York City Mayor Zohran Mamdani unveiled a sweeping tax overhaul targeting high earners and corporations to fund universal childcare and free buses. The plan raises the top personal income tax rate by two percentage points to 5.876 percent for those earning $1 million to $2.5 million, and by three points to 6.876 percent for those above $2.5 million. Corporate rates would rise from 8.85 percent to 10.85 percent, with financial corporations increasing from 9 percent to 11 percent. The administration projects over $8 billion in annual revenue to fund programs including universal childcare, costing up to $9.3 billion yearly, and free buses at roughly $1.1 billion annually. Mamdani cited that 40 percent of city income goes to the top 1 percent while 2 million residents live in poverty. The proposal requires state legislative approval.",
+      "extended_summary": "Spain's November snap election ended eight years of left-wing rule as the conservative PP won 132 seats and far-right Vox 52, marking the first hard-right government role since Franco, with Vox expected to join a PP coalition. Founded in 2013, Vox campaigned against immigration and Catalan separatism, resonating after 80,000 migrants crossed to Ceuta in July. Meanwhile, Spain's economy outpaced the eurozone after navigating the pandemic, Ukraine war, US tariffs and Hormuz disruption, shifting from a 9.4 percent current account deficit in 2007 to 14 years of surpluses reaching 2.9 percent of GDP in 2025, with private debt falling to 103.8 percent of GDP. As the new political cycle opens, the growth model faces four urgent tests.",
       "id": "international-business-1",
-      "micro_summary": "New York Mayor Zohran Mamdani proposed tax hikes on millionaires and corporations to generate over $8 billion annually.",
+      "micro_summary": "Spain's November election gives PP 132 seats and Vox 52, ending eight years of left-wing rule.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.738,
-      "sources": [
-        {
-          "publisher": "Financial Times",
-          "url": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1"
-        },
-        {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/us/politics/2026/12/08/mamdani-unveils-8bn-tax-the-rich-scheme/"
-        },
-        {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes"
-        }
-      ],
-      "summary": "New York Mayor Zohran Mamdani unveiled a tax overhaul raising income taxes on earners above $1 million and corporate rates to fund universal childcare and free buses, projecting over $8 billion in annual revenue but requiring state legislative approval.",
-      "timestamp": "2026-12-08T15:54:34Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "business",
-      "extended_summary": "Over the past six years, Spain’s economy has navigated an extraordinary sequence of shocks, from the 2020 pandemic and the 2022 war in Ukraine, to the 2025 US tariff offensive, and the 2026 Strait of Hormuz disruption. Covid-19 hit tourism-reliant Spain disproportionately hard, but the energy and trade shocks that followed struck central Europe’s manufacturing core far more severely. Combined with a decade of structural adjustment and a vastly different European umbrella, that asymmetry enabled Spain to outpace the eurozone. Where in 2012 Spain borrowed €41.3bn from the European Stability Mechanism (ESM) under strict banking conditionality, since 2020 it has relied on €21.3bn in SURE loans for furlough schemes, €101.3bn allocated under the EU’s recovery fund (€79.85bn of it in grants), and European Central Bank (ECB) bond purchases until March 2022. Before the global financial crisis, Spanish growth rested on unsustainable private credit and a deteriorating external position: Spain sold",
-      "id": "international-business-2",
-      "micro_summary": "Spain’s next PM to inherit slowing economy and mountain of debt.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.647,
+      "score": 0.626,
       "sources": [
         {
           "publisher": "Financial Times",
@@ -52,154 +25,127 @@
           "url": "https://www.express.co.uk/news/world/2271435/spain-election-changes"
         }
       ],
-      "summary": "Spain’s next PM to inherit slowing economy and mountain of debt. Combined with a decade of structural adjustment and a vastly different European umbrella, that asymmetry enabled Spain to outpace the eurozone.",
+      "summary": "Spain's November snap election ended eight years of left-wing rule as the conservative PP won 132 seats and far-right Vox 52, marking the first hard-right government role since Franco, while the economy shows strong external surpluses and reduced debt.",
       "timestamp": "2026-12-08T05:00:29Z"
     },
     {
       "ai": false,
       "articles": 5,
-      "category": "entertainment",
-      "extended_summary": "Her codefendant, Jodi Hildebrandt, is also up for parole today Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. A Utah parole board will decide Monday morning whether influencer mom Ruby Franke should be released from prison. Franke, a mother of six who built a popular YouTube channel dispensing parenting advice, is serving a sentence for child abuse after being arrested in 2023. The abuse included telling her two youngest children they were evil and needed to be punished to repent. Prosecutors said she regularly denied her children food and water. They alleged she beat them and forced them to work outside barefoot in extreme summer heat. Her codefendant, Jodi Hildebrandt, received the same sentence. Hildebrandt also has a parole hearing on Monday, immediately after Franke's. A parole board spokesperson said neither woman's case will be decided Monday. Decisions, she said,",
-      "id": "international-entertainment-1",
-      "micro_summary": "YouTube mom Ruby Franke faces parole hearing for child abuse as daughter begs board deny release.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.577,
-      "sources": [
-        {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/ruby-franke-parole-hearing-utah-child-abuse-b3098056.html"
-        },
-        {
-          "publisher": "KSL",
-          "url": "https://www.ksl.com/article/51650373/ruby-franke-says-she-treated-her-children-worse-than-war-prisoners"
-        },
-        {
-          "publisher": "People.com",
-          "url": "https://people.com/kevin-franke-ruby-franke-parole-hearing-statement-12352057"
-        }
-      ],
-      "summary": "YouTube mom Ruby Franke faces parole hearing for child abuse as daughter begs board deny release. A Utah parole board will decide Monday morning whether influencer mom Ruby Franke should be released from prison.",
-      "timestamp": "2026-12-07T14:04:00Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
       "category": "politics",
-      "extended_summary": "Ulrich Siegmund was elected as the first Alternative for Germany (AfD) state premier in a secret ballot, with suspicion falling on at least five defectors from other parties, including members of the centre-right Christian Democrats who appear to have defied party leader and Chancellor Friedrich Merz. The election creates the first national-populist regional government in Germany since 1945 and breaches the 'firewall' of mainstream parties refusing coalitions with the AfD. Merz will meet Siegmund later this week at a Berlin gathering of state premiers. Nationally, the AfD now leads the CDU by 28.5 per cent to 20 per cent, and in Saxony-Anhalt reaches 48 per cent. Merz previously faced a similar secret ballot defeat when his own election as chancellor last year was almost derailed by defecting MPs, losing the first vote by six votes before winning a second.",
+      "extended_summary": "Charges were upgraded Monday against a 17-year-old accused in the fatal subway beating of a New York City chef, and it was revealed in court that a 13-year-old also accused has another open case of attempted murder for a different assault. Liang Jie Cai, whose 11-year-old son lives in China, was attacked and stomped on during an altercation on a D train in the Brooklyn borough Nov. 25, and died Friday in the hospital, officials and family said. Three minors were arrested in connection with the deadly attack: the 17-year-old boy, a 15-year-old girl, and the boy who turned 13 after the assault occurred. After Liang — known as Jacky — died, a grand jury upgraded the charges against the 17-year-old to second-degree murder; first-degree manslaughter; second-degree attempted murder; first-degree assault and related charges, Brooklyn District Attorney Eric Gonzalez said. “What started as a ride home for Mr. Liang, who",
       "id": "international-politics-1",
-      "micro_summary": "Ulrich Siegmund became Germany's first AfD state premier with support from at least five defectors.",
+      "micro_summary": "Why two teens charged with murder in NY subway beating may face very different fates.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.865,
+      "score": 0.832,
       "sources": [
         {
-          "publisher": "The Economist",
-          "url": "https://www.economist.com/europe/2026/12/08/the-afd-is-turning-german-politics-upside-down"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/ck1l02m5m7gyo"
         },
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360"
         },
         {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/news/2026/12/08/afd-win-shows-total-failure-germany-centre/"
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
         }
       ],
-      "summary": "Ulrich Siegmund was elected Germany's first Alternative for Germany state premier in a secret ballot, reportedly with support from at least five defectors from other parties, including suspected Christian Democrats defying Chancellor Friedrich Merz.",
-      "timestamp": "2026-12-08T18:26:26Z"
+      "summary": "Why two teens charged with murder in NY subway beating may face very different fates.",
+      "timestamp": "2026-12-08T23:30:37Z"
     },
     {
-      "ai": true,
+      "ai": false,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "Caretaker Prime Minister Benjamin Netanyahu urged supporters to protest Wednesday outside the Knesset against Gadi Eisenkot's new government, calling it a 'government of destruction' and vowing 'vigorous opposition.' Thousands gathered outside parliament on December 2 while Netanyahu appeared via video. Following the October election, Netanyahu's bloc won 53 seats versus Eisenkot's 48 in the 120-member Knesset. In November, President Isaac Herzog tasked Eisenkot with forming a government, setting a 28-day deadline with a 14-day extension possible. Eisenkot announced an emergency government before the December 6 deadline and must hold a confidence vote by December 14. Defence Minister Israel Katz accused Eisenkot of rushing to block US-Israeli attacks on Iran, while Eisenkot's party said Netanyahu is open to a new joint offensive. Eisenkot is negotiating with the ultra-Orthodox United Torah Judaism party on military service compromises.",
+      "extended_summary": "Caretaker Prime Minister Benjamin Netanyahu has urged his supporters to join him in a protest planned for Wednesday outside the Israeli parliament against the formation of a government by his political opponent Gadi Eisenkot. In a video message published on Tuesday, Netanyahu said he would lead a “vigorous opposition” in the parliament, known as the Knesset. “But let’s do everything so that we do not have to do that. We must do everything to stop this in time,” Netanyahu said, referring to the swearing-in of a new government. He urged lawmakers to vote against forming “this government of destruction and disaster”. Netanyahu made a similar call last week following the collapse of negotiations on forming a national unity government with Eisenkot. While thousands of demonstrators gathered outside the Israeli parliament on December 2, Netanyahu opted to appear via a video message. In the lead-up to Gadi Eisenkot’s announcement of the",
       "id": "international-politics-2",
-      "micro_summary": "Caretaker Prime Minister Benjamin Netanyahu urged supporters to protest Gadi Eisenkot's new government outside parliament.",
+      "micro_summary": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.861,
+      "score": 0.827,
       "sources": [
         {
           "publisher": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
         },
         {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/08/opinion/israel-next-prime-minister-eisenkot.html"
-        },
-        {
           "publisher": "The Guardian",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/08/the-guardian-view-on-gadi-eisenkot-ending-netanyahu-rule-is-only-a-start"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/opinion/2026/12/07/anti-zionist-hatred-is-not-about-to-go-away/"
         }
       ],
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu called on supporters to protest Wednesday outside the Knesset against Gadi Eisenkot's new government, urging lawmakers to vote against the coalition he called a 'government of destruction.'",
-      "timestamp": "2026-12-08T18:44:21Z"
+      "summary": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’.",
+      "timestamp": "2026-12-08T21:46:35Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "California Governor Gavin Newsom urged his supporters to donate to Representative Alexandria Ocasio-Cortez's upcoming Senate campaign, asking that contributions be split between her race and his political action committee supporting Democratic candidates. Ocasio-Cortez announced she would seek the Senate seat to be vacated by incoming Senate Majority Leader Chuck Schumer in two years, a move that has scrambled the 2028 presidential race by leaving an opening in the progressive lane. Newsom, widely expected to mount a center-left bid for the 2028 nomination, cited Ocasio-Cortez's assistance with his 2025 ballot initiative that redistricted California to help elect more Democrats to the House in response to President Donald Trump's actions. He praised her as \"fearless and principled\" and noted she immediately agreed to record an advertisement for his campaign.",
+      "extended_summary": "Democratic Congresswoman Alexandria Ocasio-Cortez announced she will run for the U.S. Senate seat being vacated by retiring Senator Chuck Schumer rather than launching a presidential bid. The 37-year-old, who became the youngest woman elected to Congress in 2018 at age 29, was widely considered the frontrunner to replace the 76-year-old Schumer, who has held the New York seat for nearly three decades. If elected, Ocasio-Cortez would enter the Senate in 2029 at age 39. She could serve a full six-year term, seek re-election in 2034, and potentially launch a presidential campaign in 2036 at age 47. Her decision instantly reshapes the crowded 2028 Democratic primary field and reflects her calculation that the Senate offers a surer path than a longer-shot White House run. She has acknowledged facing obstacles related to race and gender in seeking higher office.",
       "id": "international-politics-3",
-      "micro_summary": "California Gov. Gavin Newsom urged supporters to donate to Rep. Alexandria Ocasio-Cortez's Senate campaign.",
+      "micro_summary": "Alexandria Ocasio-Cortez will run for Chuck Schumer's Senate seat instead of the presidency.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.828,
+      "score": 0.827,
       "sources": [
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate"
-        },
-        {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html"
-        },
-        {
-          "publisher": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/08/rep-pat-ryan-endorses-ocasio-cortez-forgoing-his-own-senate-bid/"
-        }
-      ],
-      "summary": "California Gov. Gavin Newsom asked supporters to donate to Rep. Alexandria Ocasio-Cortez's upcoming Senate campaign, splitting funds between her race and his PAC, after she announced she would seek the seat vacated by Chuck Schumer in 2028.",
-      "timestamp": "2026-12-08T13:19:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "President Donald Trump’s pugilistic communications director Steven Cheung is departing his role at the start of the new year. “After two wonderful years at the White House, and 10 years with President Trump, I have decided at the beginning of the new year to leave the White House for the private sector and focus on outside projects,” Cheung posted on X Tuesday. Trump just last week filled the long-vacant press secretary role, announcing UN Ambassador Mike Waltz would assume the role in the new year. While Cheung hasn’t been the most visible member of Trump’s team, his combative nature has often set the tone of the communications shop behind the scenes. And his is the latest high-profile departure from the White House, following the exits of press secretary Karoline Leavitt in August and chief of staff Susie Wiles after the midterm election. It’s unclear who will succeed Cheung, a fierce",
-      "id": "international-politics-4",
-      "micro_summary": "Steven Cheung stepping down as Trump’s White House communications director.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.805,
-      "sources": [
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration"
-        },
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo"
+          "url": "https://www.bbc.com/news/articles/c6jd7pxmzzxno"
         },
         {
-          "publisher": "CNN",
-          "url": "https://www.cnn.com/2026/12/08/politics/steven-cheung-white-house-departure"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-senate-democrats-president"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/us/without-ocasio-cortez-us-progressives-scramble-find-2028-presidential-candidate-2026-12-08/"
         }
       ],
-      "summary": "Steven Cheung stepping down as Trump’s White House communications director. It’s unclear who will succeed Cheung, a fierce loyalist who served longer than any of Trump’s first-term communication directors, or how quickly he could be replaced.",
-      "timestamp": "2026-12-08T19:43:00Z"
+      "summary": "Democratic Congresswoman Alexandria Ocasio-Cortez announced she will run for retiring Senator Chuck Schumer's New York Senate seat instead of mounting a 2028 presidential bid, reshaping the Democratic primary field while positioning herself for future national office.",
+      "timestamp": "2026-12-08T20:07:00Z"
     },
     {
-      "ai": false,
+      "ai": true,
       "articles": 5,
-      "category": "science",
-      "extended_summary": "A humanoid robot soldier salutes deputy director of Russia’s Federal Service for Military-Technical Cooperation, Mikhail Babich, at the show. (Reuters: Maxim Shemetov) Airshow China is showcasing the latest Chinese technology in robots, drones and jets. US military officials have been seen at the expo in Zhuhai. More than 1,100 exhibitors are taking part in the event. China's latest military and technological advances are being showcased to the world as part of the country's biggest air show, which is being attended by US Air Force officials. Stealth fighters, drones, humanoid robot soldiers and other advanced weaponry are on display at the biennial event in the southern city of Zhuhai. The air show comes amid growing strategic rivalry between China and the United States, as Beijing's ongoing defence modernisation challenges long-held perceptions of the US military as the most powerful in Asia. Chinese Air Force Commander Wang Gang hailed the country's developments",
-      "id": "international-science-1",
-      "micro_summary": "China’s New Top Fighter ‘Let Off the Leash’ at Zhuhai: J-20A Demonstrates Outstanding Manoeuvrability With Vertical Loops.",
+      "category": "politics",
+      "extended_summary": "Irish Health Minister Jennifer Carroll MacNeill survived a confidence motion in the Dáil on Tuesday, winning 91 votes to 75 after the Social Democrats tabled a no-confidence motion. The vote followed weeks of controversy, including the sacking of HSE CEO Anne O'Connor, which resulted in a €764,268 settlement and the resignation of the HSE board chair. MacNeill also faced pressure after Cork University Hospital CEO Jennifer Kearney told a committee she felt 'threatened' by the minister, and after the Irish Hospital Consultants Association reported a colleague 'burst into tears' following a meeting. The minister apologised to Kearney and denied seeking preferential treatment for a patient, whom she described as a friend of over 20 years with stage four cancer. Taoiseach Micheál Martin backed the minister, citing her reform programme.",
+      "id": "international-politics-4",
+      "micro_summary": "Irish Health Minister Jennifer Carroll MacNeill survived a Dáil confidence vote 91-75 amid controversies.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.696,
+      "score": 0.809,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cje39pqnr39yo"
+        },
+        {
+          "publisher": "Irish Independent",
+          "url": "https://www.independent.ie/irish-news/politics/hospital-chief-now-being-investigated-over-leaking-of-private-medical-details-of-patient-bumped-up-waiting-list/a/165680988.html"
+        },
+        {
+          "publisher": "RTE.ie",
+          "url": "https://www.rte.ie/news/politics/2026/1208/1602085-dail-confidence-motion/"
+        }
+      ],
+      "summary": "Irish Health Minister Jennifer Carroll MacNeill survived a Dáil confidence vote 91-75 on Tuesday after facing controversies over an HSE CEO sacking, a €764,268 settlement, and allegations of threatening hospital executives and preferential treatment.",
+      "timestamp": "2026-12-08T19:25:09Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "At the 2026 Zhuhai Air Show, China's J-20A fifth-generation fighter performed vertical loops demonstrating high maneuverability, while the J-35A completed a figure-eight demonstration flight on December 7, 2026, before landing for its first public static display on the opening day. The biennial show runs through December 13, 2026, and attracted US Air Force officers among attendees. The J-35A, which made its public flying debut at the same show in November 2024, resembles the F-35 from the front but features two engines compared to the F-35's single engine. The J-20A, equipped with older WS-10 engines rather than the newer WS-15, still demonstrated exceptional aerobatic capability through multiple tight vertical loops. In September 2025, China's navy launched the carrier-based J-35 variant from the aircraft carrier Fujian.",
+      "id": "international-science-1",
+      "micro_summary": "Chinese J-20A and J-35A fighters performed aerial demonstrations at the 2026 Zhuhai Air Show.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.688,
       "sources": [
         {
           "publisher": "Military Watch Magazine",
@@ -210,201 +156,154 @@
           "url": "https://www.reuters.com/world/china/china-unveils-new-submarine-hunting-capabilities-it-seeks-protect-aircraft-2026-12-08/"
         },
         {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-08/airshow-china-humanoid-robot-soldier-jets-drones/107473338"
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/china-j-35a-stealth-fighter-zhuhai-airshow-2026"
         }
       ],
-      "summary": "China’s New Top Fighter ‘Let Off the Leash’ at Zhuhai: J-20A Demonstrates Outstanding Manoeuvrability With Vertical Loops.",
+      "summary": "At the 2026 Zhuhai Air Show, China's J-20A performed vertical loops while the J-35A completed a figure-eight demonstration flight on December 7 before its first public static display, with the show running through December 13.",
       "timestamp": "2026-12-07T17:55:00Z"
     },
     {
-      "ai": false,
-      "articles": 15,
-      "category": "sports",
-      "extended_summary": "It’s been just over a decade since we got to enjoy Barcelona vs. Manchester City in the Champions League. The last time these two heavyweights were drawn together in Europe, it was Pep Guardiola’s very first season at City and he led his new side to a 3–1 victory over his old one in the group stages of the 2016–17 season. Ten years on, in-form Barça, fourth in the league phase table going into Matchday 6, can inch closer to top-eight qualification with a home win, while City, currently eighth, are also still fighting to bypass the dreaded playoffs. Form favors the hosts, who are on an eight-match winning run, but a mini injury crisis may level the playing field somewhat. For all the narrative and feeling around both teams at the moment, the cold reality is that there is not a lot separating them in actual points and City",
-      "id": "international-sports-1",
-      "micro_summary": "Barcelona vs. Man City LIVE: Champions League score, updates and commentary.",
-      "publishers": 8,
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "Woolworths, Australia's biggest supermarket chain, maintained a shutdown of its online operations for a second day after detecting a criminal cyber-attack, with the government convening an emergency meeting with retailers. The company said online orders would be refunded but physical stores remained open across Australia and New Zealand. The outage affected Big W, Milkrun, Everyday Rewards, and BWS, while employees reported downed phone systems and computers. Distribution centres processed orders manually with warehouse systems down. The incident came days after Woolworths admitted a separate breach of a database containing information on 14 million customers, including names, dates of birth, addresses, and phone numbers. The company is working with the Australian Signals Directorate and National Office of Cyber Security. Meanwhile, Australia Post reported a separate attack exposing data of five million customers and 335,000 employees, though no financial details were accessed. Woolworths shares fell more than 2.5 percent.",
+      "id": "international-science-2",
+      "micro_summary": "Woolworths shut online operations for a second day after a cyber-attack, following a breach of 14 million customer records.",
+      "publishers": 4,
       "scope": "international",
-      "score": 0.943,
+      "score": 0.684,
       "sources": [
         {
-          "publisher": "FOX Sports",
-          "url": "https://www.foxsports.com/stories/soccer/champions-league-barcelona-manchester-city-arsenal-real-madrid-psg-aston-villa"
-        },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/ckn90q9y3geyo"
         },
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live"
-        },
-        {
-          "publisher": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/13621484/barcelona-vs-man-city-live-champions-league-lineups-match-updates-news-score-and-analysis"
-        },
-        {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/8/barcelona-vs-manchester-city-live-uefa-champions"
-        },
-        {
-          "publisher": "Sports Illustrated",
-          "url": "https://www.si.com/soccer/barcelona-vs-man-city-predictions-champions-league-12-8-26"
+          "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
         }
       ],
-      "summary": "Barcelona vs. Man City LIVE: Champions League score, updates and commentary. Welcome to the final Champions League matchweek of the year.",
-      "timestamp": "2026-12-08T21:04:31Z"
+      "summary": "Woolworths kept its online operations shut for a second day after detecting a criminal cyber-attack, refunding online orders while physical stores remained open, days after admitting a database breach affecting 14 million customers.",
+      "timestamp": "2026-12-08T11:35:44Z"
     },
     {
-      "ai": false,
-      "articles": 10,
+      "ai": true,
+      "articles": 5,
       "category": "sports",
-      "extended_summary": "Previous meetings, club facts and key stats ahead of the UEFA Champions League Matchday 6 game. A single point separates Manchester United and Leipzig in the league phase table before their meeting at Old Trafford on UEFA Champions League Matchday 6. The sides' only previous fixtures came in the 2020/21 group stage. Marcus Rashford scored a hat-trick in United's 5-0 home win; a Bruno Fernandes goal was not enough to prevent Leipzig winning the return 3-2 to knock United out of the competition. Willi Orbán and Christopher Nkunku played the entire game. That 3-2 Leipzig win took place on 8 December 2020 – exactly six years before this game. Manchester United have lost only one of their last 12 home Champions League matches against German clubs (W8 D3) – the last, 0-1 against Bayern München in the 2023/24 group stage. That made it three successive defeats against Bundesliga opponents, home",
-      "id": "international-sports-2",
-      "micro_summary": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League.",
-      "publishers": 7,
+      "extended_summary": "Pat Cummins was booed by spectators during pre-game activities at the first Test between Australia and New Zealand at Optus Stadium in Perth. Boos were heard when Cummins' name appeared on the big screen during cap presentations, though the 50,000-capacity venue was sparsely filled, allowing one or two loud boos to echo. Roars were also heard for new debutants about to play for Australia. On the field, Australia had reached 1-32 from 13 overs, with Jack Clayton on nine runs after hitting a four off Kyle Jamieson, and Matthew Renshaw on 19 runs. The match is part of a four-Test series, with subsequent matches scheduled at Adelaide Oval, the MCG, and the SCG.",
+      "id": "international-sports-1",
+      "micro_summary": "Pat Cummins was booed at the first Test in Perth as Australia stood at 1-32 after 13 overs.",
+      "publishers": 5,
       "scope": "international",
-      "score": 0.906,
+      "score": 0.877,
       "sources": [
+        {
+          "publisher": "The Age",
+          "url": "https://www.theage.com.au/sport/cricket/australia-vs-new-zealand-live-updates-aussies-black-caps-open-test-series-at-optus-stadium-perth-20261209-p61kte.html"
+        },
+        {
+          "publisher": "cricket.com.au",
+          "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates?page=with:block-6b18cf038f08ffcbc68078bd"
+        }
+      ],
+      "summary": "Pat Cummins received boos from the crowd during pre-game cap presentations at the first Test between Australia and New Zealand at Optus Stadium in Perth, where Australia reached 1-32 after 13 overs with Clayton on nine and Renshaw on 19.",
+      "timestamp": "2026-12-09T02:24:41Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Manchester United drew 1-1 with RB Leipzig in a Champions League match at Old Trafford, with Mason Mount scoring the opener before Ridle Baku equalized for the visitors. The result extended United's run without a clean sheet to 17 games, their longest such stretch in 62 years since a 22-game run. Leipzig registered 28 shots against United, their joint-most in a Champions League match since records began in 2003/04, and recorded 46 touches in United's penalty area, the most by any side in the competition since 2014. Despite conceding numerous chances, manager Mauricio Pochettino described the overall performance as good, noting the team created chances and fought together throughout the contest.",
+      "id": "international-sports-2",
+      "micro_summary": "Manchester United drew 1-1 with RB Leipzig in a Champions League match at Old Trafford.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.861,
+      "sources": [
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window"
+        },
         {
           "publisher": "The Guardian",
           "url": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live"
         },
         {
-          "publisher": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/13621487/man-utd-vs-rb-leipzig-live-champions-league-lineups-match-updates-news-score-and-analysis"
-        },
-        {
-          "publisher": "UEFA.com",
-          "url": "https://www.uefa.com/uefachampionsleague/news/02ac-223a1427e56b-b798ad4e1e95-1000--champions-league-matchday-6-manchester-united-vs-leipzig-/"
-        },
-        {
-          "publisher": "Opta Analyst",
-          "url": "https://theanalyst.com/articles/man-utd-vs-rb-leipzig-prediction-champions-league-preview-12-2026"
+          "publisher": "ESPN",
+          "url": "https://www.espn.co.uk/football/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino"
         }
       ],
-      "summary": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League.",
-      "timestamp": "2026-12-08T18:00:00Z"
+      "summary": "Manchester United drew 1-1 with RB Leipzig in a Champions League match at Old Trafford, extending their clean sheet drought to 17 games while conceding 28 shots, their joint-most in the competition since 2003/04.",
+      "timestamp": "2026-12-09T00:17:56Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Australia begins the first of a four-Test Trans-Tasman series against New Zealand in Perth with a significantly altered lineup featuring two debutants. Queensland batter Jack Clayton, 27, will make his Test debut at number three, replacing Marnus Labuschagne, while off-spinner Corey Rocchiccioli is set to debut in place of Nathan Lyon. The batting order will feature Travis Head and Matt Renshaw opening, followed by Clayton, Steve Smith, Cam Green, Josh Inglis and Alex Carey. Captain Pat Cummins faces intense scrutiny following the resurfacing of the Sandpapergate saga after allegations in Usman Khawaja's book. Cummins held a 70-minute press conference denying the bowling unit knew of the 2018 ball-tampering plot, but Cameron Bancroft released a 4,500-word op-ed alleging all team members were aware. Cummins stated he is fine with fans booing him if it ensures a packed stadium for the match.",
+      "extended_summary": "Aston Villa fought back from three goals down to earn a draw against Crystal Palace on Saturday, with 18-year-old winger Ibrahim Mbaye scoring his first goal for the club in the 95th minute to rescue a point. The French teenager and Senegal international has made 17 appearances in all competitions this season, recording one goal and two assists from 11 Premier League substitute appearances totaling 246 minutes. Villa paid £47m for Mbaye in the summer. Captain John McGinn said the result felt like a defeat, stating his team was better but not clinical. Manager Unai Emery noted Mbaye is adapting well but estimated he is at 50% of his potential. Villa next face former club Paris St-Germain in the Champions League on Tuesday, having won 20 of their 22 European home games under Emery, including a 3-2 victory over PSG in last year's quarter-final.",
       "id": "international-sports-3",
-      "micro_summary": "Australia begins a four-Test series against New Zealand in Perth with two debutants and four changes.",
+      "micro_summary": "Ibrahim Mbaye scored in the 95th minute as Aston Villa drew with Crystal Palace after trailing three goals down.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.876,
+      "score": 0.849,
       "sources": [
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/sport/2026/dec/08/pat-cummins-says-khawaja-relationship-not-a-priority-after-sandpapergate"
+          "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report"
         },
         {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-08/pat-cummins-happy-to-be-booed-jack-clayton-debut/107476806"
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/live/577688"
         },
-        {
-          "publisher": "Fox Sports",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/first-test-talking-points-steve-smith-pat-cummins-future-corey-rocchiccioli/exihrb3ckt4o1pqyobriq5amg"
-        }
-      ],
-      "summary": "Australia starts its four-Test series against New Zealand in Perth with debutants Jack Clayton and Corey Rocchiccioli in a revamped XI amid captain Pat Cummins' Sandpapergate controversy.",
-      "timestamp": "2026-12-08T19:54:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "DallasCowboys.com Staff Writer / Senior Manager, Digital Media We've been here before. But the Pro Football Hall of Fame selection committee has trimmed the candidates for the 2027 Class down to 25 candidates. And once again, Darren Woodson and Jason Witten are among the semifinalist. From there, the list will get down to 13, a round that both Woodson and Witten made last year. Woodson, the Cowboys' all-time leading tackler, has been a finalist the last four years. This is Witten's second year of HOF eligibly but it could be tough yet again, depending on the committee's opinion of first-ballot tight end Rob Gronkowski, who is eligible for the first time. Witten is the Cowboys' leader in all-time receptions, receiving yards and games played. The Hall of Fame Class will be announced at NFL Honors on Feb. 13, the night before Super Bowl LXI in Los Angeles. Washington Commanders head",
-      "id": "international-sports-4",
-      "micro_summary": "Eli Manning, Rob Gronkowski, More Advance in Pro Football Hall of Fame Class of 2027 Voting.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.845,
-      "sources": [
-        {
-          "publisher": "Bleacher Report",
-          "url": "https://bleacherreport.com/articles/25543049-eli-manning-rob-gronkowski-more-advance-pro-football-hall-fame-class-2027-voting"
-        },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25"
-        },
-        {
-          "publisher": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-          "url": "https://www.dallascowboys.com/news/past-present-witten-woodson"
-        }
-      ],
-      "summary": "Eli Manning, Rob Gronkowski, More Advance in Pro Football Hall of Fame Class of 2027 Voting. But the Pro Football Hall of Fame selection committee has trimmed the candidates for the 2027 Class down to 25 candidates.",
-      "timestamp": "2026-12-08T18:25:04Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "Frank Miller, the influential comic book writer and artist known for \"Sin City,\" \"300,\" and seminal runs on Batman and Daredevil, died at age 69 on December 6 in a New York hospital. His family attributed his death to atherosclerotic cardiovascular disease. Born in Maryland in 1957 and raised in Vermont, Miller began his professional career as a teenager and created iconic works including \"Batman: The Dark Knight Returns,\" \"Batman: Year One,\" and \"Daredevil: Born Again.\" He also co-created Elektra and The Hand, and his original works were adapted into films. Miller worked until his death, publishing his autobiography \"Push the Wall\" in July. He is survived by six siblings. In lieu of flowers, his family requested donations to the Hero Initiative and Central Park Conservancy, and a private service will be held.",
-      "id": "international-tragedies-1",
-      "micro_summary": "Frank Miller, creator of \"Sin City\" and \"300,\" died at 69 from cardiovascular disease in New York on December 6.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.858,
-      "sources": [
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/crgj3p5z121eo"
-        },
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/culture/2026/dec/08/frank-miller-superhero-comics-dark-new-era"
-        },
-        {
-          "publisher": "Variety",
-          "url": "https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/"
+          "url": "https://www.bbc.com/sport/football/articles/c68x0711jdylo"
         }
       ],
-      "summary": "Frank Miller, the acclaimed comic book writer behind \"Sin City,\" \"300,\" and landmark Batman and Daredevil stories, died at 69 in New York on December 6 from atherosclerotic cardiovascular disease, his family announced.",
-      "timestamp": "2026-12-08T19:15:56Z"
+      "summary": "Aston Villa fought back from three goals down to earn a draw against Crystal Palace on Saturday, with 18-year-old Ibrahim Mbaye scoring his first goal for the club in the 95th minute to rescue a point.",
+      "timestamp": "2026-12-09T00:05:00Z"
     },
     {
       "ai": true,
       "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "Former South African national team player Thando Mngomeni, 43, was found dead in a stream near Malibongwe Drive in Johannesburg on Monday, 7 December. The former Bafana Bafana player, who earned a handful of caps in the mid-2000s, had been stabbed and was found without clothing. He had allegedly gone for a run from his Riverside home at approximately 8pm on Sunday after visiting Soweto earlier that day, and was not seen again until his body was discovered. The South African Police Service opened a murder docket and identified a person of interest in the case. Gauteng deputy police commissioner Major General Fred Kekana stated that a postmortem would determine the concrete cause of death, and urged the public to refrain from speculation while investigators work to find those responsible.",
-      "id": "international-tragedies-2",
-      "micro_summary": "Former Bafana Bafana player Thando Mngomeni, 43, was found stabbed and dead in a Johannesburg stream.",
+      "category": "sports",
+      "extended_summary": "The Boston Celtics defeated the Atlanta Hawks 111-97 in an NBA Cup semifinal Tuesday night, advancing to Friday's championship game at Butler University's Hinkle Fieldhouse. Boston led 89-83 entering the fourth quarter but extended the advantage to 102-86 within six minutes, outscoring Atlanta 22-14 in the final frame. The Celtics opened the period on a 13-3 run, with Payton Pritchard and Hugo Gonzalez combining for 11 points. Jayson Tatum led the team with a game-high 33 points on 10-of-17 shooting, including 7-of-11 from three-point range, along with 10 rebounds, three assists and two steals. Atlanta, the league's best fourth-quarter team, shot just 3-of-21 from the field in the final period. The victory avenged Boston's lone group-stage loss and puts them one win from the NBA Cup title against the winner of the Memphis-San Antonio semifinal.",
+      "id": "international-sports-4",
+      "micro_summary": "Boston Celtics beat Atlanta Hawks 111-97 to advance to the NBA Cup Final.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.797,
+      "score": 0.84,
       "sources": [
         {
-          "publisher": "Daily Maverick",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-08-sa-soccer-mourns-murder-of-former-bafana-bafana-midfielder-thando-mngomeni/"
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
         },
         {
-          "publisher": "SABC News",
-          "url": "https://www.sabcnews.com/sabcnews/person-of-interest-identified-in-former-soccer-players-death/"
+          "publisher": "NBA.com",
+          "url": "https://www.nba.com/celtics/news/game-recap-keys-20261208-bosatl"
         },
         {
-          "publisher": "eNCA",
-          "url": "https://www.enca.com/news/former-bafana-bafana-player-identified-after-body-discovery-malibongwe-drive"
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/live-blogs/nba-cup-live-updates-scores-results-celtics-hawks-spurs-grizzlies/8SUmdegufsJA/"
         }
       ],
-      "summary": "Former Bafana Bafana player Thando Mngomeni, 43, was found stabbed and unclothed in a stream near Malibongwe Drive in Johannesburg. Police opened a murder docket and identified a person of interest after he went missing following an evening run.",
-      "timestamp": "2026-12-08T10:42:56Z"
+      "summary": "The Boston Celtics defeated the Atlanta Hawks 111-97 in an NBA Cup semifinal, dominating the fourth quarter 22-14 to advance to Friday's championship game at Hinkle Fieldhouse.",
+      "timestamp": "2026-12-09T00:11:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "A man in his 70s has died following a road traffic collision between a car and a truck on the N15 at Laghey, County Donegal, shortly before 11:15am on Tuesday morning. The victim, who was the driver and sole occupant of the car, was pronounced dead at the scene. His body was taken to the mortuary at Sligo University Hospital, where a post-mortem examination will take place. The N15 remains closed between Laghey roundabout and Ballintra junction this evening to allow forensic collision investigators to examine the scene, with local diversions in place. Authorities are appealing for witnesses to come forward and requesting any road users with camera footage, including dash-cam, from the Laghey area between 10:45am and 11:15am to make it available. Anyone with information is asked to contact Donegal Town Garda Station on 074 974 0190, the Garda Confidential Line on 1800 666 111, or any Garda station.",
-      "id": "international-tragedies-3",
-      "micro_summary": "A man in his 70s died after a car-truck collision on the N15 in Co Donegal shortly before 11:15am.",
+      "extended_summary": "A man in his 70s has died following a road traffic collision between a car and a truck on the N15 at Laghey, County Donegal, shortly before 11:15am on Tuesday morning. The man, who was the driver and sole occupant of the car, was pronounced dead at the scene. His body was taken to the mortuary at Sligo University Hospital, where a post-mortem examination will take place. The N15 remains closed between Laghey Roundabout and Ballintra Junction this evening to allow for an examination by forensic collision investigators, with local diversions in place. Police are appealing for witnesses to the collision to come forward, and are asking road users with camera footage, including dash-cam, from the Laghey area between 10:45am and 11:15am to make it available to investigators.",
+      "id": "international-tragedies-2",
+      "micro_summary": "A man in his 70s died in a car and truck collision on the N15 in County Donegal.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.763,
+      "score": 0.727,
       "sources": [
         {
           "publisher": "BBC",
@@ -419,46 +318,96 @@
           "url": "https://www.independent.ie/irish-news/man-70s-dead-following-collision-in-co-donegal/a/165764936.html"
         }
       ],
-      "summary": "A man in his 70s was killed when his car collided with a truck on the N15 at Laghey, Co Donegal, shortly before 11:15am. The road remains closed between Laghey roundabout and Ballintra junction while investigators examine the scene.",
+      "summary": "A man in his 70s died in a car and truck collision on the N15 at Laghey, County Donegal, shortly before 11:15am. He was pronounced dead at the scene, and the road remains closed between Laghey Roundabout and Ballintra Junction.",
       "timestamp": "2026-12-08T17:12:12Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "A 17-year-old boy is now facing murder charges in connection with the fatal beating of commuter Liang Jie Cai, known as Jacky, on the New York City Subway, Brooklyn's district attorney announced on Monday. Charges against a 13-year-old boy who is also accused of brutally beating Liang have also been upgraded to murder, media reports say. Liang, a 42-year-old chef and Chinese immigrant, was attacked on 25 November and died of his injuries nine days later. After the medical examiner ruled Liang's death a homicide, the charges for the 17-year-old were upgraded from attempted murder, District Attorney Eric Gonzalez said. Prosecutors are not pursuing hate crime charges at this time, he added. Thousands of protesters joined local lawmakers this weekend in marching across the Brooklyn Bridge, to demand justice and press police to investigate the attack as a hate crime. The 17-year-old will be tried as an adult and is",
-      "id": "international-tragedies-4",
-      "micro_summary": "17-year-old indicted for murder after Chinese chef beaten to death on subway.",
+      "extended_summary": "Notre-Dame Cathedral in Paris has unveiled six new stained-glass windows as part of what President Emmanuel Macron described as the historic building's \"renaissance\" after the devastating fire in 2019.Accompanied by the Archbishop of Paris, Laurent Ulrich, Macron appeared delighted during his visit to the cathedral on Monday, exactly two years to the day since the site reopened. He wore a broad smile as he admired the windows and spoke with the artist who designed them, Claire Tabouret. \"The motifs stand out magnificently. It is impressive,\" he said.The windows depict various scenes from Pentecost, the feast of the \"descent of the Holy Spirit\" upon the apostles, a theme chosen by the archdiocese of Paris, in vivid shades of turquoise, yellow, pink and red.Tabouret worked with Simon-Marq of Reims, a French manufacturer specialising in stained glass. \"The oldest in France still in operation,\" according to the Elysée.The monumental works, 7 metres high",
+      "id": "international-tragedies-3",
+      "micro_summary": "'Renaissance': Macron hails Notre-Dame cathedral six new stained-glass windows after 2019 devastating fire.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.735,
+      "score": 0.693,
       "sources": [
         {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/liang-jie-cai-indicted-murder-charge-teen-b3098381.html"
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/07/notre-dame-unveils-six-new-stained-glass-windows-six-and-a-half-years-after-fire"
         },
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm36grdj5wd5o"
+          "url": "https://www.bbc.com/news/articles/cmd71jr7p5qzo"
         },
         {
-          "publisher": "NBC News",
-          "url": "https://www.nbcnews.com/news/us-news/outrage-chef-liang-jie-cai-subway-beating-rcna613093"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows"
         }
       ],
-      "summary": "17-year-old indicted for murder after Chinese chef beaten to death on subway.",
-      "timestamp": "2026-12-07T21:09:00Z"
+      "summary": "'Renaissance': Macron hails Notre-Dame cathedral six new stained-glass windows after 2019 devastating fire. He wore a broad smile as he admired the windows and spoke with the artist who designed them, Claire Tabouret.",
+      "timestamp": "2026-12-07T17:03:25Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A US fighter jet that went down near the Strait of Hormuz on Friday appears to have been targeted by another American aircraft in a so-called friendly fire incident, the US military has said. The pilot conducted an emergency ejection from the F-16 fighter jet \"due to incorrect targeting by another US aircraft\", Central Command (Centcom) said. A drone boat rescued the pilot from the water, and he \"remains in good condition\", according to Centcom. US Defense Department spokesman Sean Parnell later said that the military would now use the term \"incorrect targeting\" instead of \"friendly fire\", which refers to an unintentional strike on one's own forces or allies. \"The incident occurred in a highly dynamic operating environment,\" the Centcom statement continued. It added that it also came after multiple Iranian \"aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz\".",
+      "id": "international-tragedies-4",
+      "micro_summary": "Critics pile on Hegseth and Trump for ‘woke 2.0’ rebranding of term ‘friendly fire’.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.678,
+      "sources": [
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-friendly-fire-f16-jet-iran-hormuz-b3097944.html"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cje39dnq1lplo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+        }
+      ],
+      "summary": "Critics pile on Hegseth and Trump for ‘woke 2.0’ rebranding of term ‘friendly fire’.",
+      "timestamp": "2026-12-07T14:22:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "India is seeking a long-term investment commitment from Canada potentially worth more than $100 billion over 15 to 20 years in exchange for greater access to its agriculture market under a Comprehensive Economic Partnership Agreement. The proposal, made during Prime Minister Narendra Modi's first bilateral visit to Canada since 2015, includes India considering duty-free import quotas for Canadian lentils and yellow peas, though volumes would be lower than current annual shipments. The two countries aim to announce the conclusion of negotiations this week, with formal signing expected next year, targeting bilateral trade growth to $50 billion by 2030 from nearly $9 billion in 2024-25. India's high commissioner expressed 99 percent confidence a deal will be finalized. The nations are also discussing a uranium fuel agreement worth at least C$2.6 billion.",
+      "id": "national-business-1",
+      "micro_summary": "India seeks over $100 billion Canadian investment for farm market access in trade deal.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.623,
+      "sources": [
+        {
+          "publisher": "BusinessLine",
+          "url": "https://www.thehindubusinessline.com/news/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says/article71793994.ece"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/india-canada-trade-deal-100-billion-investment-easier-visa-access-and-more-on-table/articleshow/136578214.cms"
+        }
+      ],
+      "summary": "India seeks a $100 billion Canadian investment pledge over 15-20 years for duty-free pulse access as the nations near a trade deal targeting $50 billion in bilateral trade by 2030.",
+      "timestamp": "2026-12-09T03:45:18Z"
     },
     {
       "ai": true,
       "articles": 2,
       "category": "science",
-      "extended_summary": "India's Digital India Bhashini Division has partnered with the Life Insurance Corporation of India to integrate AI-based multilingual language technology into the insurance sector. The collaboration aims to embed Bhashini's indigenous speech-to-text, text-to-speech, machine-translation, and speech-to-speech technologies across all of LIC's digital platforms. Under a proposed MoU, the institutions will establish a framework to develop practical solutions, conduct pilot trials, and integrate multilingual AI while respecting security and regulatory requirements. The initiative seeks to create an Indian-language-enabled insurance service ecosystem, promote digital use of Indian languages, and support Digital Public Infrastructure objectives. It will enable voice-based customer engagement, multilingual support, voice-assisted services for agents, and real-time speech translation, removing language barriers to insurance access and advancing the 'Insurance for All' vision for affordable life and health coverage.",
+      "extended_summary": "India's Digital India Bhashini Division has partnered with the Life Insurance Corporation of India to promote AI-based multilingual language technology in the insurance sector. The collaboration aims to integrate Bhashini's indigenous language technology with LIC's digital ecosystem to develop Indian-language-enabled insurance services. The partnership will explore speech-to-text, text-to-speech, machine-translation, and speech-to-speech technologies across LIC's digital platforms. A proposed MoU establishes a framework for developing practical technology solutions, conducting pilot trials, and integrating multilingual AI while respecting security, privacy, and regulatory requirements. The initiative seeks to establish an Indian-language-enabled insurance ecosystem, promote digital adoption of Indian languages, and complement Digital Public Infrastructure objectives. It will enable voice-based customer engagement, multilingual support, voice-assisted services for agents, and real-time speech translation. The partnership aligns with the government's 'Insurance for All' vision, aiming to make life and health insurance more accessible by removing language barriers for India's linguistically diverse population.",
       "id": "national-science-1",
-      "micro_summary": "India's Digital India Bhashini Division partners with LIC to deploy AI multilingual technology in insurance.",
+      "micro_summary": "India's Digital India Bhashini Division partners with LIC to deploy AI multilingual technology in insurance services.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.598,
+      "score": 0.525,
       "sources": [
         {
           "publisher": "Digital Watch Observatory",
@@ -469,46 +418,65 @@
           "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347005"
         }
       ],
-      "summary": "India's Digital India Bhashini Division and the Life Insurance Corporation of India have partnered to integrate AI-based multilingual language technology across LIC's digital platforms, enabling Indian-language insurance services and voice-based customer engagement.",
+      "summary": "India's Digital India Bhashini Division and the Life Insurance Corporation of India have partnered to integrate AI-based multilingual language technology into LIC's digital platforms, enabling Indian-language insurance services through speech-to-text, translation, and voice-based customer engagement.",
       "timestamp": "2026-12-08T19:20:16Z"
-    },
-    {
-      "ai": true,
-      "articles": 3,
-      "category": "sports",
-      "extended_summary": "Former India captain Rohit Sharma said at the CEAT Cricket Awards in Mumbai that players and administrators share responsibility for keeping all three cricket formats relevant. Having completed 12,000 runs in ODI cricket earlier this year, he associates the World Cup with the 50-over format. He explained that ODI cricket requires blending T20 attacking skills with Test patience while constantly adapting to match situations. Sharma also attributed India's recent ICC success, including three trophies in the last two years spanning the 2024 and 2026 T20 World Cups and 2025 Champions Trophy, to a collective change in approach and fearless mindset, ending an 11-year gap between titles from 2013 to 2024.",
-      "id": "national-sports-1",
-      "micro_summary": "Rohit Sharma, with 12,000 ODI runs, says all three cricket formats should stay relevant.",
-      "publishers": 3,
-      "scope": "national",
-      "score": 0.645,
-      "sources": [
-        {
-          "publisher": "Rediff.com",
-          "url": "https://m.rediff.com/amp/cricket/report/rohit-sharma-defends-odi-crickets-future-discusses-indias-icc-success/20261208.htm"
-        },
-        {
-          "publisher": "The New Indian Express",
-          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/08/keeping-up-with-cricket-rohit-on-failure-adapting-to-demands-odi-world-cup"
-        },
-        {
-          "publisher": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/odi-cricket-is-a-mix-of-t20-and-test-skills-rohit-sharma-backs-50-over-format/articleshow/136569098.cms"
-        }
-      ],
-      "summary": "Former India captain Rohit Sharma stated at the CEAT Cricket Awards that all three cricket formats should remain relevant, noting ODI cricket requires blending T20 and Test skills while India has won three ICC trophies in two years.",
-      "timestamp": "2026-12-08T17:34:25Z"
     },
     {
       "ai": true,
       "articles": 2,
       "category": "sports",
-      "extended_summary": "India women's cricket team will face South Africa in a one-off Test match at St George's Park in Gqeberha from December 9 to 12, marking the first women's Test in South Africa in over 60 years. Captain Smriti Mandhana, leading her first Test since taking over in October, emphasized the importance of experienced players for the red-ball format. The venue previously hosted South Africa's first women's Test against England in 1960. India has played two Tests this year against Australia and England, including a 270-run victory at Lord's, providing valuable experience for the squad. Mandhana stated the team is excited about playing the ultimate form of the game after 60-odd years.",
-      "id": "national-sports-2",
-      "micro_summary": "India women's cricket team gears up for first Test in South Africa in over 60 years.",
+      "extended_summary": "India Women's multi-format tour of South Africa commences December 9 with a one-off Test at St George's Park in Gqeberha. The tour continues with three ODIs beginning December 16 in Paarl and three T20Is starting December 26, concluding December 30 at NWC Oval in Potchefstroom. Smriti Mandhana leads India across all formats in her first assignment as full-time Test captain, while Laura Wolvaardt captains South Africa. India enters having won their last two Tests, including a 270-run victory over England at Lord's in July. India ranks third in ICC Women's ODI rankings with 125 and third in T20I rankings with 265, while South Africa ranks fourth in ODIs with 100 and fifth in T20Is with 246. Eight of South Africa's 15 Test squad members are debutants, and the hosts have played only four Tests in four years.",
+      "id": "national-sports-1",
+      "micro_summary": "India Women begin their South Africa tour with a one-off Test on December 9 at St George's Park.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.618,
+      "score": 0.598,
+      "sources": [
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/india-vs-south-africa-one-190400064.html"
+        },
+        {
+          "publisher": "Cricket World",
+          "url": "https://www.cricketworld.com/india-women-tour-of-south-africa-2026-teams-player-squads-fixtures-schedule-and-all-you-need-to-know/114690.htm"
+        }
+      ],
+      "summary": "India Women's tour of South Africa starts December 9 with a one-off Test at St George's Park, Gqeberha, followed by three ODIs from December 16 and three T20Is from December 26. Smriti Mandhana captains India against Laura Wolvaardt's South Africa.",
+      "timestamp": "2026-12-08T19:04:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "India drew the Test series against New Zealand, avoiding defeat for the first time since MS Dhoni's side won in New Zealand. Following the series conclusion, head coach Gautam Gambhir held a press conference attacking former cricketers and commentators after facing criticism for dropping Mohammed Siraj and Ravindra Jadeja from the playing XI in both Tests. Gambhir made remarks about commentators maintaining \"NRI status\" for decades, widely seen as targeting Sunil Gavaskar, Ravi Shastri and Harsha Bhogle. Days later, former stars hit back at the coach. At the CEAT Cricket Awards in Mumbai, Gavaskar responded humorously after being introduced as a \"resident Indian cricketer,\" telling the audience to \"be happy, don't be serious\" while congratulating winners.",
+      "id": "national-sports-2",
+      "micro_summary": "Former Indian cricketers hit back at coach Gautam Gambhir after his attack on commentators following the drawn New Zealand series.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.561,
+      "sources": [
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/cricket/articles/drawing-series-winning-series-indian-183747495.html"
+        },
+        {
+          "publisher": "NDTV Sports",
+          "url": "https://sports.ndtv.com/cricket/resident-indian-sunil-gavaskars-cheeky-dont-be-serious-remark-goes-viral-12436475"
+        }
+      ],
+      "summary": "Former Indian cricketers including Sunil Gavaskar hit back at head coach Gautam Gambhir after he attacked commentators in a press conference following India's drawn Test series against New Zealand, where he criticized dropping Mohammed Siraj.",
+      "timestamp": "2026-12-09T00:49:47Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "India are set for a landmark occasion as they take on South Africa in a one-off Test at St George's Park from 9 to 12 December, with [Smriti Mandhana](https://www.icc-cricket.com/rankings/63992/smriti-mandhana) preparing to lead the side in her first Test as captain. The venue holds a special place in South African women's cricket history, having hosted the country's first-ever women's Test against England in 1960. More than six decades later, it will welcome the format once again for the [first women's Test of the South African summer.](https://www.icc-cricket.com/news/wolvaardt-ready-to-fire-in-india-home-test) For Mandhana, the opportunity to play another Test match is one the team is relishing, particularly [after India's memorable appearance at Lord's earlier this year.](https://www.icc-cricket.com/news/india-carry-lord-s-confidence-into-gqeberha-test) India registered a 270-run victory over England in the first-ever women's Test at the iconic venue, recording the second-biggest win by runs in their Test history. \"Whenever we put on the white jersey and come out to play a Test",
+      "id": "national-sports-3",
+      "micro_summary": "Mandhana embraces historic Test challenge in South Africa.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.542,
       "sources": [
         {
           "publisher": "ICC",
@@ -519,77 +487,31 @@
           "url": "https://m.rediff.com/amp/cricket/report/india-womens-test-smriti-mandhana-on-experience-red-ball-cricket-in-south-africa/20261208.htm"
         }
       ],
-      "summary": "India women's cricket team, led by captain Smriti Mandhana, prepares for a one-off Test against South Africa at St George's Park from December 9-12, the first women's Test in the country since 1960.",
+      "summary": "Mandhana embraces historic Test challenge in South Africa. The venue holds a special place in South African women's cricket history, having hosted the country's first-ever women's Test against England in 1960.",
       "timestamp": "2026-12-08T15:04:13Z"
     },
     {
       "ai": true,
       "articles": 2,
       "category": "sports",
-      "extended_summary": "Praful Patel filed his nomination on Tuesday for the All India Football Federation president post and is almost certain to be elected unopposed, as no other candidate filed by the Wednesday deadline. The election is scheduled for December 20 in Gurugram under the supervision of former Haryana State Election Commissioner Rajeev Sharma. Patel, who served as AIFF president from 2009 to 2022 before being removed by Supreme Court order in May 2022, is eligible to contest after completing the mandatory cooling-off period. He was endorsed by state associations including Mizoram, Telangana, Himachal Pradesh and Delhi, and is backed by a majority of state units following a meeting attended by Sports Minister Mansukh Mandaviya. Incumbent president Kalyan Chaubey has not yet filed his nomination. Patel faces the challenge of leading an organization burdened with a debt of around ₹45 crore and lacking commercial partners or sponsors.",
-      "id": "national-sports-3",
-      "micro_summary": "Praful Patel filed his nomination for AIFF president and is almost certain to be elected unopposed.",
+      "extended_summary": "Former India captain Rohit Sharma stated that all three cricket formats—Test, ODI, and T20—should remain relevant, defending ODI cricket during a debate over its future at the CEAT Cricket Awards in Mumbai. Sharma, who completed 12,000 runs in ODI cricket earlier this year, said he associates the term World Cup with the 50-over format. He explained that ODI cricket requires players to blend skills from both T20 and Test formats while adapting to match situations. Sharma attributed India's recent success in ICC events, including three trophies in the last two years, to a collective change in approach and a fearless mindset, noting the 11-year gap between India's ICC trophies from 2013 to 2024. He emphasized that players and administrators share responsibility for keeping all formats relevant.",
+      "id": "national-sports-4",
+      "micro_summary": "Former India captain Rohit Sharma backed ODI cricket's relevance and cited 12,000 runs at Mumbai awards.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.527,
+      "score": 0.505,
       "sources": [
         {
-          "publisher": "The Hindu",
-          "url": "https://www.thehindu.com/sport/football/praful-patel-files-nomination-for-aiff-presidents-post/article71792947.ece/amp/"
+          "publisher": "Rediff.com",
+          "url": "https://m.rediff.com/amp/cricket/report/rohit-sharma-defends-odi-crickets-future-discusses-indias-icc-success/20261208.htm"
         },
         {
-          "publisher": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/city/goa/will-need-time-to-restore-confidence-in-indian-football-praful-patel/articleshow/136572105.cms"
+          "publisher": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/08/keeping-up-with-cricket-rohit-on-failure-adapting-to-demands-odi-world-cup"
         }
       ],
-      "summary": "Praful Patel filed his nomination for AIFF president on Tuesday and is almost certain to be elected unopposed, with the election scheduled for December 20 in Gurugram and no other candidates having filed by the Wednesday deadline.",
-      "timestamp": "2026-12-08T18:35:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 2,
-      "category": "tragedies",
-      "extended_summary": "A significant fire erupted at a three-storey shoe factory located in Delhi's Narela area, leading to a deployment of over twenty fire tenders. The blaze mainly affected the upper floor, which contained flammable rubber materials. Workers evacuated safely, and no casualties were reported. Firefighting operations faced challenges due to the densely populated locality and narrow roads. Initial investigations revealed the factory operated without fire safety approvals. Emergency teams are working to control the fire.",
-      "id": "national-tragedies-1",
-      "micro_summary": "Fire breaks out at a shoe factory in Delhi's Narela area causing major response.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.52,
-      "sources": [
-        {
-          "publisher": "India Today",
-          "url": "https://www.indiatoday.in/india/video/fire-breaks-out-at-delhi-shoe-factory-in-narela-ytvd-3056630-2026-12-08"
-        },
-        {
-          "publisher": "ThePrint",
-          "url": "https://theprint.in/india/fire-breaks-out-at-factory-in-delhis-bhorgarh-industrial-area/3120620/?amp"
-        }
-      ],
-      "summary": "Fire breaks out at a shoe factory in Delhi's Narela area causing major response. A significant fire erupted at a three-storey shoe factory located in Delhi's Narela area, leading to a deployment of over twenty fire tenders.",
-      "timestamp": "2026-12-08T07:09:19Z"
-    },
-    {
-      "ai": true,
-      "articles": 2,
-      "category": "tragedies",
-      "extended_summary": "Four people were killed after a Swift car travelling from Dibrugarh towards Tengakhat lost control and crashed near Selengpool in Dibrugarh at around 1:00 am on Monday night. The victims, identified as Alfaz Ali, Azim Ahmed, Riki Ali and Bitupon, were all travelling in the vehicle. One person died on the spot, two succumbed to injuries while being transported to Assam Medical College and Hospital in Dibrugarh, and the fourth died during treatment at the hospital. The car suffered severe damage to its back and left side. Police recovered a sword, a machete and a rope reportedly used for tying cattle from inside the four-wheeler, leading them to suspect the occupants may have links with a cattle theft racket. The incident occurred near the Naamghar at Selengpool. Assam has recorded a 15 per cent increase in road accidents, prompting the state government to intensify traffic enforcement across the state until at least January 15, 2027.",
-      "id": "national-tragedies-2",
-      "micro_summary": "Four people died when a Swift car crashed near Selengpool in Dibrugarh on Monday night.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.463,
-      "sources": [
-        {
-          "publisher": "NDTV",
-          "url": "https://www.ndtv.com/india-news/4-killed-in-assam-car-crash-sword-machete-and-rope-recovered-dibrugarh-12433015"
-        },
-        {
-          "publisher": "ThePrint",
-          "url": "https://theprint.in/india/four-suspected-cattle-smugglers-killed-in-car-crash-in-assams-dibrugarh/3120683/?amp"
-        }
-      ],
-      "summary": "Four people were killed when a Swift car travelling from Dibrugarh to Tengakhat lost control near Selengpool in Dibrugarh around 1:00 am Monday, with police suspecting cattle theft links after recovering weapons from the vehicle.",
-      "timestamp": "2026-12-08T07:47:15Z"
+      "summary": "Former India captain Rohit Sharma advocated for all three cricket formats to remain relevant, defending ODI cricket amid debates over its future while noting his 12,000 ODI runs and India's three ICC trophies in two years.",
+      "timestamp": "2026-12-08T17:34:25Z"
     }
   ]
 }
