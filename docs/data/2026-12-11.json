@@ -2,15 +2,15 @@
   "date": "2026-12-11",
   "events": [
     {
-      "ai": false,
+      "ai": true,
       "articles": 5,
       "category": "business",
-      "extended_summary": "THE US is pushing shipping companies to increase tanker transits through the Strait of Hormuz without offering significant additional military protection, exposing a growing divide between Washington’s assessment of maritime security and the commercial risks facing shipowners. Senior US military and energy officials used a two-day industry forum in London this week to reassure more than 100 representatives from shipping companies, commodity traders, oil producers and insurers that the strait remains navigable despite continuing Iranian attacks. However, multiple senior industry representatives attending Wednesday’s closed-door discussions told Lloyd’s List that Washington’s emphasis on the overwhelming majority of vessels transiting without incident failed to address fundamental concerns about seafarer safety and the financial consequences of attacks. “The goal of the conference is to reassure and warm up shipowners and charterers to increase the number of ships and cargoes going through the Strait of Hormuz,” one industry representative explained. US officials argued that",
+      "extended_summary": "US officials urged shipping companies to increase tanker transits through the Strait of Hormuz during a two-day industry forum in London, without offering additional military protection despite continuing Iranian attacks. Senior military and energy officials reassured over 100 representatives from shipping companies, traders, producers and insurers that the strait remains navigable, citing that approximately 96% of vessels pass without being hit and only a fraction of 1% suffer significant damage. However, industry representatives challenged these metrics, stating that one ship per day is hit and confirming no change in military posture was offered. Tanker attacks in the region averaged one every 21 hours during October and November, compared with 14 monthly between July and September, yet average daily transits declined by only 9%, highlighting a divide between Washington's security assessment and commercial risk calculations.",
       "id": "international-business-1",
-      "micro_summary": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz.",
+      "micro_summary": "US urges shipping companies to increase Strait of Hormuz tanker transits despite ongoing attacks and no added military protection.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.67,
+      "score": 0.663,
       "sources": [
         {
           "publisher": "Financial Times",
@@ -21,212 +21,208 @@
           "url": "https://www.lloydslist.com/LL1159541/US-presses-shipowners-to-return-to-Hormuz-despite-offering-no-additional-security"
         },
         {
-          "publisher": "Crude Oil Prices Today | OilPrice.com",
-          "url": "https://oilprice.com/Energy/Crude-Oil/US-Turns-to-Oil-Traders-to-Keep-Middle-East-Crude-Flowing.html"
+          "publisher": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/us-pushes-for-hormuz-traffic-increase-at-industry-meeting-sources-say/"
         }
       ],
-      "summary": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz.",
+      "summary": "US officials pressed shipping companies at a London forum to increase tanker transits through the Strait of Hormuz without offering additional military protection, despite attacks averaging one every 21 hours in October and November.",
       "timestamp": "2026-12-09T20:46:57Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "entertainment",
-      "extended_summary": "FBI Director Kash Patel traveled to Moscow over the weekend to meet with Russian counterparts, marking the first visit by an FBI director to Russia since 2013. A U.S. government plane operated by the Department of Justice landed in Moscow on Sunday and departed Tuesday. Attorney General Todd Blanche confirmed the trip Wednesday, stating Patel traveled for coordination on cybersecurity, antiterrorism, and other issues with counterparts. Patel met with Federal Security Service director Alexander Bortnikov. The visit occurred despite warnings from members of Congress that the Kremlin has sought to exploit U.S. officials for espionage. The U.S. reportedly requested Ukraine refrain from attacking Moscow during the visit. Secretary of State Marco Rubio declined to comment specifically but said it is not unusual for U.S. law enforcement to interact with foreign counterparts. The trip was not announced beforehand and was confirmed only after flight trackers spotted the aircraft.",
+      "extended_summary": "FBI Director Kash Patel traveled to Moscow over the weekend to meet with Russian counterparts, US Attorney General Todd Blanche disclosed. The trip marks the first visit to Russia by an FBI director since 2013, when Robert Mueller held talks during the Obama administration. The journey was not announced in advance by the FBI or Department of Justice and was confirmed Wednesday after flight trackers spotted a US government plane in Russia. Blanche stated the discussions covered cyber-security, anti-terrorism, and other issues where the countries sometimes disagree or are at odds, adding that engaging counterparts at every level is necessary. An FBI spokesperson said Patel returned from counterpart engagements to advance US national security. Secretary of State Marco Rubio declined to confirm the Moscow visit but noted it is not unusual for US law enforcement to interact with foreign agencies. The confirmed visit follows President Donald Trump's meeting with Russian leader Vladimir Putin at a summit with Xi Jinping in Shenzhen last month.",
       "id": "international-entertainment-4",
       "micro_summary": "FBI Director Kash Patel visited Moscow to meet Russian counterparts, the first such trip since 2013.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.631,
+      "score": 0.615,
       "sources": [
         {
           "publisher": "BBC",
           "url": "https://www.bbc.com/news/articles/c9m2jrd2re1lo"
         },
         {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/kash-patel-moscow-russia-secret-flight-b3099907.html"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
         },
         {
           "publisher": "Reuters",
           "url": "https://www.reuters.com/world/us-fbi-director-patel-traveled-moscow-met-russian-officials-axios-reports-2026-12-09/"
         }
       ],
-      "summary": "FBI Director Kash Patel traveled to Moscow over the weekend to meet with Russian law enforcement counterparts, the first visit by an FBI chief since 2013, confirmed Wednesday by Attorney General Todd Blanche amid congressional warnings about Russian espionage.",
+      "summary": "FBI Director Kash Patel flew to Moscow over the weekend to meet Russian counterparts, disclosed by Attorney General Todd Blanche. The visit, the first by an FBI director since 2013, focused on cyber-security and anti-terrorism.",
       "timestamp": "2026-12-10T11:20:41Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister after his minority government won a 58-vote confidence vote in parliament six weeks after inconclusive general elections. The 66-year-old former military chief, the son of working-class Moroccan Jewish immigrants and Israel's first Mizrahi prime minister, leads a fragile coalition of right-wing, ultra-Orthodox Jewish, centrist and left parties. Eisenkot vowed to \"change the course\" of the country and heal divisions, promising to crack down on extremist settler violence against Palestinians in the occupied West Bank, show flexibility on a post-war Gaza peace plan, and mend frayed ties with allies including the United States. Netanyahu, Israel's longest-serving prime minister, accused Eisenkot of dishonesty and being in league with extremists, calling the new administration a \"government of fraud and lies\" and vowing to bring it down.",
+      "extended_summary": "Two elephants named Bomman and Giri arrived at a wildlife rescue centre near Chennai on Wednesday to assist in the search for a 12-year-old Bengal tiger identified as GFD22 that escaped six days ago. The search involves more than 400 people including forest officials, National Security Guard commandos, veterinarians and trackers. Teams use drones with thermal cameras, camera traps, sniffer dogs, bait cages and female tiger calls to locate the animal within the 92-hectare rehabilitation area. The tiger was last seen on CCTV early Thursday and has been spotted at least four times since escaping but has evaded capture. Forest Minister Ranjith Kumar stated the tiger remains inside the facility and has not entered populated areas, while schools have been closed and residents warned to stay indoors. The elephants from the Mudumalai Tiger Reserve are expected to help navigate dense vegetation and provide vantage points to tranquilise the animal.",
       "id": "international-politics-1",
-      "micro_summary": "Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister after winning a 58-vote confidence vote.",
+      "micro_summary": "Elephants Bomman and Giri join 400-person search for tiger GFD22 escaped from Tamil Nadu centre six days ago.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.877,
+      "score": 0.846,
       "sources": [
         {
-          "publisher": "Sky News",
-          "url": "https://news.sky.com/story/israel-election-latest-netanyahu-on-brink-as-knesset-prepares-to-vote-on-new-government-13621892"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart"
         },
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o"
+          "url": "https://www.bbc.com/news/articles/cq39gy0vg7ldo"
         },
         {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html"
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/environment/india-deploys-drones-elephants-special-forces-hunt-an-escaped-tiger-2026-12-11/"
         }
       ],
-      "summary": "Gadi Eisenkot became Israel's prime minister after his minority coalition won a 58-vote confidence vote in parliament, replacing Benjamin Netanyahu six weeks after inconclusive elections.",
-      "timestamp": "2026-12-11T01:19:35Z"
+      "summary": "Two elephants joined a 400-person search for a 12-year-old Bengal tiger that escaped from a wildlife centre near Chennai six days ago, as officials use drones, dogs and commandos to track it within the 92-hectare facility.",
+      "timestamp": "2026-12-11T08:37:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "Liang Jie Cai, a 42-year-old Chinese chef also known as Jacky, died from brain injuries after being attacked by three teenagers on a New York subway on November 25. Video showed two attackers aged 12 and 17 kicking him in the head on the Fort Hamilton Parkway station platform until he became unconscious; he died after a week on life support. Thousands marched in New York City demanding justice and protection for Asian Americans, with officials including Julie Menin, Letitia James, and Jumaane Williams attending. The Chinese embassy condemned the attack. In China, the killing sparked calls for celebrities to speak out, with Eileen Gu facing criticism for her response. Politically, the murder fueled criticism of Democratic crime policies, prompting Mayor Zohran Mamdani to deploy 100 additional officers to patrol subways daily.",
+      "extended_summary": "Germany is negotiating with Poland and Romania to deploy up to ten long-range radars on NATO's eastern flank to detect Russian ballistic missiles and reduce dependence on American early-warning systems. Berlin is considering deploying between four and ten TRL-4D LR radars, developed jointly by Hensoldt and Elta Systems, with an agreement potentially reached before December's end. The radars would be operated by Hensoldt personnel, with data shared with NATO and Ukraine. Neither cost nor delivery schedule has been disclosed. This follows a 5 October memorandum signed during Chancellor Friedrich Merz's Kyiv visit between Hensoldt and Ukraine's Ministry of Defence regarding radar deliveries and joint operation. The deployment would strengthen European detection capabilities sooner than the satellite-based JEWEL project signed by France and Germany on 15 October 2025, which is not expected before the 2030s. Both Poland and Romania already host American Aegis Ashore installations.",
       "id": "international-politics-2",
-      "micro_summary": "Liang Jie Cai, a 42-year-old Chinese chef, died after being beaten by three teenagers on a New York subway.",
+      "micro_summary": "Germany negotiates with Poland and Romania to deploy up to ten long-range radars on NATO's eastern flank.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.825,
+      "score": 0.842,
       "sources": [
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go"
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa?syn-25a6b1a6=1"
         },
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/10/new-york-subway-killing-chef-asian-americans"
+          "publisher": "Al Arabiya English",
+          "url": "https://english.alarabiya.net/News/world/2026/12/11/germany-in-talks-to-deploy-antiballistic-radars-on-nato-s-eastern-flank-source-says"
         },
         {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/news/2026/12/10/new-york-dangerous-streets-thwart-left-advance/"
+          "publisher": "Defence24.com",
+          "url": "https://defence24.com/defence-policy/germany-wants-to-deploy-ballistic-missile-defence-radars-in-poland-and-romania"
         }
       ],
-      "summary": "Liang Jie Cai, a 42-year-old Chinese chef, died from brain injuries after being beaten by three teenagers on a New York subway on November 25, prompting thousands to march for justice and sparking political debate over crime policies.",
-      "timestamp": "2026-12-10T23:43:05Z"
+      "summary": "Germany is negotiating with Poland and Romania to deploy between four and ten TRL-4D LR long-range radars on NATO's eastern flank to detect Russian ballistic missiles, with data shared with NATO and Ukraine, potentially before December's end.",
+      "timestamp": "2026-12-11T05:00:20Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "A New York judge on Thursday rejected Luigi Mangione's attempt to avoid a state murder trial for the killing of UnitedHealthcare CEO Brian Thompson, ruling that the federal stalking charges to which he pleaded guilty do not trigger double jeopardy protections against the state homicide case. Judge Gregory Carro wrote that the statutes target different harms, with the state law directed at intentional taking of life while federal stalking laws address interstate travel causing fear of death. The state trial is scheduled for February 9, and Mangione's defense plans to appeal the ruling. Mangione is scheduled for federal sentencing next week on the stalking charges, facing life in prison without parole, though his attorneys requested no more than 25 years. The case stems from the December 2024 shooting of Thompson on a Manhattan sidewalk.",
+      "extended_summary": "Gadi Eisenkot removed Benjamin Netanyahu from power in a 58-50 Knesset confidence vote, forming Israel's most diverse coalition government comprising secular, ultra-Orthodox, left-leaning, centrist and right-wing parties supported by Israeli Arab lawmakers. Netanyahu urged supporters to protest in Tel Aviv at Kaplan on Saturday at 8.30pm to \"save our country.\" Eisenkot held his first cabinet meeting Friday, approving an eight-member national security cabinet, and visited the Western Wall. He pledged to protect democracy, unify Israelis, and restore international standing. Donald Trump congratulated Eisenkot and invited him to the White House, while Marco Rubio spoke with Foreign Minister Yair Lapid. The coalition plans measures against settler violence but remains divided on ending ultra-Orthodox military draft exemptions.",
       "id": "international-politics-3",
-      "micro_summary": "A New York judge rejected Luigi Mangione's double jeopardy claim, allowing his state murder trial to proceed.",
-      "publishers": 5,
+      "micro_summary": "Gadi Eisenkot removed Benjamin Netanyahu from power with a 58-50 Knesset vote to form a diverse coalition government.",
+      "publishers": 4,
       "scope": "international",
-      "score": 0.814,
+      "score": 0.818,
       "sources": [
         {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+        },
+        {
           "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/live/cqy0e2j2418xt"
+          "url": "https://www.bbc.com/news/articles/cw1mdyp0z55po"
         },
         {
-          "publisher": "Sky News",
-          "url": "https://news.sky.com/story/luigi-mangione-faces-state-murder-charge-after-judge-declined-to-drop-case-13622404"
-        },
-        {
-          "publisher": "CNN",
-          "url": "https://edition.cnn.com/2026/12/10/us/state-trial-luigi-mangione-hearing"
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/11/israel-benjamin-netanyahu-election-gadi-eisenkot/"
         }
       ],
-      "summary": "A New York judge rejected Luigi Mangione's motion to dismiss state murder charges, ruling the federal stalking case does not bar prosecution for the killing of UnitedHealthcare CEO Brian Thompson. The state trial is set for February 9.",
-      "timestamp": "2026-12-10T16:48:46Z"
+      "summary": "Gadi Eisenkot ousted Benjamin Netanyahu as Israeli prime minister in a 58-50 Knesset confidence vote, forming a diverse minority coalition of Jewish and Arab lawmakers, while Netanyahu called for protests in Tel Aviv.",
+      "timestamp": "2026-12-11T06:45:34Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "President Donald Trump signed the Muhammad Ali American Boxing Revival Act into law on Thursday. The bipartisan legislation, backed by TKO, allows for the creation of Unified Boxing Organizations and removes the separation between promoters and sanctioning bodies. This enables promotional entities to run their own ranking systems, award titles, and organize events under the same banner. The bill amends the Professional Boxing Safety Act of 1996 and passed the House on March 24, the Senate by unanimous consent on November 19, and the House again last week. The law applies to professional boxing matches staged 240 days or more after enactment, placing general implementation around August 2027. UFC CEO Dana White, WWE president Nick Khan, and Senator Ted Cruz attended the signing. Critics express concern that the legislation could allow Zuffa Boxing to dominate the sport similarly to the UFC's control over MMA, potentially harming fighters' pay and rights.",
+      "extended_summary": "On Thursday, December 10, Russia unleashed a barrage of 16 ballistic missiles against Kyiv and Dnipro, hours after President Vladimir Putin vowed to continue his war against Ukraine. At least two people were killed in the Kyiv region's Bucha district, while four others were hospitalized in the capital. The strikes damaged the Pivdennyi (South) Bridge, suspending traffic in both directions, and hit metro infrastructure, suspending services between Slavutych and Chervonyi Khutir stations. All 46 underground stations were being used as shelters. Residents faced power and water outages, with emergency power cuts in the Desnianskyi district. President Volodymyr Zelensky reported attacks on four other regions, including strikes on Zaporizhzhia, and renewed his appeal for additional Patriot interceptors. The bombardment followed Putin's annual televised year-end news conference, where he reaffirmed territorial ambitions.",
       "id": "international-politics-4",
-      "micro_summary": "President Trump signed the Muhammad Ali American Boxing Revival Act into law, allowing unified boxing organizations to form.",
+      "micro_summary": "Russia fired 16 ballistic missiles at Kyiv and Dnipro, killing at least two and damaging critical infrastructure.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.8,
+      "score": 0.811,
       "sources": [
         {
-          "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/boxing/article/president-trump-signs-controversial-muhammad-ali-american-boxing-revival-act-into-law-213320003.html"
+          "publisher": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/92645"
         },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/boxing/story/_/id/50745271/trump-signs-ali-boxing-act-minimum-earnings-benefits"
-        },
-        {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/sports/trump-signs-boxing-overhaul-bill-backed-by-ufcs-white-2026-12-11/"
-        }
-      ],
-      "summary": "President Trump signed the Muhammad Ali American Boxing Revival Act, which allows unified boxing organizations to combine promotion and sanctioning, with implementation for professional matches beginning around August 2027.",
-      "timestamp": "2026-12-10T21:33:20Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "science",
-      "extended_summary": "China revealed the Z-20F, a 10-ton-class shipborne anti-submarine helicopter manufactured by the Aviation Industry Corporation of China, at the Zhuhai air show in southern China. The aircraft features advanced submarine detection capabilities including sonobuoys, dipping sonar, surface search radar, and a magnetic anomaly detector, which AVIC promotional material described as a \"kill chain\" enabling \"sense-decide-strike-assess\" operations. With a range exceeding 620 miles, the Z-20F represents a significant improvement over its predecessor, the Z-20. Experts describe the helicopter as Beijing's answer to the US Navy's MH-60R Seahawk. The debut suggests expanding Chinese military ambitions and intent to project hard power, supporting a strategy of \"near seas defence\" and \"far seas protection\" that allows aircraft carriers to operate further from shore for longer periods.",
-      "id": "international-science-1",
-      "micro_summary": "China debuted the Z-20F anti-submarine helicopter with a 620-mile range at the Zhuhai air show.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.771,
-      "sources": [
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might"
+          "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-ballistic-missiles-kyiv-dnipro-putin-annual-conference"
         },
         {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/world-news/2026/12/09/china-submarine-hunting-helicopter-counter-us-fleet/"
-        },
-        {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/china-flexes-military-muscle-zhuhai-air-show-us-rivalry-intensifies-2026-12-10/"
+          "publisher": "Українська правда",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067185/"
         }
       ],
-      "summary": "China unveiled the 10-ton-class Z-20F shipborne anti-submarine helicopter at the Zhuhai air show, featuring advanced detection systems and a range exceeding 620 miles, positioning it as a counterpart to the US Navy's MH-60R Seahawk.",
-      "timestamp": "2026-12-10T18:01:00Z"
+      "summary": "Russia fired 16 ballistic missiles at Kyiv and Dnipro on December 10, killing at least two in the Kyiv region and hospitalizing four in the capital, damaging the South Bridge, metro, and causing power and water outages.",
+      "timestamp": "2026-12-11T02:49:37Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "science",
-      "extended_summary": "Prime Minister Mark Carney announced Canada will establish its first dedicated foreign intelligence service, the only G7 nation lacking one. Work began in 2025 with recruitment of a covert unit underway. A bill will be introduced in the new year, with officials expecting full operation by 2030. The service will initially operate under the Canadian Security Intelligence Service but may become independent. Carney framed the move as protecting Canadian sovereignty and providing an independent perspective on intelligence, reducing reliance on allies like the United States. While part of the Five Eyes network, the agency will focus on foreign diplomacy, trade and politics outside CSIS's domestic mandate. The announcement comes amid a trade war with the US, with Carney stating that a nation unable to discover others' intentions cannot determine its own destiny.",
-      "id": "international-science-2",
-      "micro_summary": "Prime Minister Mark Carney announced Canada will establish its first dedicated foreign intelligence service by 2030.",
+      "extended_summary": "Prime Minister Mark Carney announced Thursday that Canada will create a foreign intelligence service to gather intelligence abroad on trade, diplomacy and global politics. Canada is the only Group of Seven country without a dedicated foreign human intelligence service. The new service will initially operate within the Canadian Security Intelligence Service, with systems for recruiting, training and deploying officers already in place after preparations began eighteen months ago. Legislation is planned for early 2027, and officials expect the service to be fully operational by 2030. The service will be subject to the same oversight as CSIS and will not have a 'license to kill,' focusing solely on intelligence gathering. Carney said the move addresses a decades-old gap and provides an independent Canadian perspective, reducing reliance on Five Eyes partners. The government will decide in four or five years whether to make it a stand-alone agency.",
+      "id": "international-science-1",
+      "micro_summary": "Canada will create a foreign intelligence service to gather intelligence abroad, Prime Minister Mark Carney announced.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.748,
+      "score": 0.723,
       "sources": [
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmqj51yddq10o"
-        },
         {
           "publisher": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
         },
         {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmqj51yddq10o"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/12/10/americas/canada-foreign-spy-service-intl-hnk"
         }
       ],
-      "summary": "Prime Minister Mark Carney announced Canada will create its first dedicated foreign intelligence service, the only G7 nation lacking one, with recruitment underway and legislation planned for the new year to have it operational by 2030.",
-      "timestamp": "2026-12-10T18:01:01Z"
+      "summary": "Canada will establish a foreign intelligence service within CSIS to collect intelligence abroad on trade and diplomacy, Prime Minister Mark Carney announced, with legislation planned for early 2027 and full operations expected by 2030.",
+      "timestamp": "2026-12-10T20:40:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 4,
+      "category": "science",
+      "extended_summary": "An annual charity appeal has launched focusing on three organizations supporting people affected by the climate crisis. The campaign runs until Sunday 10 January 2027 and highlights the disproportionate cost of climate devastation for vulnerable communities. CARE International UK delivers crisis response and climate justice work to millions in over 120 countries, providing emergency aid and helping marginalized communities build resilience to extreme weather. Global Greengrants Fund UK will distribute donations as grants to grassroots projects protecting and restoring local ecosystems while defending livelihoods. The Gumbi Education Fund, established in response to severe drought in a Malawi village in 2003, will receive a small grant for its sustainable farming project. A telethon is scheduled for Saturday 12 December between 10am and 6pm. Since 2015, the annual appeal has raised £16 million for causes including refugees, child poverty, rainforests, and conflict victims.",
+      "id": "international-science-2",
+      "micro_summary": "Annual charity appeal launches to aid climate crisis victims through three partner organizations until January 2027.",
+      "publishers": 2,
+      "scope": "international",
+      "score": 0.63,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/society/2026/dec/10/guardian-readers-raise-over-100000-for-charity-appeal-in-less-than-a-week"
+        },
+        {
+          "publisher": "AOL.co.uk",
+          "url": "https://www.aol.co.uk/articles/guardian-launches-2026-charity-appeal-103124000.html"
+        }
+      ],
+      "summary": "An annual charity appeal has launched to support three organizations aiding people affected by the climate crisis, running until January 10, 2027, with a telethon scheduled for December 12 and £16 million raised for causes since 2015.",
+      "timestamp": "2026-12-11T02:30:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "science",
-      "extended_summary": "In early December, Italian police detained Luigi Miraglia, the 61-year-old founder of the Vivarium Novum Academy in Frascati near Rome, along with four teachers aged between 24 and 30 from Belgium, Mexico, and Hungary. The five men face charges of sexual abuse, enslavement, and forming a criminal association aimed at exploiting pupils and students, including minors. Investigators allege that Miraglia and the teachers used scholarships and free hospitality to create dependence among vulnerable young foreigners from low-income families, isolating them from the outside world and restricting contact with family. Testimonies describe rigid rules and spiritual subjugation, with allegations that Miraglia convinced students that sexual relationships with teachers would bring them closer to God. The academy, which teaches Latin, Greek, and humanities using Renaissance-era methods, receives state subsidies worth millions of euros. The defendants' lawyer has denied all allegations of wrongdoing.",
+      "extended_summary": "Police in Italy detained Luigi Miraglia, the 61-year-old founder of the Vivarium Novum Academy, and four teachers aged 24 to 30 on charges of sexual abuse, sexual violence, enslavement, and forming a criminal association. The academy, located in Villa Falconieri in Frascati near Rome, offers courses in Latin, Greek, and humanities and receives state subsidies worth millions of euros. Investigators allege that Miraglia and the teachers, who are from Belgium, Mexico, and Hungary, targeted young foreign students, some minors, from low-income backgrounds by offering scholarships and free housing, then isolated them from the outside world and subjected them to abuse. Miraglia allegedly convinced pupils that sexual relationships with teachers could bring them closer to God. The Naples District Anti-Mafia Directorate investigation revealed that the teacher-student relationship became a tool of control and oppression. All five men were placed in prison, and their lawyer denied any wrongdoing.",
       "id": "international-science-3",
-      "micro_summary": "Five men including academy founder Luigi Miraglia were arrested for sexually abusing and enslaving students in Italy.",
+      "micro_summary": "Luigi Miraglia and four teachers were arrested for sexual abuse and enslavement at the Vivarium Novum Academy.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.615,
+      "score": 0.603,
       "sources": [
         {
           "publisher": "The Times",
@@ -241,150 +237,154 @@
           "url": "https://www.unionesarda.it/en/study-center-or-cult-the-quot-vivarium-novumquot-case-ne0jdilo"
         }
       ],
-      "summary": "Police in Italy arrested Luigi Miraglia, founder of the Vivarium Novum Academy in Frascati, and four teachers on charges of sexual abuse, enslavement, and forming a criminal association targeting students, including minors.",
+      "summary": "Police in Italy detained Luigi Miraglia, founder of the Vivarium Novum Academy in Frascati, and four teachers on charges of sexual abuse, enslavement, and forming a criminal association targeting students, including minors.",
       "timestamp": "2026-12-09T16:55:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "science",
-      "extended_summary": "China has successfully tested the use of a “space weapon” to intercept a missile launched from earth for the first time, a top US military official said Saturday, providing more details on the extent of Beijing’s efforts to compete with the US in the development of weapons capable of attacking satellites. “I was surprised by the brazenness of China’s employment of a weapon from space, the first ever, and the veil has been taken off,” Admiral Samuel J. Paparo Jr., who leads US Pacific Command, said during a panel discussion at the Reagan National Defense Forum about the test that occurred in October. “While I wasn’t necessarily surprised by the capability, I was surprised by the brazenness of it, and it presents a challenge to all of us. A challenge we must answer.” He noted that China had attempted to mask the test, the preliminary details of which CNN has",
-      "id": "international-science-4",
-      "micro_summary": "US plans space weapon test in 2027, Air Force chief says.",
-      "publishers": 4,
-      "scope": "international",
-      "score": 0.496,
-      "sources": [
-        {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/us-plans-space-weapon-test-2027-air-force-chief-says-2026-12-09/"
-        },
-        {
-          "publisher": "CNN",
-          "url": "https://www.cnn.com/2026/12/06/politics/china-space-weapon-intercepts-missile-in-test"
-        }
-      ],
-      "summary": "US plans space weapon test in 2027, Air Force chief says. Top US military officials have only recently begun to speak publicly about US “space weapon” efforts.",
-      "timestamp": "2026-12-09T19:07:45Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "After 58 overs of toil in the field on Thursday, data suggests Australia is every chance of spending the entirety of day three of the first Test against New Zealand doing much the same. Having bowled out the hosts for 379 just before lunch on day two, the Kiwis looked unfazed despite losing captain Tom Latham in the opening over of their innings — reaching stumps at 2/148. Henry Nicholls (73 not out) and nightwatchman Will O’Rourke (yet to score) remain at the crease, with the visitors still boasting plenty of batting to come on a particularly flat wicket. According to CricViz data, the Perth Stadium pitch has been the easiest to bat on in any Western Australian Test match since records began two decades ago. Statistically speaking, it’s a staggering flip to the two-day Test Perth fans were dealt last summer against England, which saw 30 wickets fall in",
-      "id": "international-sports-1",
-      "micro_summary": "Live: Australia looks for wickets against dogged New Zealanders.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.882,
-      "sources": [
-        {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-11/live-updates-australia-vs-new-zealand-perth-test-day-three/107488984"
-        },
-        {
-          "publisher": "cricket.com.au",
-          "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-corey-rocchiccioli-pat-cummins-tom-latham"
-        },
-        {
-          "publisher": "Fox Sports",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-australia-vs-new-zealand-first-test-day-three-live-blog-updates-from-perth-stadium-scores-start-time/ctptgqqgk6w21b7yieywmlq1a"
-        }
-      ],
-      "summary": "Live: Australia looks for wickets against dogged New Zealanders. Australia resumes its pursuit of New Zealand wickets with a sizeable lead on the third day of the first Test in Perth.",
-      "timestamp": "2026-12-11T01:53:57Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Tyson Fury weighed 270lbs against Anthony Joshua's 252lbs at the weigh-in for Friday's heavyweight world title clash at the packed Principality Stadium in Cardiff, an 18lb difference. Fury came in five and a half pounds heavier than his most recent fight, while Joshua scaled a pound heavier than his last outing. During the face-off, Fury barged into Joshua with his chest, flexed his arms, and snubbed Joshua's handshake offer, instead bouncing around the stage and declaring Joshua would be knocked out. Joshua remained calm, pointed at his head, and told the crowd they were creating history, adding that the handshake was a branch of respect between British fighters. He expressed confidence that the fight would be devastating and that he already knew the outcome.",
-      "id": "international-sports-2",
-      "micro_summary": "Tyson Fury outweighed Anthony Joshua by 18lbs at the weigh-in for their heavyweight world title fight.",
+      "extended_summary": "Jack Clayton scored 144 on his Test debut batting at No. 3 as Australia posted 379 in the first Test against New Zealand in Perth. The 27-year-old left-hander was playing third-grade cricket for the University of Queensland during the 2017-18 season before a call from his second-grade coach led to promotion and eventual first-grade selection. After failing to be picked in the 2017 AFL draft, Clayton returned to cricket and won a Queensland contract, with Sheffield Shield consistency earning him a call-up in place of Marnus Labuschagne. He spent 42 deliveries in the nervous 90s during his patient innings. New Zealand are currently 6-319 in their reply, trailing by 60 runs.",
+      "id": "international-sports-1",
+      "micro_summary": "Jack Clayton scored 144 on Test debut as Australia posted 379 against New Zealand in Perth.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.867,
+      "score": 0.887,
       "sources": [
         {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-scars-grief-faded-glory-boxing"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/sport/boxing/live/cw987nv54513t"
-        },
-        {
-          "publisher": "Sky Sports",
-          "url": "https://www.skysports.com/boxing/news/13622437/tyson-fury-outweighs-anthony-joshua-by-18lbs-ahead-of-heavyweight-grudge-match"
-        }
-      ],
-      "summary": "Tyson Fury weighed 270lbs to Anthony Joshua's 252lbs at the packed Principality Stadium weigh-in ahead of Friday's heavyweight world title fight, where Fury snubbed a handshake and vowed to knock Joshua out.",
-      "timestamp": "2026-12-11T00:00:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Bradman Best will join Parramatta for the 2028 NRL season. (Getty Images: Hannah Peters) Bradman Best has signed a four-year deal with Parramatta for the 2028 NRL season. Best debuted with Newcastle in 2019 and has gone on to become a star for New South Wales and Australia. Meanwhile, Tom and Ben Trbojevic have re-signed with Manly until the end of the 2029 season. Parramatta has signed Newcastle's Bradman Best on a four-year deal from 2028. The New South Wales and Australian centre had been heavily linked to the Eels for some time and will head to Sydney at the conclusion of next season. The 25-year-old is coming off his most successful season in first grade, where he helped spearhead Newcastle's charge to the grand final. Best also scored a crucial in the Blues victory in the Origin decider and the Kangaroos World Cup final win over New Zealand. Bradman",
-      "id": "international-sports-3",
-      "micro_summary": "Best reveals reasons for stunning Eels move, emotional Knights exit.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.863,
-      "sources": [
-        {
-          "publisher": "The Daily Telegraph",
-          "url": "https://www.dailytelegraph.com.au/sport/nrl/parramatta-eels-secure-major-coup-as-newcastle-centre-bradman-best-signs-fouryear-deal/news-story/1aaf9194e6098a67e525b30e41621778"
-        },
-        {
-          "publisher": "Fox Sports",
-          "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/nrl-live-transfer-updates-and-latest-signing-news/vio46mxkt23o1oix9t4wjz067"
+          "publisher": "The Age",
+          "url": "https://www.theage.com.au/sport/cricket/australia-vs-nz-test-live-updates-australia-search-for-wickets-on-day-three-in-perth-20261211-p61lko.html"
         },
         {
           "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-10/bradman-best-signs-parramatta-eels-2028/107486220"
+          "url": "https://www.abc.net.au/news/sport/score-centre/cricket/2026-12-11/aus-nzl/67303"
+        },
+        {
+          "publisher": "cricket.com.au",
+          "url": "https://www.cricket.com.au/news/4622009/jack-clayton-australia-four-tests-new-zealand-brisbane-lions-batting-century-perth-stadium"
         }
       ],
-      "summary": "Best reveals reasons for stunning Eels move, emotional Knights exit. Parramatta has signed Newcastle's Bradman Best on a four-year deal from 2028.",
-      "timestamp": "2026-12-11T02:00:12Z"
+      "summary": "Jack Clayton scored 144 on Test debut as Australia posted 379 in the first Test against New Zealand in Perth, with New Zealand at 6-319 trailing by 60.",
+      "timestamp": "2026-12-11T09:14:25Z"
     },
     {
-      "ai": false,
+      "ai": true,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Phil Taylor captained a team of professionals and celebrities to a 5-1 victory over old adversary Raymond van Barneveld in Rivals Reunited at a revamped Alexandra Palace. <p>Taylor and Van Barneveld, almost 20 years after contesting the 2007 World Championship final, returned to the Ally Pally oche in the first darts event to be staged in the venue's larger Great Hall ahead of this year's championship, which starts on Friday, live on <em>Sky Sports.</em></p><p>Team Taylor featured two-time world champion Adrian Lewis, singer Olly Murs, Capital Breakfast presenter Jordan North, social media personality Woody and rising young professional Kaya Baysal.</p><ul><li><a href=\"https://www.skysports.com/darts/news/13621127/world-darts-championship-2026-27-dates-format-schedule-how-to-watch-and-favourites-to-stop-luke-littler-at-alexandra-palace\"><strong>World Darts Championship: Dates, format and how to watch</strong></a></li><li><a href=\"https://qrcode.skysports.com/skysports/WatchDartsApp\" target=\"_blank\"><strong>Got Sky? Watch the World Championships on your phone</strong></a></li><li><a href=\"https://www.nowtv.com/membership/watch-sky-sports/darts?DCMP=ilc_skysports_Worlds_articles\"><strong>Not got Sky? Stream the Worlds - with flexible saver & no contract deals</strong></a></li></ul><p>They recorded an impressive five wins from six matches against a Team Barney line-up that included TV presenter Mark",
-      "id": "international-sports-4",
-      "micro_summary": "World Darts Championship: Phil Taylor beats Raymond van Barneveld to Rivals Reunited title as curtain raised on 2027 tournament.",
+      "extended_summary": "Tyson Fury and Anthony Joshua will meet in a heavyweight world title fight at the Principality Stadium in Cardiff in the early hours of Saturday morning. The bout is billed as British boxing's biggest fight in a generation. At Thursday's weigh-in, Fury outweighed Joshua by 18lbs. Joshua has stated he intends to return to his early-career form as a ruthless knockout artist, vowing not to go 12 rounds and to land punches in bunches to stop Fury before the final bell. Fury, however, has dismissed Joshua's punching power, claiming he has walked through bigger punchers including Deontay Wilder and Wladimir Klitschko, and predicted Joshua will be knocked out, citing Joshua's performance against Andy Ruiz Jr. The event will be streamed live to Netflix's 325 million subscribers. Security measures include hundreds of extra police officers, stewards, breathalyser checks for fans, and special late-night train services.",
+      "id": "international-sports-2",
+      "micro_summary": "Tyson Fury and Anthony Joshua face off in Cardiff heavyweight title fight with Fury 18lbs heavier.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.847,
+      "score": 0.87,
       "sources": [
         {
           "publisher": "Sky Sports",
-          "url": "https://www.skysports.com/darts/news/13622548/world-darts-championship-phil-taylor-beats-raymond-van-barneveld-to-rivals-reunited-title-as-curtain-raised-on-2027-tournament"
-        },
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/sport/2026/dec/10/luke-littler-looks-mortal-world-championship-darts"
+          "url": "https://www.skysports.com/boxing/news/13622568/anthony-joshua-and-tyson-fury-fight-to-settle-a-decade-long-grudge-and-win-three-time-heavyweight-championship-glory"
         },
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.com/sport/darts/articles/cwm2jvy1zml5o"
+          "url": "https://www.bbc.com/sport/boxing/articles/cw62p18q0mzjo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-scars-grief-faded-glory-boxing"
         }
       ],
-      "summary": "World Darts Championship: Phil Taylor beats Raymond van Barneveld to Rivals Reunited title as curtain raised on 2027 tournament.",
-      "timestamp": "2026-12-10T22:34:18Z"
+      "summary": "Tyson Fury and Anthony Joshua meet in a heavyweight world title fight at Cardiff's Principality Stadium early Saturday, with Fury outweighing Joshua by 18lbs at the weigh-in as both fighters predict knockout victories.",
+      "timestamp": "2026-12-11T07:02:26Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "With 78 seconds remaining and trailing by one, backup quarterback Tommy DeVito led a final Patriots drive against the Vikings. DeVito, who completed 16 of 33 passes for 163 yards with no touchdowns and two interceptions for a 37.8 rating, threw a pass intended for Efton Chism that was intercepted by Vikings safety Jacob Thomas at New England's 43-yard line. The Patriots offense struggled, with only five of 12 drives gaining double-digit yardage, five ending in three plays, and two resulting in negative net yards. Running back Rhamondre Stevenson rushed for 34 yards on 13 attempts, while the longest reception was a 27-yard catch by DeMario Douglas. After recovering a fumble by Aaron Jones at Minnesota's 39-yard line, New England lost three yards and settled for field goals on their three trips into Vikings territory. The loss dropped the Patriots from the AFC's seventh seed to outside the playoff picture.",
+      "id": "international-sports-3",
+      "micro_summary": "Tommy DeVito threw a late interception as the Patriots fell to the Vikings and out of the playoff picture.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.869,
+      "sources": [
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/10/sports/nfl-patriots-vikings-instant-analysis/"
+        },
+        {
+          "publisher": "New England Patriots",
+          "url": "https://www.patriots.com/news/how-to-watch-and-stream-thursday-s-patriots-game-against-the-vikings-nfl-week-14"
+        }
+      ],
+      "summary": "Backup quarterback Tommy DeVito threw a late interception with the Patriots trailing by one, completing 16 of 33 passes for 163 yards and two interceptions as New England fell to the Vikings and dropped out of the AFC playoff picture.",
+      "timestamp": "2026-12-11T06:51:50Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Porter thrived after stepping into a larger offensive role with the Nets despite the team's overall struggles during the 2025-26 campaign. He recorded 24.2 points and 7.1 rebounds to go along with 3.0 assists per game throughout the season. Porter also shot 46.3 percent from the field and 36.3 percent from behind the arc. His individual performance stood out amid the team's difficulties, with his scoring, rebounding and playmaking numbers reflecting his expanded responsibilities on the offensive end. The statistics demonstrate his effectiveness in the larger role, combining high-volume scoring with efficient shooting percentages from both the field and three-point range during the campaign.",
+      "id": "international-sports-4",
+      "micro_summary": "Porter averaged 24.2 points and 7.1 rebounds per game for the Nets during the 2025-26 season.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.836,
+      "sources": [
+        {
+          "publisher": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25346782-michael-porter-jr-traded-pelicans-nets-jordan-poole-more-nba-rumors-reveal-details"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks"
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7386778/2026/12/11/trey-murphy-trade-pelicans-nets-porter-mann/"
+        }
+      ],
+      "summary": "Porter thrived in a larger offensive role with the Nets despite team struggles, averaging 24.2 points, 7.1 rebounds and 3.0 assists per game in 2025-26 while shooting 46.3 percent from the field and 36.3 percent from three-point range.",
+      "timestamp": "2026-12-11T05:04:46Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "Monday marks the 85th anniversary of the December 7, 1941 attack on Pearl Harbor, which killed just over 2,400 Americans and thrust the United States into World War II. The surprise raid also struck Hickam Field, where a bomb destroyed the mess hall and killed 35 men. Army private Seymour Rosenthal slept through the assault after drinking on Waikiki Beach the previous night, an event his sons say saved his life; he died in 1992 at age 73. His sons plan to attend the commemoration at the Pearl Harbor National Memorial. Among the longest-surviving veterans, Freeman Johnson died last month at age 106. Meanwhile, the future USS Arizona submarine, named after the battleship sunk in the harbor, is scheduled to have its pressure hull welded together this month, marking a construction milestone for the vessel equipped with 40 Tomahawk missiles.",
-      "id": "international-tragedies-1",
-      "micro_summary": "Pearl Harbor's 85th anniversary commemorates 2,400+ deaths as USS Arizona submarine hull welding begins.",
+      "extended_summary": "Cyber-attacks targeted an Australian government department and major retailers, exposing personal data of millions. The Attorney-General's Department confirmed personal details of a small number of the 2,500 family dispute resolution practitioners on its register were accessed in a contained breach. Woolworths stopped taking orders four days ago after detecting unauthorised activity, having admitted a database of 14 million customers was breached; it has no timeline for restoring online operations. Bunnings identified a breach involving 70,000 customers and suppliers. Prime Minister Anthony Albanese reassured the public the government is prepared and said he would meet AI company leaders at next week's G20 summit to discuss the surge in attacks. Rival supermarket Coles introduced an online waiting room due to increased demand.",
+      "id": "international-tragedies-2",
+      "micro_summary": "Cyber-attacks breach Australian government and Woolworths, exposing 14 million customer records.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.755,
+      "score": 0.826,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmx27xwnvyq1o"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff"
+        },
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856"
+        }
+      ],
+      "summary": "Cyber-attacks targeted an Australian government department and major retailers, exposing personal data of 14 million Woolworths customers and 70,000 Bunnings customers while keeping the supermarket offline for four days.",
+      "timestamp": "2026-12-11T03:11:04Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Monday marks the 85th anniversary of the December 7, 1941 attack on Pearl Harbor, which killed just over 2,400 Americans and thrust the United States into World War II. Almost all survivors have passed away, including Freeman Johnson, who died last month at age 106. Army private Seymour Rosenthal survived because he slept late after drinking on Waikiki Beach, missing the breakfast that killed 35 men when a bomb struck the Hickam Field mess hall. His sons Robert and Allan plan to attend the commemoration at the Pearl Harbor National Memorial. Coinciding with the anniversary, the future USS Arizona—named after the battleship sunk in the attack—is scheduled to have its pressure hull welded together this month. The Virginia-class submarine features a payload module increasing its Tomahawk missile capacity from 12 to 40.",
+      "id": "international-tragedies-3",
+      "micro_summary": "The 85th Pearl Harbor anniversary marks over 2,400 deaths as the USS Arizona submarine hull is welded.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.702,
       "sources": [
         {
           "publisher": "Autonocion.com",
@@ -396,188 +396,269 @@
         },
         {
           "publisher": "The North Platte Telegraph",
-          "url": "https://nptelegraph.com/life-entertainment/nation-world/travel/article_7c1a746b-9ee9-5d77-beaf-a1172667b517.html"
+          "url": "https://nptelegraph.com/life-entertainment/nation-world/travel/article_be025905-281e-5e4b-8de2-d2a8e8941de1.html"
         }
       ],
       "summary": "Monday marks the 85th anniversary of the Pearl Harbor attack that killed over 2,400 Americans and drew the U.S. into World War II, while the USS Arizona submarine's pressure hull is scheduled to be welded together this month.",
       "timestamp": "2026-12-10T19:45:00Z"
     },
     {
-      "ai": false,
+      "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "An Iraqi national living in Belgium was indicted in Stockholm on Tuesday for allegedly planning terrorist attacks on synagogues in Malmö, Sweden, and Cologne, Germany, as well as on a person linked to Sweden's Jewish community, in what investigators say is part of an Iranian-backed terror campaign against Jews.The 36-year-old was charged with preparing to commit terrorist offenses and participating in a terrorist organization under aggravating circumstances. He was arrested in April and has been held in custody since.All three of the targets he is alleged to have planned attacks on are linked to Jewish communities in Europe: a synagogue in Malmö in southern Sweden, a synagogue in Cologne in western Germany, and a person in Sweden connected to the local Jewish community, whose identity was not released.According to Swedish prosecutors, the offenses were committed between late March and early April of this year. They allege he was involved in",
-      "id": "international-tragedies-2",
-      "micro_summary": "Fears over true extent of Iran's clandestine networks as Europe hit by wave of terror plots.",
+      "extended_summary": "An explosives-laden drone targeting Colombian President Abelardo de la Espriella's helicopter missed the aircraft and crashed into a nearby house in Pasto, the capital of Nariño province, on Wednesday. The attack killed one woman and left a man in critical condition. The president described the incident as a terrorist attack and blamed the Jacobo Arenas Western Bloc, a dissident faction of the former Farc guerrilla army. He ordered 300 military police officers to patrol Pasto and vowed that those responsible would face prison or a grave. The attack occurred in a key drug-trafficking corridor near the Ecuador border where armed groups are active. Since the start of 2024, 35 military members have been killed and 475 people injured in about 500 drone attacks in Colombia.",
+      "id": "international-tragedies-4",
+      "micro_summary": "President Abelardo de la Espriella's helicopter targeted by drone killing one woman and critically injuring a man in Pasto.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.718,
+      "score": 0.673,
       "sources": [
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots"
-        },
-        {
-          "publisher": "The Jerusalem Post",
-          "url": "https://www.jpost.com/diaspora/antisemitism/article-917516"
-        },
-        {
-          "publisher": "Ink.com",
-          "url": "https://ink.com/en/articles/691351/concern-over-irans-covert-networks-europe-terror-plots-and-new-arrests"
-        }
-      ],
-      "summary": "Fears over true extent of Iran's clandestine networks as Europe hit by wave of terror plots. Responsibility was claimed by the organisation Harakat Ashab al-Yamin al-Islamiyah (HAYI), which appeared online shortly after the start of the war in Iran.",
-      "timestamp": "2026-12-10T19:07:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "Colombian President Abelardo de la Espriella has claimed that the presidential helicopter was targeted in a deadly drone attack in the southern region of Narino. In a social media post on Wednesday, the right-wing president explained that the drone was intended to strike his helicopter and security detail, which were together at a helipad in the city of Pasto. But instead, he said, the drone missed and crashed “a short distance from the helipad”. “Today, in Pasto, Narino, a terrorist attack was carried out that, according to initial investigations, appears to have been directed against my security and the aircraft assigned for my transportation,” he wrote in his post. Later, he posted that a woman and man were killed, both family members of an employee of Colombia’s Institute of Hydrology, Meteorology and Environmental Studies, known as IDEAM. De la Espriella stated that the country’s security forces would deploy their “full",
-      "id": "international-tragedies-3",
-      "micro_summary": "Colombia’s president says drone attack targeting his helicopter killed two.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.661,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
-        },
         {
           "publisher": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/10/colombian-president-helicopter-targeted-drone-attack/"
         },
         {
           "publisher": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
         }
       ],
-      "summary": "Colombia’s president says drone attack targeting his helicopter killed two.",
-      "timestamp": "2026-12-09T22:27:17Z"
+      "summary": "An explosives-laden drone targeting Colombian President Abelardo de la Espriella's helicopter crashed into a house in Pasto, killing a woman and critically injuring a man. The president blamed a Farc dissident faction and deployed 300 military police to the city.",
+      "timestamp": "2026-12-10T06:07:39Z"
     },
     {
       "ai": true,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "The US Army executed former Army Major Nidal Hasan by firing squad at Fort Hood, Texas, on Saturday, the same military post where he killed 12 soldiers and one civilian and wounded 32 others in a 2009 shooting rampage. Hasan, 56, was pronounced dead at 13:17 local time. The firing squad consisted of 14 soldiers, including four live firing squad members, nine blank firing squad members, one officer in charge, and one female, all volunteers from the US Army Corrections Brigade. Hasan, paralyzed from the chest down after being shot during the attack, was placed in a seated execution chair before a hood was placed over his head. The execution, witnessed by 55 victims and family members, military personnel, and two journalists, was the first US military execution since 1961 and the first by firing squad since World War II. Hasan had been convicted and sentenced to death in 2013.",
-      "id": "international-tragedies-4",
-      "micro_summary": "The US Army executed Fort Hood shooter Nidal Hasan by firing squad at Fort Hood on Saturday.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.644,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "A rectangular marble slab featuring an intricate floral border, collected from the Taj Mahal by East India Company officer Colonel Pownoll Phipps in 1816, sold for £101,850 at a UK auction, far exceeding its estimated price of £20,000-30,000. The slab was one of two collected from an underground area at the monument during Phipps's tenure as superintendent of repairs to buildings in Agra. The final price was more than three times the upper end of its estimated value. The slab, inlaid with agate, jasper, chalcedony and other semi-precious stones forming a floral scroll, was accompanied by a vintage black-and-white photograph of the Taj Mahal and two letters. Phipps, who was responsible for protecting the monument from damage by European visitors, returned to Britain with his family in 1823, and the slab remained in the family collection for over 200 years.",
+      "id": "national-business-1",
+      "micro_summary": "A marble slab from the Taj Mahal sold for £101,850 at a UK auction, far exceeding its estimate.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.573,
       "sources": [
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cv8e0507432jo"
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/offbeat/marble-slab-from-taj-mahal-taken-by-east-india-officer-sells-for-rs-1-2-crore-in-uk-12448417"
         },
         {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/world/us/execution-nidal-hasan-reuters-eyewitness-account-2026-12-06/"
-        },
-        {
-          "publisher": "CNN",
-          "url": "https://www.cnn.com/2026/12/06/us/fort-hood-gunman-nidal-hasan-timeline"
+          "publisher": "Livemint",
+          "url": "https://www.livemint.com/news/india/taj-mahal-marble-slab-collected-by-east-india-company-officer-in-1816-resurfaces-in-uk-auction-how-much-it-fetched-11796971507700.html"
         }
       ],
-      "summary": "The US Army executed Nidal Hasan by firing squad at Fort Hood on Saturday for the 2009 shooting that killed 12 soldiers and one civilian and wounded 32. He was pronounced dead at 13:17 local time.",
-      "timestamp": "2026-12-05T21:48:29Z"
+      "summary": "A marble slab collected from the Taj Mahal in 1816 sold for £101,850 at a UK auction, more than three times its £20,000-30,000 estimate. The rectangular slab with floral border was taken by East India Company officer Colonel Pownoll Phipps.",
+      "timestamp": "2026-12-11T07:24:04Z"
     },
     {
       "ai": true,
       "articles": 3,
       "category": "entertainment",
-      "extended_summary": "Pakistan's Telecommunication Authority has sent a second formal communication to Netflix demanding the streaming platform suspend Indian films, television dramas, web series and other entertainment content available to subscribers in Pakistan. The regulator escalated the matter to Netflix's senior management after receiving no response to its November 30 letter. The dispute centers on reciprocity following Netflix's decision to exclude the Pakistani original series Jo Bachay Hain Sang Samait Lo from its Indian catalogue despite releasing it internationally on December 4. The restriction followed objections from Indian film industry organisations and a government advisory directing platforms to remove Pakistani content on national security grounds. The PTA argues that while Pakistani productions face restrictions in India, Indian content remains accessible in Pakistan, violating principles of mutual respect and equal treatment. The regulator warned that further measures could be considered under Pakistani laws if Netflix fails to address its concerns.",
+      "extended_summary": "Mahesh Babu's Varanasi, directed by SS Rajamouli, has become the first Indian film to appear on the cover of an internationally renowned magazine. The film features on the 2027 Preview issue dated February 2027, marking the first time a Telugu film has received this honor in the magazine's 37-year history. In the illustrated cover, Mahesh Babu appears as Rudhra riding a white bull and holding a trident, sharing the space with Hollywood characters including Doctor Doom, Superman, Daredevil, Godzilla, Shrek, Donkey, Gandalf, Gollum, and Ahsoka Tano. The issue will include a special interview with the film's team. Varanasi unfolds as asteroid Shambhavi threatens a city, with Rudhra, an archaeologist, recruited to retrieve an ancient cosmic artefact alongside Mandakini, a historian, while pursued by antagonist Kumbha across Africa, Antarctica, and Europe. The film marks the first collaboration between SS Rajamouli and Mahesh Babu, also starring Priyanka Chopra Jonas and Prithviraj Sukumaran.",
       "id": "national-entertainment-1",
-      "micro_summary": "Pakistan's telecom regulator sent Netflix a second demand to block Indian content for Pakistani viewers.",
+      "micro_summary": "Mahesh Babu's Varanasi becomes first Indian film on an international magazine cover.",
       "publishers": 3,
       "scope": "national",
-      "score": 0.637,
+      "score": 0.685,
       "sources": [
         {
-          "publisher": "Business Standard",
-          "url": "https://www.business-standard.com/world-news/pakistan-warns-netflix-of-regulatory-action-over-indian-content-on-platform-126121001561_1.html"
+          "publisher": "Moneycontrol.com",
+          "url": "https://www.moneycontrol.com/entertainment/mahesh-babu-s-varanasi-makes-history-becomes-first-indian-film-to-feature-on-empire-magazine-cover-article-14101609.html"
         },
         {
-          "publisher": "India Today",
-          "url": "https://www.indiatoday.in/entertainment/ott/story/pakistan-seeks-netflix-suspension-indian-content-web-series-entertainment-itspc-3058349-2026-12-10"
+          "publisher": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/entertainment/mahesh-babus-varanasi-creates-history-with-empire-magazine-cover-2012828"
+        },
+        {
+          "publisher": "FlipItMoney",
+          "url": "https://flipit.money/flips/mahesh-babus-varanasi-makes-history-on-empire-magazines-2027-preview-cover"
+        }
+      ],
+      "summary": "Mahesh Babu's Varanasi has become the first Indian film featured on the cover of an internationally renowned magazine's 2027 Preview issue, sharing the illustrated cover with Hollywood characters like Superman and Godzilla as Rudhra riding a white bull.",
+      "timestamp": "2026-12-11T06:53:19Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "Pakistan's telecommunications regulator warned Netflix of possible regulatory action unless it suspends Indian films, dramas and web series for Pakistani viewers, citing unequal access after the platform withheld a Pakistani drama from India. The Pakistan Telecommunication Authority sent a second formal letter after Netflix failed to respond to an initial communication from November 30. The dispute escalated after Netflix excluded the Pakistani series \"Jo Bachay Hain Sang Samait Lo\" from its Indian catalogue following objections from Indian film industry organisations and government intervention, including a 2025 advisory citing national security grounds. The PTA maintains that cultural exchanges must be based on mutual respect, equal access and non-discrimination, and warned that failure to address concerns could lead to action under Pakistani streaming laws.",
+      "id": "national-entertainment-2",
+      "micro_summary": "Pakistan warned Netflix of regulatory action unless it suspends Indian entertainment for Pakistani viewers.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.46,
+      "sources": [
+        {
+          "publisher": "Deccan Herald",
+          "url": "https://www.deccanherald.com/world/pakistan/pakistan-warns-netflix-of-regulatory-action-over-indian-content-on-platform-4249394"
         },
         {
           "publisher": "The Times of India",
           "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-threatens-netflix-over-indian-content-after-pakistani-shows-banned-in-india/articleshow/136626706.cms"
         }
       ],
-      "summary": "Pakistan's Telecommunication Authority sent a second formal communication to Netflix demanding suspension of Indian films, dramas and web series for Pakistani subscribers, citing unequal treatment after Netflix restricted a Pakistani series in India.",
-      "timestamp": "2026-12-10T17:28:59Z"
+      "summary": "Pakistan's telecommunications authority warned Netflix of regulatory action unless it suspends Indian films, dramas and web series for Pakistani viewers, citing unequal access after the platform withheld a Pakistani drama from India.",
+      "timestamp": "2026-12-10T14:12:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 4,
+      "category": "politics",
+      "extended_summary": "Gadi Eisenkot took the oath of office on December 10, 2026, becoming Israel's 15th prime minister after ousting Benjamin Netanyahu in a 58-50 parliamentary vote. The former military chief, who leads a broad but fragile coalition, promised to heal the country's internal divisions and \"close the chapter\" on Hamas's October 7, 2023 attack, disbanding the most nationalist government in Israel's history. Eisenkot told the Knesset he would \"heal the wounds\" at home and abroad as he takes over a nation embroiled in multiple conflicts and increasingly isolated globally. Prime Minister Narendra Modi congratulated Eisenkot, highlighting the \"enduring friendship\" between India and Israel and expressing hope to advance their Special Strategic Partnership, which was upgraded in February 2026. Bilateral trade between the two nations stands at approximately $3.93 billion, with India having made major investments in Haifa Port and a free trade agreement under discussion.",
+      "id": "national-politics-1",
+      "micro_summary": "Gadi Eisenkot became Israel's 15th prime minister after ousting Benjamin Netanyahu in a 58-50 parliamentary vote.",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.736,
+      "sources": [
+        {
+          "publisher": "PM India",
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-congratulates-mr-gadi-eisenkot-on-becoming-the-prime-minister-of-israel/?comment=disable"
+        },
+        {
+          "publisher": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece"
+        },
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/world-news/gadi-eisenkot-is-israels-new-pm-what-it-means-for-india-12448011"
+        },
+        {
+          "publisher": "DD India",
+          "url": "https://ddindia.co.in/2026/12/pm-modi-congratulates-gadi-eisenkot-on-becoming-israels-prime-minister/"
+        }
+      ],
+      "summary": "Gadi Eisenkot was sworn in as Israel's 15th prime minister on December 10, 2026, ousting Benjamin Netanyahu in a 58-50 parliamentary vote, and pledged to heal divisions and close the chapter on the October 7, 2023 Hamas attack.",
+      "timestamp": "2026-12-11T07:26:43Z"
     },
     {
       "ai": true,
       "articles": 2,
       "category": "politics",
-      "extended_summary": "Prime Minister Narendra Modi met Czech Prime Minister Andrej Babiš in Prague on 10 December 2026, where the leaders agreed to elevate bilateral relations to a Strategic Partnership. They adopted a Joint Statement outlining cooperation in defense, cybersecurity, counterterrorism, mining, education, tourism, and connectivity, while reaffirming Czech support for India's permanent UN Security Council membership and Nuclear Suppliers Group entry. The leaders welcomed the India-EU Free Trade Agreement and noted bilateral trade has more than doubled in five years, aiming to triple it in the next five. India will be Partner Country at the 2027 International Engineering Fair in Brno, while the Czech Republic will participate in IMTEX 2027 in Bengaluru and IME 2027 in Kolkata. They announced a Joint Action Plan for emerging technologies including artificial intelligence, robotics, quantum technology, and digital security, alongside strengthened university exchanges and defense industry collaboration.",
-      "id": "national-politics-1",
-      "micro_summary": "Prime Minister Narendra Modi and Czech Prime Minister Andrej Babiš elevated India-Czech relations to a Strategic Partnership in Prague.",
+      "extended_summary": "Prime Minister Narendra Modi met Czech Prime Minister Andrej Babiš in Prague on December 10, 2026, receiving a ceremonial welcome. The leaders elevated bilateral relations to a Strategic Partnership and adopted a Joint Statement outlining cooperation in mining, education, defence, cybersecurity, counterterrorism, tourism and connectivity. They welcomed the India-EU Free Trade Agreement and noted that bilateral trade has more than doubled over the past five years, setting a target to triple it over the next five. India will be Partner Country at the International Engineering Fair in Brno in 2027, while the Czech Republic will participate in IMTEX 2027 in Bengaluru and IME 2027 in Kolkata. Several MoUs and LoIs were signed on trade, investment and industrial collaboration, and a Joint Action Plan was launched to connect the Czech innovation ecosystem with Indian researchers and startups.",
+      "id": "national-politics-2",
+      "micro_summary": "India and Czech Republic set target to triple bilateral trade in five years and elevate ties to Strategic Partnership.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.622,
+      "score": 0.491,
       "sources": [
         {
           "publisher": "PM India",
-          "url": "https://www.pmindia.gov.in/en/news_updates/pm-meets-with-prime-minister-of-the-czech-republic/?comment=disable"
-        },
-        {
-          "publisher": "News On AIR",
-          "url": "https://newsonair.gov.in/pm-modi-arrives-in-prague-on-historic-visit-to-strengthen-india-czech-ties-focus-on-trade-investment-defence-science-and-technology/"
-        }
-      ],
-      "summary": "Prime Minister Narendra Modi and Czech Prime Minister Andrej Babiš met in Prague on 10 December 2026 and agreed to elevate bilateral relations to a Strategic Partnership, adopting a Joint Statement covering defense, trade, cybersecurity, and emerging technologies.",
-      "timestamp": "2026-12-11T01:14:37Z"
-    },
-    {
-      "ai": true,
-      "articles": 2,
-      "category": "science",
-      "extended_summary": "India and the United States formally launched an Energy Security Partnership during a virtual meeting between Oil Minister Hardeep Singh Puri and US Energy Secretary Chris Wright. The initiative establishes a framework for sustained policy, technical and commercial engagement across four areas: oil and gas, power, emerging fuels and technologies, and a newly added critical minerals pillar. The partnership follows discussions between Prime Minister Narendra Modi and US President Donald Trump on February 13, 2025, and aims to expand energy trade, two-way investment, and diversify supply chains. Cooperation will include grid-scale energy storage, smart metering, geothermal energy, coal gasification, and strengthening critical minerals recovery, processing and recycling. The two countries are working toward three memoranda of understanding on coal gasification, strategic petroleum reserves, and methane hydrates research, while relaunching industry task forces and establishing an Innovation, Incubation and Investment Knowledge Network to promote public-private cooperation.",
-      "id": "national-science-1",
-      "micro_summary": "India and the United States launched an Energy Security Partnership covering four areas including critical minerals.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.548,
-      "sources": [
-        {
-          "publisher": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348000"
-        },
-        {
-          "publisher": "Business Standard",
-          "url": "https://www.business-standard.com/economy/news/critical-minerals-in-focus-as-india-us-launch-energy-security-alliance-126121001355_1.html"
-        }
-      ],
-      "summary": "India and the United States formally launched an Energy Security Partnership covering oil and gas, power, emerging technologies, and critical minerals to expand bilateral trade, diversify supply chains, and deepen cooperation in energy security.",
-      "timestamp": "2026-12-10T17:55:10Z"
-    },
-    {
-      "ai": true,
-      "articles": 2,
-      "category": "sports",
-      "extended_summary": "The Indian women's cricket team secured a second consecutive Asian Games gold medal by defeating Sri Lanka by 147 runs in the final at Nisshin, Japan on September 22, 2026. Opting to bat first, India posted 216 for the loss of three wickets in 20 overs, the highest total in Asian Games history and the highest score in a women's T20 final, with Smriti Mandhana scoring 79 runs off 45 balls and Richa Ghosh contributing 48 off 22. In response, Sri Lanka were bowled out for 69 in 15.4 overs. The victory marked India's first gold medal of the ongoing Aichi-Nagoya Asian Games and their seventh medal overall. Prime Minister Narendra Modi congratulated the team on the commanding performance, praising their confidence, skill, and teamwork.",
-      "id": "national-sports-1",
-      "micro_summary": "India women's cricket team defeated Sri Lanka by 147 runs to win Asian Games gold.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.593,
-      "sources": [
-        {
-          "publisher": "News On AIR",
-          "url": "https://newsonair.gov.in/asian-games-indian-womens-cricket-team-wins-countrys-first-gold-in-aichi-nagoya-medal-tally-rises-to-7/"
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-meets-with-prime-minister-of-the-czech-republic/"
         },
         {
           "publisher": "DD News",
-          "url": "https://ddnews.gov.in/en/asian-games-womens-cricket-team-wins-indias-first-gold-mens-badminton-team-assures-medal/"
+          "url": "https://ddnews.gov.in/en/india-czech-republic-set-target-to-triple-bilateral-trade-in-five-years-pm-modi/"
         }
       ],
-      "summary": "India's women's cricket team won the Asian Games gold medal, defeating Sri Lanka by 147 runs in the final at Nisshin, Japan, posting 216/3 and bowling out Sri Lanka for 69.",
-      "timestamp": "2026-12-10T21:08:49Z"
+      "summary": "Prime Minister Narendra Modi met Czech Prime Minister Andrej Babiš in Prague on December 10, 2026, to elevate ties to Strategic Partnership and set a target of tripling bilateral trade in five years.",
+      "timestamp": "2026-12-11T03:33:57Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "science",
+      "extended_summary": "Prof. Abhay Karandikar, NITI Aayog Member and former Department of Science & Technology Secretary, unveiled the India AI Fest 2027 logo at NITI Aayog in New Delhi. Organized by the Internet and Mobile Association of India through its AI Council of India, the four-day event runs February 15-18, 2027, in Bengaluru under the theme 'AI in Action. India at Scale. For the World.' It expects over 10,000 delegates, 200 speakers, 100 sessions and 100 exhibitors to explore AI deployment at scale. Government, industry, startups, academia, researchers and investors will discuss applications, technology and partnerships. Karandikar emphasized moving AI from experimentation to applications at scale through collaboration. IAMAI President Dr. Subho Ray noted India's shift from adoption to active deployment. Discussions will examine leveraging India's digital public infrastructure and India Stack. The Chakra-inspired logo represents India's identity and ambition to develop AI solutions for global markets.",
+      "id": "national-science-1",
+      "micro_summary": "India AI Fest 2027 logo unveiled for February Bengaluru event expecting over 10,000 delegates.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.687,
+      "sources": [
+        {
+          "publisher": "DD News",
+          "url": "https://ddnews.gov.in/en/india-ai-fest-2027-logo-unveiled-sets-the-stage-for-a-national-ai-platform/"
+        },
+        {
+          "publisher": "DD India",
+          "url": "https://ddindia.co.in/?p=147383"
+        },
+        {
+          "publisher": "Indian Television Dot Com",
+          "url": "https://indiantelevision.com/mam/iamai-unveils-india-ai-fest-2027-logo-sets-february-dates-for-bengaluru-event/"
+        }
+      ],
+      "summary": "Prof. Abhay Karandikar unveiled the India AI Fest 2027 logo at NITI Aayog. The February 15-18 Bengaluru event expects 10,000 delegates, 200 speakers and 100 exhibitors under the theme 'AI in Action. India at Scale. For the World.'",
+      "timestamp": "2026-12-11T09:14:44Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "science",
+      "extended_summary": "Kohler has inaugurated its first artificial intelligence laboratory in India at MIT World Peace University (MIT-WPU), Pune, as part of an industry-academia partnership focused on AI research, engineering talent development and practical applications in product design and manufacturing. Inaugurated on December 10, 2026, the 115-square-metre KOHLER AI Lab can accommodate 25 to 30 students. It is equipped with Nvidia H200-series servers and RTX 5080 workstations, providing computing infrastructure for students and faculty to develop and test AI models. The facility will support work in areas including computer vision, generative AI, virtual reality, augmented reality and agentic AI. Potential applications include using virtual reality to study how customers interact with products before they reach production, applying computer vision to identify manufacturing quality issues and using generative AI to help service teams access relevant technical guidance. The collaboration is designed to connect academic research with operational challenges faced by Kohler. Company engineers",
+      "id": "national-science-2",
+      "micro_summary": "Kohler Opens First AI Lab in India at MIT-WPU Pune.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.607,
+      "sources": [
+        {
+          "publisher": "Machine Maker",
+          "url": "https://themachinemaker.com/news/kohler-opens-first-ai-lab-in-india-at-mit-wpu-pune/"
+        },
+        {
+          "publisher": "Realty Plus Magazine",
+          "url": "https://www.rprealtyplus.com/news-views/kohler-opens-indias-first-ai-lab-through-mit-wpu-research-partnership-128091.html"
+        }
+      ],
+      "summary": "Kohler Opens First AI Lab in India at MIT-WPU Pune. Inaugurated on December 10, 2026, the 115-square-metre KOHLER AI Lab can accommodate 25 to 30 students.",
+      "timestamp": "2026-12-11T09:07:06Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "sports",
+      "extended_summary": "The Board of Control for Cricket in India reprimanded head coach Gautam Gambhir for public remarks targeting former cricketers and commentators, asking him to exercise restraint. The board apologized to aggrieved parties for Gambhir's comments after the drawn second Test against New Zealand in Christchurch and reached out to former players perceived as targets. The BCCI also spoke to former captain Virat Kohli, requesting him to stay calm and avoid public comments on the press conference. Despite the controversy, Gambhir's position remains secure. The developments come as India prepares for a three-match ODI series against Sri Lanka starting December 13 in Visakhapatnam, where Kohli and Gambhir had an awkward brief handshake during training. The board aims to close the matter ahead of upcoming assignments including the Border-Gavaskar Trophy against Australia.",
+      "id": "national-sports-1",
+      "micro_summary": "BCCI reprimands coach Gautam Gambhir for controversial remarks and asks Virat Kohli to stay silent on the matter.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.637,
+      "sources": [
+        {
+          "publisher": "IndulgExpress",
+          "url": "https://www.indulgexpress.com/sports/2026/Dec/11/bcci-warns-gautam-gambhir-over-public-jibes-at-former-indian-cricketers-asks-virat-kohli-to-stay-away"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/sports/cricket/story/refrain-from-commenting-on-ex-players-bcci-warns-gambhir-apologises-to-aggrieved-parties-for-nri-remark-3058907-2026-12-11"
+        },
+        {
+          "publisher": "NDTV Sports",
+          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/video-of-virat-kohli-gautam-gambhirs-1st-meeting-after-explosive-presser-viral-heres-why-12448176"
+        }
+      ],
+      "summary": "The BCCI warned head coach Gautam Gambhir over his public criticism of former cricketers and commentators, apologized to aggrieved parties, and asked Virat Kohli to refrain from commenting on the controversy ahead of the Sri Lanka ODI series.",
+      "timestamp": "2026-12-11T09:13:42Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "tragedies",
+      "extended_summary": "Faisal Khan, the Patna-based educator popularly known as Khan Sir, suffered critical injuries after his Toyota Fortuner collided with a sand-laden truck near the Sakkadi toll plaza in Bihar's Bhojpur district around 2 am on Thursday. The vehicle was badly damaged and his driver also sustained injuries. Both were given primary treatment at ESIC Hospital in Bihta around 3 am and referred to a hospital in Patna. He may be transferred to Delhi via air ambulance, though no such request had been received at Patna airport. Khan Sir, who runs the Khan GS Research Centre, suffered serious injuries near his eyes, though his team later stated his condition was stable and improving rapidly. He had recently filed a petition before the Patna High Court seeking security cover following alleged threats on social media.",
+      "id": "national-tragedies-1",
+      "micro_summary": "Educator Faisal Khan, known as Khan Sir, was critically injured when his vehicle collided with a truck in Bihar.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.661,
+      "sources": [
+        {
+          "publisher": "Awaz The Voice",
+          "url": "https://www.awazthevoice.in/india-news/khan-sir-recovering-rapidly-after-road-accident-team-72409.html"
+        },
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/india-news/khan-sir-accident-woke-up-with-sound-of-crash-says-eyewitness-12445510"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/patna/khan-sirs-health-update-renowned-educator-and-youtuber-recovering-steadily-after-road-accident-in-bihar/articleshow/136645174.cms"
+        }
+      ],
+      "summary": "Patna educator Faisal Khan, known as Khan Sir, was critically injured when his Toyota Fortuner collided with a truck in Bihar's Bhojpur district early Thursday. He was treated at ESIC Hospital in Bihta and his condition is stable.",
+      "timestamp": "2026-12-11T07:16:00Z"
     }
   ]
 }
