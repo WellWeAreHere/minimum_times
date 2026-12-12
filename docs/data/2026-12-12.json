@@ -1,0 +1,530 @@
+{
+  "date": "2026-12-12",
+  "events": [
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "entertainment",
+      "extended_summary": "In late 2024, UAE officials urged the UN to investigate an independent expert who had compiled data on suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored. Letters dated November 22 and December 10, 2024, from the UAE mission to UN headquarters claimed the flight data created false allegations against the UAE and asked the Security Council's Sudan sanctions committee to investigate the report's dissemination. The December letter claimed the flights carried humanitarian aid and listed medical supplies, though UN investigators could not identify the cargo. A UAE official defended the actions as legitimate concerns raised through official channels, rejecting claims of intimidation. The UAE has denied providing weapons to Sudan's Rapid Support Forces, fighting the army since April 2023. Revelations raised questions about UAE diplomat Lana Nusseibeh's bid to become UN secretary-general, with the United Kingdom opposing her candidacy since July.",
+      "id": "international-entertainment-2",
+      "micro_summary": "UAE urged UN to investigate expert who collected data on suspicious flights to Chad linked to Sudan arms smuggling.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.544,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+        },
+        {
+          "publisher": "UA.NEWS",
+          "url": "https://ua.news/en/dovkolo-svitu/dokumenti-oae-prosili-oon-pereviriti-eksperta-cherez-reisi-do-chadu-jerusalem-post"
+        },
+        {
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/international/article-917891"
+        }
+      ],
+      "summary": "In late 2024, the UAE mission to the UN sent letters urging investigation of an independent expert who had documented suspicious flights from the UAE to Chad potentially carrying weapons to Sudan, while claiming the flights transported humanitarian aid.",
+      "timestamp": "2026-12-10T06:00:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Donald Trump announced that Vladimir Putin agreed to two holiday ceasefires in Ukraine, suspending fighting from December 31 to January 2 and again from January 6 to 8 to mark New Year and Orthodox Christmas, with additional dates from December 24-26 under consideration. The leaders also agreed to a prisoner exchange allowing 3,404 prisoners of war—1,702 from each country—to return home, described as the largest exchange of the war. Volodymyr Zelensky stated Ukraine supported the ceasefire proposals but stopped short of confirming agreement, saying details would be worked out by teams. The announcements came the same day 29 people were killed in attacks across Ukraine, including 20 in a strike on a passenger bus in Zaporizhzhia and three in a car bomb in Kyiv. A Kremlin spokesman confirmed Putin made the ceasefire offer, while Zelensky has yet to comment directly on Trump's specific announcement.",
+      "id": "international-politics-1",
+      "micro_summary": "Donald Trump announced Vladimir Putin agreed to holiday ceasefires and a 3,404-prisoner exchange in Ukraine.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.851,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6y80m73jd1go"
+        },
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/ukraine-war-latest-british-troops-digging-trenches-estonia-russia-border-12541713"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/us/news/2026/12/11/putin-has-agreed-ukraine-ceasefires-says-trump/"
+        }
+      ],
+      "summary": "Donald Trump said Vladimir Putin agreed to ceasefires from December 31 to January 2 and January 6-8, plus a prisoner exchange of 3,404 captives, while Volodymyr Zelensky expressed support for the proposals amid ongoing attacks.",
+      "timestamp": "2026-12-11T22:08:16Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "The AfD government in the eastern German state of Saxony-Anhalt has filed a motion to cancel the state's contract with regional public broadcaster MDR. The motion, submitted for next week's parliamentary session, would terminate the contract effective December 31, 2029, if approved by the state parliament. The move comes days after AfD's Ulrich Siegmund was elected premier, marking the first time a far-right party has formed government in a German state since World War II. AfD lawmakers described the motion as a first step toward implementing a key party demand, arguing that public broadcasting is incapable of reforming itself. The AfD has regularly accused German public broadcasting of being politicized and biased. The party does not hold an absolute majority in the state parliament and would require support from other parties to pass the measure. MDR also covers the neighboring states of Thuringia and Saxony.",
+      "id": "international-politics-2",
+      "micro_summary": "Saxony-Anhalt's AfD-led government moved to cancel its contract with public broadcaster MDR effective December 2029.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.806,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader"
+        },
+        {
+          "publisher": "The Economist",
+          "url": "https://www.economist.com/europe/2026/12/08/the-afd-is-turning-german-politics-upside-down"
+        },
+        {
+          "publisher": "DW.com",
+          "url": "https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804"
+        }
+      ],
+      "summary": "The AfD government in Saxony-Anhalt filed a motion to cancel the state's contract with regional public broadcaster MDR, effective December 31, 2029, marking the first far-right state government in Germany since World War II.",
+      "timestamp": "2026-12-11T18:48:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Andy Burnham published full details of his meetings with Manchester City Football Club, revealing 54 events with club representatives during his time as Mayor of Greater Manchester from May 2017 to November 2025. The disclosure includes 14 meetings not in an earlier release by the Greater Manchester Combined Authority. Burnham previously said he had one significant meeting with the club, but clarified he meant only one with the Abu Dhabi owners. Meetings ranged from transport to honorary degrees and included Prince Harry's 2017 Etihad visit. He stated no further undisclosed meetings were found. The publication comes as Manchester City faces regulator suitability assessments after a commission found the club intentionally circumvented Premier League rules over nine seasons.",
+      "id": "international-politics-4",
+      "micro_summary": "Andy Burnham disclosed 54 events with Manchester City representatives during his time as mayor.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.806,
+      "sources": [
+        {
+          "publisher": "ITVX",
+          "url": "https://www.itv.com/news/granada/2026-12-11/full-details-of-andy-burnhams-meetings-with-man-city-published"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqp86x7ddnddo"
+        }
+      ],
+      "summary": "Andy Burnham published full details of 54 events he attended with Manchester City representatives while Mayor of Greater Manchester, including 14 meetings not previously released, amid scrutiny over his earlier claim of only one significant meeting with the club's owners.",
+      "timestamp": "2026-12-11T22:16:21Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "China successfully tested a space weapon to intercept a missile launched from Earth for the first time in October, Admiral Samuel J. Paparo Jr., head of US Pacific Command, revealed at the Reagan National Defense Forum. Paparo described the test as the first-ever employment of a weapon from space and expressed surprise at its brazenness, noting China attempted to mask the test as a surface-to-air launch. China has not acknowledged the test, with Foreign Ministry spokesperson Mao Ning stating the country opposes weaponization of outer space and advocates for arms control negotiations. The test occurs amid warnings from US military officials about an escalating arms race, with both China and Russia testing new offensive space capabilities. Meanwhile, US Air Force Secretary Troy Meink acknowledged in September that the United States has deployed on-orbit space control weapons capable of defending against hostile adversary action.",
+      "id": "international-science-1",
+      "micro_summary": "China tested a space weapon to intercept an Earth-launched missile for the first time in October.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.713,
+      "sources": [
+        {
+          "publisher": "The Economist",
+          "url": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/12/06/politics/china-space-weapon-intercepts-missile-in-test"
+        },
+        {
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-widens-scope-of-weapons-to-hit-us-satellites-nominee-says"
+        }
+      ],
+      "summary": "China conducted its first test of a space weapon intercepting an Earth-launched missile in October, a top US military official revealed, while Beijing denied the test and opposes space weaponization.",
+      "timestamp": "2026-12-10T14:07:35Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "China revealed the Z-20F, a 10-ton-class shipborne anti-submarine helicopter made by state-owned AVIC, at the Zhuhai air show in southern China. Described as Beijing's answer to the US Navy's MH-60R Seahawk, the aircraft features advanced submarine detection capabilities including sonobuoys, dipping sonar, surface search radar, and a magnetic anomaly detector. With a range exceeding 620 miles, the helicopter enhances all-around surveillance for aircraft carriers. The debut suggests expanding Chinese military ambitions to project power farther from its coastline. U.S. Pacific Command stated that China's development of such advanced weapons systems presents an evolving challenge to U.S. national security and regional stability, while maintaining focus on deterrence and readiness.",
+      "id": "international-science-2",
+      "micro_summary": "China debuted the Z-20F anti-submarine helicopter with a 620-mile range at the Zhuhai air show.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.702,
+      "sources": [
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/china-zhuhai-airshow-us-military-b3100947.html"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/09/china-submarine-hunting-helicopter-counter-us-fleet/"
+        }
+      ],
+      "summary": "China unveiled the Z-20F shipborne anti-submarine helicopter at the Zhuhai air show, featuring advanced detection systems and a range exceeding 620 miles, as Beijing's answer to the US Navy's MH-60R Seahawk.",
+      "timestamp": "2026-12-11T09:07:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "A six-book global cultural history of sleep and dreaming examines 3,000 years of human ideas, myths, habits, and treatments associated with sleep across cultures. Compiled by 56 historians, literature scholars, and social anthropologists, the work explores how figures such as Caligula, Elizabeth I, Karl Marx, and William Gladstone suffered from sleeplessness but responded differently. The series addresses modern phenomena including insomnia memoirs and viral sleep hacks like the Dutch or Military methods. The volumes demonstrate that humans have never naturally slept without regulation, with behaviors reflecting societal values and beliefs. The work offers perspective on contemporary sleep problems by showing that billions of people worldwide have faced similar challenges throughout history, providing both reassurance and cautionary tales about humanity's long history of meddling with sleep.",
+      "id": "international-science-4",
+      "micro_summary": "A new six-book global history examines 3,000 years of human sleep practices and dreaming.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.541,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/10/sleep-major-new-history"
+        },
+        {
+          "publisher": "University of Cambridge",
+          "url": "https://www.cam.ac.uk/stories/sleep-hacks-cultural-history-sleep-dreaming-books"
+        },
+        {
+          "publisher": "Discover Magazine",
+          "url": "https://www.discovermagazine.com/3-000-years-of-sleep-hacks-include-wearing-cuckoos-wrapped-in-hare-s-fur-or-wolves-teeth-to-bed-50092"
+        }
+      ],
+      "summary": "A six-book global cultural history of sleep and dreaming examines 3,000 years of human practices, from historical figures like Caligula and Elizabeth I to modern viral sleep hacks, compiled by 56 scholars.",
+      "timestamp": "2026-12-10T09:09:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 15,
+      "category": "sports",
+      "extended_summary": "During the ninth round, Anthony Joshua landed a significant left hand that appeared to shake Tyson Fury slightly, though Fury responded with a hook of his own. Joshua continued his attack with two hard shots to the stomach and a right to the head. Fury looked aghast and resorted to holding while receiving body shots, but none were powerful enough to make a difference. Throughout the round, Frank Warren bellowed instructions at Fury, aware that time was running against his fighter. The first minute featured mostly wrestling with only one significant body shot from Joshua before the more active exchange began, as Joshua pressed his advantage with combinations to the body and head.",
+      "id": "international-sports-1",
+      "micro_summary": "Anthony Joshua lands body shots and a big left on Tyson Fury during the ninth round.",
+      "publishers": 11,
+      "scope": "international",
+      "score": 0.938,
+      "sources": [
+        {
+          "publisher": "UFC.com",
+          "url": "https://www.ufc.com/news/fury-vs-joshua-results"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/boxing/story/_/id/50750696/tyson-fury-anthony-joshua-live-updates-boxing"
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/live-blogs/fury-vs-joshua-live-updates-fight-results-time-netflix/eIIM601XGzhJ/"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/sport/boxing/live/c61wr913dl8xt"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/boxing/live-blog/13622766/tyson-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium"
+        },
+        {
+          "publisher": "Olympics",
+          "url": "https://www.olympics.com/en/news/anthony-joshua-tyson-fury-how-to-watch-boxing-undercard-start-time-tv-schedule"
+        }
+      ],
+      "summary": "In the ninth round, Anthony Joshua lands a big left and body shots on Tyson Fury, who holds and absorbs the blows without significant damage while Frank Warren shouts instructions.",
+      "timestamp": "2026-12-12T01:16:46Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Anthony Joshua and Tyson Fury finally faced each other in a heavyweight boxing match in Cardiff, Wales, bringing together two fighters who had circled each other for years. Fury, 38, entered with a record of 36-2-1 with 25 knockouts after winning twice in 2026, while Joshua, 37, came in at 30-4 with 27 knockouts following a second-round knockout victory in July. The undercard featured Deontay Wilder suffering a third-round knockout loss to Martin Bakole, Roman Fury defeating Adam Kolarik by a 40-36 decision, and Moses Jolly winning a unanimous decision over Igor Adiel Macedo. Jake Paul placed a $1 million wager on Joshua to win. During the contest, Joshua landed significant shots including a brutal left hook while Fury employed clinching tactics, prompting referee Howard Foster to criticize the lack of action as both fighters showed signs of being past their prime.",
+      "id": "international-sports-2",
+      "micro_summary": "Anthony Joshua and Tyson Fury, aged 37 and 38, fought a heavyweight boxing match in Cardiff.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.887,
+      "sources": [
+        {
+          "publisher": "Fox Sports",
+          "url": "https://www.foxsports.com.au/en-AU/news/boxing/tyson-fury-vs-anthony-joshua-live-updates-results-stream-start-time-in-australia-full-card-deontay-wilder-highlights-video/w202stbnuubr1i4ug7k7sbhe6"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com.au/boxing/story/_/id/50750696/tyson-fury-anthony-joshua-live-updates-boxing"
+        },
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448"
+        }
+      ],
+      "summary": "Anthony Joshua and Tyson Fury met in a heavyweight boxing match in Cardiff, Wales, with Fury (36-2-1) aged 38 and Joshua (30-4) aged 37, while Deontay Wilder lost to Martin Bakole by third-round knockout on the undercard.",
+      "timestamp": "2026-12-12T02:24:43Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Wake Forest head coach Jake Dickert agreed to a six-year contract with Michigan, departing the No. 4 seed (12-1) before the playoff. The 43-year-old had signed an extension with Wake Forest one month prior. Unlike previous coaches who stayed for playoffs after taking new jobs, Dickert will not coach Wake Forest, which completed its best regular season in school history and won its first ACC title in 20 years. Assistant Justin Kramer serves as interim head coach for the Jan. 1 Rose Bowl against the winner of No. 5 Texas (10-3) and No. 12 Boise State (11-2). Quarterback Gio Lopez, Wake Forest's first Heisman Trophy finalist, said he does not hold anything against Dickert. Captain Will Way indicated players did not endorse the decision to part ways before the game.",
+      "id": "international-sports-3",
+      "micro_summary": "Wake Forest coach Jake Dickert departs for Michigan, leaving No. 4 seed (12-1) without him for the playoff.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.876,
+      "sources": [
+        {
+          "publisher": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp"
+        },
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/wake-forest-star-gio-lopez-020258064.html"
+        }
+      ],
+      "summary": "Wake Forest coach Jake Dickert agreed to a six-year Michigan deal and will not coach the No. 4 seed (12-1) in the playoff. Interim coach Justin Kramer leads the team in the Jan. 1 Rose Bowl.",
+      "timestamp": "2026-12-12T01:02:10Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "New Zealand hold a 22-run lead at 7/383 on day four of the Perth Test, with Tom Blundell unbeaten on 58 and Nathan Smith at the crease. Australia toiled for five wickets on day three on a flat surface, with Corey Rocchiccioli taking four wickets on debut and bowling Glen Phillips in the final over. Mitchell Starc has been effective on day four, beating Tom Blundell and creating chances including a run-out opportunity. New Zealand passed 400 runs for the sixth time in 35 Tests in Australia, the fourth such instance in Perth. Pat Cummins took a wicket off a no-ball while two catches were dropped. Conditions are overcast with no threat of rain.",
+      "id": "international-sports-4",
+      "micro_summary": "New Zealand lead by 22 runs at 7/383 on day four of the Perth Test.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.873,
+      "sources": [
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508"
+        },
+        {
+          "publisher": "The West Australian",
+          "url": "https://thewest.com.au/sport/cricket/live-cricket-scores-new-zealand-look-to-press-the-advantage-as-australia-look-for-quick-wickets-on-day-four-c-23289514"
+        },
+        {
+          "publisher": "The Australian",
+          "url": "https://www.theaustralian.com.au/sport/cricket/corey-rocchiccioli-and-jack-clayton-prove-australia-can-move-on-from-ageing-stars/news-story/7d3dd7bef252897a7342ee13ab8565b1"
+        }
+      ],
+      "summary": "New Zealand lead by 22 runs at 7/383 on day four of the Perth Test, with Tom Blundell unbeaten on 58 and Nathan Smith at the crease after Australia took five wickets on day three.",
+      "timestamp": "2026-12-12T01:54:46Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A 19-year-old gunman wearing body armor marked with a swastika opened fire outside the Islamic Dawah Center in Milwaukee, Wisconsin, on Friday afternoon, killing one person and wounding another during a prayer service. The suspect, identified as Kaiden Fitterer from Edgerton, emerged from a vehicle around 13:15 local time and began shooting before being shot dead by an armed individual who prevented further casualties. The victim was identified as 21-year-old David Alston, a member of the mosque's security team. The gunman livestreamed the attack and posted extremist content referencing neo-Nazi ideology and hostility toward Muslims on Telegram. Police recovered multiple firearms from the scene. Milwaukee's police chief described the incident as a targeted attack on the Muslim community, while the mayor called it a sad day and an attack on the entire city.",
+      "id": "international-tragedies-1",
+      "micro_summary": "A 19-year-old gunman killed one person at a Milwaukee mosque before being shot dead by an armed individual.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.871,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/multiple-victims-feared-in-mass-shooting-at-mosque-in-milwaukee-13622810"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cq4gnd3v81dro"
+        },
+        {
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164"
+        }
+      ],
+      "summary": "A 19-year-old gunman wearing body armor with a swastika on it opened fire outside Milwaukee's Islamic Dawah Center on Friday, killing one security guard and wounding another before an armed individual shot him dead.",
+      "timestamp": "2026-12-12T00:20:22Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Russian forces launched a major assault on Ukraine involving 28 missiles and over 150 drones across 12 regions, targeting energy infrastructure and transport links. In the southeastern city of Zaporizhzhia, strikes on two buses killed at least 25 people, including 20 dead and 11 injured in one attack, while a separate minibus strike killed five others and injured seven more. Secondary strikes hit near the scene while assistance was being provided. In central Kyiv, a car bombing on Velyka Zhytomyrska Street killed four people, including Brigadier General Serhii Sirchenko, the highest-ranked Ukrainian officer killed in more than a decade, along with Lieutenant Colonel Bohdan Kalynyuk and Major Victor Romanyuk. The US embassy temporarily closed following warnings of potential airstrikes. Russia denies deliberately targeting civilians.",
+      "id": "international-tragedies-2",
+      "micro_summary": "Russian strikes killed at least 25 in Zaporizhzhia buses and a Ukrainian general in Kyiv car bombing.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.819,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/live/cr5y1xe2q6vwt"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-car-bus-explosion-general-b3101203.html"
+        }
+      ],
+      "summary": "Russian missile and drone attacks killed at least 25 people on buses in Zaporizhzhia and Brigadier General Serhii Sirchenko in a Kyiv car bombing, with Moscow launching 28 missiles and over 150 drones across 12 regions.",
+      "timestamp": "2026-12-11T18:04:28Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Punch, a 16-month-old Japanese macaque monkey, died Friday at Ichikawa City Zoo and Botanical Gardens in Chiba Prefecture. The zoo announced he had been suffering from balantidiasis, a rare intestinal infection, after losing his appetite Wednesday. He was placed on a drip twice Thursday, but died after his heartbeat weakened. Born in July 2025, Punch was abandoned by his mother and rejected by his troop shortly after birth. Zookeepers gave him a stuffed orangutan toy, which he clung to and which acted as a mother figure, making him an online sensation. The toy was placed next to his remains. He received around 2,500 cards from well-wishers when he turned one and drew tens of thousands of visitors to the zoo. A flower-offering stand was opened Saturday as tribute.",
+      "id": "international-tragedies-3",
+      "micro_summary": "Punch the viral Japanese macaque monkey died at 16 months from intestinal infection at Ichikawa Zoo.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.792,
+      "sources": [
+        {
+          "publisher": "ITVX",
+          "url": "https://www.itv.com/news/2026-12-11/punch-the-orphaned-monkey-that-attracted-a-global-following-has-died"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c3y0x4zqzrplo"
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html"
+        }
+      ],
+      "summary": "Punch, a 16-month-old Japanese macaque who went viral clinging to a stuffed orangutan toy after being abandoned by his mother, died Friday at Ichikawa Zoo from balantidiasis, an intestinal infection.",
+      "timestamp": "2026-12-11T12:16:07Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A car bombing in central Kyiv killed four people, including Brigadier General Serhii Sirchenko and other military personnel, as Russian strikes across Ukraine killed at least 32 people. In Zaporizhzhia, two separate attacks on buses killed at least 25 people, with 20 dying when a municipal bus was hit on a bridge and five killed in a minibus strike. Additional strikes killed two people near Kyiv, three in Dnipro, and two women in Sumy. Ukrainian President Volodymyr Zelenskyy condemned the bus attack as \"absolutely insane\" and \"savage.\" Russian President Vladimir Putin stated it is \"inevitable\" that Moscow will succeed in taking complete control. President Donald Trump said Putin agreed to temporary holiday ceasefires, which Zelenskyy supported. Moscow reported repelling 22 drones.",
+      "id": "international-tragedies-4",
+      "micro_summary": "A car bombing in Kyiv killed four including a brigadier general as Russian strikes killed at least 32 across Ukraine.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.778,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+        },
+        {
+          "publisher": "The Economist",
+          "url": "https://www.economist.com/europe/2026/12/11/vladimir-putins-conflict-moves-to-kyivs-streets"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl"
+        }
+      ],
+      "summary": "A car bombing in central Kyiv killed four people including Brigadier General Serhii Sirchenko as Russian strikes across Ukraine killed at least 32, including 25 in Zaporizhzhia bus attacks.",
+      "timestamp": "2026-12-11T16:45:16Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "Citigroup has committed a record $2.4 billion to its India operations as part of a strategic expansion initiative. Approximately $2 billion of this total was routed through a Gujarat branch of Citi's international arm, utilizing a Reserve Bank of India facility specifically established for overseas foreign-currency borrowing. The remaining $400 million was supplied directly by Citi's New York headquarters. This substantial capital deployment comes as the US bank actively seeks to expand its business presence in India, representing a major commitment to growing its footprint in the country's financial sector and supporting its long-term growth objectives in the region.",
+      "id": "national-business-1",
+      "micro_summary": "Citigroup invested a record $2.4 billion in its India operations to support expansion.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.533,
+      "sources": [
+        {
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/citigroup-injects-record-2-4-billion-to-expand-india-business"
+        },
+        {
+          "publisher": "PRESS Insider",
+          "url": "https://pressinsider.com/business/citigroup-2-4-billion-india-business-bloomberg/"
+        }
+      ],
+      "summary": "Citigroup injected a record $2.4 billion into its India operations, with $2 billion routed through a Gujarat branch under a Reserve Bank of India facility and $400 million from New York headquarters, to expand its India business.",
+      "timestamp": "2026-12-11T13:05:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 6,
+      "category": "entertainment",
+      "extended_summary": "National Award-winning composer Shashwat Sachdev has collaborated with Marvel Studios to create an India-centric anthem titled \"Vailiyaan De Sardaar\" for the upcoming film Avengers: Doomsday. The track features singer Jasmine Sandlas, American hip-hop artist Token and Ellisar. Part of Marvel Studios' India campaign, the song draws inspiration from Punjabi and Hindi folk traditions while incorporating contemporary beats to blend traditional influences with a modern international sound. It will be released in Hindi, Tamil and Telugu. The film is scheduled to arrive in Indian cinemas on December 17, a day before its US release. Sachdev stated he wanted the song to capture the sense of togetherness associated with the Avengers, emphasizing the word \"we\" in the lyrics. Alok Jain, Head of Hindi and English Entertainment Business at JioStar, noted that the initiative aims to bring the scale and excitement of the film closer to Indian audiences and build on fan anticipation.",
+      "id": "national-entertainment-1",
+      "micro_summary": "National Award-winning composer Shashwat Sachdev creates India anthem \"Vailiyaan De Sardaar\" for Avengers: Doomsday.",
+      "publishers": 6,
+      "scope": "national",
+      "score": 0.779,
+      "sources": [
+        {
+          "publisher": "Livemint",
+          "url": "https://www.livemint.com/entertainment/dhurandhar-composer-shashwat-sachdev-makes-history-with-original-avengers-doomsday-track-featuring-jasmine-sandlas-11797013133014.html"
+        },
+        {
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/dhurandhar-music-composer-shashwat-sachdev-teams-up-with-marvel-for-avengers-doomsday-india-anthem-featuring-jasmine-sandlas-and-token-101796990107899.html"
+        },
+        {
+          "publisher": "India Weekly",
+          "url": "https://www.indiaweekly.biz/avengers-doomsday-india-anthem-shashwat-sachdev/"
+        },
+        {
+          "publisher": "Gulf News",
+          "url": "https://gulfnews.com/entertainment/dhurandhar-composer-shashwat-sachdev-creates-india-anthem-for-avengers-doomsday-1.500780097"
+        },
+        {
+          "publisher": "The News Mill",
+          "url": "https://thenewsmill.com/2026/12/shashwat-sachdev-creates-indian-anthem-for-avengers-doomsday/"
+        },
+        {
+          "publisher": "Moneycontrol.com",
+          "url": "https://www.moneycontrol.com/entertainment/dhurandhar-fame-shashwat-sachdev-becomes-first-indian-composer-to-create-original-track-for-robert-downey-jr-s-avengers-doomsday-article-14101630.html"
+        }
+      ],
+      "summary": "Shashwat Sachdev composed \"Vailiyaan De Sardaar\" featuring Jasmine Sandlas, Token and Ellisar for Marvel Studios' Avengers: Doomsday India campaign. The folk-inspired track releases in Hindi, Tamil and Telugu ahead of the film's December 17 Indian release.",
+      "timestamp": "2026-12-11T20:00:18Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "politics",
+      "extended_summary": "India’s Prime Minister Narendra Modi arrived in Canada for his first official visit in more than a decade to a divided diaspora, welcomed on the one hand by tens of thousands of supporters, and berated at the same time by a sizable number of Sikhs, an ethnoreligious group with origins in Indian Punjab. Canadian Prime Minister Mark Carney will skip a rally for Modi in Toronto on Friday, a day before the two leaders meet in Ottawa to try to finalise a trade deal. The last time Modi made a bilateral visit to Canada, in 2015, then-Prime Minister Stephen Harper joined him on stage in Toronto. This time, the prospect of Carney appearing alongside Modi drew objections from Sikh advocates who say their community still faces intimidation from Indian government agents on Canadian soil. At the centre of those concerns is the 2023 killing of Hardeep Singh Nijjar, a Canadian",
+      "id": "national-politics-1",
+      "micro_summary": "How Canada's Carney and India's Modi are mending ruptured ties.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.629,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cxq6e15l223vo"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"
+        }
+      ],
+      "summary": "How Canada's Carney and India's Modi are mending ruptured ties. On Friday, Indian Prime Minister Narendra Modi kicks off his first official visit to Canada since 2015, marking a major step in repairing the ruptured ties.",
+      "timestamp": "2026-12-11T23:37:14Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "A magnitude 4.8 earthquake struck Arunachal Pradesh's Shi-Yomi district on Friday morning at 11:16 am, with tremors felt in parts of the state and neighbouring Assam. The earthquake occurred at a shallow depth of 5 km below the earth's surface, with the epicentre located about 65 km north-northwest of Basar in the state's Leparada district. There were no immediate reports of casualties or damage to property. This was the second seismic event recorded in Arunachal Pradesh in the last three days, following a 2.9-magnitude earthquake that struck Dibang Valley district in the early hours of Wednesday at a depth of 10 km.",
+      "id": "national-tragedies-1",
+      "micro_summary": "A magnitude 4.8 earthquake struck Arunachal Pradesh's Shi-Yomi district Friday morning with no reported casualties or damage.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.566,
+      "sources": [
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/india-news/4-8-magnitude-earthquake-hits-arunachal-pradesh-second-in-3-days-12450018"
+        },
+        {
+          "publisher": "Mid-Day",
+          "url": "https://www.mid-day.com/news/india-news/article/arunachal-pradesh-records-4-8-magnitude-earthquake-second-in-three-days-23663644"
+        }
+      ],
+      "summary": "A magnitude 4.8 earthquake struck Arunachal Pradesh's Shi-Yomi district at 11:16 am Friday at a depth of 5 km, with tremors felt in neighbouring Assam, but no casualties or property damage were reported immediately.",
+      "timestamp": "2026-12-11T13:41:00Z"
+    }
+  ]
+}
