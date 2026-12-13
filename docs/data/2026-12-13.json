@@ -1,0 +1,618 @@
+{
+  "date": "2026-12-13",
+  "events": [
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "From communications and design to finance and commerce, AI has completely shifted China's workplace and rewritten job descriptions overnight. At the same time, hundreds of thousands of Chinese graduates are returning to the country from studying abroad every year. Unlike cohorts before them, they arrive to new maze of industries, jobs and skill requirements. Three recruitment experts join China Popcast to unpack: Crystal Kong – CEO and founder career development platform Lockin China/U – discusses who is hiring and what they are looking for; Norwegian Patrick Coleman – an international recruitment specialist who has worked at Tencent – discusses AI automation and human ingenuity in the workplace; and The University of Sydney head of industry development and partnerships Tony Zheng talks about steps students can take to prepare for navigating internships, recruitment and career choices in this era.",
+      "id": "international-business-1",
+      "micro_summary": "China unemployment: A top student applies for 500 jobs but lands none.",
+      "publishers": 3,
+      "scope": "international",
+      "score": 0.729,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/crwy4kgk9q32o"
+        },
+        {
+          "publisher": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-12/China-Popcast-Returnee-grads-AI-automation-and-China-s-new-workplace-1SOkmh3FTS8/p.html"
+        },
+        {
+          "publisher": "China Daily",
+          "url": "https://www.chinadaily.com.cn/a/202612/07/WS6b16bdb2e4b03ebf851a0c6c.html"
+        }
+      ],
+      "summary": "China unemployment: A top student applies for 500 jobs but lands none. From communications and design to finance and commerce, AI has completely shifted China's workplace and rewritten job descriptions overnight.",
+      "timestamp": "2026-12-12T22:59:55Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "entertainment",
+      "extended_summary": "Two people died and three were in a critical condition in hospital after attending a music festival in Sydney, police said. The victims had attended a music festival at Sydney Olympic Park, NSW Police said in a statement. Police were called early this morning to Westmead Hospital, where a 22-year-old-man died after suffering a medical episode at the festival, the statement said. Around the same time, emergency services were called to the vicinity of the festival venue, where a 27-year-old man collapsed. \"He was treated at the scene by NSW Ambulance paramedics before being taken to Westmead Hospital, where he died a short time later,\" the statement said. Soon after that, emergency services responded to a woman, 20, who had suffered a medical episode at nearby Lidcombe railway station. The woman, an 18-year-old woman and a 22-year-old man remained in the hospital after attending the music festival, police said. Police",
+      "id": "international-entertainment-1",
+      "micro_summary": "Two dead and three others critical after Epik dance music festival in Sydney.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.862,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney"
+        },
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-13/nsw-two-die-three-critically-ill-epik-music-festival-/107493830"
+        },
+        {
+          "publisher": "RTE.ie",
+          "url": "https://www.rte.ie/news/world/2026/1213/1602732-australia-festival-deaths/"
+        }
+      ],
+      "summary": "Two dead and three others critical after Epik dance music festival in Sydney. Two people died and three were in a critical condition in hospital after attending a music festival in Sydney, police said.",
+      "timestamp": "2026-12-12T22:48:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "entertainment",
+      "extended_summary": "The Russian president’s carefully constructed image as a macho leader is increasingly falling apart. By clicking “SIGN UP” you agree to our Terms of Use and Privacy Policy. Vladimir Putin was caught on camera looking panicked and confused as he struggled to recall the words of the national anthem Thursday while touting Russia’s strength as a nation. The 74-year-old Russian leader was responding to a question during his year-end Direct Line with Vladimir Putin program about what must be done for the country to secure “victory.” He quickly launched into a rant about the importance of unity, and pointed to the “words of the Russian national anthem” as an example. But as the audience waited for him to recite those words, Putin stared off into space for an agonizingly long time before looking down at the floor with a slight grimace, apparently realizing just how spectacularly he’d messed up. Putin",
+      "id": "international-entertainment-2",
+      "micro_summary": "Putin’s comical lies betrayed his true weaknesses, but there was nothing funny for Europe in his four-hour TV extravaganza.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.569,
+      "sources": [
+        {
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/255514/putins-comical-lies-betray-his-true-weaknesses-but-there-was-nothing-funny-for-europe-in-his-four-hour-address/"
+        },
+        {
+          "publisher": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/10/during-his-call-in-show-putin-tried-to-explain-what-makes-russia-strong-he-paused-for-more-than-10-seconds-trying-to-remember-the-national-anthem-then-got-the-lyrics-wrong"
+        },
+        {
+          "publisher": "The Daily Beast",
+          "url": "https://www.thedailybeast.com/putin-74-suffers-shocking-malfunction-as-whole-nation-watches"
+        }
+      ],
+      "summary": "Putin’s comical lies betrayed his true weaknesses, but there was nothing funny for Europe in his four-hour TV extravaganza.",
+      "timestamp": "2026-12-11T15:41:35Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Tens of thousands of people have protested across Germany after a far-right party politician was elected state premier for the first time since the Nazi era. The political campaigning organisation Campact said 130,000 people joined protests on Saturday in more than 40 cities across the country. Police said more than 20,000 people had protested in Hamburg and 8,000 in Berlin. The nationwide protests included massive demonstrations in Munich, Duesseldorf and Leipzig. The anti-immigration Alternative for Germany (AfD) party took charge in the small eastern state of Saxony-Anhalt after its rising star Ulrich Siegmund won the second round of voting in the state assembly on Tuesday, three months after the party won regional elections. The far-right victory deals a blow to conservative Chancellor Friedrich Merz, and is a political earthquake for a country that has long sought to atone for the atrocities of the Nazi era. “After the taboo break in",
+      "id": "international-politics-1",
+      "micro_summary": "Tens of thousands rally against far-right AfD across Germany.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.837,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/far-right-older-people-spain-germany-afd-vox-echoes-of-the-past"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm2d92w5ze3do"
+        }
+      ],
+      "summary": "Tens of thousands rally against far-right AfD across Germany. Tens of thousands of people have protested across Germany after a far-right party politician was elected state premier for the first time since the Nazi era.",
+      "timestamp": "2026-12-12T23:03:01Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "US President Donald Trump on Saturday expressed confidence that his Russian counterpart Vladimir Putin would stop escalating the Ukraine war after at least 25 civilians were killed in Russian strikes on two buses. \"He'll stop. He's going to stop,\" Trump told reporters, when asked about the prospects of Putin continuing to ramp up the nearly five-year conflict. Trump was speaking ahead of a G20 meeting in Florida where the war will be discussed, after having announced two short ceasefires over the year-end holidays following a conversation with Putin on Friday. Foreign Minister Sergei Lavrov will be representing Russia at the summit in Doral, Florida, while Ukraine has not been invited. Ukrainian President Volodymyr Zelensky called Russia's Friday strikes on a minibus and a city bus in the southern city of Zaporizhzhia \"absolutely insane\" and \"deliberate\". Read morePutin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+      "id": "international-politics-2",
+      "micro_summary": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.807,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/europe/trump-urges-zelenskiy-go-moscow-peace-negotiations-ft-reports-2026-12-12/"
+        }
+      ],
+      "summary": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports.",
+      "timestamp": "2026-12-12T20:15:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Belgium's Prime Minister Bart De Wever has resigned after his government repeatedly failed to agree a deal on the country's budget. The royal palace said on Saturday that King Philippe had accepted the resignation and the government had been asked to continue handling day-to-day affairs, meaning De Wever will remain in charge in a caretaker capacity. De Wever, who led a five-party coalition, was at an impasse for months since one of those parties refused to endorse budget plans agreed by the other four. In a statement, he said his disappointment over the failed negotiations was \"particularly profound\". \"The political crisis we are going through is serious, and it comes at the worst possible moment,\" he said in a video message shared on X. The king met with De Wever a number of times during the crisis and previously refused his attempted resignation earlier in November. As caretaker prime minister,",
+      "id": "international-politics-3",
+      "micro_summary": "Belgian government collapses over budget crisis.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.795,
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c9772g3v4ng6o"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+        }
+      ],
+      "summary": "Belgian government collapses over budget crisis. Belgium's Prime Minister Bart De Wever has resigned after his government repeatedly failed to agree a deal on the country's budget.",
+      "timestamp": "2026-12-12T14:19:49Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "The family of Liang “Jacky” Jie Cai, who died after being beaten at a Brooklyn subway station, has arrived in New York City from China after President Donald Trump approved a request for their visas from Mayor Zohran Mamdani. “It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murdered by a 12-year-old thug, to the United States. They have just arrived, and will be at the funeral on Friday,” Trump wrote in a post on Truth Social Saturday. “God bless Jacky, and his entire family, who has gone through so much grief and horror.” He also thanked Chinese President Xi Jinping “for making this possible.” Liang, a 42-year-old chef, died after being beaten at a subway station. A 17-year-old boy has been indicted on a second-degree murder charge, while another boy, who was 12 at the time of the attack though is",
+      "id": "international-politics-4",
+      "micro_summary": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.789,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack"
+        },
+        {
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack"
+        }
+      ],
+      "summary": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack.",
+      "timestamp": "2026-12-12T18:05:56Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "The Ukrainian military said on Dec. 11 that it successfully deployed Klyn drone swarm technology in combat for the first time, a step toward AI-driven warfare that could significantly change front-line realities. Developed by one of Ukraine's innovation units in collaboration with the National Academy of Sciences, the Klyn swarm technology allows a single operator to simultaneously control a group of drones, according to Ukraine's General Staff. It said that the 429th Unmanned Systems Brigade, better known as \"Achilles,\" successfully tested the innovation on the battlefield. \"It was born at the intersection of real combat experience and fundamental science,\" the General Staff said in its Telegram post. \"Having gone from laboratory tests to field tests, the development evolved into a full-fledged combat model, ready for scaling.\" Nearly five years into the war, Ukraine is looking to further develop an AI-driven system that would allow a single operator to control multiple",
+      "id": "international-science-2",
+      "micro_summary": "Ukraine reports first successful use of Klyn drone swarm technology in combat.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.637,
+      "sources": [
+        {
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-reports-first-successful-use-of-drone-swarm-technology-in-combat/"
+        },
+        {
+          "publisher": "UNITED24 Media",
+          "url": "https://united24media.com/war-in-ukraine/ukraine-tests-water-and-air-drones-to-rescue-wounded-troops-with-10-successful-flights-confirmed-25136"
+        },
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-defense/4194628-ukraine-has-firsthand-combat-experience-with-ai-that-no-other-western-country-has-expert.html"
+        }
+      ],
+      "summary": "Ukraine reports first successful use of Klyn drone swarm technology in combat.",
+      "timestamp": "2026-12-11T17:19:56Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "science",
+      "extended_summary": "The NIH was more likely to delay issuing grant continuation funding from January 2025 through June 2026 if the grant title or text contained \"flagged\" words that didn't align with administration priorities, researchers found. Among 337,371 continuation segments from 130,806 grants, in which 20,578 segments from 8,538 grants contained disfavored vocabulary, the proportion delayed rose from 4.9% before 2025 to 18.7% in 2025 through June 2026, reported Mathew Kiang, ScD, of Stanford University in California, and Alex Tsai, MD, PhD, of the Center for Global Health and Mongan Institute, Massachusetts General Hospital in Boston, in JAMA Health Forum. Among flagged grants, the increase was larger for those classified as \"on-topic\" -- those whose actual subject matter related to the flagged words -- compared with those which contained the disfavored vocabulary but had a different subject as the topic of their grant. Kiang and Tsai decided to look at grant continuations",
+      "id": "international-science-4",
+      "micro_summary": "Surge in delayed grant renewals at NIH linked to political screening.",
+      "publishers": 3,
+      "scope": "international",
+      "score": 0.49,
+      "sources": [
+        {
+          "publisher": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04062-3"
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html"
+        },
+        {
+          "publisher": "MedPage Today",
+          "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124254"
+        }
+      ],
+      "summary": "Surge in delayed grant renewals at NIH linked to political screening.",
+      "timestamp": "2026-12-11T18:05:41Z"
+    },
+    {
+      "ai": false,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Manchester City and Chelsea drew 3-3 in Premier League 2026-27 with goals from Cole Palmer. Watch the highlights, key stats and full match recap on VAVEL. Pep Chavarría (Chelsea) is shown a yellow card for his earlier action. Jeremy Doku (Manchester City) attempts to dribble past an opponent, but the ball is cleared. It is a tight match with no goalscoring opportunities during stoppage time. Updates by Juan Sebastian Rodriguez Arias In a thrilling match, Manchester City drew 3-3 against Chelsea in Matchweek 15 of the Premier League. The Citizens continue to lose ground to Arsenal. Updates by Juan Sebastian Rodriguez Arias Match Standouts: Pedro Neto 2 A, 2 KP · 7.7 ★ · Iliman Ndiaye 1 G, 2 SOT · 7.2 ★ · Erling Haaland 1 G, 3 SOT · 7.0 ★ Unused Subs: V. Reis, M. Nunes, G. Rulli, N. O'Reilly, Allan, P. Foden, R. Lewis Unused Subs:",
+      "id": "international-sports-1",
+      "micro_summary": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama.",
+      "publishers": 8,
+      "scope": "international",
+      "score": 0.935,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cme394w56vr9o"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.co.uk/football/story/_/id/50762482/man-city-chelsea-premier-league"
+        },
+        {
+          "publisher": "VAVEL.com",
+          "url": "https://www.vavel.com/en-us/soccer/2026/12/12/1283263-man-city-vs-chelsea-live-latest-score-goals-and-premier-league-updates.html"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13622319/man-city-3-3-chelsea-var-takes-centre-stage-in-chaotic-game-at-etihad-as-enzo-maresca-denied-victory-against-former-side"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/12/manchester-city-vs-chelsea-live-premier-league"
+        }
+      ],
+      "summary": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama. Manchester City and Chelsea drew 3-3 in Premier League 2026-27 with goals from Cole Palmer.",
+      "timestamp": "2026-12-12T22:12:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "One of the men handpicked to begin Tim Tszyu’s resurrection as ‘The Phoenix’ is now plotting his downfall – and will even corner against him in today’s Gold Coast blockbuster. Tszyu v Lara | Sun 13th December 1pm AEDT | After defeating Errol Spence Jr, Tim Tszyu looks to capture a world title in a second weight class as he takes on Erislandy Lara on the Gold Coast | Order now on Kayo Sports. More than three years after first becoming a world champion, Tszyu is now looking to earn the biggest upset of his career against legendary WBA middleweight king Erislandy Lara. Should he win, Tszyu will join an elite list of Australian fighters to have won world titles in multiple weight classes -- including Jeff Fench, Liam Paro, Danny Green and Anthony Mundine. A Tszyu victory would also cap one of the greatest comebacks ever in Australian sport.",
+      "id": "international-sports-2",
+      "micro_summary": "Tszyu vs Lara LIVE: Ex-NRL star's touching role; bizarre twist revealed ahead of title fight.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.886,
+      "sources": [
+        {
+          "publisher": "Fox Sports",
+          "url": "https://www.foxsports.com.au/en-AU/news/boxing/tszyu-vs-lara-live-bizarre-twist-involving-popular-us-figure-ahead-of-world-title-blockbuster/1yuvp0eosok21aps0u3grwbrl"
+        },
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344"
+        },
+        {
+          "publisher": "The Canberra Times",
+          "url": "https://www.canberratimes.com.au/story/9407915/hes-got-everything-i-want-tszyus-driving-force/"
+        }
+      ],
+      "summary": "Tszyu vs Lara LIVE: Ex-NRL star's touching role; bizarre twist revealed ahead of title fight. Tim Tszyu fights American Erislandy Lara in a middleweight bout on the Gold Coast for a chance to return to the ranks of world champions.",
+      "timestamp": "2026-12-13T01:00:30Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "The Heisman Trophy will be awarded on Saturday night. The 2026 season's group of finalists includes three quarterbacks and a wide receiver. All three quarterbacks' teams are heading to the College Football Playoff, while the wide receiver's team has opted out of a bowl game. Yet that wide receiver is the prohibitive favorite to win the award. Will that come to fruition? Or will more Heisman voters be swayed by team success? Here's one last look at the Heisman finalists. Dampier leads the only undefeated team at the top level of college football. The Utes stayed undefeated with a 19-point comeback in the second half of the Big 12 championship game. After Texas Tech jumped out to a 33-14 lead, the Utes scored 20 straight points across the final 17 minutes of the game to win 34-33. Dampier's 45 total touchdowns are five more than anyone else in college football.",
+      "id": "international-sports-3",
+      "micro_summary": "Ohio State Wide Receiver Jeremiah Smith Wins 2026 Heisman Trophy.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.877,
+      "sources": [
+        {
+          "publisher": "Heisman",
+          "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume"
+        },
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/article/heisman-trophy-finalists-breaking-down-the-4-contenders-for-college-footballs-biggest-individual-award-150000772.html"
+        }
+      ],
+      "summary": "Ohio State Wide Receiver Jeremiah Smith Wins 2026 Heisman Trophy. Wide receiver Jeremiah Smith from Ohio State was announced as the 92nd winner of the Heisman Memorial Trophy during ABC’s 2026 Heisman Trophy Ceremony Presented by Nissan on Saturday (Dec.",
+      "timestamp": "2026-12-13T01:06:24Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "",
+      "id": "international-sports-4",
+      "micro_summary": "",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.867,
+      "sources": [
+        {
+          "publisher": "NCAA.com",
+          "url": "https://www.ncaa.com/live-updates/football/fbs/2026-army-navy-game-live-updates-score-how-watch"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50764776/army-beats-navy-teams-combine-5-tds-showcase"
+        },
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/breaking-news/article/army-rallies-past-navy-as-two-qbs-lead-dominant-run-game-234156176.html"
+        }
+      ],
+      "summary": "",
+      "timestamp": "2026-12-12T22:33:11Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Muslim leaders in Milwaukee, Wisconsin, have condemned a deadly shooting outside a mosque during Friday prayers, urging elected officials to confront anti-Muslim rhetoric they said had helped create an atmosphere of hostility towards their community. “We should call this individual a terrorist,” Salah Sarsour, president of the Islamic Society of Milwaukee, said at a news conference on Saturday. “Attacking Muslims in our worship places … is a message that all Muslims in America are in danger, that all Christians, all Jews, all faiths are in danger.” The shooting at the Islamic Dawah Center killed David Alston, a 21-year-old volunteer security guard who leaders said had put his life on the line to protect worshippers. Another man was wounded and remained in hospital on Saturday. The 19-year-old gunman, identified by The Associated Press news agency as Kaiden Fitterer, died after an armed community member intervened and shot him. Milwaukee Police Chief",
+      "id": "international-tragedies-1",
+      "micro_summary": "What we know about the deadly shooting at an Islamic centre in Milwaukee.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.833,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cjy5xd7173v7o"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger"
+        }
+      ],
+      "summary": "What we know about the deadly shooting at an Islamic centre in Milwaukee. The 19-year-old suspect, who livestreamed the shooting, was motivated by anti-Muslism ideology, authorities have said.",
+      "timestamp": "2026-12-12T20:05:43Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Doctors in Gaza say they have managed to successfully deliver a baby from his mother's womb shortly after she and her husband were killed in an Israeli air strike. A doctor in the paediatric department at the Nasser Hospital in Khan Younis said medical staff performed an emergency operation to deliver the baby from 37-year-old Rawya Abu Musa, not long after she died from injuries sustained in the strike. Her husband, 38-year-old Tawfiq Abu Musa, was also killed. He is believed to have been the target of the attack. It comes as Israel has launched a series of strikes across Gaza on Gadi Eisenkot's first two full days as Israeli prime minister, which rescuers say have killed at least 15 people. Witnesses and paramedics said the Israeli strike that killed Rawya Abu Musa - a mother of eight - hit a makeshift home built from corrugated metal sheets in the",
+      "id": "international-tragedies-2",
+      "micro_summary": "Pregnant woman and husband among nine killed in Israeli attacks on Gaza.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.819,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6y4jkvm2lkvo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+        }
+      ],
+      "summary": "Pregnant woman and husband among nine killed in Israeli attacks on Gaza.",
+      "timestamp": "2026-12-12T19:33:18Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "At least 11 people have been killed and 1,772 injured in a massive overnight blast at a Serbian explosives factory near the capital Belgrade, local officials have said. The blast at the Prva Iskra factory in the town of Barič happened at 03:14 local time (02:14 GMT) on Saturday, forcing mass evacuation over fears of further explosions. A state of emergency has been declared, as a search and rescue operation continues. Scientists recorded more than 10 detonations in 15 minutes, causing the ground to shake with seismic activity - equivalent to a 2.8 magnitude earthquake. The cause of the blast is still being investigated, with acting Defence Minister Bratislav Gašić not ruling out sabotage. Three days of national mourning have been declared starting from 13 December. There are fears that the death toll will rise further. Vukašin Djurović, who lives near the blast site, told the BBC he had heard",
+      "id": "international-tragedies-3",
+      "micro_summary": "Blast at Serbia explosives factory kills 11 and injures more than 1,700.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.807,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6vg2xje8mz2o"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+        }
+      ],
+      "summary": "Blast at Serbia explosives factory kills 11 and injures more than 1,700. At least 11 people have been killed and 1,772 injured in a massive overnight blast at a Serbian explosives factory near the capital Belgrade, local officials have said.",
+      "timestamp": "2026-12-12T21:08:28Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "business",
+      "extended_summary": "India and Canada inked a historic trade deal aimed at expanding market access and reducing tariffs on key products on Saturday.Prime Minister Narendra Modi and his Canadian counterpart Mark Carney have rolled out transformative initiatives to solidify strategic autonomy and anchor long-term ties in defence, security, energy and critical technologies.Both leaders called the development a landmark in bilateral economic relations for each country.&amp;amp;nbsp;The Comprehensive Economic Partnership Agreement (CEPA) is expected to be formally signed next year during Carney&amp;#039;s visit to India. The two countries also agreed to expand cooperation across defence, nuclear energy, security and critical technologies, alongside closer coordination on counter-terrorism and Indo-Pacific security.New Delhi is understood to have flagged concerns over pro-Khalistani activities in Canada during the discussions.Modi, meanwhile, called for stronger international partnerships instead of new geopolitical blocs, stressing that such alliances should reinforce countries&amp;#039; strategic independence.Referring to Carney&amp;#039;s address at the World Economic Forum in Davos",
+      "id": "national-business-1",
+      "micro_summary": "Agriculture To Space: How India-Canada Trade Deal Will Reshape Economies.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.667,
+      "sources": [
+        {
+          "publisher": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/economy/india-canada-seal-mega-trade-pact-decide-expansion-of-strategic-ties-12456310"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/historic-milestone-in-economic-relations-pm-modi-mark-carney-announce-conclusion-of-india-canada-cepa-negotiations/articleshow/136691679.cms"
+        },
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/world-news/agriculture-to-space-how-india-canada-trade-deal-will-reshape-economies-12456169"
+        }
+      ],
+      "summary": "Agriculture To Space: How India-Canada Trade Deal Will Reshape Economies.",
+      "timestamp": "2026-12-13T00:51:19Z"
+    },
+    {
+      "ai": false,
+      "articles": 4,
+      "category": "entertainment",
+      "extended_summary": "MUMBAI: The All Indian Cine Workers Association (AICWA) on Saturday thanked Prime Minister Narendra Modi and the Government of India after the Pakistani Netflix series ‘Jo Bachay Hain Sang Samait Lo’, starring Fawad Khan and Mahira Khan, was barred from streaming in India. In a post on social media, the association said it had written to the Prime Minister seeking intervention to stop the series from being released in India and expressed gratitude to the government after its demand was addressed. “All Indian Cine Workers Association (AICWA) wrote to Hon’ble Prime Minister Shri Narendra Modi Ji, and the series has now been stopped from being released in India. We thank the Hon’ble Prime Minister and the Government of India for standing with the sentiments of the nation. To those criticising us from across the border: we are not afraid of your noise. Our duty is to the artists, technicians and",
+      "id": "national-entertainment-1",
+      "micro_summary": "'Not Afraid Of Your Noise': Cine Body Responds After Pakistani Actor Questions Jo Bachay Hain Sang Samait Lo Ban In.",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.643,
+      "sources": [
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/we-are-not-afraid-aicwa-responds-to-pakistani-actors-jibe-at-jo-bachay-hain-sang-samait-lo-ban-12454421"
+        },
+        {
+          "publisher": "MissMalini",
+          "url": "https://www.missmalini.com/2026/12/12/jo-bachay-hain-sang-samait-lo-aicwa-thanks-pm-modi-after-fawad-khans-netflix-series-is-blocked-in-india"
+        },
+        {
+          "publisher": "Public TV English",
+          "url": "https://english.publictv.in/aicwa-thanks-pm-modi-as-pakistani-netflix-series-jo-bachay-hain-sang-samait-lo-denied-india-release/"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aicwa-thanks-pm-narendra-modi-as-pakistani-series-jo-bachay-hain-sang-samait-lo-with-fawad-khan-and-mahira-khan-is-stopped-from-releasing-in-india-indian-talent-come-first/articleshow/136672921.cms"
+        }
+      ],
+      "summary": "'Not Afraid Of Your Noise': Cine Body Responds After Pakistani Actor Questions Jo Bachay Hain Sang Samait Lo Ban In India.",
+      "timestamp": "2026-12-12T12:20:34Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "Indian actor-director Bharath GS, 43, died on Saturday from a suspected heart attack. He was watching a film in Bengaluru at the time of the cardiac incident, reported Indian media. The Tamil star was at the Bharathi Theatre in Dasarahalli, reported Indian media, when he felt chest pain. Realising he needed medical intervention, he was taken to S.K. Hospital in Shettihalli. He was reportedly en route to the hospital when he died. His body has been taken to M.S. Ramaiah Hospital in Bengaluru, where an autopsy is scheduled to take place. . Bharath was from the Indian state of Tamil Nadu. He was working towards establishing himself as a writer and director in the film industry. His directorial debut was Mythri - Soul of Manifest, a project which he starred in as well. The movie also featured Gayathri Shan as the female lead, and Nandan, Ravi Ezhumalai, Sridhar and Shivangi",
+      "id": "national-entertainment-2",
+      "micro_summary": "Indian actor-director Bharath GS dies while watching movie.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.558,
+      "sources": [
+        {
+          "publisher": "Gulf News",
+          "url": "https://gulfnews.com/entertainment/indian-actor-director-bharath-gs-dies-while-watching-movie-1.500781255"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/popular-tamil-actor-filmmaker-bharath-gs-dies-of-heart-attack-while-watching-film-in-bengaluru-at-cinema-hall/articleshow/136676092.cms"
+        }
+      ],
+      "summary": "Indian actor-director Bharath GS dies while watching movie. Indian actor-director Bharath GS, 43, died on Saturday from a suspected heart attack.",
+      "timestamp": "2026-12-12T10:42:53Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "entertainment",
+      "extended_summary": "Rashmika Mandanna will be seen in a never-seen-before avatar in India’s first female-led pan-India film; Mysaa. The film blends adrenaline-fuelled action with a gripping father-daughter story. While Indian cinema has seen several iconic mass action dramas driven by strong mother-son dynamics, such as Baahubali and KGF, Mysaa promises a fresh and powerful emotional core anchored by a father-daughter bond set against tribal lands. Directed by Rawindra Pulle and produced by Ajay Saipureddy, Anil Sayyapureddy, and Veerasai Gopa under Unformula Films—with Srikanth Reddy Sathi as co-producer—the film has already drawn attention for its raw setting and emotional core. Alongside Rashmika Mandanna, the project also features Samuthirakani, Shiva Kandukuri, and cinematography by Shreyaas Krishna. The film recently created massive noise across the country following the exceptional response to its teaser. Audiences and critics alike praised the teaser for its raw energy, grand scale, and intense atmosphere. More importantly, it established Mysaa as",
+      "id": "national-entertainment-3",
+      "micro_summary": "Starting the Year With a Bang! Rashmika Mandanna’s Action film Mysaa Set to Release on January 1.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.527,
+      "sources": [
+        {
+          "publisher": "IMDb",
+          "url": "https://www.imdb.com/news/ni66151457/?ref_=int_nwr_3"
+        },
+        {
+          "publisher": "BollySpice",
+          "url": "https://bollyspice.com/starting-the-year-with-a-bang-rashmika-mandannas-action-film-mysaa-set-to-releasen-on-january-1/"
+        }
+      ],
+      "summary": "Starting the Year With a Bang! Rashmika Mandanna’s Action film Mysaa Set to Release on January 1. Rashmika Mandanna will be seen in a never-seen-before avatar in India’s first female-led pan-India film; Mysaa.",
+      "timestamp": "2026-12-12T07:57:56Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "Australia's Big Bash League broke new ground on Saturday by hosting its opening 2026-27 game in Chennai. <p>And it was a classic encounter in India, with the Perth Scorchers winning by four wickets to get their title defence off to a flying start.</p><p>Melbourne Renegades put up 163-6 and reduced the Scorchers to 25-4 before skipper Ashton Turner's 63 not out off 35 balls turned the game around.</p><p>It marked a first foray for the BBL to overseas shores. Ordinarily, domestic T20 tournaments do not make this sort of crossover.</p><ul><li><a href=\"https://www.skysports.com/cricket/melbourne-renegades-v-perth-scorchers/scorecard/18a8443d-00c4-5042-b623-d1fca9233e6d\"><strong>Chennai scorecard</strong></a></li><li><strong><a href=\"https://www.skysports.com/cricket/news/13620171/womens-big-bash-league-final-sydney-sixers-win-third-title-in-dramatic-finish-vs-perth-scorchers\">Sydney Sixers win dramatic Women's Big Bash League final</a></strong></li><li><strong><a href=\"https://www.sky.com/tv/sports?dcmp=Ilc_skysports_nc_articlelink\">Latest Sky Sports deals</a> or <a href=\"http://www.nowtv.com/membership/watch-sky-sports?DCMP=ilc_skysports_nc_articlelink\">stream contract-free with NOW</a></strong></li><li><a href=\"https://www.skysports.com/watch/cricket-on-sky\"><strong>What cricket is live on Sky Sports and when? Full TV listings</strong></a></li></ul><widget id=\"2\"></widget><p>There have been previous examples, though. The Pakistan Super League has been held in the UAE on a few occasions, while Afghanistan has hosted a T20 tournament at the",
+      "id": "national-sports-2",
+      "micro_summary": "Why Has Australia Brought Its Big Bash League to the IPL’s Backyard?",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.624,
+      "sources": [
+        {
+          "publisher": "Open Magazine",
+          "url": "https://openthemagazine.com/sports/why-has-australia-brought-its-big-bash-league-to-the-ipls-backyard"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/cricket/news/13623037/big-bash-league-breaks-new-ground-as-perth-scorchers-beat-melbourne-renegades-on-indian-soil-in-chennai"
+        }
+      ],
+      "summary": "Why Has Australia Brought Its Big Bash League to the IPL’s Backyard? The Melbourne Renegades, whose preferred colour is red, had done their homework.",
+      "timestamp": "2026-12-12T16:39:50Z"
+    },
+    {
+      "ai": false,
+      "articles": 4,
+      "category": "sports",
+      "extended_summary": "The eighth Khelo India Youth Games began in grand style yesterday evening at LB Stadium in Hyderabad, Telangana. Union Sports Minister Mansukh Mandaviya inaugurated the Games. Speaking on the occasion, he said India should move forward with the goal of hosting the 2036 Olympics, and that sports infrastructure is being developed from now itself for this purpose. He said the Games were allotted to Telangana at the request of Chief Minister Revanth Reddy and through the special initiative of Prime Minister Modi. He said the number eight is auspicious, and just like Ashtalakshmi, good days are coming for the youth. He said about six thousand sportspersons have come from various states, and that special arrangements have been made for their accommodation, food and medical facilities. He said sports transcend caste, religion, region and economic differences, and that awareness about health has been raised through the Fit India movement. Telangana Chief",
+      "id": "national-sports-3",
+      "micro_summary": "Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate Khelo India Youth Games in Hyderabad tomorrow.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.488,
+      "sources": [
+        {
+          "publisher": "News On AIR",
+          "url": "https://newsonair.gov.in/sports-minister-mansukh-mandaviya-and-telangana-cm-to-inaugurate-khelo-india-youth-games-tomorrow/"
+        },
+        {
+          "publisher": "The Indian Awaaz",
+          "url": "https://theindianawaaz.com/8th-khelo-india-youth-games-begin-in-hyderabad/"
+        }
+      ],
+      "summary": "Sports Minister Mansukh Mandaviya and Telangana CM to inaugurate Khelo India Youth Games in Hyderabad tomorrow. The eighth Khelo India Youth Games began in grand style yesterday evening at LB Stadium in Hyderabad, Telangana.",
+      "timestamp": "2026-12-12T15:41:24Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "<p>New Delhi: Rear-end collisions emerged as the single biggest type of <a href=\"https://www.deccanherald.com/tags/road-accidents\">road accident</a> in India in 2025, highlighting how everyday driving habits continue to take a heavy toll.</p><p>According to the Ministry of Road Transport and Highways’ report 'Road Accidents in India - 2025', ‘hit from back’ or rear-end crashes accounted for 25.9 per cent of all accidents — 1,30,444 cases. These were followed by head-on collisions at 19.2 per cent (96,984) and side-impact crashes at 17.5 per cent (87,974).</p><p>The pattern was similar for fatalities. Rear-end collisions caused 23.9 per cent of all road deaths (44,114), ahead of head-on crashes at 18.9 per cent (34,852). Side-impact accidents accounted for 13.6 per cent of deaths (25,144). Hit-and-run cases, though only 10.7 per cent of total accidents, claimed a disproportionately high 15.5 per cent of lives.</p>.Road accidents in India claimed 1.85 lakh lives in 2025: MoRTH.<p>India recorded 5,03,945 road accidents in 2025,",
+      "id": "national-tragedies-2",
+      "micro_summary": "Rear-end crashes top India’s road accident chart in 2025, claim over 44,000 lives.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.552,
+      "sources": [
+        {
+          "publisher": "Deccan Herald",
+          "url": "https://www.deccanherald.com/india/rear-end-crashes-top-indias-road-accident-chart-in-2025-claim-over-44000-lives-4251991"
+        },
+        {
+          "publisher": "Business Standard",
+          "url": "https://www.business-standard.com/amp/india-news/india-records-185-000-road-accident-deaths-in-2025-highest-toll-on-record-126121200617_1.html"
+        }
+      ],
+      "summary": "Rear-end crashes top India’s road accident chart in 2025, claim over 44,000 lives. As per the latest report, the number of road accidents increased by 3.3 per cent in 2025 as compared to 2024.",
+      "timestamp": "2026-12-12T14:34:16Z"
+    }
+  ]
+}
