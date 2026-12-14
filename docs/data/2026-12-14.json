@@ -5,12 +5,12 @@
       "ai": true,
       "articles": 5,
       "category": "business",
-      "extended_summary": "Saudi-led coalition forces intercepted and destroyed a drone launched by Yemen's Houthis toward the Riyadh region. Houthi attacks have escalated since a ceasefire collapsed this summer. Fighting rages in Taiz, where Yemeni armed forces conducted air attacks on Houthi positions, striking weapons depots and command centres on the western, eastern and Sabr fronts during the fourth day of battles for the city. Battles continue on the western front with intense aircraft activity. The Houthis are attempting to seize Taiz, the government's last stronghold, deploying combat units to pressure defensive lines. The conflict has worsened the humanitarian crisis, with hundreds of trucks carrying food and goods held up for days at a Houthi checkpoint in al-Qurayshah, al-Shamayatayn district, southern Taiz governorate. Drivers face exorbitant fee demands, threatening a key supply route restricted by blockades. Fighting also continues on the al-Shaqab front and in Marib.",
+      "extended_summary": "Houthi militants from Yemen attacked two landmark skyscrapers in Riyadh, Saudi Arabia, injuring 13 people at the Kingdom Tower early Wednesday, days after striking the Al Faisaliah Tower. The buildings, costing an estimated $1.2 billion each and measuring 990ft and 880ft respectively, are symbols of the capital's wealth. The Iran-backed group claimed the strikes retaliated for a Saudi attack on Sana'a. The attacks aim to damage Saudi Arabia's perception as a secure destination for investment and tourism, undermining investor confidence and the monarchy's resolve. Meanwhile, Saudi-led coalition forces intercepted and destroyed a drone launched toward the Riyadh region. Fighting continues in Yemen's Taiz city, where the Houthis attempt to seize the government's last stronghold, worsening the humanitarian crisis as hundreds of trucks carrying food and goods are held at checkpoints demanding exorbitant fees. Four people were killed in a separate Houthi drone attack in Aden.",
       "id": "international-business-1",
-      "micro_summary": "Saudi-led coalition destroyed a Houthi drone targeting Riyadh amid escalating fighting in Taiz.",
+      "micro_summary": "Houthi militants attacked Riyadh skyscrapers injuring 13 as Saudi-led forces intercepted drones amid escalating Yemen conflict.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.74,
+      "score": 0.702,
       "sources": [
         {
           "publisher": "Al Jazeera",
@@ -21,81 +21,54 @@
           "url": "https://www.theguardian.com/commentisfree/2026/dec/13/houthi-strikes-saudi-arabia-grand-plans-future-jeopardy"
         },
         {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/yemens-houthis-claim-attacks-jeddah-port-saudi-oil-pipeline-2026-12-12/"
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/houthis-saudi-arabia-skyscraper-strikes-riyadh-b3100557.html"
         }
       ],
-      "summary": "Saudi-led coalition forces destroyed a drone launched by Yemen's Houthis toward Riyadh while fighting rages in Taiz, where air strikes hit Houthi positions and hundreds of aid trucks remain blocked at checkpoints.",
+      "summary": "Houthi rebels struck Riyadh's Kingdom Tower and Al Faisaliah Tower, injuring 13 people, while Saudi-led forces intercepted a drone, as fighting escalates in Yemen's Taiz region and attacks aim to undermine Saudi investment confidence.",
       "timestamp": "2026-12-13T14:11:36Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "business",
-      "extended_summary": "The United States has imposed a naval blockade on Iran's southern ports since mid-July, claiming to have reduced Iranian oil exports to near-zero levels and denied Tehran more than $35 billion in oil revenues, including over $10 billion since October. US forces have redirected 170 ships to enforce the siege. Iran's seaborne exports fell from 1.8 million barrels per day before the war to 300,000 barrels per day from May to August and effectively zero by December. China, Iran's primary oil market, received its last shipments in October. Non-oil trade has also contracted sharply, with exports to China falling nearly 70 percent and European Union trade declining over a third. Despite the economic pressure, Iran's central bank has secured $15 billion for essential imports and officials vow to circumvent the blockade through alternative routes.",
+      "extended_summary": "The UK government distributes a tax-free £10 Christmas bonus to nearly 19 million pensioners and recipients of approximately 24 benefits, including state pension, pension credit, and disability benefits. Introduced in 1972 and paid annually except in 1975 and 1976, the payment is automatically deposited into recipients' bank accounts during the week commencing Monday 7 December without requiring a claim. The bonus, widely mocked as Europe's stingiest, has remained unchanged for over 50 years; if adjusted for inflation, it would be worth £124.40 today. In 1972, £10 exceeded the full weekly basic state pension of £6.75, but today represents just over 5 per cent of that value. Critics, including economists and anti-poverty campaigners, describe the payment as a 'historical curiosity' and 'frankly insulting,' noting it buys only three coffees or a sandwich, while other European nations provide substantially larger bonuses ranging from €152 to a full month's salary.",
       "id": "international-business-2",
-      "micro_summary": "US naval blockade has cut Iran's oil exports to near zero, denying over $35 billion in revenue.",
+      "micro_summary": "Nearly 19 million UK pensioners and benefit recipients receive a £10 Christmas bonus.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.666,
+      "score": 0.598,
       "sources": [
         {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports"
+          "publisher": "The i Paper",
+          "url": "https://inews.co.uk/news/world/uk-christmas-pension-bonus-europe-4968181"
         },
         {
-          "publisher": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/articles/cvkg50zppze2o"
         },
         {
-          "publisher": "Iran International",
-          "url": "https://www.iranintl.com/en/202612110878"
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/bulletin/news/dwp-christmas-bonus-payments-pip-10-b3100896.html"
         }
       ],
-      "summary": "A US naval blockade of Iran's ports has reduced the country's oil exports to near zero, denying over $35 billion in revenue since mid-July while Iran vows to circumvent the restrictions and maintain trade.",
-      "timestamp": "2026-12-13T15:59:14Z"
+      "summary": "The UK government pays a tax-free £10 Christmas bonus to nearly 19 million pensioners and benefit recipients, a payment introduced in 1972 that has not kept pace with inflation and is widely criticized as inadequate.",
+      "timestamp": "2026-12-13T06:00:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "New Israeli Foreign Minister Yair Lapid delivered his first major address at a handover ceremony at the Foreign Ministry in Jerusalem, describing the suffering of 1.4 million Gazans living in tents without electricity, heating or sewage as a 'human tragedy' that contributes nothing to Israel's security. He labeled violent settlers attacking Palestinians in the West Bank as 'terrorists' and criminals, denied that Israel practices apartheid, and called genocide allegations against Gaza a 'blood libel.' Lapid stated that a Palestinian state would not be established in coming years and that Israel would continue fighting Hamas while implementing US President Donald Trump's peace plan. He announced that Israel's ambassador would return to Spain and its embassy would reopen in Ireland. He also criticized previous far-right ministers, stating that any minister suggesting it is permissible to starve civilians or drop an atomic bomb on Gaza would be fired.",
+      "extended_summary": "Gadi Eisenkot has become Israel's new prime minister, forming a minority government that ousts Benjamin Netanyahu, the country's longest-serving leader. Eisenkot secured the premiership through the support of eight Ra'am Party members and the abstentions of 11 Joint List members, though Palestinian parties are not included in the cabinet. Ra'am accepted Eisenkot's conditions including recognition of Israel as a Jewish state, while the Joint List refused these terms. US President Donald Trump is expected to host Eisenkot at his Mar-a-Lago resort in Florida next week. Eisenkot, a former military chief who served from 2015 to 2019, lost his son and two nephews fighting in Gaza. New Foreign Minister Yair Lapid described the suffering in Gaza as a 'human tragedy,' noting that 1.4 million Gazans live in tents without electricity, heating or sewage.",
       "id": "international-politics-1",
-      "micro_summary": "New Foreign Minister Yair Lapid called Gaza suffering a human tragedy and settlers terrorists at Jerusalem ceremony.",
+      "micro_summary": "Gadi Eisenkot became Israel's new prime minister, forming a minority government with Palestinian party support.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.833,
+      "score": 0.862,
       "sources": [
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6p9d3n7981ro"
-        },
-        {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/israels-new-foreign-minister-says-relations-with-palestinians-not-zero-sum-game-2026-12-13/"
-        },
-        {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are"
-        }
-      ],
-      "summary": "New Israeli Foreign Minister Yair Lapid described Gaza's suffering as a human tragedy, called violent West Bank settlers terrorists, denied apartheid, and announced diplomatic returns to Spain and Ireland during a Jerusalem handover ceremony.",
-      "timestamp": "2026-12-13T18:45:13Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "President Donald Trump is expected to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago during the week of December 20. Eisenkot became prime minister Thursday, replacing Benjamin Netanyahu after October elections left no coalition with the 61 seats needed for a Knesset majority. After negotiations, Eisenkot formed a minority government with 58 votes in favor, 50 against, and 11 abstentions. The former military chief will make his first visit as prime minister, while Netanyahu made at least seven US trips since 2025. Trump had endorsed Netanyahu, who faces a 2024 International Criminal Court arrest warrant for alleged Gaza war crimes and a domestic corruption trial. Trump called the case a witch-hunt and petitioned President Isaac Herzog to pardon Netanyahu, but Herzog refused.",
-      "id": "international-politics-2",
-      "micro_summary": "President Trump will host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago during the week of December 20.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.801,
-      "sources": [
-        {
-          "publisher": "Financial Times",
-          "url": "https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1"
+          "url": "https://www.bbc.com/news/articles/cqn7046m1k77o"
         },
         {
           "publisher": "The Guardian",
@@ -103,211 +76,277 @@
         },
         {
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+          "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens"
         }
       ],
-      "summary": "President Trump is expected to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago during the week of December 20. Eisenkot replaced Benjamin Netanyahu after October elections, forming a minority government with 58 votes in favor.",
-      "timestamp": "2026-12-13T14:59:10Z"
+      "summary": "Gadi Eisenkot formed a minority government as Israel's new prime minister, ousting Benjamin Netanyahu with support from eight Ra'am Party members and abstentions from 11 Joint List members, while Donald Trump prepares to host him at Mar-a-Lago.",
+      "timestamp": "2026-12-14T05:17:58Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "A 12-year-old male tiger that escaped from a wildlife rescue center at the Arignar Anna Zoological Park in Chennai on December 5 was tranquilized and recaptured alive on Sunday after an eight-day search. The animal, tagged T37, was spotted by a camera early Sunday and secured within 15 minutes after a veterinarian fired a tranquilizer dart. Hundreds of rescuers, police and commandos participated, deploying thermal drones and trained kumki elephants. The tiger had been captured in September after a 29-day operation in the Nilgiri Hills, where it was blamed for killing two people, before transfer to Chennai. A court ordered officials to capture it alive. The tiger is now under veterinary observation in good health. Forest minister RV Ranjithkumar announced an investigation into the escape and said security at the center would be strengthened.",
-      "id": "international-politics-3",
-      "micro_summary": "A 12-year-old tiger that escaped a Chennai wildlife center was recaptured alive after eight days.",
+      "extended_summary": "The G20 summit will convene next week in Miami at the Trump National Doral resort, with leaders including representatives from Britain and Russia expected to attend. Vladimir Putin would like Donald Trump to believe that a peace deal between America and Iran runs through Kyiv and Moscow. However, the Kremlin has announced that Foreign Minister Sergei Lavrov will head the Russian delegation, suggesting Putin himself will not travel to Miami. Despite this, a former British diplomat estimates a 30 to 40 percent chance that Putin could still attend in person to meet with Trump and Xi Jinping, though he remains concerned about security risks including the possibility of his plane making an emergency landing in a country that would enforce an International Criminal Court warrant for war crimes.",
+      "id": "international-politics-2",
+      "micro_summary": "Vladimir Putin may skip the Miami G20 summit, sending Foreign Minister Sergei Lavrov to lead the Russian delegation.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.78,
+      "score": 0.848,
       "sources": [
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/13/escaped-tiger-in-india-captured-alive-after-search-involving-drones-and-elephants"
+          "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence"
         },
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6eq4ee2e997o"
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/g20-latest-putin-to-appear-at-g20-as-trump-calls-him-in-from-the-cold-13618557"
         },
         {
-          "publisher": "ITVX",
-          "url": "https://www.itv.com/news/2026-12-13/escaped-tiger-rescued-alive-in-india-after-search"
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/news/2026/12/12/putin-trump-peace-iran-through-ukraine/"
         }
       ],
-      "summary": "A 12-year-old male tiger that escaped a Chennai wildlife rescue center on December 5 was tranquilized and recaptured alive on Sunday after an eight-day search involving drones, elephants and commandos.",
-      "timestamp": "2026-12-13T18:19:00Z"
+      "summary": "Vladimir Putin is unlikely to attend the G20 summit in Miami next week, with the Kremlin announcing Foreign Minister Sergei Lavrov will head the Russian delegation, though Putin's attendance remains possible at 30-40 percent due to security concerns.",
+      "timestamp": "2026-12-14T04:19:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "Pope Leo XIV announced that he will create seven new cardinals on February 22, 2027, during the first day of an extraordinary consistory held on the Feast of the Chair of Saint Peter. The seven cardinal-elects are Filippo Iannone, Prefect of the Dicastery for Bishops; Laurent Ulrich, Archbishop of Paris; José Manuel Imbamba, Archbishop of Saurimo in Angola; Charles Moth, Archbishop of Westminster; Dražen Kutleša, Archbishop of Zagreb; Ronald Hicks, Archbishop of New York; and Tesfaye Tadesse Gebresilasie, Archbishop of Addis Ababa. All seven are under 80 years old, bringing the number of cardinal electors to 122 out of 246 total members. The consistory, the third of his pontificate, will last four days and aims to foster collegiality among cardinals from different parts of the world.",
-      "id": "international-politics-4",
-      "micro_summary": "Pope Leo XIV will create seven new cardinals on February 22, 2027, during an extraordinary consistory in the Vatican.",
+      "extended_summary": "David Lisnard, the 57-year-old mayor of Cannes, drew approximately 15,000 supporters to his first major campaign rally in Lyon, where he declared France's post-war welfare model \"dead\" and quoted Winston Churchill's criticism of socialism. An admirer of Margaret Thatcher, Lisnard told the crowd that a \"new wind of hope\" was rising to liberate a country wracked by debt and deficits, insisting that \"the disease is statism, not the state.\" Polls published Thursday showed him neck-and-neck with hard-left candidate Jean-Luc Mélenchon in the first round, with both at 18 percent in one survey and Lisnard at 17-19 percent against Mélenchon's 18-18.5 percent in another. If Lisnard reaches the run-off against far-right frontrunner Marine Le Pen, one survey projected them tied at 50 percent each. Lisnard also proposed scrapping France's 35-hour workweek, cutting taxes, and taking a hard line on immigration, while rejecting any peace settlement in Ukraine dictated by Moscow.",
+      "id": "international-politics-3",
+      "micro_summary": "David Lisnard drew 15,000 to Lyon rally declaring France's welfare model dead and vowing to beat Le Pen in run-off.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.771,
+      "score": 0.792,
       "sources": [
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmx20zd9qxzlo"
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally"
         },
         {
-          "publisher": "Vatican News",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html"
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/13/breakthrough-star-french-elections-cites-churchill-rally/"
         },
         {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html"
+          "publisher": "The Economist",
+          "url": "https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race"
         }
       ],
-      "summary": "Pope Leo XIV announced he will create seven new cardinals on February 22, 2027, at the start of an extraordinary consistory, naming archbishops from Westminster, Paris, New York, Zagreb, Angola, Ethiopia, and a Vatican official.",
-      "timestamp": "2026-12-13T16:14:56Z"
+      "summary": "David Lisnard, mayor of Cannes, addressed 15,000 supporters in Lyon, declaring France's post-war welfare model \"dead\" and citing Churchill. Polls show him neck-and-neck with Mélenchon and tied with Le Pen at 50 percent in a potential run-off.",
+      "timestamp": "2026-12-13T20:53:06Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "The Islamic Revolution Guards Corps stated it destroyed a radio guidance and communications center used by US drones at Ali Al-Salem Air Base in Kuwait through missile and drone attacks. The IRGC said the operation was retaliation for an unsuccessful US-Israeli airstrike targeting a telecommunications tower on Hengam Island in southern Iran following an airspace violation. The IRGC warned that any violation of Iran's airspace would be met with a crushing response and stated its forces were prepared to target the US economy over oil smuggling through the Strait of Hormuz. Oil prices rebounded in Asian trading, with Brent crude futures rising 1.07% to $85.68 per barrel and US West Texas Intermediate gaining 0.92% to $77.91 per barrel. The IRGC referenced previous conflicts, noting US and Israeli forces waged a 12-day war in June 2025 and a 40-day war beginning February 28, after which Iran closed the Strait of Hormuz.",
+      "id": "international-politics-4",
+      "micro_summary": "The IRGC destroyed a US drone communications center in Kuwait, sending Brent crude to $85.68 per barrel.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.778,
+      "sources": [
+        {
+          "publisher": "PressTV",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/14/783107/irgc-strikes-us-drone-guidance-center-at-kuwait-air-base"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
+        },
+        {
+          "publisher": "Iran International",
+          "url": "https://www.iranintl.com/en/liveblog/202612126297"
+        }
+      ],
+      "summary": "The IRGC destroyed a US drone radio guidance center at Ali Al-Salem Air Base in Kuwait in retaliation for a US-Israeli strike on Iran, while Brent crude rose 1.07% to $85.68 per barrel amid regional tensions.",
+      "timestamp": "2026-12-14T03:49:03Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "science",
-      "extended_summary": "Elbit Systems is nearing a €7 billion agreement with Germany for precision artillery rockets, which would become the largest contract in the history of the Israeli defense industry. The German parliament's Budget Committee is expected to approve the procurement in the coming days. The deal surpasses the €6.5 billion Arrow 3 missile defense agreement with Israel Aerospace Industries. Implementation occurs in two phases: initially, Elbit will supply approximately €1 billion worth of EXTRA rockets with a 150-kilometer range to the German Army by 2030, manufactured in Israel. After 2030, production shifts to Germany through a partnership with Diehl Defence, covering the remaining €6 billion. The rockets carry 120-kilogram warheads with accuracy under 10 meters and launch from PULS systems. The agreement is structured as a government-to-government deal between the Israeli and German defense ministries, with training rockets featuring a 15-kilometer range also included.",
+      "extended_summary": "Germany is expected to approve a record 7-billion-euro arms deal with Israeli defense manufacturer Elbit Systems this week, despite parliamentary and public opposition. The German parliament's budget committee is expected to vote on a 1-billion-euro purchase of Elbit's EXTRA-S guided artillery rockets and a 6-billion-euro procurement package for SMArt 155 artillery munitions to be manufactured in Germany by Diehl and Rheinmetall. The deal surpasses the previous record of 6.5 billion euros for Arrow missile defense systems. Deliveries are expected between 2027 and 2030, with the initial rockets manufactured in Israel and the bulk produced domestically after 2030. The rockets have a range of 150 kilometers, and the deal includes training munitions with a 15-kilometer range designed to simulate battlefield conditions without causing damage.",
       "id": "international-science-1",
-      "micro_summary": "Elbit Systems nears €7 billion rocket deal with Germany, potentially the largest Israeli defense contract ever.",
+      "micro_summary": "Germany is expected to approve a record 7-billion-euro arms deal with Elbit Systems for rockets and munitions.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.618,
+      "score": 0.602,
       "sources": [
         {
           "publisher": "The Jerusalem Post",
           "url": "https://www.jpost.com/defense-and-tech/article-917927"
         },
         {
-          "publisher": "CTech",
-          "url": "https://www.calcalistech.com/ctechnews/article/20nyj5u48"
+          "publisher": "Ynetnews",
+          "url": "https://www.ynetnews.com/business/article/h1zkwcngxe"
         },
         {
-          "publisher": "Мілітарний",
-          "url": "https://militarnyi.com/en/news/bundeswehr-smart-155-shells-two-years-late-ukraine-against-russian-armor/"
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/13/germany-plans-7-6-billion-buy-of-elbit-designed-rockets-report/"
         }
       ],
-      "summary": "Germany's parliament is set to approve a €7 billion deal for Elbit Systems precision rockets, the largest Israeli defense contract. The agreement includes €1 billion for rockets by 2030 and €6 billion for German-manufactured rockets thereafter.",
+      "summary": "Germany's parliament is expected to approve a record 7-billion-euro arms deal with Israeli defense firm Elbit Systems, including 1 billion euros in EXTRA-S guided rockets and 6 billion euros in domestically manufactured munitions, surpassing the previous 6.5-billion-euro record.",
       "timestamp": "2026-12-12T12:14:12Z"
+    },
+    {
+      "ai": true,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Crystal Palace beat Manchester United 2-1 at Selhurst Park, with Jean-Philippe Mateta scoring both goals to secure Thomas Frank's first league win as Eagles manager. The result leaves both clubs level on points at the foot of the Premier League table. Manchester United, managed by Mauricio Pochettino, controlled the opening stages but missed chances including a one-on-one for Joshua Zirkzee. Ayden Heaven's head clash with Harry Maguire preceded his involvement in the second goal. Pochettino insisted his squad are \"good enough\" to avoid relegation despite this being United's first defeat to a bottom-side team in nearly six years and their worst season in 86 years after 15 games. He admitted reinforcements will be needed in January, while Palace recorded their first win in eight games.",
+      "id": "international-sports-1",
+      "micro_summary": "Crystal Palace beat Manchester United 2-1 to leave both teams level on points at the bottom of the Premier League.",
+      "publishers": 8,
+      "scope": "international",
+      "score": 0.931,
+      "sources": [
+        {
+          "publisher": "The National",
+          "url": "https://www.thenationalnews.com/sport/football/2026/12/14/manchester-united-ratings-vs-crystal-palace-mount-6-fernandes-6-zirkzee-4/"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/c64gnvw975nyo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat"
+        },
+        {
+          "publisher": "SuperSport",
+          "url": "https://supersport.com/football/news/e1bdeb32-d660-473d-a600-410ddf160fc8/man-utd-misery-mounts-after-palace-loss-rampant-arsenal-end-winless-run"
+        },
+        {
+          "publisher": "SABC News",
+          "url": "https://www.sabcnews.com/sabcnews/man-uniteds-relegation-fears-deepen-after-defeat/"
+        }
+      ],
+      "summary": "Crystal Palace defeated Manchester United 2-1 at Selhurst Park with a Jean-Philippe Mateta double, leaving both clubs level on points at the bottom of the Premier League table as United suffered their worst season in 86 years.",
+      "timestamp": "2026-12-14T03:12:16Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Australian T20 captain Mitch Marsh has announced his retirement from the Indian Premier League despite being retained by the Lucknow Super Giants on a contract worth approximately $620,000. The 35-year-old allrounder, who recently welcomed his second daughter, cited family reasons for leaving the 11-week tournament, stating it had become too much to commit to at this stage of his career. Instead, Marsh will join the Pakistan Super League, signing a three-year deal with the Hyderabad Kingsmen worth almost $7 million for the five-week competition. His decision follows similar withdrawals from fellow Australians Travis Head and Mitchell Starc, as well as South Africa's Marco Jansen, from the 2027 IPL. Unlike the Test players, Marsh is not in Australia's Test team, making his switch to the rival league notable. Australia captain Pat Cummins also indicated he may skip the tournament given his heavy international schedule.",
+      "id": "international-sports-2",
+      "micro_summary": "Australian T20 captain Mitch Marsh retires from IPL to join PSL on $7 million deal for family reasons.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.875,
+      "sources": [
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-14/australia-ipl-test-players-cummins-green-marsh-mcdonald/107498570"
+        },
+        {
+          "publisher": "Fox Sports",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/ipl-auction-2026-latest-news-why-mitch-marsh-retired-from-ipl-to-join-psl-explained/i0rjbbs14l7u1nyk7vfpc81ic"
+        },
+        {
+          "publisher": "cricket.com.au",
+          "url": "https://www.cricket.com.au/news/4622964/mitchell-marsh-retires-ipl-indian-premier-league-lucknow-super-giants-pakistan-super-league-contract-odi-world-cup-year-auction"
+        }
+      ],
+      "summary": "Australian T20 captain Mitch Marsh retired from the IPL despite a $620,000 contract with Lucknow Super Giants to sign a three-year, nearly $7 million deal with PSL's Hyderabad Kingsmen for family reasons.",
+      "timestamp": "2026-12-14T06:31:57Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "AFC teams don’t play in Lambeau Field very often. For Bills quarterback Josh Allen, it’s only his second career visit. He’s not only going for his first win there. He’s also trying to score his first points. In September 2018 — Allen’s first month as an NFL player — the Packers shut out the Bills at Lambeau, 22-0. That day, Allen completed 16 of 33 passes for 151 yards, with two interceptions and seven sacks. While a win is far from a sure thing against the Packers on Sunday night, it’s a safe bet that the Bills will score some, or any, points in Allen’s second visit to one of the most storied stadiums in the NFL. If Allen scores enough to win, he’ll have his 99th victory, breaking the current tie with Russell Wilson for the most wins in a quarterback’s first nine NFL seasons.",
-      "id": "international-sports-1",
-      "micro_summary": "Josh Allen goes for first win — and first points — at Lambeau Field.",
+      "extended_summary": "",
+      "id": "international-sports-3",
+      "micro_summary": "",
       "publishers": 5,
       "scope": "international",
-      "score": 0.877,
+      "score": 0.854,
       "sources": [
         {
-          "publisher": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-goes-for-first-win-and-first-points-at-lambeau-field"
-        },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50672064/nfl-week-14-odds-bills-packers-betting-preview-props"
+          "publisher": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/"
         },
         {
           "publisher": "NFL.com",
-          "url": "https://www.nfl.com/videos/giants-vs-seahawks-highlights-week-14"
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026"
         }
       ],
-      "summary": "Josh Allen goes for first win — and first points — at Lambeau Field. The NFL's most run-heavy offense gets the league's worst run defense Sunday night when the Buffalo Bills visit the Green Bay Packers at Lambeau Field.",
-      "timestamp": "2026-12-14T00:09:45Z"
+      "summary": "",
+      "timestamp": "2026-12-14T05:07:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Melbourne Storm prop Utoikamanu will play one final season in purple before departing the club, having played 49 games since arriving from Wests Tigers before the 2025 season. The player described the decision as difficult but expressed gratitude for his time under coach Craig Bellamy. Meanwhile, Storm captain and hooker Harry Grant is off contract at the end of 2027 and weighing up offers from the Gold Coast and Brisbane. Elsewhere, the Roosters announced the signing of a star front rower and are closing in on a cross-code star, while the Newcastle Knights have identified two star outside backs as potential targets following the pending departure of Bradman Best to the Eels in 2028.",
-      "id": "international-sports-2",
-      "micro_summary": "Prop Utoikamanu to leave Storm after 49 games as Grant weighs 2027 offers.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.865,
-      "sources": [
-        {
-          "publisher": "SMH.com.au",
-          "url": "https://www.smh.com.au/sport/nrl/nrl-around-the-clubs-december-week-three-20261214-p61m83.html"
-        },
-        {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-14/stefano-utoikamanu-to-leave-melbourne-storm-at-end-of-2027/107496160"
-        },
-        {
-          "publisher": "Fox Sports",
-          "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/knights-primary-target-revealed-as-chase-of-grant-cools-broncos-eye-dogs-youngster/eu2uzzurtpzj1aa7n28e63d3z"
-        }
-      ],
-      "summary": "Melbourne Storm prop Utoikamanu will play one final season after 49 games before departing, while captain Harry Grant weighs offers from Gold Coast and Brisbane as Roosters and Knights pursue new signings.",
-      "timestamp": "2026-12-13T23:54:14Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Tim Tszyu was brutally stopped by Erislandy Lara in a Sunday world title fight at Gold Coast stadium, despite leading 86-84 on all three judges' scorecards when struck by a devastating left hand. The loss marks Tszyu's fourth consecutive world title defeat and third stoppage, prompting widespread debate about his future. While some call for the Australian fighter to retire, citing deteriorating punch resistance and serious health concerns, others urge him to continue given how well he was winning. Tszyu, long considered Australia's pay-per-view king, gave the WBA middleweight champion significant trouble before the knockout, leaving his next move uncertain as options range from retirement to further fights at 160 pounds.",
-      "id": "international-sports-3",
-      "micro_summary": "Tim Tszyu was knocked out by Erislandy Lara while leading 86-84 on all scorecards.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.86,
-      "sources": [
-        {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-14/tim-tszyu-knock-out-loss-leads-to-retirement-speculation/107495430"
-        },
-        {
-          "publisher": "Fox Sports",
-          "url": "https://www.foxsports.com.au/en-AU/news/boxing/whats-next-for-tim-tszyu-after-erislandy-lara-ko/19u3meka3kmrm1vsj5040gnxgh"
-        },
-        {
-          "publisher": "CODE Sports",
-          "url": "https://www.codesports.com.au/boxing/tim-tszyu-vs-erislandy-lara-fight-all-the-live-news-and-updates-from-the-undercard-and-main-event-on-the-gold-coast/live-coverage/57fb99944a39df931b58bce475d5ea20"
-        }
-      ],
-      "summary": "Tim Tszyu was brutally stopped by Erislandy Lara in a Gold Coast world title fight despite leading 86-84 on all three judges' scorecards when hit by a left hand.",
-      "timestamp": "2026-12-13T21:53:26Z"
-    },
-    {
-      "ai": true,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Stormers suffered a 31-17 defeat to defending champions Bordeaux Bègles in their European Champions Cup clash at Stade Chaban-Delmas on Sunday. The visitors initially led 10-7 at the 35-minute mark after captain Ruhan Nel intercepted a pass to score under the posts and Jurie Mathee converted a penalty from over 50 metres. Bordeaux responded with tries from Carlu Sadie and two late first-half scores from Pablo Uberti and Hugo Avogadro to take a 21-10 lead at halftime. Tom Willis extended Bordeaux's lead in the 47th minute, but Lleyton Davids scored for the Stormers on 59 minutes to make it 26-17 before Bordeaux secured the comfortable victory. Hooker Bongi Mbonambi played his first match for the Stormers since 2021, while Davids made his debut in the competition.",
+      "extended_summary": "Corey Rocchiccioli has been ruled out of the remainder of the Australian Test summer with a fractured index finger sustained while fielding in the deep during the fourth day of the Perth Test against New Zealand. The Western Australian claimed 4/125 in 43 overs during his Test debut before the injury ended his series. Australia captain Pat Cummins praised Rocchiccioli's performance. To replace him, selectors have called up leg-spinner Mitchell Swepson and left-arm spinner Matthew Kuhnemann for the second Test in Adelaide beginning December 17, while ruling out a recall for Nathan Lyon. Swepson has taken 25 wickets at an average of 20.56 in 11 Sheffield Shield innings this summer, while Kuhnemann has 11 wickets in five innings. New Zealand's Matt Henry is also battling a back disk issue after bowling 12 overs in Perth, with his availability for Adelaide uncertain.",
       "id": "international-sports-4",
-      "micro_summary": "Stormers lost 31-17 to Bordeaux Bègles in European Champions Cup despite leading 10-7 at 35 minutes.",
+      "micro_summary": "Corey Rocchiccioli is ruled out of the Test series with a broken finger after taking 4/125 on debut.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.852,
+      "score": 0.853,
       "sources": [
         {
-          "publisher": "News24",
-          "url": "https://www.news24.com/sport/rugby/urc/live-champions-cup-bordeaux-begles-v-stormers-20261213/"
+          "publisher": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/aus-vs-nz-2nd-test-andrew-mcdonald-disagrees-that-nathan-lyon-has-slipped-in-australia-packing-order-1566930"
         },
         {
-          "publisher": "The Stormers",
-          "url": "https://stormers.co.za/mbonambi-returns-and-davids-on-debut-for-dhl-stormers-in-bordeaux/"
+          "publisher": "cricket.com.au",
+          "url": "https://www.cricket.com.au/news/4623198/what-will-australia-bowling-attack-look-like-mitch-swepson-matt-kuhnemann-corey-rocchiccioli-injury-stats-latest-news-highlights"
         },
         {
-          "publisher": "SA Rugby magazine",
-          "url": "https://www.sarugbymag.co.za/dobbo-rues-big-moments-gone-wrong/"
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548"
         }
       ],
-      "summary": "Bordeaux Bègles beat Stormers 31-17 in the Champions Cup at Stade Chaban-Delmas. Stormers led 10-7 at 35 minutes after Ruhan Nel's try and Jurie Mathee's penalty, but Bordeaux scored two late first-half tries to lead 21-10 at halftime and win.",
-      "timestamp": "2026-12-13T20:42:10Z"
+      "summary": "Corey Rocchiccioli has been ruled out of the Test series with a broken finger after taking 4/125 on debut in Perth, with Australia calling up Mitchell Swepson and Matthew Kuhnemann for the Adelaide Test.",
+      "timestamp": "2026-12-14T04:59:00Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "Early Saturday morning, a series of massive explosions destroyed the state-owned Prva Iskra explosives factory in Baric, approximately 30 kilometres southwest of Belgrade, Serbia. The blasts killed 14 people and injured more than 1,700, while over 6,000 residents remain displaced from their homes. The explosions registered as a 2.8-magnitude tremor and included more than 10 detonations within 15 minutes. Authorities have not determined the cause, though sabotage is among the possibilities being examined by special prosecutors. The factory's general manager stated the initial blast occurred where large amounts of explosives were stored, triggering a chain reaction. Prime Minister Djuro Macut declared three days of mourning, security was increased at military facilities, and residents were instructed not to drink tap water. Fires at the site remained uncontained by Sunday.",
-      "id": "international-tragedies-2",
-      "micro_summary": "Explosions at a Serbian explosives factory killed 14 people and injured more than 1,700.",
-      "publishers": 4,
+      "extended_summary": "A magnitude 5.8 earthquake struck Huining county in Baiyin city, Gansu province, north-west China, at 05:13 local time Monday, killing at least 61 people and injuring 121. The quake, which had a depth of 10km, collapsed several buildings and homes in the rural mountainous region, leaving as many as 44 people trapped under rubble. Fifty-nine deaths occurred in Gansu province and two in the nearby Ningxia autonomous region. More than 6,300 houses were damaged. Hundreds of emergency responders were dispatched, but snowy weather, icy roads and sub-zero temperatures complicated search and rescue operations. Chinese President Xi Jinping called for all-out rescue efforts to minimize casualties. Gansu provincial authorities allocated 20 million Chinese yuan to relief efforts, and disaster teams sent housing units, tents, stoves and clothes to help survivors withstand freezing temperatures.",
+      "id": "international-tragedies-1",
+      "micro_summary": "A magnitude 5.8 earthquake killed at least 61 people and injured 121 in Gansu province, China.",
+      "publishers": 5,
       "scope": "international",
-      "score": 0.795,
+      "score": 0.861,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/at-least-37-dead-and-over-80-injured-after-earthquake-hits-china-13623582"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6p9d30727jro"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+        }
+      ],
+      "summary": "A magnitude 5.8 earthquake struck Huining county in Gansu province, China, killing at least 61 people and injuring 121. The quake collapsed buildings, trapped dozens, and damaged over 6,300 houses amid snowy rescue conditions.",
+      "timestamp": "2026-12-14T05:37:09Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Massive explosions ripped through the Prva Iskra explosives factory in Baric, about 30km southwest of Belgrade, early Saturday morning, killing 14 people and injuring more than 1,700. Over 6,000 residents remain displaced, with thousands evacuated and hundreds sent to shelters in nearby Obrenovac. The blasts registered as a magnitude-2.8 tremor and included more than 10 detonations in 15 minutes. Fires remained uncontained by Sunday midday, and authorities warned residents not to drink tap water. The cause is unclear, with sabotage among possibilities being investigated by special prosecutors. Factory director Stanoje Biocanin said an initial blast in a building where explosives were dried triggered a chain reaction. Prime Minister Djuro Macut declared three days of mourning from Sunday. The state-owned factory, dating to 1938, is part of Serbia's arms industry inherited from Yugoslavia.",
+      "id": "international-tragedies-2",
+      "micro_summary": "Massive blasts at a Serbian explosives factory killed 14 and injured more than 1,700 people.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.807,
       "sources": [
         {
           "publisher": "Al Jazeera",
@@ -322,19 +361,19 @@
           "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
         }
       ],
-      "summary": "Massive explosions at the Prva Iskra factory in Baric, Serbia, killed 14 people and injured over 1,700, displacing more than 6,000 residents. The cause remains unclear as authorities investigate possible sabotage and declare three days of mourning.",
+      "summary": "Massive explosions at the Prva Iskra factory in Baric, Serbia, killed 14 people and injured over 1,700, while more than 6,000 residents remain displaced. The cause remains unclear as authorities investigate possible sabotage and declare three days of mourning.",
       "timestamp": "2026-12-13T19:42:11Z"
     },
     {
       "ai": true,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "On Sunday 14 December, gunshots rang out across Bondi Beach during the first night of Hanukkah celebrations hosted by Chabad of Bondi at Archer Park, killing 15 people and seriously injuring scores more. The youngest victim was 10-year-old Matilda Bee Britvan, who had turned 10 just weeks earlier and was wearing a bright yellow dress with a blue dolphin painted around her eyes. Other victims included a Holocaust survivor who had rebuilt his life in Australia, two rabbis with deep ties to local Jewish communities, and a former policeman volunteering to take photos. Matilda's parents, Michael and Valentyna from Ukraine, have since struggled with grief while remaining upbeat for their seven-year-old daughter Summer. The attack has profoundly affected the entire country, prompting many Australians to question whether they had taken their social harmony for granted.",
+      "extended_summary": "Gunshots rang out across Bondi Beach on Sunday, December 14, during a Hanukkah celebration hosted by the Chabad of Bondi at Archer Park, killing 15 people and injuring scores more. The victims included a Holocaust survivor, two rabbis, a former policeman, and 10-year-old Matilda Bee Britvan, the youngest victim, who had turned 10 weeks earlier. Matilda, wearing a bright yellow dress with a blue dolphin painted around her eyes, became the lasting symbol of the tragedy. Her funeral drew crowds so large they could not fit inside the building, and mourners sang Waltzing Matilda, the ballad after which she was named. Her parents, Michael and Valentyna from Ukraine, have struggled with grief while supporting their seven-year-old daughter Summer. The attack has affected the entire country, prompting Australians to question their social harmony.",
       "id": "international-tragedies-3",
-      "micro_summary": "Fifteen people were killed in a gun attack at Bondi Beach during a Hanukkah celebration.",
+      "micro_summary": "Fifteen people were killed when gunshots rang out at Bondi Beach during a Hanukkah celebration one year ago.",
       "publishers": 4,
       "scope": "international",
-      "score": 0.794,
+      "score": 0.782,
       "sources": [
         {
           "publisher": "The Guardian",
@@ -345,196 +384,285 @@
           "url": "https://www.bbc.com/news/articles/c3dx1e4l99yno"
         }
       ],
-      "summary": "Fifteen people were killed and scores injured when gunshots rang out at a Hanukkah celebration on Bondi Beach on December 14, including 10-year-old Matilda Bee Britvan, the youngest victim.",
-      "timestamp": "2026-12-13T21:01:00Z"
+      "summary": "Gunshots rang out at a Hanukkah event at Bondi Beach on December 14, killing 15 people including 10-year-old Matilda Bee Britvan, the youngest victim, and injuring scores more at the popular Sydney location.",
+      "timestamp": "2026-12-14T02:30:00Z"
     },
     {
       "ai": true,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "Poland urged NATO allies to shoot down Russian missiles and drones over Ukrainian airspace before they reach Polish territory, calling the action self-defense. Foreign Minister Radoslaw Sikorski made the appeal after three Russian missiles struck eastern Poland on Nov. 20 during a large-scale attack on Ukraine. NATO Secretary General Mark Rutte has asked top commander Gen. Alexus Grynkewich to examine ways to strengthen eastern-flank defenses and present options by mid-January, though there is no consensus among allies on intercepting weapons over Ukraine. While U.S. Secretary of State Marco Rubio expressed support, Germany and Sweden remain skeptical due to escalation risks. Russia warned it would respond in kind if Poland shot down its missiles. Poland also announced plans to establish a no-fly zone along its eastern border with Ukraine by early 2027.",
-      "id": "international-tragedies-4",
-      "micro_summary": "Poland proposed NATO shoot down Russian missiles over Ukraine after three struck Polish territory on Nov. 20.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.788,
-      "sources": [
-        {
-          "publisher": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/"
-        },
-        {
-          "publisher": "Українська правда",
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067534/"
-        },
-        {
-          "publisher": "POLITICO.eu",
-          "url": "https://www.politico.eu/article/rutte-asks-natos-top-general-to-look-at-options-for-strengthening-eastern-flank/"
-        }
-      ],
-      "summary": "Poland asked NATO allies to support shooting down Russian missiles and drones over Ukrainian airspace before they reach Polish territory, calling it self-defense after three missiles struck Poland on Nov. 20, though allies remain divided on the proposal.",
-      "timestamp": "2026-12-13T11:52:11Z"
-    },
-    {
-      "ai": true,
-      "articles": 2,
+      "articles": 3,
       "category": "business",
-      "extended_summary": "The Indian stock market is expected to open higher on Monday following a rally in global markets and a slump in crude oil prices, with Gift Nifty trading around 26,086, a premium of nearly 70 points from the Nifty futures' previous close. In the previous session, the Nifty 50 closed above 25,900 after rallying nearly one percent. Investors will track November CPI and WPI inflation figures, crude oil movements, foreign institutional investor flows, and monetary policy decisions by the European Central Bank and Bank of Japan. Asian markets traded higher, with Japan's Nikkei 225 jumping 2.03% and South Korea's Kospi rallying 2.02%, while US markets ended mixed with the Dow declining 0.31% and the Nasdaq rising 1.09%. The Nifty faces resistance near the 26,000 level.",
+      "extended_summary": "India's wholesale price index-based inflation moderated to 11.92% year-on-year in November 2026, down from 12.29% in October. The All Commodities WPI stood at 113.6 in November, marginally higher than 113.3 in October. Among major groups, Fuel and Power inflation eased to 31.22% from 32.84%, while Primary Articles inflation edged up to 9.35% from 9.24%. Manufactured Products inflation moderated to 9.05% from 9.54%. The WPI Food Index recorded inflation of 8.55%, slightly lower than 8.58% in October. The corresponding indices for Primary Articles, Fuel and Power, and Manufactured Products stood at 122.8, 116.0, and 109.7 respectively. Key contributors to wholesale price inflation included food articles, non-food articles, minerals, coal and lignite, mineral oils, electricity, crude petroleum and natural gas, and various manufactured products.",
       "id": "national-business-1",
-      "micro_summary": "Indian stock market expected to open higher with Gift Nifty at 26,086.",
-      "publishers": 2,
+      "micro_summary": "India's wholesale price inflation moderated to 11.92% in November 2026 from 12.29% in October.",
+      "publishers": 3,
       "scope": "national",
-      "score": 0.608,
+      "score": 0.689,
       "sources": [
         {
           "publisher": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/markets/stock-market-today-gift-nifty-india-canada-trade-deal-to-oil-prices-five-key-factors-that-may-drive-sensex-nifty-50-on-december-14-12459710"
+          "url": "https://www.ndtvprofit.com/economy/indias-wpi-inflation-eases-to-11-92-percent-in-november-as-oil-prices-pull-back-12460694"
         },
         {
-          "publisher": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-inflation-data-crude-oil-and-fii-flows-to-guide-markets-this-week/articleshow/136700972.cms"
+          "publisher": "ChiniMandi",
+          "url": "https://www.chinimandi.com/indias-wholesale-inflation-moderates-to-11-92-in-november-2026/"
+        },
+        {
+          "publisher": "Fortune India",
+          "url": "https://www.fortuneindia.com/economy/wholesaleinflation-eases-to-1192-in-november-from-1229-in-october/175554"
         }
       ],
-      "summary": "Indian benchmark indices are expected to open higher Monday, with Gift Nifty trading at 26,086, as markets track inflation data, crude oil prices and global central bank decisions, while the Nifty 50 previously closed above 25,900.",
-      "timestamp": "2026-12-14T01:28:57Z"
+      "summary": "India's wholesale price index inflation moderated to 11.92% year-on-year in November 2026 from 12.29% in October, with fuel and power inflation easing to 31.22% and manufactured products inflation declining to 9.05%.",
+      "timestamp": "2026-12-14T07:11:09Z"
     },
     {
       "ai": true,
-      "articles": 4,
-      "category": "business",
-      "extended_summary": "India and Canada have finalised the Comprehensive Economic Partnership Agreement (CEPA), which will reduce or eliminate trade barriers on more than 95 percent of bilateral commerce as both nations aim to double their trade by 2030. During Prime Minister Narendra Modi's two-day visit, the countries locked in 27 commercial agreements worth $7 billion and 12 memorandums of understanding across defence, energy, agriculture, technology and education. Under the agreement, Canada will eliminate import duties on 97.77 percent of product categories imported from India, covering 99.64 percent of the value of its imports, with nearly 97.2 percent receiving immediate duty-free access. The deal marks a diplomatic turnaround from strained relations and is expected to be signed by next year.",
-      "id": "national-business-2",
-      "micro_summary": "India and Canada finalise trade agreement covering over 95 percent of bilateral commerce.",
-      "publishers": 2,
+      "articles": 3,
+      "category": "entertainment",
+      "extended_summary": "Marvel Studios President Kevin Feige has indicated interest in producing a film in India following a meeting with SS Rajamouli, director of the 2022 Telugu action epic RRR. Feige described RRR as mind-blowing and aspirational, stating that he and Rajamouli discussed shooting in India and local production crews. He noted India as potentially the most moviegoing country on the planet. Chris Hemsworth, who stars in Avengers: Doomsday, also praised RRR and expressed desire to work with Rajamouli. The remarks came while promoting Avengers: Doomsday, which opens in Indian theatres on December 17 and has already generated Rs1.97 billion in advance sales, making it Hollywood's biggest opener in India. RRR grossed over ₹1,200 crore globally and its song Naatu Naatu won both the Golden Globe and Academy Award for Best Original Song in 2023.",
+      "id": "national-entertainment-1",
+      "micro_summary": "Marvel's Kevin Feige wants to film in India after meeting RRR director SS Rajamouli.",
+      "publishers": 3,
       "scope": "national",
-      "score": 0.564,
+      "score": 0.714,
       "sources": [
         {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/marvel-boss-kevin-feige-hints-at-making-mcu-film-in-india-after-meeting-ss-rajamouli-12460195/amp/1"
         },
         {
-          "publisher": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/india-canada-seal-trade-deal-us-is-now-lone-g7-holdout/articleshow/136710328.cms"
+          "publisher": "Gulf News",
+          "url": "https://gulfnews.com/entertainment/marvel-boss-kevin-feige-wants-to-make-a-film-in-india-calls-ss-rajamoulis-rrr-mind-blowing-1.500782622"
+        },
+        {
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/marvel-boss-kevin-feige-says-its-aspirational-for-them-to-make-a-film-like-rrr-recalls-conversation-with-ss-rajamouli-about-filming-in-india-101797161666249.html"
         }
       ],
-      "summary": "India and Canada finalised a comprehensive free trade agreement eliminating barriers on over 95 percent of bilateral commerce, with 27 commercial deals worth $7 billion signed during Prime Minister Narendra Modi's two-day visit to Canada.",
-      "timestamp": "2026-12-13T21:59:00Z"
+      "summary": "Marvel Studios President Kevin Feige expressed interest in filming in India after meeting RRR director SS Rajamouli, calling the 2022 film aspirational, while promoting Avengers: Doomsday, which recorded Rs1.97 billion in advance sales in India.",
+      "timestamp": "2026-12-14T05:14:01Z"
     },
     {
       "ai": true,
       "articles": 2,
       "category": "entertainment",
-      "extended_summary": "Kafeel Ahmed Ansari, 70, works from a tiny workshop in Delhi's old city, hand-painting signs and lettering after the film poster industry shifted to digital. Before 2000, he painted film posters, but work stopped as digital took over. He recently painted a poster for Fred Again's India tour and creates hand-painted jackets, phone covers, and murals. He charges premium prices for his experience and calls on his four sons for large orders. Across India, the craft fades as digital design and AI replace hand-painted work. In Mumbai, 45-year-old Hinesh Jethwani has spent nearly two decades tracking surviving painters and founded Indian Hippy in 2009 to help them find commissions. He says AI makes Bollywood posters generic and strips them of Indian identity, hoping preservation inspires new artists.",
-      "id": "national-entertainment-1",
-      "micro_summary": "Seventy-year-old Delhi artist Kafeel Ahmed Ansari keeps hand-painted Bollywood poster tradition alive despite digital and AI threats.",
+      "extended_summary": "Kafeel Ahmed Ansari, a 70-year-old artist in Delhi's old city, continues hand-painting Bollywood film posters in his tiny workshop, though the craft has declined sharply since before 2000 as digital design and artificial intelligence replaced hand-painted work. Once focused on film posters and cinema hoardings, Ansari now primarily creates commercial signs and decorative lettering, but his distinct style attracted international attention, including a December commission for Grammy-winning musician Fred Again's India tour poster. He has expanded to hand-painted jackets for Bollywood stars, phone covers, and hotel murals, commanding higher prices due to his experience and perfection. For larger orders, he calls upon his four sons, who have also learned the trade. Across India, the industry is disappearing, prompting Mumbai collector Hinesh Jethwani, 45, to found Indian Hippy in 2009 to help painters find commissions.",
+      "id": "national-entertainment-2",
+      "micro_summary": "Seventy-year-old Delhi artist Kafeel Ahmed Ansari keeps hand-painted Bollywood poster tradition alive amid digital decline.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.613,
+      "score": 0.609,
       "sources": [
+        {
+          "publisher": "Magzter",
+          "url": "https://www.magzter.com/stories/newspaper/The-Straits-Times/CURTAINS-COME-DOWN-ON-INDIAS-HANDPAINTED-FILM-POSTERS"
+        },
         {
           "publisher": "Inquirer.net",
           "url": "https://globalnation.inquirer.net/352636/indias-fading-art-hand-painted-film-posters"
-        },
-        {
-          "publisher": "Türkiye Today",
-          "url": "https://www.turkiyetoday.com/culture/bollywoods-last-poster-painters-find-unlikely-new-fans-3234422"
         }
       ],
-      "summary": "Delhi artist Kafeel Ahmed Ansari, 70, continues hand-painting posters in his old city workshop, recently creating one for Fred Again's India tour, while Mumbai collector Hinesh Jethwani works to preserve the fading craft threatened by digital design and AI.",
-      "timestamp": "2026-12-14T00:08:56Z"
+      "summary": "Delhi artist Kafeel Ahmed Ansari, 70, continues hand-painting Bollywood posters and commercial signs despite digital design and AI replacing the craft, recently creating a poster for Fred Again's India tour and working with his four sons on larger orders.",
+      "timestamp": "2026-12-14T04:19:09Z"
     },
     {
       "ai": true,
       "articles": 2,
       "category": "entertainment",
-      "extended_summary": "Karan Johar revealed that Amitabh Bachchan suggested the melody for the popular song \"Shava Shava\" from the 2001 family drama Kabhi Khushi Kabhie Gham during a special screening at the British Academy of Film and Television Arts in London. The film has returned to theatres to mark its 25th anniversary. Johar recalled that Bachchan, who played Yashvardhan Raichand in the film, recommended the melody, which was composed by Aadesh Shrivastava. Speaking about the soundtrack's creation, Johar shared his lifelong passion for Hindi film music, recalling listening to the radio with his mother at age four and naming Lata Mangeshkar, Kishore Kumar, Mohammed Rafi and Asha Bhosle as influences. The film remains popular for its music, particularly at weddings and family celebrations.",
-      "id": "national-entertainment-2",
-      "micro_summary": "Karan Johar reveals Amitabh Bachchan suggested the melody for \"Shava Shava\" as Kabhi Khushi Kabhie Gham marks 25 years.",
+      "extended_summary": "Pakistani actor Sanam Saeed sparked controversy after describing Indians as \"afraid\" and \"insecure\" of Pakistani artistes during a seminar in Karachi titled \"Streaming Wars: When Entertainment Becomes Political.\" She stated that Pakistani artistes would continue working despite restrictions and that viewers would find ways to watch their projects. The All Indian Cine Workers Association (AICWA) responded by sharing a video of her comments and reiterating its firm opposition to Pakistani entertainment content being streamed in India, specifically regarding Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo. The association declared that the issue was not about artistic freedom but about the nation's soldiers and families affected by terrorism, stating \"terror gets no applause\" and \"business and bloodshed cannot go together.\" AICWA claimed its communication with Prime Minister Narendra Modi led to the series being stopped from releasing in India, and vowed that seminars across the border would not change its position.",
+      "id": "national-entertainment-3",
+      "micro_summary": "AICWA rejects Sanam Saeed's remarks and maintains ban on Netflix series Jo Bachay Hain Sang Samait Lo.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.498,
+      "score": 0.583,
       "sources": [
         {
-          "publisher": "https://www.indiagazette.com/",
-          "url": "https://www.indiagazette.com/news/279501339/k3g-at-25-amitabh-bachchan-suggested-shava-shava-melody-reveals-karan-johar"
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/amp/movies/celebrities/story/aicwa-sanam-saeed-jo-bachay-hain-sang-samait-lo-netflix-india-row-3060681-2026-12-14"
         },
         {
-          "publisher": "The Tribune",
-          "url": "https://www.tribuneindia.com/news/entertainment/25-years-of-kabhi-khushi-kabhie-gham-karan-johar-celebrates-films-timeless-music/"
+          "publisher": "The Statesman",
+          "url": "https://www.thestatesman.com/entertainment/aicwa-vs-sanam-saeed-indian-film-body-hits-back-at-actress-over-afraid-of-us-remark-stands-firm-on-ban-1503674241.html"
         }
       ],
-      "summary": "Karan Johar revealed at a BAFTA screening in London that Amitabh Bachchan suggested the melody for the song \"Shava Shava\" from Kabhi Khushi Kabhie Gham, which returns to theatres to mark its 25th anniversary.",
-      "timestamp": "2026-12-13T12:55:35Z"
+      "summary": "The All Indian Cine Workers Association rejected Pakistani actor Sanam Saeed's comments that Indians are afraid of Pakistani artistes, reiterating its opposition to the Netflix series Jo Bachay Hain Sang Samait Lo being available in India.",
+      "timestamp": "2026-12-14T07:32:00Z"
     },
     {
       "ai": true,
       "articles": 4,
-      "category": "science",
-      "extended_summary": "The India-Canada Comprehensive Economic Partnership Agreement was concluded in Ottawa and is scheduled for formal signing and implementation in 2027. The agreement emphasizes joint innovation, research, development and commercialisation in artificial intelligence, quantum technologies, cybersecurity, and digital infrastructure, leveraging India's technology capabilities and talent alongside Canada's research ecosystem to create value for businesses in both economies. It provides improved market access across 111 services sectors and sub-sectors, including IT, IT-enabled and professional services, alongside stronger commitments on digitally delivered services. The pact establishes predictable pathways for temporary mobility of skilled professionals and facilitates intra-corporate transfers, enabling technology companies to strengthen cross-border service delivery and market presence.",
-      "id": "national-science-1",
-      "micro_summary": "India and Canada concluded a trade agreement to boost joint AI and quantum technology innovation by 2027.",
+      "category": "politics",
+      "extended_summary": "An Indian court rejected Volkswagen's challenge to a $1.2 billion tax demand for alleged undervaluation of imports, dealing a major blow to the German automaker. The Bombay High Court ruled that tax authorities should proceed with the case against Volkswagen and gave the company six weeks to respond to the notice. Authorities accuse Volkswagen of importing car parts in separate shipments and paying a 10% tariff instead of the 30% to 35% duty on complete car kits, investigating imports from 2012 to 2024. Volkswagen described the dispute as a matter of 'life and death' for its India business, noting the bill could wipe out the $1.4 billion invested over 25 years. The company holds 2% of India's car market and reported a $15 million profit on $2.24 billion revenue in the year to March 2026. Volkswagen may appeal the verdict in a higher court.",
+      "id": "national-politics-1",
+      "micro_summary": "Bombay High Court rejects Volkswagen's challenge to $1.2 billion tax demand.",
       "publishers": 4,
       "scope": "national",
-      "score": 0.705,
+      "score": 0.78,
       "sources": [
         {
-          "publisher": "Daily Excelsior",
-          "url": "https://www.dailyexcelsior.com/india-canada-cepa-to-open-big-opportunities-in-ai-quantum-cyber-nasscom/amp"
+          "publisher": "Global Banking & Finance Review",
+          "url": "https://www.globalbankingandfinance.com/india-court-dismisses-volkswagen-appeal-against-1-2-billion/"
         },
         {
-          "publisher": "MillenniumPost",
-          "url": "https://www.millenniumpost.in/business/india-canada-cepa-to-open-scope-in-ai-quantum-tech-cybersecurity-686763"
+          "publisher": "ET Auto",
+          "url": "https://auto.economictimes.indiatimes.com/news/industry/bombay-high-court-rejects-skoda-volkswagen-indias-plea-against-1-4-billion-customs-demand/136718168"
         },
         {
-          "publisher": "Rediff MoneyWiz",
-          "url": "https://money.rediff.com/news/market/india-canada-cepa-big-tech-opportunities-in-ai-quantum/59951920261213"
+          "publisher": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-court-rejects-volkswagen-s-plea-in-1-2-billion-tax-case"
         },
         {
-          "publisher": "The Economic Times",
-          "url": "https://m.economictimes.com/tech/artificial-intelligence/india-canada-cepa-to-open-big-opportunities-in-ai-quantum-cyber-nasscom/articleshow/136703056.cms"
+          "publisher": "TradingView",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47P06C:0-india-court-dismisses-volkswagen-appeal-against-1-2-billion-tax-demand/"
         }
       ],
-      "summary": "India and Canada concluded the Comprehensive Economic Partnership Agreement in Ottawa, slated for signing and implementation in 2027, to enhance cooperation in AI, quantum technologies, cybersecurity and market access across 111 services sectors.",
-      "timestamp": "2026-12-13T22:32:34Z"
+      "summary": "Bombay High Court rejected Volkswagen's challenge to a $1.2 billion tax demand for alleged import undervaluation, ordering the automaker to respond within six weeks while authorities proceed with the case.",
+      "timestamp": "2026-12-14T08:08:58Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "politics",
+      "extended_summary": "Prime Minister Narendra Modi met UK Prime Minister Andy Burnham on the sidelines of the G20 Leaders' Summit in Miami on December 14. This was the first meeting between the two leaders. They reviewed progress under the India-UK Vision 2035 framework across pillars including growth, defence and security, technology and innovation, climate and clean energy, and education. The leaders noted opportunities created by the Comprehensive Economic and Trade Agreement (CETA), which has been in force since July, and the Technology Security Initiative. They discussed deepening cooperation in trade, defence, energy, emerging technologies, artificial intelligence, financial services and people-to-people exchanges. Both countries are targeting a doubling of bilateral trade by 2030. Modi invited Burnham to pay an official visit to India. They also exchanged views on global and regional issues including the Commonwealth and the United Kingdom's upcoming G20 Presidency in 2027.",
+      "id": "national-politics-3",
+      "micro_summary": "Prime Minister Narendra Modi met UK Prime Minister Andy Burnham at the G20 Summit in Miami to review partnership progress.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.649,
+      "sources": [
+        {
+          "publisher": "PM India",
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-meets-prime-minister-of-the-united-kingdom-on-the-sidelines-of-the-g20-leaders-summit/?comment=disable"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/world/video/narendra-modi-holds-bilateral-talks-with-german-and-uk-leaders-ytvd-3060616-2026-12-14"
+        },
+        {
+          "publisher": "Open Magazine",
+          "url": "https://openthemagazine.com/world/pm-modi-meets-uk-pm-andy-burnham-india-uk-trade-ai-and-clean-energy-ties-in-focus"
+        }
+      ],
+      "summary": "Prime Minister Narendra Modi met UK Prime Minister Andy Burnham on the sidelines of the G20 Leaders' Summit in Miami on December 14, reviewing progress under the India-UK Vision 2035 framework and discussing trade, defence, energy and technology cooperation.",
+      "timestamp": "2026-12-14T04:55:22Z"
+    },
+    {
+      "ai": true,
+      "articles": 3,
+      "category": "politics",
+      "extended_summary": "President Donald Trump stated that the United States was \"very close\" to reaching a trade agreement with India as Prime Minister Narendra Modi arrived in Miami for the G20 leaders' summit. Trump said, \"We're getting very close with India,\" and noted many other trade deals were in progress. The announcement came after Canada and India finalized a Comprehensive Economic Partnership Agreement that will eliminate or reduce barriers on over 95% of trade, aiming to double bilateral trade to 70 billion Canadian dollars ($48.6 billion) by 2030. Modi is also expected to sign an India-EU free trade agreement in Belgium. The summit focuses on \"trade, war, and peace,\" with Trump holding bilateral meetings with leaders including Saudi Arabia's Defence Minister and officials from France and Italy. Russian Foreign Minister Sergey Lavrov attended for Moscow, while President Vladimir Putin participated separately.",
+      "id": "national-politics-4",
+      "micro_summary": "President Trump says US-India trade deal is \"very close\" as Modi arrives for G20 summit in Miami.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.572,
+      "sources": [
+        {
+          "publisher": "DD News",
+          "url": "https://ddnews.gov.in/en/getting-very-close-with-india-trump-on-trade-deal/"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
+        }
+      ],
+      "summary": "President Trump said the U.S. was \"very close\" to a trade deal with India as Modi arrived in Miami for the G20 summit, after Canada and India finalized a pact doubling trade to 70 billion Canadian dollars by 2030.",
+      "timestamp": "2026-12-14T06:27:40Z"
+    },
+    {
+      "ai": true,
+      "articles": 6,
+      "category": "science",
+      "extended_summary": "Prime Minister Narendra Modi and Google CEO Sundar Pichai met in Miami on December 13 on the sidelines of the G20 Summit to discuss cooperation in artificial intelligence. The talks covered AI infrastructure, hardware manufacturing in India, and AI-powered solutions for healthcare and agriculture, alongside support for content creation and translation in Indian languages, strengthening the startup ecosystem, and promoting safe and trusted AI. Modi highlighted how India's talent, scale and innovation could combine with Google's technology for global applications. Pichai discussed Google's $15 billion five-year investment commitment (2026-2030) to establish its first AI hub in India at Visakhapatnam, featuring gigawatt-scale computing capacity, data centre infrastructure and an international subsea cable gateway. Under Project Vaani, developed with the Indian Institute of Science and the Bhashini initiative, Google collected more than 30,000 hours of speech data across 109 languages from over 155,000 speakers.",
+      "id": "national-science-1",
+      "micro_summary": "Prime Minister Modi and Google CEO Sundar Pichai discussed AI investments and a $15 billion data centre in Miami.",
+      "publishers": 5,
+      "scope": "national",
+      "score": 0.776,
+      "sources": [
+        {
+          "publisher": "News On AIR",
+          "url": "https://newsonair.gov.in/apple-google-ceos-discuss-indias-technology-potential-with-pm-modi-in-miami/"
+        },
+        {
+          "publisher": "Sarkaritel.com",
+          "url": "https://www.sarkaritel.com/pm-modi-sundar-pichai-google-ai-investments-india/"
+        },
+        {
+          "publisher": "Open Magazine",
+          "url": "https://openthemagazine.com/india/pm-modi-meets-sundar-pichai-googles-15-billion-vizag-ai-hub-and-indias-tech-ambitions-in-focus"
+        },
+        {
+          "publisher": "ET Enterprise AI",
+          "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/possibilities-are-endless-pm-modi-discusses-googles-ai-investments-in-india-with-sundar-pichai/136714853"
+        },
+        {
+          "publisher": "The Hindu",
+          "url": "https://www.thehindu.com/videos/shorts/watch-indias-ai-push-vizag-data-centre-sundar-pichai-on-meeting-pm-modi-in-miami/article71812947.ece"
+        }
+      ],
+      "summary": "Prime Minister Narendra Modi and Google CEO Sundar Pichai met in Miami on the sidelines of the G20 Summit to discuss AI infrastructure, a $15 billion Visakhapatnam data centre, hardware manufacturing, and AI applications in healthcare and agriculture.",
+      "timestamp": "2026-12-14T07:16:10Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "science",
+      "extended_summary": "The official logo of India AI Fest 2027 was unveiled at NITI Aayog in New Delhi by Prof. Abhay Karandikar. Organized by the Internet and Mobile Association of India through its AI Council of India, the four-day festival runs February 15-18, 2027, in Bengaluru under the theme \"AI in Action. India at Scale. For the World.\" The event expects over 10,000 delegates, 200+ speakers, 100+ sessions and 100+ exhibitors. It aims to bring together government, industry, startups, academia, researchers and investors to strengthen India's AI ecosystem and move AI beyond pilot projects toward large-scale deployment. Discussions will examine how AI can build on India's digital public infrastructure and India Stack across public services and businesses. Prof. Karandikar stated that AI could contribute significantly to economic growth and strengthen public service delivery, emphasizing the need to take AI beyond innovation to meaningful applications at scale.",
+      "id": "national-science-2",
+      "micro_summary": "India AI Fest 2027 logo unveiled in New Delhi for February Bengaluru event expecting 10,000 delegates.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.595,
+      "sources": [
+        {
+          "publisher": "DD News",
+          "url": "https://ddnews.gov.in/en/india-ai-fest-2027-logo-unveiled-sets-the-stage-for-a-national-ai-platform/"
+        },
+        {
+          "publisher": "Indian Television Dot Com",
+          "url": "https://indiantelevision.com/technology/iamai-launches-india-ai-fest-2027-logo-ahead-of-bengaluru-event/"
+        }
+      ],
+      "summary": "India AI Fest 2027 logo was unveiled at NITI Aayog in New Delhi for the four-day festival scheduled February 15-18 in Bengaluru, expecting over 10,000 delegates, 200 speakers and 100 exhibitors to focus on scaling AI deployment.",
+      "timestamp": "2026-12-14T07:04:43Z"
     },
     {
       "ai": true,
       "articles": 3,
       "category": "sports",
-      "extended_summary": "The Board of Control for Cricket in India issued a stringent 15-point advisory to all Indian national cricket team members, including coaches, players, and support staff across men's and women's teams at U19, A, and senior levels. The advisory mandates that all press conference remarks be confined strictly to cricketing matters such as team performance, match situations, and preparation, while explicitly barring any personal remarks concerning players, officials, opponents, administrators, or media members. It requires designated speakers to courteously decline questions unrelated to cricket and mandates prior approval from the honorary secretary for all media interactions. The move follows head coach Gautam Gambhir's fiery press conference in Christchurch after the drawn second Test against New Zealand, where he criticized former players and commentators. The advisory took effect immediately and warns that violations will be viewed seriously and may result in punitive action.",
+      "extended_summary": "India suffered a six-wicket defeat against Sri Lanka in the opening ODI in Visakhapatnam after their middle order collapsed to 340 all out in 49.5 overs. Despite centuries from Virat Kohli (136 off 96 balls) and Rohit Sharma (116 off 108 balls) who shared a 230-run second-wicket partnership, India lost their final seven wickets for just 64 runs after reaching 234 for one. Sri Lanka chased down the target with six wickets and 47 balls remaining, with Asitha Fernando taking four wickets. Former captain Sunil Gavaskar criticized the batting unit's failure to take responsibility after the senior duo's dismissals, calling the collapse unacceptable and stating that 340 was not a defendable total in Indian conditions.",
       "id": "national-sports-1",
-      "micro_summary": "The BCCI issued a 15-point advisory barring Indian cricket team members from making personal remarks in media interactions.",
+      "micro_summary": "Sri Lanka defeated India by six wickets in the opening ODI in Visakhapatnam after India collapsed to 340 all out.",
       "publishers": 3,
       "scope": "national",
-      "score": 0.604,
+      "score": 0.67,
       "sources": [
         {
-          "publisher": "News18",
-          "url": "https://www.news18.com/cricket/bcci-cracks-whip-on-indias-press-conferences-after-gautam-gambhir-controversy-ws-l-10465111.html"
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-sunil-gavaskar-middle-order-collapse-virat-kohli-rohit-sharma-3060754-2026-12-14"
         },
         {
-          "publisher": "Tripura Chronicle",
-          "url": "https://tripurachronicle.in/sports-news/bcci-issues-media-advisory-to-team-india-only-cricket-talk-no-personal-remarks/"
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/cricket/unacceptable-sunil-gavaskar-slams-india-s-batting-collapse-after-sri-lanka-defeat-questions-nitish-reddy-s-role-101797228532727.html"
         },
         {
-          "publisher": "The New Indian Express",
-          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/13/bcci-clamps-down-on-india-teams-media-interactions-after-gambhirs-christchurch-outburst"
+          "publisher": "NDTV Sports",
+          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/sunil-gavaskar-comes-down-heavy-on-india-star-after-vizag-defeat-doesnt-know-what-he-is-doing-12460439"
         }
       ],
-      "summary": "The BCCI issued a 15-point advisory to Indian players and staff restricting media remarks to cricketing matters and banning personal comments, requiring prior approval for press conferences following coach Gautam Gambhir's controversial outburst in Christchurch.",
-      "timestamp": "2026-12-13T15:10:41Z"
+      "summary": "Sri Lanka defeated India by six wickets in the opening ODI in Visakhapatnam, chasing down 341 with 47 balls remaining after India collapsed to 340 all out in 49.5 overs despite centuries from Virat Kohli (136) and Rohit Sharma (116).",
+      "timestamp": "2026-12-14T06:53:06Z"
     },
     {
       "ai": true,
       "articles": 2,
       "category": "sports",
-      "extended_summary": "Sri Lanka defeated India by six wickets in the first ODI at the ACA-VDCA Cricket Stadium in Visakhapatnam, chasing down a 341-run target in 42.1 overs to take a 1-0 lead in the three-match series. Centuries from Kusal Mendis (123) and Pavan Rathnayake (119) powered the visitors, who shared a 243-run partnership for the third wicket. India had posted 340 after Virat Kohli (136) and Rohit Sharma (116) put together a 230-run stand, but the hosts collapsed, losing seven wickets for 63 runs in their final 9.5 overs. India batting coach Sitanshu Kotak refused to blame dew for the defeat, stating teams must find ways to win regardless of conditions and emphasizing the need to take wickets in the middle overs rather than making excuses.",
+      "extended_summary": "Sri Lanka defeated India by six wickets in the first ODI at the ACA-VDCA Cricket Stadium in Visakhapatnam, chasing down a 341-run target in 42.1 overs to take a 1-0 lead in the three-match series. India posted 340 after Virat Kohli scored 136 and Rohit Sharma made 116, sharing a 230-run partnership, but lost seven wickets for 63 runs in their final 9.5 overs. Kusal Mendis hit 123 and Pavan Rathnayake scored 119 for Sri Lanka, putting together a 243-run stand for the third wicket. India batting coach Sitanshu Kotak refused to blame dew for the defeat, stating that teams must find ways to win regardless of conditions and focus on taking wickets in the middle overs rather than making excuses.",
       "id": "national-sports-2",
       "micro_summary": "Sri Lanka defeated India by six wickets in the first ODI, chasing 341 runs in 42.1 overs.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.588,
+      "score": 0.62,
       "sources": [
         {
           "publisher": "The Times of India",
@@ -545,74 +673,78 @@
           "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/what-went-wrong-after-virat-kohli-rohit-sharmas-partnership-india-coachs-blunt-reply-12459699"
         }
       ],
-      "summary": "Sri Lanka chased down India's 341-run target in 42.1 overs to win the first ODI by six wickets at Visakhapatnam, taking a 1-0 series lead despite centuries from Virat Kohli and Rohit Sharma.",
+      "summary": "Sri Lanka chased down India's 341-run target in 42.1 overs to win the first ODI by six wickets at Visakhapatnam, taking a 1-0 series lead behind centuries from Kusal Mendis and Pavan Rathnayake.",
       "timestamp": "2026-12-14T01:23:16Z"
-    },
-    {
-      "ai": true,
-      "articles": 3,
-      "category": "sports",
-      "extended_summary": "India will square off with Sri Lanka in the opening clash of their three-match One-Day International series on Sunday, December 13 at the Dr. Y.S. Rajasekhara Reddy ACA-VDCA International Cricket Stadium in Visakhapatnam. The match will start at 2:00 PM IST, with the toss scheduled for 1:30 PM IST. The encounter marks the return of Rohit Sharma and Virat Kohli to international white-ball action, bringing experience and firepower to the top of the batting order under captain Shubman Gill. India enter as favorites following a commanding 3-1 ODI series triumph over New Zealand, while Sri Lanka will aim to disrupt their rhythm. The match will be televised live on DD Sports and live streamed on the JioHotstar app and website.",
-      "id": "national-sports-3",
-      "micro_summary": "India, fresh from a 3-1 win over New Zealand, face Sri Lanka in the first ODI on December 13.",
-      "publishers": 3,
-      "scope": "national",
-      "score": 0.584,
-      "sources": [
-        {
-          "publisher": "NDTV Sports",
-          "url": "https://sports.ndtv.com/icc-cricket-world-cup-2027/india-vs-sri-lanka-1st-odi-live-streaming-when-and-where-to-watch-free-live-telecast-12457159"
-        },
-        {
-          "publisher": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-videos/223961/highlights-india-vs-sri-lanka-1st-odi"
-        },
-        {
-          "publisher": "Big Rapids Pioneer",
-          "url": "https://www.bigrapidsnews.com/sports/article/sri-lanka-wins-toss-and-bowls-against-india-in-22578732.php"
-        }
-      ],
-      "summary": "India face Sri Lanka in the first ODI of a three-match series on December 13 at 2:00 PM IST in Visakhapatnam, with Rohit Sharma and Virat Kohli returning under captain Shubman Gill after India's 3-1 series win over New Zealand.",
-      "timestamp": "2026-12-13T18:36:31Z"
     },
     {
       "ai": true,
       "articles": 9,
       "category": "tragedies",
-      "extended_summary": "An explosion occurred at Eastern Coalfields Limited's Chinakuri No. 3 colliery near Asansol, West Bengal, on Sunday evening during the second shift. At least two workers were killed and 48 others were feared trapped out of 82 on shift. Five were rescued, of whom two died. The blast knocked out the ventilator fan, and rescue teams descended up to six pillars with plans to reach 32. The Indian Air Force activated a C-130 to airlift a specialized Coal India Limited rescue team from Nagpur, while two teams each from the NDRF and SDRF were deployed alongside ECL's Mine Rescue Team, medical units and fire brigades. Preliminary reports suggested methane gas accumulation or dynamite contact with methane triggered the blast. The mine operates under a private company via a Mine Developer and Operator arrangement. Four workers were hospitalized in critical condition, and local workers alleged safety rules were ignored.",
+      "extended_summary": "An explosion on Sunday evening at the Chinakuri No. 3 colliery of Eastern Coalfields Limited in West Bengal's Paschim Bardhaman district killed two persons and trapped 57 workers. Of the 82 workers on duty during the second shift, five were rescued Sunday night, two of whom died. Rescue teams from NDRF, SDRF and the Indian Air Force are battling dangerous gases including methane and carbon monoxide. Workers alleged methane had leaked since Saturday and warnings went unheeded. The ventilation fan was restored Monday, allowing teams to advance from six to 13 pillars toward 32 pillars. Gas was cleared in 180m to 200m of tunnel. Four people near the entrance were injured and hospitalized. Fifty-eight people were affected, including 13 from West Bengal, 29 from Jharkhand, seven from Madhya Pradesh, five from Chhattisgarh, two from Bihar, and one each from Odisha and Uttar Pradesh.",
       "id": "national-tragedies-1",
-      "micro_summary": "Two workers died and 48 remain trapped after an explosion at a West Bengal coal mine.",
+      "micro_summary": "An explosion at a West Bengal coal mine killed two and trapped 57 workers underground.",
       "publishers": 9,
       "scope": "national",
-      "score": 0.926,
+      "score": 0.911,
       "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c32l5875vrpqo"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "url": "https://aa.com.tr/en/asia-pacific/around-40-miners-feared-trapped-after-explosion-at-indian-coal-mine/4157828"
+        },
+        {
+          "publisher": "BusinessLine",
+          "url": "https://www.thehindubusinessline.com/news/national/coal-india-mine-explosion-centre-state-working-together-for-swift-rescue-recovery/article71812641.ece"
+        },
+        {
+          "publisher": "India News Network",
+          "url": "https://www.indianewsnetwork.com/en/forty-indian-coal-miners-feared-trapped-after-west-bengal-mine-explosion-20261214"
+        },
+        {
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/india-news/nearly-50-still-trapped-after-explosion-at-west-bengal-coal-mine-death-toll-ndrf-teams-battle-toxic-gas-to-reach-trapped-workers-101797214100116.html"
+        }
+      ],
+      "summary": "An explosion at the Chinakuri No. 3 colliery in West Bengal on Sunday evening killed two persons and trapped 57 workers, with rescue teams battling dangerous gases underground to reach them.",
+      "timestamp": "2026-12-14T07:43:35Z"
+    },
+    {
+      "ai": true,
+      "articles": 4,
+      "category": "tragedies",
+      "extended_summary": "An explosion at the Chinakuri No. 3 Colliery in West Bengal's Paschim Bardhaman district on Sunday trapped at least 50 workers underground, killed at least one person and injured four others near the mine entrance. Rescue operations involving the Indian Air Force and national disaster response agencies are underway, but teams cannot progress beyond level 13 of the mine due to dangerous carbon monoxide buildup. The mine operator Eastern Coalfields Limited reported the gas hazard, while neighbouring coal companies and the Ministry of Coal established round-the-clock control rooms to assist. India's mines minister stated the operator will face accountability under applicable laws if negligence is found in the investigation.",
+      "id": "national-tragedies-2",
+      "micro_summary": "At least 50 workers remain trapped after a coal mine explosion in West Bengal killed one and injured four.",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.729,
+      "sources": [
+        {
+          "publisher": "TRT World",
+          "url": "https://www.trtworld.com/article/fd83b5f1ccf7"
+        },
+        {
+          "publisher": "Mining.com.au",
+          "url": "https://mining.com.au/one-dead-50-feared-trapped-after-eastern-india-coal-mine-explosion/"
+        },
         {
           "publisher": "upi",
           "url": "https://www.upi.com/Top_News/World-News/2026/12/13/india-2-killed-dozens-feared-trapped-coal-mine-explosion/7301797199349/"
         },
         {
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine"
-        },
-        {
-          "publisher": "Telegraph India",
-          "url": "https://www.telegraphindia.com/west-bengal/at-least-2-dead-48-feared-trapped-after-massive-explosion-at-asansol-coal-mine-in-bengal/cid/2194247"
-        },
-        {
-          "publisher": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/west-bengal/bengal-coal-mine-explosion-workers-trapped-updates/article71811647.ece"
-        },
-        {
-          "publisher": "NDTV",
-          "url": "https://www.ndtv.com/india-news/at-least-60-workers-feared-trapped-after-blast-in-coal-mine-in-bengals-asansol-12458848"
-        },
-        {
-          "publisher": "Gulf News",
-          "url": "https://gulfnews.com/world/asia/india/india-coal-mine-blast-several-feared-injured-in-bengals-asansol-1.500782416"
+          "publisher": "TradingView",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47P03P:0-one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india/"
         }
       ],
-      "summary": "An explosion at Eastern Coalfields Limited's Chinakuri No. 3 colliery near Asansol killed at least two workers and left 48 feared trapped among 82 on shift, triggering a massive rescue operation involving the Indian Air Force, NDRF and SDRF.",
-      "timestamp": "2026-12-14T00:38:10Z"
+      "summary": "An explosion at the Chinakuri No. 3 Colliery in West Bengal trapped at least 50 workers, killed one person and injured four, with rescue efforts hampered by carbon monoxide preventing teams from reaching beyond level 13.",
+      "timestamp": "2026-12-14T06:27:00Z"
     }
   ]
 }
