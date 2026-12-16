@@ -10,7 +10,7 @@
       "micro_summary": "Integrated F-35 and IBCS Capability Demonstrated by Northrop Grumman and Lockheed Martin.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.597,
+      "score": 0.571,
       "sources": [
         {
           "publisher": "The Aviationist",
@@ -37,7 +37,7 @@
       "micro_summary": "The defence show open to the US, North Korea and Iran.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.599,
+      "score": 0.587,
       "sources": [
         {
           "publisher": "Financial Times",
@@ -59,109 +59,109 @@
       "ai": false,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "US President Donald Trump said that America was now respected again, and then threatened to strike Iran's Pickaxe Mountain, in his closing remarks at the G20 summit in Florida. \"Two years ago we were laughed at; now we are respected,\" he said. \"Our friendships are renewed, and they're renewed not because we're nice people. They're renewed because they respect us again.\"Trump then said the US would strike Pickaxe Mountain, a site linked to Iran's nuclear program, if necessary.\"We disabled their nuclear capability, and we'll do it again. I'll strike Pickaxe Mountain. I can tell them that they won't be able to do anything about it, if necessary,\" he said.Trump added that the US was monitoring activity at the site, saying, \"If they start activity there, we'll disable that site as well.\" He did not announce that he had ordered a strike.Trump also said that the US had lost 18 people",
+      "extended_summary": "US President Donald Trump was obviously delighted to be able to welcome a wide array of world leaders to two of his own properties for this G20 summit. Despite criticism from some over the apparent blurred lines between his personal business interests and the presidency, he enjoyed showing off his glitzy golf resort in Doral and gilded residence at Mar-a-Lago. Trump also appeared to be playing favourites as he greeted his many guests. There was an effusive welcome for China's President Xi Jinping – who was treated to a private dinner on Tuesday evening. Xi and Turkey's President Erdogan were also tellingly positioned either side of Trump for each formal photo. The Russian foreign minister Sergei Lavrov also received a warm presidential handshake as he arrived at Mar-a-Lago. Other guests and heads of government, however, were left to find their own way in. In the hot and humid Florida weather,",
       "id": "international-politics-1",
-      "micro_summary": "Donald Trump concludes Miami G20 summit, says that America is respected again.",
+      "micro_summary": "‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.837,
+      "score": 0.846,
       "sources": [
         {
-          "publisher": "The Jerusalem Post",
-          "url": "https://www.jpost.com/international/article-918342"
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1"
         },
         {
-          "publisher": "Fox News",
-          "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmn80wx6p4x6o"
         },
         {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-slang-phrase-x-reactions-g20-b3103472.html"
+          "publisher": "CNN",
+          "url": "https://edition.cnn.com/2026/12/15/politics/g20-trump-world-leaders-america-first"
         }
       ],
-      "summary": "Donald Trump concludes Miami G20 summit, says that America is respected again.",
-      "timestamp": "2026-12-15T21:42:14Z"
+      "summary": "‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit. US President Donald Trump was obviously delighted to be able to welcome a wide array of world leaders to two of his own properties for this G20 summit.",
+      "timestamp": "2026-12-16T03:32:21Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "US President Donald Trump has agreed to answer questions under oath on 19 January in his $10bn (£7.8bn) defamation lawsuit against the BBC, his lawyer has said. The decision was agreed in court on Tuesday after the president was earlier told he must give evidence by 22 January. Trump is suing the BBC over an episode of TV programme Panorama that edited together two different sections of a speech he gave before the riot at the US Capitol in 2021. A federal judge in Florida ruled last month that the defamation case could proceed after the BBC sought to dismiss it. The BBC filed an appeal with a higher court, which was rejected. The parties agreed that the president's deposition \"will consist of seven hours 'on the record'\", according to an order signed on Tuesday by US Judge Jeffrey T Kuntz. That time shall be split evenly over two days,",
+      "extended_summary": "Editor's note: This is a developing story and is being updated. Russian ballistic missiles slammed Kyiv, damaging critical infrastructure, killing at least seven people, and injuring another 20, including four children, late on Dec. 15 as a prisoner exchange between Ukraine and Russia was underway at the border with Belarus. By around 11:30 p.m. local time, the number of people injured had risen to 12, including four children. Nine people, among them three children, were receiving hospital treatment, Kyiv Mayor Vitalii Klitschko said. On the morning of Dec. 16, the Kyiv City Military Administration reported that the number of injured had risen to 20. Russia's latest ballistic missile attack comes as Ukraine and Moscow are set to hold several holiday ceasefires, including on Christmas, New Year's, and Orthodox Christmas. Russia has violated previous truces repeatedly and conducts fatal attacks day after day when ceasefires are not in place. President Volodymyr",
       "id": "international-politics-2",
-      "micro_summary": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January.",
+      "micro_summary": "Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.819,
+      "score": 0.842,
       "sources": [
         {
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
+        },
+        {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqze74l94p3ko"
-        },
-        {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/us/news/2026/12/15/trump-agrees-face-bbc-lawyers-in-10bn-defamation-deposition/"
+          "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-ballistic-missiles-kyiv-dnipro-putin-annual-conference"
         }
       ],
-      "summary": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January. US President Donald Trump has agreed to answer questions under oath on 19 January in his $10bn (£7.8bn) defamation lawsuit against the BBC, his lawyer has said.",
-      "timestamp": "2026-12-16T00:05:00Z"
+      "summary": "Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway.",
+      "timestamp": "2026-12-16T06:14:20Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "Russia and Ukraine have exchanged 1,000 prisoners of war in Belarus in the largest swap since Moscow launched its full-scale invasion of Ukraine. The exchange involved 500 prisoners from each side, with the United States and the United Arab Emirates acting as mediators. Further exchanges are expected, with the final numbers due to be confirmed on Wednesday. Ukraine’s President Volodymyr Zelenskyy confirmed on Tuesday the first stage of the major prisoner exchange was complete, saying that 500 Ukrainian prisoners were returning home. “The preparation of these humanitarian agreements took a long time. And it is very important that today our people are finally home. The next stages must continue in the near future,” he said in a social media post. The Russian Ministry of Defence said that 500 servicemen from each side were exchanged in a border region of Belarus. The deal for the exchange was reached in the latest",
+      "extended_summary": "US Commerce Secretary Howard Lutnick will head to Capitol Hill on Thursday for what is expected to be a gruelling hearing on his department's potentially significant role in the ongoing Nvidia scandal. Lutnick's hearing before the Senate's banking committee comes after Nvidia chief executive Jensen Huang answered questions from the same committee earlier this month about his affair with an alleged spy, his security clearance and what he knew about his company's computer chips making their way illegally to China. Senators are unlikely to give Lutnick, a close ally of President Donald Trump, an easy time. It is the Commerce Department, after all, that is responsible for carrying out US laws - and controls - on exporting technology. So what questions could its leader face? US lawmakers have already repeatedly asked why Singaporean tech firm Megaspeed was not blocked earlier by the Commerce Department from doing business with any US",
       "id": "international-politics-3",
-      "micro_summary": "Russia and Ukraine conduct largest prisoner swap of war.",
+      "micro_summary": "The key questions Lutnick could face over Nvidia scandal.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.811,
+      "score": 0.8,
       "sources": [
         {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm742kd8j9qyo"
         },
         {
-          "publisher": "The Times",
-          "url": "https://www.thetimes.com/world/russia-ukraine-war/article/russia-ukraine-exchange-prisoners-of-war-belarus-6r8qbp6fq"
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/12/15/politics/howard-lutnick-lawyer-unauthorized-statement-senate-testimony"
         },
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange"
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/nvidia-scandal-howard-lutnick"
         }
       ],
-      "summary": "Russia and Ukraine conduct largest prisoner swap of war. Russia and Ukraine have exchanged 1,000 prisoners of war in Belarus in the largest swap since Moscow launched its full-scale invasion of Ukraine.",
-      "timestamp": "2026-12-15T16:33:17Z"
+      "summary": "The key questions Lutnick could face over Nvidia scandal.",
+      "timestamp": "2026-12-16T05:55:59Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "The G20 summit in Florida has wound down with a final statement that makes no direct mention of Russia's war in Ukraine. The text of what is being called the \"Doral Declaration\" published by the White House touches on a range of issues including trade, co-operation to promote growth, the global energy system, and artificial intelligence. Conflicts make a brief appearance with a cursory mention of how ongoing wars are a disruption to trade and energy supplies. The absence of a direct reference to the war in Ukraine has been called out by French President Emmanuel Macron. \"I regret that this presidency (G20) statement does not mention Ukraine because, as I have said, I believe there can be no stability or growth without peace, and that our responsibility is indeed to ensure that peace is secured both in the Middle East and in Europe,\" he says. \"Given that there were",
+      "extended_summary": "Britain is opposed to Lana Nusseibeh getting the top diplomatic job, in part over the UAE’s role in Sudan’s civil war. MIAMI, Florida — Andy Burnham has signaled that he plans to leverage Britain’s presidency of the G20 to persuade allies to block a United Arab Emirates diplomat from becoming the United Nations secretary general. The British prime minister said the U.K. will be “canvassing support” for its own position with other nations in the dispute over Lana Nusseibeh’s candidacy for the top job. “It’s clear that Britain has a position,” Burnham told reporters on the flight to the G20 summit in Miami. “We will seek, particularly in this period that we’re going into in the G20, to advance support for our position.” Permanent members of the U.N. Security Council are currently unable to agree on a candidate to take over from Antonio Guterres at the top of the 193-strong",
       "id": "international-politics-4",
-      "micro_summary": "G20: Trump says he will discuss AI guardrails with Xi at the presidents' post-G20 dinner.",
+      "micro_summary": "UN readies caretaker secretary-general after election deadlock.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.776,
+      "score": 0.798,
       "sources": [
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/live/c6n0lj42850qt"
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1"
         },
         {
-          "publisher": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general"
         },
         {
-          "publisher": "RTE.ie",
-          "url": "https://www.rte.ie/news/politics/2026/1215/1602956-politics-ai-leaders-citizenship/"
+          "publisher": "POLITICO.eu",
+          "url": "https://www.politico.eu/article/burnham-digs-in-against-uae-candidate-un-secretary-general-g20-summit/"
         }
       ],
-      "summary": "G20: Trump says he will discuss AI guardrails with Xi at the presidents' post-G20 dinner. The G20 summit in Florida has wound down with a final statement that makes no direct mention of Russia's war in Ukraine.",
-      "timestamp": "2026-12-16T00:10:11Z"
+      "summary": "UN readies caretaker secretary-general after election deadlock.",
+      "timestamp": "2026-12-15T21:00:50Z"
     },
     {
       "ai": false,
@@ -172,7 +172,7 @@
       "micro_summary": "Europe agrees funds to kickstart its own human spaceflight programme.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.793,
+      "score": 0.76,
       "sources": [
         {
           "publisher": "Sky News",
@@ -199,7 +199,7 @@
       "micro_summary": "Scientists discover the consequences of giving your child a sip of alcohol at home.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.656,
+      "score": 0.625,
       "sources": [
         {
           "publisher": "The Independent",
@@ -221,39 +221,12 @@
       "ai": false,
       "articles": 5,
       "category": "science",
-      "extended_summary": "Russia's former president, Dmitry Medvedev, has taken aim both at the purpose of the G20 and the looks of its leaders, following a virtual appearance at the event by Vladimir Putin. Medvedev is seen by some as Putin's rottweiler who in his role as the deputy chairman of Russia's security council, has taken repeated swipes at the West since the start of the Ukraine War which have included issuing nuclear threats. Medvedev said that Putin's virtual appearance gave the Russian president the chance to talk about global trade and economic problems but the European leaders listening in were \"highly insecure.\" Medvedev went on to use unflattering remarks about the appearance of European Commission President Ursula von der Leyen, British prime minister Andy Burnham and German chancellor Friedrich Merz, using adjectives reported by Russian media like \"ugly\", \"muffled\" and \"lanky.\" Russian state media welcomed Putin's virtual appearance at the event in",
-      "id": "international-science-3",
-      "micro_summary": "Putin's puppet lashes out at Andy Burnham as he confronts Russia.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.623,
-      "sources": [
-        {
-          "publisher": "AOL.co.uk",
-          "url": "https://www.aol.co.uk/articles/putins-puppet-lashes-andy-burnham-085000000.html"
-        },
-        {
-          "publisher": "Newsweek",
-          "url": "https://www.newsweek.com/putin-ally-launches-attack-on-g20-leaders-looks-12826268"
-        },
-        {
-          "publisher": "خبرگزاری اطلس",
-          "url": "https://atlaspress.news/en/2026/12/15/medvedev-european-leaders-confusion-hostility-russia-g20/"
-        }
-      ],
-      "summary": "Putin's puppet lashes out at Andy Burnham as he confronts Russia.",
-      "timestamp": "2026-12-15T12:42:29Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "science",
       "extended_summary": "Morocco's King Mohammed VI has appointed the country's first ever ambassador to Israel after welcoming Gadi Eisenkot becoming Israel's new prime minister. Zineb Bentahila was named by the royal court on Monday, raising Morocco's presence in Israel from a liason office to a full embassy. The monarch earlier expressed hope that Eisenkot, who has Moroccan Jewish roots, would break with his predecessor's hardline policies, which he said had \"tarnished Israel's image\". The reaction in Morocco to the 66-year-old former military chief becoming Israeli PM has been mixed, while the decision in 2020 to normalise ties remains domestically controversial. Eisenkot said the appointment of an ambassador was \"an opportunity to write a new chapter in relations between the countries\". He added: \"This is an exciting event for all citizens of Israel, particularly for those with roots in Morocco.\" The move was also welcomed by US envoy Jared Kushner, who said it",
-      "id": "international-science-4",
+      "id": "international-science-3",
       "micro_summary": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
       "publishers": 5,
       "scope": "international",
-      "score": 0.621,
+      "score": 0.6,
       "sources": [
         {
           "publisher": "Al Jazeera",
@@ -275,12 +248,39 @@
       "ai": false,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Pat Cummins will miss the second Test against New Zealand with a shoulder injury. (Getty Images: Janelle St Pierre/Cricket Australia) Pat Cummins will miss the second Test against New Zealand in Adelaide with a shoulder injury. Cummins felt the strain during the first Test, but hopes to be back for Boxing Day at the MCG. A replacement is yet to be named, with Josh Hazlewood and Michael Neser in the frame. Australia captain Pat Cummins is out of the second Test against New Zealand because of a shoulder injury. Cummins says he'll be sidelined \"a week or so\" due to strain in a rotator cuff muscle in his right, bowling shoulder. Steve Smith will captain in the Adelaide Test starting on Thursday, while Cummins remains confident of returning for the third Test starting on Boxing Day in Melbourne. \"I have got a little small low-grade strain in one of my",
+      "extended_summary": "Liverpool will continue to be without Virgil van Dijk, Ryan Gravenberch and Wataru Endo for the Carabao Cup quarter-final against AFC Bournemouth. Van Dijk sat out the Reds' matches versus FC Porto and Leeds United, while Gravenberch last appeared at the end of October. Both have been ruled out of Wednesday night's last-eight clash with the Cherries at Anfield. Head coach Andoni Iraola told his pre-match conference: \"Neither of them will be available for tomorrow. \"With Virgil, we are in the same situation and we are not going to take any risk tomorrow. \"With Ryan, he's training on his own. He has no problems with the shoes but when he wears the boots, he still feels some pain. I think he's progressing, he's getting closer, but he's not available right now.\" Asked about a timescale on Van Dijk, Iraola replied: \"I would love to know it also but I don't",
       "id": "international-sports-1",
+      "micro_summary": "Liverpool XI vs Bournemouth: Predicted lineup and confirmed team news.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.875,
+      "sources": [
+        {
+          "publisher": "London Evening Standard",
+          "url": "https://www.standard.co.uk/sport/football/liverpool-fc-xi-vs-bournemouth-predicted-lineup-confirmed-team-news-injury-latest-carabao-cup-2026-today-b1309097.html"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crx2034dl975o"
+        },
+        {
+          "publisher": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo"
+        }
+      ],
+      "summary": "Liverpool XI vs Bournemouth: Predicted lineup and confirmed team news. Liverpool will continue to be without Virgil van Dijk, Ryan Gravenberch and Wataru Endo for the Carabao Cup quarter-final against AFC Bournemouth.",
+      "timestamp": "2026-12-16T08:20:19Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Another Aussie quick will miss the second Test in Adelaide due to injury Australia’s bowling stocks have been depleted further after Josh Hazlewood was ruled out of the second NRMA Insurance Test against New Zealand. Michael Neser looks set to be recalled while Brendan Doggett has been added to the hosts’ squad after Hazlewood joined Pat Cummins in being ruled out for the Adelaide Test. Hazlewood was likely to return to the XI after missing the series opener in Perth. But the 35-year-old reported lower back pain while bowling at training on Tuesday. As with Cummins, Australia are hopeful he could return for the Boxing Day Test. It comes after Corey Rocchiccioli broke his finger in Perth, with Mitchell Swepson and Matthew Kuhnemann now jostling to replace him. Mitchell Starc and Scott Boland, the only remaining fit bowlers from Perth, both bowled in the middle of Adelaide Oval on match",
+      "id": "international-sports-2",
       "micro_summary": "Pat Cummins to miss Adelaide Test with Steve Smith to assume Australia captaincy.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.886,
+      "score": 0.853,
       "sources": [
         {
           "publisher": "The Guardian",
@@ -288,69 +288,42 @@
         },
         {
           "publisher": "cricket.com.au",
-          "url": "https://www.cricket.com.au/news/4624503/australia-pat-cummins-names-xi-second-test-adelaide-oval-new-zealand"
+          "url": "https://www.cricket.com.au/news/4624674/josh-hazlewood-injury-update-australia-v-new-zealand-test-series-latest-news-predicted-xi"
         },
         {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-16/pat-cummins-injured-second-test-adelaide/107505522"
+          "publisher": "The Australian",
+          "url": "https://www.theaustralian.com.au/sport/cricket/spin-decision-between-mitch-swepson-and-matt-kuhnemann-looms-josh-hazlewood-out/news-story/ed7b71ddf2eaa59be8166496fab862b1"
         }
       ],
-      "summary": "Pat Cummins to miss Adelaide Test with Steve Smith to assume Australia captaincy. Australia captain Pat Cummins is out of the second Test against New Zealand because of a shoulder injury.",
+      "summary": "Pat Cummins to miss Adelaide Test with Steve Smith to assume Australia captaincy.",
       "timestamp": "2026-12-16T04:07:00Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Manchester City cruised into the semi-finals of the Carabao Cup as they hammered 10-man Bradford City 5-0. <p>Any hopes of the League One side causing a shock at the Etihad Stadium were dispelled almost immediately on Tuesday night.</p><p>Nico O'Reilly steered in from a corner on three minutes, and after just seven minutes they were down to 10 men. Matt Pennington was dismissed for bringing down Antoine Semenyo when through on goal.</p><widget id=\"8\"></widget><ul><li><strong><a href=\"https://www.skysports.com/football/manchester-city-vs-bradford-city/live/9010647727141019232\">As it happened</a> | <a href=\"https://www.skysports.com/football/manch\">Teams</a> | <a href=\"https://www.skysports.com/football/manchester-city-vs-bradford-city/stats/9010647727141019232\">Stats</a></strong></li><li><strong>Got Sky? <a href=\"https://qrcode.skysports.com/skysports/WatchPremarticles\" target=\"_blank\">Watch Premier League games LIVE on your phone</a>📱</strong></li><li><strong>Not got Sky? <a href=\"https://www.sky.com/tv/sports?dcmp=Ilc_skysports_nc_articlelink%5C%5C\">Get Sky Sports</a> or <a href=\"http://www.nowtv.com/membership/watch-sky-sports?DCMP=ilc_skysports_nc_articlelink%5C%5C\">stream with no contract on NOW</a> 📺</strong></li></ul><p>On 33 minutes, Manchester City added a second. Rico Lewis, making a rare start, found himself in the box before firing in smartly from close range after being teed up by Rayan Cherki - the first of three assists and a goal on his",
-      "id": "international-sports-2",
-      "micro_summary": "Man City 5-0 Bradford: Enzo Maresca's side ease into Carabao Cup semi-finals.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.885,
-      "sources": [
-        {
-          "publisher": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/13624192/man-city-5-0-bradford-enzo-marescas-side-ease-into-carabao-cup-semi-finals"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cr2kly8xeg2vt"
-        },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.co.uk/football/report/_/gameId/401932185"
-        }
-      ],
-      "summary": "Man City 5-0 Bradford: Enzo Maresca's side ease into Carabao Cup semi-finals. Bradford produced one of the most fairytale runs in this competition's history when they reached the 2013 final, but this contest turned into a nightmare early on.",
-      "timestamp": "2026-12-16T04:00:40Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "New Zealand have been dealt a rough hand after a stirring first Test performance New Zealand could be forced into three fast bowling changes for Adelaide with Will O'Rourke ruled out of the series with a hamstring injury. O'Rourke was NZ's best bowler in the drawn Perth Test but succumbed to injury not long after lunch on the final day. Senior bowler Matt Henry will also miss the second NRMA Insurance Test, with captain Tom Latham hinting Kyle Jamieson is touch-and-go after a big workload in three consecutive Tests. Nathan Smith, who bowled the most of any bowler in the first Test with 50.5 overs, will play, while the Kiwis will now weigh up which of Jamieson, Matthew Fisher, Michael Rae, Jacob Duffy or spinner Ajaz Patel will join him. The 25-year-old O'Rourke had just come back from a left hamstring injury suffered in England in June, but Latham said",
+      "extended_summary": "There could be up to 19 Aussies involved in the IPL this season, including an emerging young quick Pace tyro Mahli Beardman is the eye-catching name among the Australian cricketers who will go under the hammer at this year's Indian Premier League mini-auction. While Australia's T20 captain Mitch Marsh has opted for a switch to the shorter Pakistan Super League, with his signing for Hyderabad Kingsmen confirmed on Monday, the IPL remains attractive to many Australians with as many as 19 potentially involved this season. For young players especially, the league offers the opportunity to broaden their experience as well as garnish their bank balance, albeit few will be paid as well as Marsh. The 35-year-old will reportedly become the highest-paid player in PSL history with a three-year deal worth $US2.8 million ($A4.3 million) per year. That is a huge increase on the A$570,000 he would have earned with Lucknow",
       "id": "international-sports-3",
-      "micro_summary": "O'Rourke out for series, Black Caps rocked by injuries.",
+      "micro_summary": "IPL Auction LIVE: Bid record smashed in stunning scenes; nine Aussies up for grabs.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.87,
+      "score": 0.853,
       "sources": [
+        {
+          "publisher": "Fox Sports",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/indian-premier-league-auction-mahli-beardman-spencer-johnson-full-list/11ke1y02d2fvl1o1z2fxbhnszt"
+        },
         {
           "publisher": "cricket.com.au",
-          "url": "https://www.cricket.com.au/news/4624598/new-zealand-will-orourke-matt-henry-out-series-adelaide-test-hamstring-injury-australia"
+          "url": "https://www.cricket.com.au/news/4623752/aussie-speedster-under-the-hammer-at-ipl-auction-mahli-beardman"
         },
         {
-          "publisher": "SEN",
-          "url": "https://www.sen.com.au/news/2026/12/15/pat-cummins-injury-australia-v-new-zealand-second-test-start-time"
-        },
-        {
-          "publisher": "The Canberra Times",
-          "url": "https://www.canberratimes.com.au/story/9410613/new-zealands-fast-bowling-stocks-rocked-by-injury/"
+          "publisher": "The Hindu",
+          "url": "https://www.thehindu.com/sport/cricket/indian-premier-league-2027-mini-auction-live-updates-december-16-2026/article71820743.ece"
         }
       ],
-      "summary": "O'Rourke out for series, Black Caps rocked by injuries. O'Rourke was NZ's best bowler in the drawn Perth Test but succumbed to injury not long after lunch on the final day.",
-      "timestamp": "2026-12-16T03:18:19Z"
+      "summary": "IPL Auction LIVE: Bid record smashed in stunning scenes; nine Aussies up for grabs.",
+      "timestamp": "2026-12-16T08:04:07Z"
     },
     {
       "ai": false,
@@ -361,7 +334,7 @@
       "micro_summary": "Kaizer Chiefs vs TS Galaxy Premier Soccer League Match Preview: How to watch, kick-off, venue, squad news, current form and.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.837,
+      "score": 0.847,
       "sources": [
         {
           "publisher": "Goal.com",
@@ -377,18 +350,18 @@
         }
       ],
       "summary": "Kaizer Chiefs vs TS Galaxy Premier Soccer League Match Preview: How to watch, kick-off, venue, squad news, current form and predictions.",
-      "timestamp": "2026-12-15T22:49:10Z"
+      "timestamp": "2026-12-16T04:37:57Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "The charging document says that Ochoa provided a voluntary statement to federal investigators on 29 June 2026, confirming that he was the masked officer who first fired on Pretti multiple times. He claims that he observed \"a reaching motion\" by Pretti \"in the proximity\" of Gutierrez's chest, which he believes constituted the federal crime of assault on a federal officer. He says he believed that Pretti was \"an active threat or an imminent threat\" and that led him to the point of using lethal force, the document says. He claimed that he was trying to \"contribute to the safe arrest of\" Pretti. However, because Pretti was being \"swarmed by agents\", he couldn't get a clear picture of his hands. When we heard a cry that Pretti had a gun, he also believed \"we need to have a gun in the fight\". He claims that he drew his firearm \"not to",
+      "extended_summary": "A US immigration agent has been charged with murder over the killing of Alex Pretti, a US citizen, whose death in Minneapolis triggered nationwide protests earlier this year. Minnesota state prosecutors have charged Jesus Ochoa, 44, with two counts of second-degree murder, each carrying a maximum sentence of 40 years in prison. Pretti, an intensive care nurse, was fatally shot just weeks after Renee Good, another US citizen, was killed by federal immigration agents in Minneapolis during protests against the Trump administration's immigration crackdown. Minnesota's efforts face significant legal hurdles, with the US justice department saying the case falls under federal jurisdiction. Pretti's family on Tuesday described the path to justice for their son as \"torturous and cruel\" and accused the federal government of shielding the agent who shot him and withholding evidence. \"But the evidence put forward today confirms what our eyes saw in January: the execution of our",
       "id": "international-tragedies-1",
       "micro_summary": "Immigration officer charged with murder in killing of Alex Pretti.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.831,
+      "score": 0.837,
       "sources": [
         {
           "publisher": "The Independent",
@@ -396,231 +369,385 @@
         },
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/live/cm5ynpw6k33yt"
+          "url": "https://www.bbc.com/news/articles/cjx2r3pppwgwo"
         },
         {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
         }
       ],
-      "summary": "Immigration officer charged with murder in killing of Alex Pretti.",
+      "summary": "Immigration officer charged with murder in killing of Alex Pretti. A US immigration agent has been charged with murder over the killing of Alex Pretti, a US citizen, whose death in Minneapolis triggered nationwide protests earlier this year.",
       "timestamp": "2026-12-16T02:41:00Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "Blasts that tore through a Serbian explosives plant on Saturday, killing 14 people and ruining hundreds of homes, will strain regional TNT supplies that were already stretched due to high demand linked to the Ukraine war, companies and officials said. While the cause of the blasts is still unknown, Serbian authorities have not ruled out sabotage and have tightened security at key defence and energy facilities. The disaster has knocked out one of the few European producers of TNT, or trinitrotoluene – a high-explosive chemical compound used mainly in military munitions, including artillery shells, bombs and grenades. \"There are two war hot spots in the world consuming unprecedented amounts of ammunition,\" General Zdravko Ponos, the former commander of Serbia's armed forces, told Reuters, referring to Ukraine and Iran. \"Ultimately, this (incident) also threatens the defence capabilities of Serbia,\" he added. The loss of the plant leaves Poland's state-owned Nitro-Chem and",
+      "extended_summary": "Washington, DC — Outside the United States Capitol, Congressman Jonathan Jackson has read out Islamophobic remarks made by colleagues as he and fellow lawmakers gathered to condemn hate in the wake of a deadly mosque attack in Milwaukee. “One congressman said, ‘If they force us to choose, the choice between dogs and Muslims is not a difficult one.’ No one said a word,” Jackson told reporters on Tuesday, referring to a social media post by Republican House member Randy Fine. “They said, ‘Muslims don’t belong in American society,’ and the other side did not say a word … Another colleague on the other side said, ‘Islam is not a religion. It’s a cult.'” The latter two statements, by outgoing Congressman Andy Ogles and Senator Tommy Tuberville, are among the anti-Muslim comments that elected officials across the US have made in the past few years. The lawmakers, including several members of",
       "id": "international-tragedies-2",
-      "micro_summary": "Serbian explosives factory blast threatens Europe's tight TNT supply.",
+      "micro_summary": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.758,
+      "score": 0.791,
       "sources": [
         {
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm702ly4n49eo"
-        },
-        {
-          "publisher": "The Economist",
-          "url": "https://www.economist.com/europe/2026/12/14/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia"
-        }
-      ],
-      "summary": "Serbian explosives factory blast threatens Europe's tight TNT supply. While the cause of the blasts is still unknown, Serbian authorities have not ruled out sabotage and have tightened security at key defence and energy facilities.",
-      "timestamp": "2026-12-15T09:46:52Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "Piers Morgan rejected claims he ‘stirred up Muslim hatred’ after the gunman named him as his source of inspiration Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Piers Morgan has condemned the “sick” 19-year-old gunman who dedicated a fatal mosque shooting in Milwaukee to him. Kaiden Fitterer named the British broadcaster as inspiration for the attack in Wisconsin on Friday, in which one person was killed and another injured. In a 14-page manifesto rife with neo-Nazi motifs and symbolism and reported on by US media outlets, Fitterer said: “Piers Morgan has been my main source of info and inspiration. In fact, this attack is actually dedicated to him.” Fitterer was livestreaming the attack through a body camera when he killed David Alston, 21, who was on his first day of volunteering as a security guard. He was then shot by",
-      "id": "international-tragedies-4",
-      "micro_summary": "Piers Morgan responds after mosque attacker dedicates fatal shooting to him.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.709,
-      "sources": [
-        {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/uk/home-news/piers-morgan-kaiden-fitterer-b3102794.html"
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks"
         },
         {
           "publisher": "The Guardian",
           "url": "https://www.theguardian.com/media/2026/dec/14/piers-morgan-milwaukee-gunman-who-cited-me-in-mosque-attack-was-sick-delusional-loner"
         },
         {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cjy5xd7173v7o"
         }
       ],
-      "summary": "Piers Morgan responds after mosque attacker dedicates fatal shooting to him. Piers Morgan has condemned the “sick” 19-year-old gunman who dedicated a fatal mosque shooting in Milwaukee to him.",
-      "timestamp": "2026-12-15T07:22:00Z"
+      "summary": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks.",
+      "timestamp": "2026-12-16T03:12:17Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Couple charged with aggravated manslaughter after animal was allowed to roam freely at their unlicensed Florida home business A four-month-old girl has died after being attacked by a pet raccoon at a home nursery in Avon Park, Florida. Adeline Campbell died on Monday after the animal attacked her at the unlicensed nursery in Highlands County, about 85 miles south-east of Tampa. The raccoon was not kept in a cage and was allowed to roam freely throughout the property, Paul Blackman, the Highlands County sheriff, said. Mr Blackman said the infant had been fed and then left alone for an extended period when the attack occurred. “The raccoon, an adult weighing approximately 20lbs, may have been treated like a pet, but there is no world where any rational person would think it is OK to allow a wild animal to have unrestricted access to their children, let alone someone else’s newborn",
+      "id": "international-tragedies-3",
+      "micro_summary": "Nursery’s pet raccoon kills four-month-old baby.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.789,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/us/news/2026/12/15/nurserys-pet-raccoon-kills-four-month-old-baby/"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://edition.cnn.com/2026/12/16/us/raccoon-kills-baby-florida-daycare-hnk"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/bulletin/news/cynthia-robert-roe-raccoon-florida-b3103230.html"
+        }
+      ],
+      "summary": "Nursery’s pet raccoon kills four-month-old baby. A Florida couple is facing manslaughter charges after a 4-month-old girl was killed in a pet raccoon attack at an unlicensed home daycare facility in south-central Florida on Monday, officials said.",
+      "timestamp": "2026-12-15T18:27:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Brazilian Indigenous chief Raoni Metuktire, pictured here with Sting in 1989, has died (Picture: Alain Benainous/Gamma-Rapho via Getty Images) Brazilian Indigenous chief Raoni Metuktire has died from gastrointestinal cancer at an estimated age of 94. He had been receiving palliative care and was hospitalised over the weekend with a series of life-threatening health complaints, including kidney failure and a lung infection. For decades, he campaigned for Indigenous rights in Brazil, gaining global recognition in the 70s and 80s following a tour with music icon Sting. Together, they visited 17 countries, advocating for Amazon rainforest protections and the demarcation of Kayapó territory. Honouring the activist, who was instantly recognisable with his traditional wooden lip plate and feather headdress, the performer &#8211; real name Gordon Matthew &#8211; shared a series of photos, hailing him as an &#8216;extraordinary leader&#8217;. &#8216;Our friend Raoni has passed,&#8217; his Instagram caption read. &#8216;A great leader to his",
+      "id": "international-tragedies-4",
+      "micro_summary": "The 'Guardian of the Amazon' who toured the world with Sting and met the King.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.768,
+      "sources": [
+        {
+          "publisher": "Metro.co.uk",
+          "url": "https://metro.co.uk/2026/12/15/guardian-amazon-toured-world-sting-met-king-29851238/"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/14/raoni-metuktire-obituary"
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
+        }
+      ],
+      "summary": "The 'Guardian of the Amazon' who toured the world with Sting and met the King.",
+      "timestamp": "2026-12-15T15:55:00Z"
     },
     {
       "ai": false,
       "articles": 2,
-      "category": "entertainment",
-      "extended_summary": "Indian actor and social media influencer Amaljith, who was popularly known as Danny, was found dead on a railway track on Tuesday, PTI reports.The police said the body had been found near Kannur.Amaljith was from Punnad in Iritty, in the south Indian state of Kerala. He was best known for his association with the Malayalam social media group 'Team Palli'.His body was found on the railway track near Anayidukku railway gate in the morning, they said.An investigation is on to asertain cause ond circumstances of death. However, initial findings point to death by suicide, reports Manoramaonline.comHis body has been taken to the Kannur district hospital. Amaljith began his influencer career with short reels on Instagram and comic videos that propelled him to fame. His alter ego Danny won many fans as part of Team Palli.However, of late he had been featuring less and less on the social media channel. The",
-      "id": "national-entertainment-1",
-      "micro_summary": "Actor and Influencer Amaljith, 32, Found Dead on Train Tracks Hours After His Final Post.",
+      "category": "business",
+      "extended_summary": "A landmark trade deal between India and the US promises to ease tensions and expand economic ties, with Delhi committing to buy $500bn (£389bn) worth of American goods over the next five years. But with key tariff concessions still to be finalised, questions remain over what each side has gained and how the benefits will be shared. The agreement, signed by US President Donald Trump and Indian Prime Minister Narendra Modi at the G20 summit in Florida, marks a breakthrough in nearly two years of negotiations. But experts say it is unclear what India will gain in return for opening up its market to American goods. The two governments say the first phase of their bilateral trade agreement has reached a \"substantial conclusion\". They aim to more than double annual bilateral trade in goods and services to $500bn by 2030, from roughly $240bn in 2025. For Trump, the headline number",
+      "id": "national-business-1",
+      "micro_summary": "India-US Interim Trade Agreement: A Strategic Opening in a Transactional World.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.54,
+      "score": 0.634,
       "sources": [
         {
-          "publisher": "People.com",
-          "url": "https://people.com/actor-influencer-amaljith-dead-train-tracks-12382562"
+          "publisher": "orfonline.org",
+          "url": "https://www.orfonline.org/research/india-us-interim-trade-agreement-a-strategic-opening-in-a-transactional-world"
         },
         {
-          "publisher": "Gulf News",
-          "url": "https://gulfnews.com/entertainment/indian-actor-influencer-amaljith-found-dead-on-railway-tracks-1.500784255"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmge3ld1vvxdo"
         }
       ],
-      "summary": "Actor and Influencer Amaljith, 32, Found Dead on Train Tracks Hours After His Final Post. Amaljith began his influencer career with short reels on Instagram and comic videos that propelled him to fame.",
-      "timestamp": "2026-12-15T18:04:30Z"
+      "summary": "India-US Interim Trade Agreement: A Strategic Opening in a Transactional World.",
+      "timestamp": "2026-12-16T04:04:37Z"
     },
     {
       "ai": false,
-      "articles": 6,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "The stock market extended its losses on Wednesday, December 16, with benchmark indices witnessing a sharp sell-off in early trade as uncertainty over the India-US trade agreement, concerns over inflation and weakness in IT stocks weighed on investor sentiment.The proposed trade deal has failed to provide the expected boost to equities, with investors remaining cautious amid mixed global cues and selling pressure in heavyweight stocks.The BSE Sensex plunged 742.72 points, or 0.88%, to 83,717.19 at around 9:48 am. The index opened at 84,124.57, compared with its previous close of 84,459.91, and slipped to an intraday low of 83,664.53.The NSE Nifty 50 was trading at 25,725.35, down 175.25 points or 0.68%. The index had opened at 25,791.15 and touched a low of 25,695.65.The decline comes after the market failed to sustain its gains on Tuesday, with the Sensex ending 142 points lower and the Nifty falling 31 points despite optimism around",
+      "id": "national-business-2",
+      "micro_summary": "Pre-Market 16 December 2026: GIFT Nifty Points to Weak Start; India-EU FTA, Crude Oil and Global Cues Remain in Focus.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.594,
+      "sources": [
+        {
+          "publisher": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/pre-market-16-december-2026-gift-nifty-points-to-weak-start-india-eu-fta-crude-oil-and-global-cues-remain-in-focus/"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/business/market/story/stock-market-fall-despite-india-us-trade-deal-uncertainty-sensex-falls-500-points-it-stocks-slide-3062226-2026-12-16"
+        }
+      ],
+      "summary": "Pre-Market 16 December 2026: GIFT Nifty Points to Weak Start; India-EU FTA, Crude Oil and Global Cues Remain in Focus.",
+      "timestamp": "2026-12-16T04:51:38Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "NEW DELHI: India's business activity picked up pace in December as stronger demand brought more orders for factories and services companies. However, businesses struggled to keep up with the rising workload, hiring remained slow and confidence about the coming year weakened. Customers also faced higher prices as companies raised their selling rates.The HSBC flash India Composite Purchasing Managers' Index (PMI), compiled by S&P Global, rose to 58.2 in December from 56.6 in November. This was its highest level in seven months and also beat the median forecast of 56.5 in a Reuters poll. The increase extended the recovery from slower growth in the middle of the year. A reading above 50 indicates that business activity is growing.A rise in new orders was one of the main reasons behind the improvement. Overall new orders grew at their fastest pace in just over a year, while orders from overseas customers increased at",
+      "id": "national-business-3",
+      "micro_summary": "India’s Private Sector Activity Hits Seven-Month High, HSBC Says.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.575,
+      "sources": [
+        {
+          "publisher": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/india-s-private-sector-accelerates-in-december-on-strong-demand"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/indias-business-activity-hits-seven-month-high-in-december-but-companies-remain-cautious/articleshow/136780678.cms"
+        }
+      ],
+      "summary": "India’s Private Sector Activity Hits Seven-Month High, HSBC Says. NEW DELHI: India's business activity picked up pace in December as stronger demand brought more orders for factories and services companies.",
+      "timestamp": "2026-12-16T07:02:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "Vividha Kotak has joined Dentsu India as Business Director – Integrated Planning. Kotak moves from WPP Media, where she spent over five years, most recently as Associate Business Director from October 2023 to December 2026. In the role, she handled end-to-end media strategy and annual planning for Netflix India's Pay 1 campaigns and The Great Indian Kapil Sharma Show. Prior to that, Kotak was Group Head at WPP Media. Earlier, she worked as Group Head at Omnicom Media Group. She began her career at Mindshare and later at Lintas Media Group.",
+      "id": "national-business-4",
+      "micro_summary": "Vividha Kotak joins Dentsu India as Business Director, Integrated Planning.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.568,
+      "sources": [
+        {
+          "publisher": "IMPACT Magazine",
+          "url": "https://www.impactonnet.com/more-from-impact/vividha-kotak-joins-dentsu-india-as-business-director-integrated-planning-18104.html"
+        },
+        {
+          "publisher": "Exchange4Media",
+          "url": "https://www.exchange4media.com/people-movement-news/vividha-kotak-joins-dentsu-india-as-business-director-integrated-planning-161349.html"
+        }
+      ],
+      "summary": "Vividha Kotak joins Dentsu India as Business Director, Integrated Planning. Kotak moves from WPP Media, where she spent over five years, most recently as Associate Business Director from October 2023 to December 2026.",
+      "timestamp": "2026-12-16T05:22:36Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "politics",
+      "extended_summary": "India’s Prime Minister Narendra Modi is set to travel on Wednesday to Brussels, where he will ink a massive free-trade agreement with the European Union that could cover more than two billion people. The agreement, dubbed the “mother of all deals”, will be signed on the first day of his two-day visit and will see both sides significantly reduce duties on each other’s goods and services. The agreement comes as Brussels seeks stronger partnerships away from its biggest traditional trade partner, the United States, as relations continue to deteriorate under US President Donald Trump’s second administration over a host of issues, including trade tariffs. New Delhi is also signing deals with new partners following a period of trade tensions with Washington. The trip marks Modi’s first visit to Brussels in a decade, and comes on the final leg of a four-nation tour that took him to the Czech Republic, Canada",
+      "id": "national-politics-1",
+      "micro_summary": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.723,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal"
+        },
+        {
+          "publisher": "News On AIR",
+          "url": "https://newsonair.gov.in/pm-modi-arrives-in-belgiums-capital-brussels-india-and-eu-set-to-sign-landmark-free-trade-agreement/"
+        },
+        {
+          "publisher": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-eu-deal-set-for-signing-in-brussels-today-what-you-need-to-know-126121600168_1.html"
+        }
+      ],
+      "summary": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+      "timestamp": "2026-12-16T08:34:19Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
       "category": "science",
-      "extended_summary": "Miami India, Australia and Canada on Tuesday (December 15, 2026) agreed on an action plan for closer cooperation in artificial intelligence, semiconductor design and innovation, Prime Minister Narendra Modi said. The Prime Minister chaired the first leaders’ summit of the Australia, Canada, India Technology and Innovation (ACITI) Partnership on the sidelines of the G20 Summit here. PM Modi announces new trilateral technology and innovation partnership with Australia, Canada PM Modi announces new trilateral technology and innovation partnership with Australia, Canada According to a joint statement, the three sides agreed to “strengthen their ambition in cooperation on critical and emerging technologies to complement existing bilateral initiatives” PM Modi announces new trilateral technology and innovation partnership with Australia, Canada storyline 1 “Today, we agreed on a concrete action plan to leverage our complementary strengths in AI, semiconductor design and innovation support,” Mr. Modi said after a meeting with his Australian counterpart Anthony",
+      "extended_summary": "Prime Minister Narendra Modi (centre) with Australian Prime Minister Anthony Albanese (right) and Canadian Prime Minister Mark Carney (left) | Image: X@narendramodi India, Australia and Canada on Tuesday agreed on an action plan for closer cooperation in artificial intelligence, semiconductor design and innovation, Prime Minister Narendra Modi said. The prime minister chaired the first leaders' summit of the Australia, Canada, India Technology and Innovation (ACITI) Partnership on the sidelines of the G20 Summit here. \"Today, we agreed on a concrete action plan to leverage our complementary strengths in AI, semiconductor design and innovation support,\" Modi said after a meeting with his Australian counterpart Anthony Albanese and Canadian Prime Minister Mark Carney. \"Together, we seek to make technology a powerful driver of human progress,\" he said. Launched by the prime ministers of India, Australia and Canada in Johannesburg in November 2025, ACITI provides a platform for advancing trilateral cooperation in critical",
       "id": "national-science-1",
       "micro_summary": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation.",
-      "publishers": 5,
+      "publishers": 4,
       "scope": "national",
-      "score": 0.824,
+      "score": 0.714,
       "sources": [
         {
           "publisher": "News On AIR",
           "url": "https://newsonair.gov.in/india-australia-and-canada-agree-on-action-plan-to-boost-cooperation-in-ai-and-semiconductor-innovation/"
         },
         {
+          "publisher": "tele.net.in",
+          "url": "https://tele.net.in/national-news/india-canada-and-australia-to-deepen-cooperation-in-ai-and-semiconductor-design-12913584"
+        },
+        {
           "publisher": "Business Standard",
           "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-australia-canada-agree-on-action-plan-for-closer-cooperation-on-ai-126121501607_1.html"
         },
         {
-          "publisher": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-australia-canada-agree-on-action-plan-for-ai-chip-design-pm-modi/article71819732.ece"
-        },
-        {
-          "publisher": "The Indian Express",
-          "url": "https://indianexpress.com/article/india/india-canada-australia-to-deepen-cooperation-in-ai-chip-design-11007442/"
-        },
-        {
-          "publisher": "Goa Chronicle",
-          "url": "https://goachronicle.com/india-canada-and-australia-advance-cooperation-on-ai-and-chip-design/"
+          "publisher": "CXO Digitalpulse",
+          "url": "https://www.cxodigitalpulse.com/india-australia-canada-join-hands-on-ai-semiconductors-under-new-tech-partnership/"
         }
       ],
       "summary": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation.",
-      "timestamp": "2026-12-16T04:03:21Z"
+      "timestamp": "2026-12-16T06:25:27Z"
     },
     {
       "ai": false,
-      "articles": 4,
+      "articles": 3,
       "category": "science",
-      "extended_summary": "India hosted the first Leaders’ Summit of the Australia-Canada-India Technology and Innovation Partnership (ACITI) in Miami, on the margins of the G20 Leaders’ Summit. Launched by the Prime Ministers of India, Australia and Canada in Johannesburg in November 2025, ACITI provides a platform for advancing trilateral cooperation in critical and emerging technologies, fostering innovation and strengthening resilient supply chains. At their first Leaders’ Summit under the partnership, the three Prime Ministers reaffirmed their commitment to taking ACITI forward through concrete, outcome-oriented initiatives. Prime Minister Modi noted that the strengths, capabilities and innovation ecosystems of the three countries were complementary in nature and could be leveraged for deepening collaboration in critical and emerging technologies, strengthening resilient supply chains and harnessing technological innovation, including Artificial Intelligence (AI), for the benefit of their societies. Highlighting India’s human-centric approach to AI, he stated that the success of ACITI will lie in empowering and bringing",
+      "extended_summary": "Muse, Meta’s personal AI agent is now available in India. From planning your New Year’s to keeping up with the festivities this wedding season, Muse can help with your goals, suggest ideas and get it all done for you. What Your Muse Can Do Muse works straight away, with no technical experience needed. Unlike other agents, Muse was built to work for billions of people worldwide, so there’s no learning curve. With your oversight, it can handle tasks like sending an email or booking travel, and taking on bigger goals: share one, and it will build a personalised plan, coordinate your time and resources, then advance the work itself – opening a browser, filling out forms, even chasing a refund negotiating on your behalf. Muse can build a tracker, an itinerary, a study guide, a dashboard – describe the tool your life is missing and it will make it. For",
       "id": "national-science-2",
-      "micro_summary": "India, Australia, Canada deepen AI and semiconductor cooperation through ACITI.",
-      "publishers": 4,
+      "micro_summary": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone.",
+      "publishers": 3,
       "scope": "national",
-      "score": 0.717,
+      "score": 0.686,
       "sources": [
         {
-          "publisher": "PM India",
-          "url": "https://www.pmindia.gov.in/en/news_updates/india-hosts-first-aciti-leaders-summit-in-miami/?comment=disable"
+          "publisher": "Facebook",
+          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
         },
         {
-          "publisher": "BusinessLine",
-          "url": "https://www.thehindubusinessline.com/info-tech/india-australia-canada-join-hands-to-deepen-ai-and-semiconductor-cooperation/article71820047.ece"
+          "publisher": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/technology/metas-muse-ai-comes-to-india-via-app-and-whatsapp/article71821121.ece"
         },
         {
-          "publisher": "The New Indian Express",
-          "url": "https://www.newindianexpress.com/india/2026/Dec/15/india-australia-and-canada-join-hands-on-ai-and-semiconductors-modi-proposes-trilateral-innovation-platform"
-        },
-        {
-          "publisher": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/technology/a-new-tech-trio-india-australia-canada-push-into-ai-and-semiconductors-together-12469313"
+          "publisher": "The Federal",
+          "url": "https://thefederal.com/category/business/meta-muse-arrives-india-ai-agent-assistant-everyday-task-266370"
         }
       ],
-      "summary": "India, Australia, Canada deepen AI and semiconductor cooperation through ACITI. India hosted the first Leaders’ Summit of the Australia-Canada-India Technology and Innovation Partnership (ACITI) in Miami, on the margins of the G20 Leaders’ Summit.",
-      "timestamp": "2026-12-15T23:27:41Z"
+      "summary": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone.",
+      "timestamp": "2026-12-16T08:06:45Z"
     },
     {
       "ai": false,
       "articles": 2,
       "category": "sports",
-      "extended_summary": "Hockey&#039;s inclusion in the 2032 Brisbane Olympic Games programme has been placed under review by the International Olympic Committee (IOC), while T20 cricket remains in contention for a place in the sporting roster. The IOC Executive Board has recommended 38 disciplines for inclusion, with hockey among 18 disciplines that will undergo further evaluation to determine the remaining places.The IOC Executive Board, following its meeting, decided that nine incumbent disciplines and nine candidate disciplines would advance to a Combined Comparison stage. The 18 disciplines will be assessed alongside one another, with nine eventually recommended for inclusion in the Brisbane 2032 programme.&quot;The first 38 of 47 IOC-proposed disciplines are being recommended to the IOC Session for inclusion in the Brisbane 2032 Olympic programme,&quot; the IOC said in a statement.&quot;Nine more will be proposed from the Combined Comparison stage, which comprises nine incumbent and nine candidate disciplines.&quot;All disciplines progressing to this stage remain",
-      "id": "national-sports-2",
-      "micro_summary": "Big Setback For India? Cricket, Hockey Miss IOC's First Brisbane 2032 Olympics List.",
+      "extended_summary": "Where to watch India vs. Sri Lanka free live stream, TV channel, start time for 2nd ODI match originally appeared on The Sporting News. Add The Sporting News as a Preferred Source by clicking here. India and Sri Lanka meet once again in the 2nd ODI of a three-match bilateral series as the hosts look to bounce back from defeat last time out. Sri Lanka chased down 345/4 in the opening ODI with 47 balls to spare to ensure victory, despite India pair Virat Kohli and Rohit Sharma both reaching centuries. The visitors saw captain Kusal Mendis reach 123 runs and Pavan Rathnayake 119 with both playing crucial roles in the victory. Here's everything you need to know about India vs. Sri Lanka, including TV channel and streaming options for the opening T20 match. Here's how to watch this ODI match in the United States: Fans in the United States",
+      "id": "national-sports-1",
+      "micro_summary": "India vs Sri Lanka 2nd ODI Live Streaming: When And Where To Watch Live Telecast.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.557,
+      "score": 0.605,
       "sources": [
         {
-          "publisher": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/sports/big-setback-for-india-cricket-hockey-miss-iocs-first-brisbane-2032-olympics-list-12469348"
+          "publisher": "NDTV Sports",
+          "url": "https://sports.ndtv.com/sri-lanka-vs-india-2026/india-vs-sri-lanka-2nd-odi-live-streaming-when-and-where-to-watch-live-telecast-12470388"
         },
         {
-          "publisher": "India Today",
-          "url": "https://www.indiatoday.in/sports/other-sports/story/hockey-olympic-future-in-doubt-brisbane-2032-cricket-inclusion-ioc-3062062-2026-12-15"
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/cricket/articles/where-watch-india-vs-sri-220001598.html"
         }
       ],
-      "summary": "Big Setback For India? Cricket, Hockey Miss IOC's First Brisbane 2032 Olympics List.",
-      "timestamp": "2026-12-15T17:32:32Z"
+      "summary": "India vs Sri Lanka 2nd ODI Live Streaming: When And Where To Watch Live Telecast. Sri Lanka free live stream, TV channel, start time for 2nd ODI match originally appeared on The Sporting News.",
+      "timestamp": "2026-12-16T05:41:24Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "The IPL 2027 mini-auction began in Goa on Wednesday, 16 December, with 10 franchises competing to sign players for the upcoming season. With a combined purse of Rs. 305.3 crore and 68 available slots, the auction will determine how teams strengthen their squads ahead of the new season. One of the major developments before bidding began was England all-rounder Liam Livingstone's announcement that he was retiring from the IPL. His decision frees up Rs. 6 crore for Chennai Super Kings (CSK), who had acquired him from Sunrisers Hyderabad ahead of the auction. The auction is being conducted by Mallika Sagar, who has held the role since 2024. Lucknow Super Giants (LSG) enter the auction with the largest purse of Rs. 50.85 crore, followed by Kolkata Knight Riders (KKR) with Rs. 41.65 crore and Sunrisers Hyderabad (SRH) with Rs. 40.15 crore. According to The Times of India, the available purse for",
+      "id": "national-sports-2",
+      "micro_summary": "IPL 2027 auction players list.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.555,
+      "sources": [
+        {
+          "publisher": "Olympics",
+          "url": "https://www.olympics.com/en/news/indian-premier-league-ipl-2027-auction-player-list"
+        },
+        {
+          "publisher": "Brut",
+          "url": "https://www.brut.media/in/articles/sports/cricket/ipl-2027-auction-live-updates-player-prices"
+        }
+      ],
+      "summary": "IPL 2027 auction players list. The IPL 2027 mini-auction began in Goa on Wednesday, 16 December, with 10 franchises competing to sign players for the upcoming season.",
+      "timestamp": "2026-12-16T06:23:52Z"
+    },
+    {
+      "ai": false,
+      "articles": 7,
+      "category": "tragedies",
+      "extended_summary": "NEW DELHI -- The death toll climbed to 18 following a coal mine explosion in eastern India as rescuers located 10 more bodies while dozens remained trapped underground, the mining company said Wednesday. The explosion ripped through a mine near Asansol city in West Bengal state on Sunday, trapping more than 50 people and killing one worker. Preliminary reports suggested a buildup of methane gas during coal extraction may have triggered the blast. Rescue teams recovered seven bodies by Tuesday night, police said. Rescuers located 10 bodies inside the mine Wednesday, raising the death toll to 18, according to a social media post by state-run Eastern Coalfields Limited, which owns the mine. The company said efforts were underway to bring the bodies to the surface. Police arrested two executives of the private company, Innovative Mining Project Pvt Limited, which operates the mine known as Chinakuri No. 3. Authorities were ordered",
+      "id": "national-tragedies-1",
+      "micro_summary": "India coal mine blast death toll rises to 18.",
+      "publishers": 7,
+      "scope": "national",
+      "score": 0.848,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "url": "https://aa.com.tr/en/asia-pacific/death-toll-in-india-coal-mine-blast-rises-to-18/4160787"
+        },
+        {
+          "publisher": "TRT World",
+          "url": "https://www.trtworld.com/article/5fc067fbf77f"
+        },
+        {
+          "publisher": "Informat.ro",
+          "url": "https://informat.ro/en/international/india-18-dead-after-explosion-at-chinakuri-mine-152482"
+        },
+        {
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431"
+        },
+        {
+          "publisher": "Gulf News",
+          "url": "https://gulfnews.com/world/asia/india/india-coal-mine-blast-toll-rises-to-18-dozens-missing-authorities-1.500785503"
+        }
+      ],
+      "summary": "India coal mine blast death toll rises to 18. The death toll from a coal mine explosion in India’s eastern state of West Bengal has risen to 18, according to an official statement.",
+      "timestamp": "2026-12-16T07:16:47Z"
     },
     {
       "ai": false,
       "articles": 3,
       "category": "tragedies",
-      "extended_summary": "Rescue teams are racing ⁠⁠⁠⁠⁠⁠⁠⁠to reach at least 50 miners trapped in a coal mine in eastern India, 36 hours after the workers were cut off by an explosion late on Sunday that killed at least one person, authorities said. The teams have established ventilation ⁠⁠⁠⁠⁠⁠⁠⁠down to the mine’s 27th level out of 32, state-run Eastern Coalfields Ltd (ECL) said on Tuesday. Five workers have been pulled out of the Chinakuri mine so far, two of whom have died, a state minister said. The incident has renewed scrutiny of mine safety at a time when the industry is increasing capacity. Mining deaths have almost doubled in India since 2022, prompting one union to call for an end to privately ⁠⁠⁠⁠⁠⁠⁠⁠operated mines. Rescue teams have been unable to establish contact with the miners, so the situation inside is unknown, officials told the Reuters news agency on condition of anonymity. A preliminary",
+      "extended_summary": "NEW DELHI (AP) — A powerful explosion at an underground coal mine in India’s eastern state of West Bengal killed two people and left at least 53 workers trapped, officials said Monday. The explosion ripped through the mine in the state’s Kulti area near Asansol city on Sunday evening while at least 58 workers were underground. Preliminary reports suggested a buildup of methane gas during coal extraction may have triggered the blast, the Press Trust of India reported. Satish Jha, head of state-owned Eastern Coalfields Ltd., said five workers were pulled from the mine but two later died, the news agency reported. Rescue teams including police, firefighters and emergency personnel were trying to reach the trapped miners. District official S. Ponnambalam said dangerously high levels of carbon monoxide and flammable gases forced rescuers to proceed cautiously as fresh air was pumped into the mine. India’s Mines Minister G. Kishan Reddy",
       "id": "national-tragedies-2",
-      "micro_summary": "At least 50 miners trapped in an Indian coal mine 36 hours after blast.",
+      "micro_summary": "India Coal Mine Explosion Kills Two People and Leaves at Least 53 Workers Trapped.",
       "publishers": 3,
       "scope": "national",
-      "score": 0.6,
+      "score": 0.545,
       "sources": [
         {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+          "publisher": "Fire Engineering",
+          "url": "https://www.fireengineering.com/technical-rescue/confined-space-rescue/india-coal-mine-explosion-kills-two-people-and-leaves-at-least-53-workers-trapped/"
         },
         {
           "publisher": "Reuters",
           "url": "https://www.reuters.com/world/india/least-50-remain-trapped-indian-coal-mine-after-sunday-explosion-2026-12-15/"
         },
         {
-          "publisher": "Arab News PK",
-          "url": "https://www.arabnews.pk/world/india-coal-mine-explosion-kills-2-people-and-leaves-at-least-53-workers-trapped-3010011"
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
         }
       ],
-      "summary": "At least 50 miners trapped in an Indian coal mine 36 hours after blast. Five workers have been pulled out of the Chinakuri mine so far, two of whom have died, a state minister said.",
+      "summary": "India Coal Mine Explosion Kills Two People and Leaves at Least 53 Workers Trapped.",
       "timestamp": "2026-12-15T19:05:28Z"
-    },
-    {
-      "ai": false,
-      "articles": 3,
-      "category": "tragedies",
-      "extended_summary": "A preliminary probe suggests the explosion was due to a methane gas buildup during coal extraction. A 1958 explosion at the same mine left at least 175 people killed. Rescuers in India raced against time on Monday as they attempted to reach over 40 workers feared trapped after a coal mine explosion that killed at least two people. The blast occurred at the Chinakuri coal mine in India's West Bengal state on Sunday. The mine is situated near the industrial city of Asansol, some 230 kilometers (140 miles) from state capital Kolkata. It is owned by the state-run Eastern Coalfields Limited (ECL) but operated by a private company. According to a preliminary investigation, the explosion may have been due to a buildup of methane gas during coal extraction, ECL director Satish Jha said. Jha said five workers were extracted from the mine, but two later died. At least 58 workers",
-      "id": "national-tragedies-3",
-      "micro_summary": "Rescuers in India race to reach dozens trapped underground after mine blast.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.539,
-      "sources": [
-        {
-          "publisher": "NPR",
-          "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast"
-        },
-        {
-          "publisher": "DW.com",
-          "url": "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375"
-        }
-      ],
-      "summary": "Rescuers in India race to reach dozens trapped underground after mine blast.",
-      "timestamp": "2026-12-15T13:58:16Z"
     }
   ]
 }
