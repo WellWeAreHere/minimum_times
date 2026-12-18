@@ -5,525 +5,714 @@
       "ai": false,
       "articles": 5,
       "category": "business",
-      "extended_summary": "Five countries have become the first to receive money to mitigate loss and damage related to climate change. The Fund for Responding to Loss and Damage (FRLD), a body established by the UN climate convention, approved requests totalling nearly $84m (£66m) from Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu on Thursday. Their proposals were selected from among the 119 nations that submitted to the scheme, which aims to offer redress for the destructive effects of climate change, which have disproportionately affected the global south. The fund, established in 2022, has faced criticism from poorer countries and climate campaigners of being slow to approve grants and of not having enough money to give out. Loss and damage refers to situations in which communities can no longer adapt to or prepare for destructive climatic impacts because the damage has already been done. Such damage can be caused by extreme weather events like",
-      "id": "international-business-1",
-      "micro_summary": "Five countries first to receive cash from UN loss and damage climate fund.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.802,
-      "sources": [
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/c699eeg377vgo"
-        },
-        {
-          "publisher": "The Loss and Damage Collaboration",
-          "url": "https://www.lossanddamagecollaboration.org/conferences-and-meetings/tenth-meeting-of-the-board-of-the-fund-for-responding-to-loss-and-damage-frld-b10"
-        },
-        {
-          "publisher": "Diari ARA",
-          "url": "https://en.ara.cat/international/five-countries-receive-the-first-funds-to-compensate-for-damages-from-climate-change_25_5946857.html"
-        }
-      ],
-      "summary": "Five countries first to receive cash from UN loss and damage climate fund. Five countries have become the first to receive money to mitigate loss and damage related to climate change.",
-      "timestamp": "2026-12-17T16:38:34Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "business",
       "extended_summary": "⁠Iran has hit at least eight ⁠⁠oil tankers over a 24-hour period in a record number of single-day strikes since the start of the US-Israel war on Iran nearly a year ago. Iran has increasingly targeted vessels carrying oil produced by Gulf countries through the Omani side of the Strait of Hormuz in response to the continued US blockade on Iranian oil, the news agency Reuters reported on Thursday, citing maritime security sources. An analysis of the attack incidents showed that six of the eight tankers were carrying crude oil, the agency said. Al Jazeera documented nine incidents ranging from sunken to damaged ships stretching across the Gulf region. Maritime security sources told Reuters that at least eight of the tankers were hit by Iran, which did not immediately respond to a request for comment. Two oil tankers were hit by drone strikes near Iraq’s Basra Port, situated on the",
-      "id": "international-business-2",
-      "micro_summary": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours.",
-      "publishers": 5,
+      "id": "international-business-1",
+      "micro_summary": "Iran attacks most tankers in single day since start of war.",
+      "publishers": 4,
       "scope": "international",
-      "score": 0.758,
+      "score": 0.656,
       "sources": [
-        {
-          "publisher": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/"
-        },
         {
           "publisher": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
         },
         {
-          "publisher": "WSJ",
-          "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b"
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
         }
       ],
-      "summary": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours.",
-      "timestamp": "2026-12-17T17:30:48Z"
+      "summary": "Iran attacks most tankers in single day since start of war.",
+      "timestamp": "2026-12-17T19:48:29Z"
     },
     {
       "ai": false,
       "articles": 5,
-      "category": "politics",
-      "extended_summary": "Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it. Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it. Commerce Secretary Howard Lutnick confronted a skeptical — and often openly contemptuous — bipartisan panel of senators with “LFG” energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the “kiddie table” in President Donald Trump’s cabinet. Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang, who admitted to an affair with Alice Huang (no relation), a woman suspected of ties to chip smuggling and Chinese",
-      "id": "international-politics-1",
-      "micro_summary": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing.",
+      "category": "business",
+      "extended_summary": "Barley prices in the Black Sea region remain broadly steady as the European Union and Ukraine extend their liberalised road freight agreement until March 2029, easing logistics uncertainty for overland grain flows. With seaborne exports still constrained and EU barley production lower year on year, the decision underpins Ukraine’s ability to move barley into nearby EU markets via Poland and Romania rather than triggering an immediate price spike. The extension secures a key regulatory pillar of the EU–Ukraine “Solidarity Lanes”, where road, rail and Danube routes have partly replaced disrupted Black Sea shipping since 2022. For barley, this means more predictable trucking capacity, lower paperwork and better alignment of Ukrainian rules with EU standards, all of which support continued exports despite weak global demand. Near term, stable Black Sea FOB values and soft domestic demand in Ukraine suggest a sideways to mildly softer price tone, but improved access to EU",
+      "id": "international-business-2",
+      "micro_summary": "Zelenskyy signs defense pact with EU.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.862,
+      "score": 0.61,
       "sources": [
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/c5dj11rl8jz9o"
-        },
-        {
-          "publisher": "The Verge",
-          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
-        },
-        {
-          "publisher": "Financial Times",
-          "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1"
-        }
-      ],
-      "summary": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing.",
-      "timestamp": "2026-12-17T19:29:17Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU). In handing down its biggest fine to date under its laws regulating tech companies, European Commission said the Chinese-owned company had failed to address risks relating to the harm of users. Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\". The social media platform said it strongly disagreed with the decision and would be appealing. A TikTok spokesperson told the BBC that the Commission \"chose to disregard\" proposals it had put forward, adding the decision was not based on \"objective evidence\". In a post on its website, it called it \"a political decision to walk away without meaningful engagement on our proposals, despite publicly stating they would carefully review them only last",
-      "id": "international-politics-2",
-      "micro_summary": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.845,
-      "sources": [
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqe8770kw60go"
-        },
-        {
-          "publisher": "Financial Times",
-          "url": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1"
-        }
-      ],
-      "summary": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app. TikTok has been fined €1.91bn (£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU).",
-      "timestamp": "2026-12-17T19:03:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "Three days after the traffic stop, the small-town police chief publicly apologized to the elderly woman and her family Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. The FBI is investigating a small-town Oklahoma police officer who pepper-sprayed and repeatedly Tasered a 70-year-old woman during a viral traffic stop. The FBI's Oklahoma City field office is probing the “potential of a federal criminal violation” stemming from the December 6 encounter in Howe, agency spokesperson Kayla Blackwell confirmed in an email to the Associated Press. She declined to provide further details. The investigation follows the release of body camera footage showing the arrest of Linda Mattox, which quickly went viral over the officer's controversial use of force. The town of around 700 residents, about 200 miles east of Oklahoma City, is now without a police force after Howe Police Officer Logan",
-      "id": "international-politics-4",
-      "micro_summary": "FBI launches investigation into cop who used Taser on 70-year-old woman prompting entire department to quit.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.819,
-      "sources": [
-        {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/fbi-investigation-cop-oklahoma-elderly-woman-tasered-b3104596.html"
-        },
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe"
-        },
-        {
-          "publisher": "ITVX",
-          "url": "https://www.itv.com/news/2026-12-15/entire-towns-police-force-resign-after-woman-70-tasered-by-officer"
-        }
-      ],
-      "summary": "FBI launches investigation into cop who used Taser on 70-year-old woman prompting entire department to quit.",
-      "timestamp": "2026-12-17T14:31:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "science",
-      "extended_summary": "The Morozov Plant in Russia's Leningrad Oblast has suspended operations for four months following a strike by Ukraine's defence forces on 1 December. As a result, Russia will be unable to fulfil its state defence procurement order for 250 Iskander ballistic missiles and all Yars missiles. Source: General Staff of the Armed Forces of Ukraine on Telegram Quote: \"The strike on the Morozov Plant in Russia's Leningrad Oblast on 1 December damaged production buildings and technical equipment at the production site. According to available information, the plant has completely halted operations for four months. The state defence procurement order for 250 Iskander ballistic missiles, as well as all Yars missiles, has been disrupted. The Russian aggressor plans to relocate production to other facilities – equipment is already being moved out.\" Details: The Morozov Plant is one of the key facilities in Russia's military-industrial complex and is part of the Rostec",
-      "id": "international-science-1",
-      "micro_summary": "Ukrainian strike on Morozov Plant in Russia disrupts production of 250 Iskander and Yars missiles.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.676,
-      "sources": [
-        {
-          "publisher": "Українська правда",
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068235/"
+          "publisher": "POLITICO.eu",
+          "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-signs-defense-pact-eu/"
         },
         {
           "publisher": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/"
+          "url": "https://kyivindependent.com/ukraine-eu-trucking-agreement-renewed-for-two-years-as-black-sea-remains-blocked/"
         },
         {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/bulletin/news/perm-gunpower-factory-strike-russia-russia-b3104032.html"
+          "publisher": "CMB News",
+          "url": "https://commodity-board.com/barley-prices-steady-in-black-sea-as-eu-ukraine-road-deal-extended"
         }
       ],
-      "summary": "Ukrainian strike on Morozov Plant in Russia disrupts production of 250 Iskander and Yars missiles.",
-      "timestamp": "2026-12-17T15:41:00Z"
+      "summary": "Zelenskyy signs defense pact with EU. Barley prices in the Black Sea region remain broadly steady as the European Union and Ukraine extend their liberalised road freight agreement until March 2029, easing logistics uncertainty for overland grain flows.",
+      "timestamp": "2026-12-17T10:01:00Z"
     },
     {
       "ai": false,
       "articles": 5,
-      "category": "science",
-      "extended_summary": "In early 2027, Ukraine will be able to gain access to the European Govsatcom secure satellite communications system. European Commissioner for Defense and Space Andrius Kubilius announced this during a meeting with journalists in Brussels, according to European Pravda. Kubilius explained that Govsatcom integrates the existing secure satellite systems of EU countries. It has fewer capabilities than the future IRIS², but it is already operational and will give Ukraine access to secure European communications. The European Union plans to launch the full-fledged IRIS² satellite system by 2029, which is set to become the European alternative to Starlink. It will consist of approximately 280 satellites and provide secure communications for government and private users. SpaceX’s Starlink has become a vital communication tool for the Ukrainian military; however, dependence on a private American operator poses risks because service terms could change and unpredictable restrictions could be imposed. In particular, in October 2026,",
-      "id": "international-science-2",
-      "micro_summary": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says.",
+      "category": "entertainment",
+      "extended_summary": "",
+      "id": "international-entertainment-1",
+      "micro_summary": "",
       "publishers": 5,
       "scope": "international",
-      "score": 0.649,
+      "score": 0.766,
       "sources": [
         {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/eus-starlink-rival-offer-alternative-starshield-eutelsat-ceo-says-2026-12-16/"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza"
         },
         {
-          "publisher": "UNITED24 Media",
-          "url": "https://united24media.com/world/europe-is-building-its-own-starlink-alternative-and-ukraine-will-access-its-precursor-in-early-2027-25327"
+          "publisher": "South African Jewish Report",
+          "url": "https://www.sajr.co.za/israeli-documentary-naza-which-accuses-idf-of-targeting-civilians-shortlisted-for-oscar/"
         },
         {
-          "publisher": "Мілітарний",
-          "url": "https://militarnyi.com/en/news/europe-ukraine-access-govsatcom-secure-satellite-system/"
+          "publisher": "International Viewpoint",
+          "url": "https://internationalviewpoint.org/Naza-allows-us-to-concretely-understand-the-banality-of-evil-by-Hannah-Arendt"
         }
       ],
-      "summary": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says. In early 2027, Ukraine will be able to gain access to the European Govsatcom secure satellite communications system.",
-      "timestamp": "2026-12-16T09:41:15Z"
+      "summary": "",
+      "timestamp": "2026-12-18T13:46:00Z"
     },
     {
       "ai": false,
       "articles": 5,
-      "category": "science",
-      "extended_summary": "Nature Communications volume 17, Article number: 12334 (2026) Cite this article Limiting global warming to 1.5 °C is becoming increasingly challenging as the remaining carbon budget shrinks and emissions reductions lag behind international goals. Here we show that even a rapid decline in fossil fuel emissions, combined with engineered carbon dioxide removal, reaching net-zero carbon dioxide by 2050, is likely insufficient to avoid substantial and prolonged temperature overshoot unless mitigation from agriculture, forestry and other land uses is accelerated beyond levels represented in most 1.5 °C-aligned climate scenarios. We show that rapidly transforming land stewardship to achieve net-zero greenhouse gas emissions by 2035 and net removals of 6 gigatons of carbon dioxide equivalent per year by 2050 is consistent with recent, published estimates of cost-effective mitigation potential. Combined with fossil fuel phase-out and engineered carbon dioxide removal, this Carbon Law for Nature pathway could re-open the window to 1.5 °C, reducing overshoot magnitude",
-      "id": "international-science-3",
-      "micro_summary": "Accelerated nature-based mitigation could re-open the window to 1.5 °C with reduced overshoot.",
+      "category": "entertainment",
+      "extended_summary": "In harrowing testimony made public for the first time Thursday, Rihanna gave her most detailed account yet of the heart-pounding moments after a barrage of gunfire erupted at her Los Angeles home on March 8 while she was inside an Airstream trailer with her partner, A$AP Rocky, and their three young children were just steps away in the main house. “I was definitely terrified,” the superstar singer said in the grand jury transcript unsealed Thursday and first obtained by Rolling Stone. The music and beauty mogul, born Robyn Rihanna Fenty, told the grand jury last June that a series of loud bangs violently shook the trailer, and when she looked outside to see what was happening, she saw “two bullet holes” that had pierced the Airstream’s windshield directly in front of where she had just been sitting. One of the bullet holes was “level” with where her head had been,",
+      "id": "international-entertainment-2",
+      "micro_summary": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.631,
+      "score": 0.623,
       "sources": [
         {
-          "publisher": "Nature",
-          "url": "https://www.nature.com/articles/s41467-026-79964-x"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt"
         },
         {
-          "publisher": "Phys.org",
-          "url": "https://phys.org/news/2026-12-nature-shorten-15c-climate-overshoot.html"
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/arts/music/rihanna-shooting-chatgpt-suspect.html"
         },
         {
-          "publisher": "Conservation International",
-          "url": "https://www.conservation.org/news/study-nature-is-key-to-limiting-dangerous-new-era-of-warming"
+          "publisher": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/rihanna-testimony-shooting-grand-jury-1235678612/"
         }
       ],
-      "summary": "Accelerated nature-based mitigation could re-open the window to 1.5 °C with reduced overshoot.",
-      "timestamp": "2026-12-16T16:56:28Z"
+      "summary": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show.",
+      "timestamp": "2026-12-18T02:19:00Z"
     },
     {
       "ai": false,
       "articles": 5,
-      "category": "science",
-      "extended_summary": "A view of the Moscow Kremlin. Kirill Zykov / Moskva News Agency Russia on Thursday accused European countries of waging a “hybrid war” against Moscow “for a long time” after media reports of cyber sabotage efforts by northern European intelligence agencies allegedly targeting Russian infrastructure. The Telegraph reported on Wednesday that “a group of Northern European states had formed a cyber warfare unit to carry out attacks against Russia.” “The clandestine alliance was established to disrupt Moscow's war machine in support of Ukraine,” the paper said. Asked about the reports, Kremlin spokesman Dmitry Peskov told reporters, including AFP: “We are aware of it, and we are resisting this war.” “This hybrid war against our country has been going on for a long time,” Peskov said. After the Kremlin ordered its troops into Ukraine in 2022, tensions have mounted between Russia and Kyiv's European allies — who frequently accuse Moscow of",
-      "id": "international-science-4",
-      "micro_summary": "Operation Legoland: Europe’s secret cyber war on Putin.",
+      "category": "politics",
+      "extended_summary": "Mangione shot the UnitedHealthcare CEO Brian Thompson in Midtown Manhattan on the morning of 4 December 2024. Wearing a hoodie and a mask, Mangione arrived outside a Hilton Hotel around 06:39 EST (11:39 GMT). About five minutes later, Thompson arrived and Mangione shot the healthcare insurance boss in the back and leg using a silencer. Following the shooting, Mangione fled on foot, then by bike and taxi to a bus station near the George Washington Bridge. From there, he exited the city. He was arrested six days later in a Pennsylvania McDonald's when a person recognised his face from photos shared by police. After Mangione's eventual arrest, investigators alleged he had arrived in New York City on 24 November 2024, staying in a hostel using a fake ID for 10 days before Thompson's death. After initially pleading not guilty, Mangione admitted planning the attack ahead of time, crossing state lines",
+      "id": "international-politics-1",
+      "micro_summary": "Luigi Mangione sentencing: Follow live updates.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.611,
+      "score": 0.881,
       "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/live/crq5v18xj1qpt"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates"
+        },
         {
           "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/world-news/2026/12/16/operation-legoland-secret-spy-force-russia/"
-        },
-        {
-          "publisher": "DutchNews.nl",
-          "url": "https://www.dutchnews.nl/2026/12/yesilgoz-dismisses-russian-warmongering-claims/"
-        },
-        {
-          "publisher": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/17/kremlin-accuses-europe-of-long-time-hybrid-war-against-russia-a812555"
+          "url": "https://www.telegraph.co.uk/us/news/2026/12/18/luigi-mangione-robin-hood-moment/"
         }
       ],
-      "summary": "Operation Legoland: Europe’s secret cyber war on Putin. Last month, the head of Britain’s cyber forces publicly acknowledged for the first time that it had carried out offensive operations against Russia.",
-      "timestamp": "2026-12-16T19:38:00Z"
+      "summary": "Luigi Mangione sentencing: Follow live updates. Mangione shot the UnitedHealthcare CEO Brian Thompson in Midtown Manhattan on the morning of 4 December 2024.",
+      "timestamp": "2026-12-18T15:43:24Z"
     },
     {
       "ai": false,
       "articles": 5,
-      "category": "sports",
-      "extended_summary": "Mitchell Starc falls to the ground with cramp late on day one in Adelaide. (Getty Images: Darrian Traynor) Australia expects Mitchell Starc to take his place in the bowling line-up on day two of the second Test. Starc collapsed to the ground with cramp late on the opening day. New Zealand will resume its first innings on 4–240. Australia will again pin its hopes on Mitchell Starc to crack New Zealand, despite the veteran quick collapsing to the turf on day one in Adelaide. New Zealand will resume at 4–240 this morning, with both teams describing the first hour as decisive. The Australians, with the second new ball only six overs old, will turn to pace spearhead Starc. The left-armer snared two wickets in seven balls after tea on the opening day to drag the hosts back into the contest at Adelaide Oval. Starc finished with 2–46 from 18 overs",
-      "id": "international-sports-1",
-      "micro_summary": "Aussies back 'freak of nature' Starc against NZ despite injury scare.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.866,
-      "sources": [
-        {
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876"
-        },
-        {
-          "publisher": "Fox Sports",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-australia-vs-new-zealand-second-test-day-1-talking-points-mitchell-starc-games-streak-alex-carey-up-to-stumps/15mmscxvqnwi319pee0ve8beay"
-        },
-        {
-          "publisher": "The Australian",
-          "url": "https://www.theaustralian.com.au/sport/cricket/australia-v-new-zealand-second-test-live-scores-news-aussie-spin-decision-to-shape-second-test/live-coverage/21c52c44ec55848cf37ab5428876058c"
-        }
-      ],
-      "summary": "Aussies back 'freak of nature' Starc against NZ despite injury scare. Starc collapsed to the ground with cramp late on the opening day.",
-      "timestamp": "2026-12-17T19:38:45Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Buccaneers running back Bucky Irving sent another hint that he plans to move on from his football career on Thursday. Irving has made numerous social media posts to that effect in recent days and Thursday’s addition came via Instagram Live. During his stream, Irving said it would be his last time posting and seemed to reference suggestions that he’s dealing with mental health issues while again suggesting he won’t be back on the field. “Y’all gonna say CTE. Y’all gonna say all that s—t,” Irving said. “I know who I am and I’m not a football player no more.” The Buccaneers excused Irving from practice on Wednesday for personal reasons and said they “will continue to work through this and provide him support.”",
-      "id": "international-sports-2",
-      "micro_summary": "Bucky Irving says he’s “not a football player anymore” on social media.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.853,
-      "sources": [
-        {
-          "publisher": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-says-hes-not-a-football-player-anymore-on-social-media"
-        },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving"
-        },
-        {
-          "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/article/as-bucs-rb-bucky-irving-says-hes-not-a-football-player-no-more-how-can-nfl-support-him-and-players-on-similar-journeys-183636625.html"
-        }
-      ],
-      "summary": "Bucky Irving says he’s “not a football player anymore” on social media. Buccaneers running back Bucky Irving sent another hint that he plans to move on from his football career on Thursday.",
-      "timestamp": "2026-12-17T17:44:34Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Another week of the 2026 NFL season is underway, with a loaded Week 15 kicking off on Thursday, December 17. This week, we will get games on Thursday, Saturday, Sunday, and Monday, giving us an extra day of action with a high-profile game. Kicking off the week is a Thursday Night Football clash between the Los Angeles Chargers and the visiting San Francisco 49ers at SoFi Stadium, while Saturday night's primetime showdown puts two of the best teams in the league up against each other with the Buffalo Bills playing host to the Chicago Bears at Highmark Stadium in a potential Super Bowl matchup. Other primetime games include the Minnesota Vikings hosting the NFC North rival Detroit Lions on Sunday Night Football, while the New England Patriots travel to Arrowhead Stadium to face the Kansas City Chiefs in the Week 15 finale. Of course, a big part of enjoying your",
-      "id": "international-sports-3",
-      "micro_summary": "NFL Week 15 picks: Upset and score predictions, matchup breakdowns for every game.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.852,
-      "sources": [
-        {
-          "publisher": "NFL.com",
-          "url": "https://www.nfl.com/news/nfl-picks-week-15-2026-nfl-season"
-        },
-        {
-          "publisher": "CNN",
-          "url": "https://www.cnn.com/2026/12/17/sport/nfl-week-15-what-to-watch"
-        },
-        {
-          "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-announcer-schedule-pairings-week-211005297.html"
-        }
-      ],
-      "summary": "NFL Week 15 picks: Upset and score predictions, matchup breakdowns for every game. Check out their Week 15 NFL picks below.",
-      "timestamp": "2026-12-17T19:01:24Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "Lakhimpur Kheri (UP), Dec 16 (PTI) A juvenile female leopard, suspected of killing a six-year-old boy, was captured Wednesday from a sugarcane field near a village on the fringes of the Dudhwa tiger reserve here, forest officials said. Cages were installed in the fields near Tapar Farm under North Nighasan forest range of the Dudhwa buffer zone after the six-year-old died in a leopard attack in October. North Nighasan Range Officer Bhupendra Singh told PTI that the boy, Manjot Singh, a resident of Tapar Farm in Naurangabad village under Singahi police station limits, was killed by a leopard on October 14. Following the incident, the forest department launched a search operation and began monitoring the movement of the leopard. Cages were also installed to capture the animal, Singh said. During surveillance, frequent movement of this particular leopard in the area made forest officials suspect that it was responsible for the",
-      "id": "international-tragedies-1",
-      "micro_summary": "Horror as leopard mauls boy, 6 to death as child's 'half-eaten' body retrieved.",
+      "category": "politics",
+      "extended_summary": "Ukraine has attacked a key bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said. Sergei Aksyonov said train services had been halted after the overnight strikes on the Crimean Bridge, though Russia's transport ministry said these had now resumed. It said the bridge had been attacked by \"enemy drones\". Russia's Deputy Prime Minister Marat Khusnullin said \"no critical damage was caused\". No injuries have been reported. It comes a month after Ukraine destroyed a road section and one of the two arches of the 19km-long (12 miles) structure opened by President Vladimir Putin to great fanfare in 2018 - four years after Russia's annexation of the peninsula. \"We conducted an inspection; yes, there are risks, but we think that the bridge will function,\" Khusnullin told Russia's state-run media. Putin's spokesman Dmitry Peskov earlier said repair works after the latest attack would be completed as soon",
+      "id": "international-politics-2",
+      "micro_summary": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia.",
       "publishers": 5,
       "scope": "international",
       "score": 0.846,
       "sources": [
         {
-          "publisher": "Daily Express",
-          "url": "https://www.express.co.uk/news/world/2275159/horror-leopard-mauls-boy-6"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
         },
         {
-          "publisher": "ThePrint",
-          "url": "https://theprint.in/india/leopard-suspected-of-killing-6-year-old-in-ups-lakhimpur-kheri-captured/3128493/"
-        },
-        {
-          "publisher": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/cities/others/leopard-suspected-in-boy-s-death-trapped-in-kheri-101797450708780.html"
-        }
-      ],
-      "summary": "Horror as leopard mauls boy, 6 to death as child's 'half-eaten' body retrieved.",
-      "timestamp": "2026-12-17T17:38:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "tragedies",
-      "extended_summary": "⁠The death toll from a ⁠⁠coal mine blast in eastern India has ⁠⁠risen to 33, with dozens of workers still trapped underground. Rescuers have located 15 more bodies, adding to the 17 recovered late on Tuesday and Wednesday, officials at the scene said on Thursday. Carbon monoxide levels in several sections of ⁠⁠the mine have risen past 40 times the permissible limit, experts said, with rescuers and officials privately telling the Reuters news agency that the chances of finding any survivors were low. Rescuers continue to face the threat of toxic gas and debris, with efforts to control the gas about 60 percent complete, the police commissioner of the Asansol-Durgapur region, where the Chinakuri No 3 ⁠⁠mine is located, told Reuters. After Sunday’s explosion in the mine, about 60 people were ‌‌estimated to be missing, Suvendu Adhikari, chief minister of the eastern state of West Bengal, said at a news",
-      "id": "international-tragedies-2",
-      "micro_summary": "Death toll rises to 33 in India coal mine explosion.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.767,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cvglrr7804rro"
         },
         {
           "publisher": "Reuters",
-          "url": "https://www.reuters.com/world/india/india-coal-mine-rescue-hampered-by-toxic-gas-18-dead-dozens-still-missing-2026-12-17/"
-        },
-        {
-          "publisher": "Euronews.com",
-          "url": "https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers"
+          "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
         }
       ],
-      "summary": "Death toll rises to 33 in India coal mine explosion. ⁠The death toll from a ⁠⁠coal mine blast in eastern India has ⁠⁠risen to 33, with dozens of workers still trapped underground.",
-      "timestamp": "2026-12-17T07:37:48Z"
+      "summary": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia. Ukraine has attacked a key bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said.",
+      "timestamp": "2026-12-18T10:34:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "A new directive from Defense Secretary Pete Hegseth ordering officials to recite \"so help me God\" while administering an oath is the latest in a series of moves to give Christianity a more-prominent role in the U.S. military. Hegseth has hosted recurring prayer services at the Pentagon. He has also used biblical imagery in speeches, such as his State of the Force address in September, when he said, \"Our department is, you might say, putting on the full armor of God.\" In March, Hegseth signed a directive stipulating that U.S. military chaplains would no longer wear officer rank insignia on their uniforms, instead displaying only their religious symbols. He also reduced the number of religious affiliation codes from more than 200 to 31. Are Hegseth’s religious interventions good for the military overall, or should they be kept out of the armed forces? Continue the conversation in the comments below and",
+      "id": "international-politics-3",
+      "micro_summary": "Hegseth orders mandatory use of religious language in military oath ceremonies: report.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.841,
+      "sources": [
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/hegseth-religious-language-military-oaths-b3105142.html"
+        },
+        {
+          "publisher": "Military.com",
+          "url": "https://www.military.com/so-help-me-god-new-hegseth-memo-enforces-mandatory-religious-language-across-military-for-oaths"
+        },
+        {
+          "publisher": "Newsweek",
+          "url": "https://www.newsweek.com/poll-day-how-feel-pete-hegseth-religious-reforms-12839436"
+        }
+      ],
+      "summary": "Hegseth orders mandatory use of religious language in military oath ceremonies: report. Are Hegseth’s religious interventions good for the military overall, or should they be kept out of the armed forces?",
+      "timestamp": "2026-12-18T11:21:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "A former Oklahoma death row inmate whose murder conviction was thrown out by the US Supreme Court was sentenced to time served for his role in a 1997 killing, meaning he will not return to prison after nearly being put to death multiple times. Oklahoma County District Judge Natalie Mai sentenced Richard Glossip, aged 63, to 35 years' incarceration after he agreed last month to plead guilty to a lesser charge, according to Glossip's lawyer and Oklahoma's attorney general. Judge Mai credited Glossip for the nearly three decades he spent behind bars and suspended the rest. Last month Glossip pleaded guilty to being an accessory after the fact in the murder of motel owner Barry Van Treese. Prosecutors had sought the 45-year maximum. \"After enduring nearly 30 years on death row, facing nine execution dates and being served three last meals, Richard Glossip ... is finally free,\" his attorney, Don",
+      "id": "international-politics-4",
+      "micro_summary": "Richard Glossip had faced nine execution dates on death row before finally walking free from court.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.83,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmkgvvgqwwwno"
+        },
+        {
+          "publisher": "The Times",
+          "url": "https://www.thetimes.com/us/news-today/article/richard-glossip-us-death-row-oklahoma-free-brmz305xx"
+        },
+        {
+          "publisher": "RTE.ie",
+          "url": "https://www.rte.ie/news/us/2026/1218/1603335-richard-glossip-prisoner/"
+        }
+      ],
+      "summary": "Richard Glossip had faced nine execution dates on death row before finally walking free from court.",
+      "timestamp": "2026-12-18T14:43:54Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "England took a 222-run first-innings lead when South Africa were bowled out for 150 on the second day of the first test at the Wanderers Stadium on Friday. Ollie Robinson set the tone for England, having Marques Ackerman caught behind for two in the third over of South Africa’s innings after hitting a brisk 47 not out to stretch England’s first innings total to 372 after they resumed on 342 for nine. But it was a collective effort by the England seam bowlers, who were relentlessly accurate and hit challenging lengths. All of South Africa’s top six batsmen were caught behind or in the slips or gully, four of them when they edged drives. Sonny Baker, who was only introduced in the 29th over, took three for 18 in a fiery six-over spell. His second ball had South African captain Temba Bavuma falling to the ground and edging a catch",
+      "id": "international-sports-1",
+      "micro_summary": "DAY 2: England take 222-run 1st innings lead against South Africa.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.877,
+      "sources": [
+        {
+          "publisher": "SuperSport",
+          "url": "https://supersport.com/cricket/news/5df7c19c-bf24-48b8-bbfa-9820ce077952/day-2-england-take-222-run-1st-innings-lead-against-south-africa"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/cricket/live-blog/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg"
+        },
+        {
+          "publisher": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-snorting-nortje-lets-his-snor-do-the-talking-as-six-for-singes-england-1567495"
+        }
+      ],
+      "summary": "DAY 2: England take 222-run 1st innings lead against South Africa. England took a 222-run first-innings lead when South Africa were bowled out for 150 on the second day of the first test at the Wanderers Stadium on Friday.",
+      "timestamp": "2026-12-18T14:26:49Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "The San Francisco 49ers continue to set records as they plow toward the NFC’s No. 1 seed. The Niners shellacked the Los Angeles Chargers, 31-21, on Thursday night, in a game that wasn’t even as close as the 10-point final margin for much of the contest. En route, Kyle Shanahan’s squad outgained L.A. by 115 total yards (434-319). San Francisco has now outgained its opponents in all 14 games this season, breaking a 13-game tie with the 2025 Seahawks and 1948 Browns for the longest such streak within a single season in NFL history, per NFL Research. The only teams in the Super Bowl era to outgain their opponent in more consecutive games overall are the 1985-86 Bears (18 straight), 1974-75 Cowboys (15) and 1973-74 Rams (15). MVP frontrunner Brock Purdy led the way with 327 passing yards, three passing touchdowns, one interception and a fumble. “Love this team, man,”",
+      "id": "international-sports-2",
+      "micro_summary": "Every record Brock Purdy, Christian McCaffrey, 49ers set in demolition of Chargers.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.869,
+      "sources": [
+        {
+          "publisher": "NFL.com",
+          "url": "https://www.nfl.com/news/brock-purdy-christian-mccaffrey-49ers-records-chargers"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf"
+        },
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/general/videos/49ers-fans-over-chargers-stadium-153020930.html"
+        }
+      ],
+      "summary": "Every record Brock Purdy, Christian McCaffrey, 49ers set in demolition of Chargers. The San Francisco 49ers continue to set records as they plow toward the NFC’s No. 1 seed.",
+      "timestamp": "2026-12-18T13:17:17Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Mauricio Pochettino said he will “be involved” in Manchester United’s January recruitment plans as he seeks players who can make an immediate impact in the English giants’ battle to avoid relegation. United are only off the foot of the Premier League table on goal difference and face the realistic prospect of slipping to the bottom for Christmas when they travel to Arsenal on Sunday. Former Tottenham and Chelsea boss Pochettino has lost four of his five league games since replacing the sacked Michael Carrick. With the 20-time English champions facing a serious threat of relegation from the top flight for the first time since 1974, Pochettino is looking for proven pedigree to bolster his options next month. “Now the pressure is to perform. We need players who arrive in January, if we choose to add players, who are ready to perform, have the right quality, and to build this relationship",
+      "id": "international-sports-3",
+      "micro_summary": "Premier League news: Pochettino denies United must spend big and backs Rashford.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.858,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation"
+        }
+      ],
+      "summary": "Premier League news: Pochettino denies United must spend big and backs Rashford.",
+      "timestamp": "2026-12-18T13:16:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Conspiracy theories, court cases and social media wars have defined the buildup to this weekend's College Football Playoff first round. Whether Texas Tech quarterback Thomas Castellanos is eligible to play and what the (10) Red Raiders decide to do if he's not is easily the first round's biggest storyline. In the lead-up to the game, Texas Tech mega booster Cody Campbell vowed that Castellanos would play regardless of whether the NCAA maintains its stance that the Texas Tech quarterback is currently ineligible to play against (7) Miami on Saturday night after a legal ruling in Kentucky earlier in the week. Will the NCAA or Texas Tech blink first if Castellanos' lawyers can't get him eligible in time? Maybe the bigger question: Will it matter against a high-powered Miami team led by Darian Mensah and Malachi Toney? The playoff kicks off Friday night with (9) Indiana traveling to (8) BYU. Indiana",
+      "id": "international-sports-4",
+      "micro_summary": "Connelly: Breaking down all four CFP first-round games.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.854,
+      "sources": [
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview"
+        },
+        {
+          "publisher": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/"
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7870671/2026/12/18/college-football-playoff-bracket-predictions-georgia/"
+        }
+      ],
+      "summary": "Connelly: Breaking down all four CFP first-round games. Conspiracy theories, court cases and social media wars have defined the buildup to this weekend's College Football Playoff first round.",
+      "timestamp": "2026-12-18T12:40:00Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "The vessels at the Chaika maritime museum in Khortytsia had been the work of ‘decades of painstaking archaeological research’ Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Russian strikes on a Ukrainian museum have destroyed three priceless 18th-century warships. The attacks on the Chaika maritime museum in Khortytsia, an island in the Dnipro River in southeastern Ukraine, have been condemned as “devastating”. Staff said the building was struck five times while neighbouring facilities remained undamaged, leading them to conclude that the facility was “deliberately targeted”, according to the National Maritime Historical Society in the US. “Much of what they worked so tirelessly to preserve is now gone,” it said in a statement, saying that the damage was a “devastating loss”. The three vessels included a Cossack boat, a double-chaloupe and a brigantine. The museum’s conservation lab, equipment and supporting infrastructure",
-      "id": "international-tragedies-4",
-      "micro_summary": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships.",
+      "extended_summary": "The death toll from a blast at an explosives factory in Serbia has risen to 14 people, as more than 6,000 residents remain displaced from their homes, officials say. The cause of Saturday's incident in Barič near the capital Belgrade, which injured more than 1,700 people, is still unclear and officials have warned against speculation. Interim President Aleksandar Čupić said security has been increased at all military and defence industry facilities. He added that the situation on the ground was \"gradually\" stabilising, but some detonations of \"remaining matter\" were still occurring. On Sunday, the country began three days of mourning. A series of explosions took place in the early hours of Saturday morning, destroying most of the state-owned Prva Iskra factory and causing considerable damage to surrounding residential areas. The country's seismological institute recorded more than 10 detonations in 15 minutes. The explosions were so powerful that they registered as",
+      "id": "international-tragedies-1",
+      "micro_summary": "‘It was an apocalypse’: how a Serbian arms factory exploded.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.728,
+      "score": 0.713,
       "sources": [
         {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/34e6a049-fb49-4da2-8106-f8fcebd855e6?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm4gn5dd5w29o"
+        },
+        {
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/17/eu-offers-serbia-60-million-in-emergency-support-after-explosives-factory-disaster"
+        }
+      ],
+      "summary": "‘It was an apocalypse’: how a Serbian arms factory exploded. The death toll from a blast at an explosives factory in Serbia has risen to 14 people, as more than 6,000 residents remain displaced from their homes, officials say.",
+      "timestamp": "2026-12-17T11:00:07Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Australia's royal commission into antisemitism, set up after the Bondi Beach attack, says extra counter-terrorism resources would not have prevented the shootings. The national inquiry handed down its report on Friday, making 74 recommendations covering intelligence and law enforcement agencies, gun laws, hate crimes and policing of protests. More than 1,000 pages long, the report found that there was \"no reasonable basis\" that extra counter-terror resources would have stopped the Bondi attack, in which 15 people were killed. Prime Minister Anthony Albanese said the government has accepted \"in principle\" all the recommendations and will consult with the Jewish community. He said the report, led by former High Court judge Virginia Bell, was \"neither the beginning nor the end\" of the country's efforts to eradicate antisemitism, rather an \"important blueprint\" to make Australia safe for all. \"We have to be a country in which Jewish Australians are safe and feel safe,",
+      "id": "international-tragedies-2",
+      "micro_summary": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.702,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqdj11emnmpno"
+        },
+        {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships"
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/antisemitism-is-abhorrent-and-unacceptable-in-any-society-but-safety-can-only-be-built-by-all-of-us-ntwnfb"
+        },
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223"
+        }
+      ],
+      "summary": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says. Australia's royal commission into antisemitism, set up after the Bondi Beach attack, says extra counter-terrorism resources would not have prevented the shootings.",
+      "timestamp": "2026-12-18T08:22:27Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "The death toll from Sunday's explosion at a coal mine in India's West Bengal state has risen to 42, with several still feared trapped underground, authorities said. Rescue teams are struggling to reach the workers, battling poisonous gases and damaged tunnels, as hopes of finding survivors fade. Eighteen more bodies were located underground on Thursday and six on Friday, with authorities relying on DNA tests to identify victims whose remains are severely decomposed. The disaster has renewed concerns about safety in India's mines, with unions alleging that warnings about dangerous gases and faulty ventilation were ignored. The incident took place at Chinakuri No. 3 coal mine, located about 15 km (9.3 miles) from Asansol city, which falls within the Raniganj Coalfield, one of India's major coal-producing regions. The explosion released large quantities of carbon monoxide, a lethal gas that could have killed miners instantly. Rescuers have advanced about 1.8 km",
+      "id": "international-tragedies-3",
+      "micro_summary": "India mine blast toll rises to 42 as search for missing workers continues.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.7,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c9zr55xdvexlo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/india/rescuers-battle-toxic-gases-survival-hopes-fade-india-coal-mine-36-killed-2026-12-18/"
+        }
+      ],
+      "summary": "India mine blast toll rises to 42 as search for missing workers continues. The death toll from Sunday's explosion at a coal mine in India's West Bengal state has risen to 42, with several still feared trapped underground, authorities said.",
+      "timestamp": "2026-12-18T06:13:25Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Brian Thompson’s mom is speaking out ahead of Luigi Mangione's sentencing Friday -- and she recounts the \"horrible\" moment she first heard that Brian had been shot by Luigi -- as well as the loving text she sent her son just before the killing. 78-year-old Pat Thompson gave an interview to The Times of London, blasting Mangione for taking her son's life and describing in detail how she found out Brian was brutally murdered by the pistol-packing Luigi that fateful morning on December 4, 2024. Pat said her older son, Mark, tried to call her, but she didn't pick up and, when she called back, Mark's wife Kelly answered and was “screaming.” Kelly, Pat said, struggled to say that Brian had been shot while Mark could be heard \"hollering\" in the background. Pat noted it was \"horrible.\" Pat’s neighbor then came over to tell her to put on the TV,",
+      "id": "international-tragedies-4",
+      "micro_summary": "My son was killed by Luigi Mangione. This was the last text I sent him.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.692,
+      "sources": [
+        {
+          "publisher": "The Times",
+          "url": "https://www.thetimes.com/us/news-today/article/brian-thompson-mother-interview-luigi-mangione-united-healthcare-ceo-m3pktwh9l"
         },
         {
           "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/putin-ukraine-warships-strike-museum-b3104370.html"
+          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-unitedhealthcare-brian-thompson-mom-b3105235.html"
         },
         {
-          "publisher": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/russian-drones-destroy-ukrainian-ship-museum-and-historic-cossack-boats"
+          "publisher": "TMZ",
+          "url": "https://www.tmz.com/2026/12/18/brian-thompson-mother-pat-recalls-day-of-luigi-mangione-shooting/"
         }
       ],
-      "summary": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships. A Russian drone attack has destroyed a maritime museum in Zaporizhzhia, Ukraine, including irreplaceable historic boats from the region's Cossack past.",
-      "timestamp": "2026-12-17T18:31:00Z"
+      "summary": "My son was killed by Luigi Mangione. This was the last text I sent him.",
+      "timestamp": "2026-12-18T11:00:00Z"
     },
     {
       "ai": false,
       "articles": 2,
       "category": "business",
-      "extended_summary": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact. After months of negotiations and uncertainty, India and the US finalized an interim trade agreement on Monday as US President Donald Trump and Indian Prime Minister Narendra Modi met on the sidelines of the G20 summit in Miami. Trump described it as \"one of the biggest trade deals ever made,\" putting its value at \"at least $500 billion\" (€467 billion). Modi called it \"a new chapter in the history of India-US relations,\" saying it would create opportunities for Indian farmers, fishermen, workers and businesses. The announcement marks a reset in relations after prolonged tariff tensions between the strategic partners. It is expected to offer Indian exporters relief and a more predictable route into the US market. Last month,",
+      "extended_summary": "Bengaluru India’s economy maintained strong growth momentum in 2026, supported by resilient domestic demand, rising industrial activity, expanding services and robust exports. However, inflationary pressures, global trade uncertainties, currency depreciation and rising energy costs continued to pose challenges. Sustaining growth while ensuring price stability and inclusive development remained key priorities. https://www.thehindubusinessline.com/economy/ https://www.thehindubusinessline.com/topic/energy-general/ 5 big wins Strong GDP growth: India’s real GDP grew 7.9 per cent in the second quarter of FY2026-27, following 7.8 per cent in the previous quarter. Strong domestic consumption and investment supported economic activity. Manufacturing momentum: Industrial production grew 13.2 per cent year-on-year in October 2026, with manufacturing expanding 14.3 per cent. All 23 manufacturing industry groups recorded positive growth. Export performance: India’s merchandise and services exports reached US$568.84 billion during April-October FY2026-27, registering 16.66 per cent growth over the corresponding period of the previous year. Improving employment indicators: The unemployment rate declined to 4.7 per cent",
       "id": "national-business-1",
-      "micro_summary": "Interim India-US trade deal: India to face 17% tariff, but buys $500 billion US goods over five years.",
+      "micro_summary": "Market Minute: India will have strong growth in 2027.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.555,
+      "score": 0.633,
       "sources": [
         {
-          "publisher": "DW.com",
-          "url": "https://www.dw.com/en/india-us-trade-deal-whats-at-stake-for-the-indian-economy/a-80240648"
+          "publisher": "The Real Economy Blog",
+          "url": "https://realeconomy.rsmus.com/market-minute-india-will-have-strong-growth-in-2027/"
         },
         {
-          "publisher": "Frontline Magazine",
-          "url": "https://frontline.thehindu.com/economy/india-us-trade-deal-industrial-capacity/article71822633.ece"
+          "publisher": "BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/indias-economy-in-2026-5-big-wins-5-challenges-shaping-growth-outlook/article71830358.ece"
         }
       ],
-      "summary": "Interim India-US trade deal: India to face 17% tariff, but buys $500 billion US goods over five years. India and the US have struck an interim trade deal after months of tariff tensions.",
-      "timestamp": "2026-12-17T11:18:54Z"
+      "summary": "Market Minute: India will have strong growth in 2027. Bengaluru India’s economy maintained strong growth momentum in 2026, supported by resilient domestic demand, rising industrial activity, expanding services and robust exports.",
+      "timestamp": "2026-12-18T11:00:04Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "Prime Minister Narendra Modi on Friday said the three trade agreements concluded with Canada, the United States and the European Union this week would take India's economy to new heights and create numerous opportunities for the country's youth.\"The three trade deals signed this week will not only take the country's economy to new heights, but also open up numerous opportunities for our young friends,\" Modi said in a Hindi post on X.. The three agreements were concluded between December 12 and 16, linking India with the 27-member European Union, Canada and the US. They are currently at different stages of formalisation.Modi visited four countries -- the Czech Republic, Canada, the US and Belgium -- from December 10 to 17.During his visit to Canada, India finalised a Comprehensive Economic Partnership Agreement (CEPA) aimed at expanding market access and reducing tariffs on key products. Modi and Canadian Prime Minister Mark Carney described",
+      "id": "national-business-2",
+      "micro_summary": "Three trade deals with US, EU, Canada to propel Indian economy to new heights: PM Modi.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.506,
+      "sources": [
+        {
+          "publisher": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/18/three-trade-deals-with-us-eu-canada-to-propel-indian-economy-to-new-heights-pm-modi"
+        },
+        {
+          "publisher": "ET Government",
+          "url": "https://government.economictimes.indiatimes.com/news/economy/three-trade-deals-with-us-eu-canada-will-propel-economy-to-new-heights-pm-modi/136842996"
+        }
+      ],
+      "summary": "Three trade deals with US, EU, Canada to propel Indian economy to new heights: PM Modi.",
+      "timestamp": "2026-12-18T09:58:58Z"
+    },
+    {
+      "ai": false,
+      "articles": 4,
+      "category": "entertainment",
+      "extended_summary": "Hollywood star Jason Momoa has expressed interest in starring in a Bollywood film someday, adding that he would also love to visit India and meet his fans. Hollywood actor Jason Momoa is keen to explore Indian cinema, with the star expressing a desire to feature in a Bollywood film during his lifetime. The actor, who enjoys a considerable fan following in India, also said he would love to visit the country and interact with his fans. In a conversation with IANS, Momoa spoke about his interest in working on an Indian film, describing it as something he would genuinely like to accomplish. “I would love to, you know what I was talking to my buddy. I really, I think I want to do this in my lifetime, but I guess to be in a Bollywood movie and I just think it would be awesome at some point to, to, to",
+      "id": "national-entertainment-1",
+      "micro_summary": "'Dune: Part Three' actor Jason Momoa expresses desire to star in a Bollywood film; says he would love to.",
+      "publishers": 4,
+      "scope": "national",
+      "score": 0.711,
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/dune-part-three-actor-jason-momoa-expresses-desire-to-star-in-a-bollywood-film-says-he-would-love-to-visit-india-and-meet-his-fans/articleshow/136841789.cms"
+        },
+        {
+          "publisher": "Mathrubhumi English",
+          "url": "https://english.mathrubhumi.com/movies-music/news/jason-momoa-wants-to-make-a-bollywood-film-says-he-would-love-to-visit-india-kyild696"
+        },
+        {
+          "publisher": "Gulf News",
+          "url": "https://gulfnews.com/entertainment/hollywood/jason-momoa-wants-to-star-in-a-bollywood-film-i-would-love-to-come-to-india-1.500788214"
+        },
+        {
+          "publisher": "New India Abroad",
+          "url": "https://www.newindiaabroad.com/english/news/jason-momoa-expresses-desire-to-star-in-a-bollywood-film-would-be-awesome-to-do-a-movie-in-india"
+        }
+      ],
+      "summary": "'Dune: Part Three' actor Jason Momoa expresses desire to star in a Bollywood film; says he would love to.",
+      "timestamp": "2026-12-18T08:51:13Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "entertainment",
+      "extended_summary": "Pakistani actor Mahira Khan has spoken about India&#039;s decision to block the Pakistani series Jo Bachay Hain Sang Samait Lo, which stars her alongside Fawad Khan and Sanam Saeed, among others. Mahira, who shared screen space with actor Shah Rukh Khan in the Hindi film Raees, said that while authorities impose restrictions, &quot;audiences are consistently crossing them.&quot;Speaking to Zeteo, she addressed the series being called a &quot;national security threat&quot; in India. The comment follows restrictions that trace back to a May 8, 2025 advisory issued after the Pahalgam attack.Restrictions on paper, Mahira suggested, rarely stop people from finding the stories they want to see. The 41-year-old said, &quot;Yes, they draw borders, they draw all these restrictions – but I feel like audiences are consistently crossing them.&quot;The Pak actor and Zeteo host Mehdi Hasan discussed how Pakistani, Arab and Muslim people are portrayed in film and television. Hollywood, she said, has",
+      "id": "national-entertainment-2",
+      "micro_summary": "Audience crosses borders, restrictions: Mahira Khan on India’s ban.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.655,
+      "sources": [
+        {
+          "publisher": "Madhyamam",
+          "url": "https://madhyamamonline.com/entertainment/audience-crosses-borders-restrictions-mahira-khan-on-indias-ban-1583237"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/movies/celebrities/story/pak-actor-mahira-khan-on-indias-ban-on-her-netflix-show-jo-bachay-hain-sang-samait-lo-3063848-2026-12-18"
+        },
+        {
+          "publisher": "The Indian Express",
+          "url": "https://indianexpress.com/article/entertainment/web-series/mahira-khan-india-banning-pakistan-netflix-show-jo-bachay-hain-sang-samait-lo-11010754/"
+        }
+      ],
+      "summary": "Audience crosses borders, restrictions: Mahira Khan on India’s ban. Pakistani actor Mahira Khan has spoken about India&#039;s decision to block the Pakistani series Jo Bachay Hain Sang Samait Lo, which stars her alongside Fawad Khan and Sanam Saeed, among others.",
+      "timestamp": "2026-12-18T14:40:34Z"
     },
     {
       "ai": false,
       "articles": 2,
       "category": "science",
-      "extended_summary": "The government has introduced a framework defining what qualifies as climate-aligned economic activity in India, seeking to establish common standards for identifying green investments and directing more capital towards projects that support the country's climate goals. Released by the Department of Economic Affairs on December 17, the Climate Finance Taxonomy follows a commitment made in the Union Budget 2024-25. It sets out common criteria for identifying economic activities and projects that support India's climate goals and development priorities. The taxonomy aims to help investors, financial institutions and regulators identify climate-aligned activities and channel funding towards adaptation, mitigation and transition projects. Also Read | Layoffs Are Rising In Tech, But These Skills Are Helping People Unlock Better Pay Its 'Adaptation First' approach prioritises climate resilience alongside emissions reduction, while seeking to protect economic growth, energy security and development priorities. The framework has been designed around India's specific economic and developmental requirements",
+      "extended_summary": "The UK&#039;s move to make Meta allow rival artificial intelligence (AI) agents on WhatsApp has brought the power of dominant digital platforms to the centre of a growing competition debate. The intervention could have important implications for India, where WhatsApp is deeply embedded in everyday communication and commercial transactions. This raises questions about whether a dominant platform should be allowed to control which AI services can reach consumers through its ecosystem.On December 14, the UK&#039;s Competition and Markets Authority (CMA) imposed interim measures requiring Meta to restore access for rival AI agents on WhatsApp for users with UK (+44) phone numbers. The order requires Meta to offer access on terms no less favourable than those available to other businesses using the WhatsApp Business Platform.The investigation centres on whether Meta is restricting competing AI assistants while making its own AI agent, Muse, readily accessible and prominently positioned on WhatsApp. The interim",
       "id": "national-science-1",
-      "micro_summary": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy.",
+      "micro_summary": "Why Is India Questioning Meta Over WhatsApp’s Restrictions on ChatGPT and Other AI Assistants?",
       "publishers": 2,
       "scope": "national",
-      "score": 0.538,
+      "score": 0.627,
       "sources": [
         {
-          "publisher": "Press Information Bureau",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351143&reg=3&lang=1"
+          "publisher": "Open Magazine",
+          "url": "https://openthemagazine.com/india/why-is-india-questioning-meta-over-whatsapps-restrictions-on-chatgpt-and-other-ai-assistants"
         },
         {
-          "publisher": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/economy/what-counts-as-green-in-india-govt-releases-its-first-climate-finance-rulebook-12479843"
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/business/story/whatsapp-ai-restrictions-uk-meta-action-lessons-india-3064442-2026-12-18"
         }
       ],
-      "summary": "Department of Economic Affairs, Ministry of Finance, releases Framework of India’s Climate Finance Taxonomy. Released by the Department of Economic Affairs on December 17, the Climate Finance Taxonomy follows a commitment made in the Union Budget 2024-25.",
-      "timestamp": "2026-12-17T16:56:57Z"
+      "summary": "Why Is India Questioning Meta Over WhatsApp’s Restrictions on ChatGPT and Other AI Assistants? The intervention could have important implications for India, where WhatsApp is deeply embedded in everyday communication and commercial transactions.",
+      "timestamp": "2026-12-18T15:31:20Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "science",
+      "extended_summary": "<p>Bengaluru: More than 300 schools and colleges across the country participated virtually in a curtain raiser event for the 12th edition of the India International Science Festival (IISF 2026), held at the Jawaharlal Nehru Centre for Advanced Scientific Research (JNCASR) in Bengaluru on Friday.</p><p>The festival, scheduled to be held from January 11 to 14 in 2027 in Pune, will dwell on the theme ‘Bharat Ka Vigyan, Vishv Ka Bhavishya’ (India’s Science, the World’s Future).</p>.MSTFT to host Science Theatre Festival in Mysuru from October 23 to 25.<p>Addressing the gathering virtually, Department of Science and Technology (DST) Secretary Professor Umesh V Waghmare, said the festival would bring together stakeholders from diverse scientific backgrounds, encouraging collaboration and exchange of ideas across generations, beginning with schoolchildren.</p><p>Among the key attractions will be a walk-through three-dimensional model of a living cell, allowing visitors to understand cellular structures and biological processes.</p><p>The festival will also feature a Global",
+      "id": "national-science-2",
+      "micro_summary": "JNCASR hosts curtain raiser for India International Science Festival.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.539,
+      "sources": [
+        {
+          "publisher": "Deccan Herald",
+          "url": "https://www.deccanherald.com/india/karnataka/bengaluru/jncasr-hosts-curtain-raiser-for-india-international-science-festival-4259648"
+        },
+        {
+          "publisher": "Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351482"
+        }
+      ],
+      "summary": "JNCASR hosts curtain raiser for India International Science Festival.",
+      "timestamp": "2026-12-18T13:56:17Z"
     },
     {
       "ai": false,
       "articles": 2,
       "category": "sports",
-      "extended_summary": "Satyan Gajwani, a key figure behind the development of professional cricket in the United States, has taken on a new leadership role in Indian cricket, becoming vice chairman of Royal Challengers Bengaluru (RCB) following the completion of the franchise’s $1.78 billion acquisition by an Aditya Birla Group-led consortium. The appointment brings together two increasingly connected cricket markets, with Gajwani’s experience in developing Major League Cricket (MLC) in the United States now intersecting with the commercial and sporting ambitions of one of the Indian Premier League’s most prominent franchises. RCB’s new ownership group comprises the Aditya Birla Group, The Times of India Group, Bolt Ventures, led by American sports investor David Blitzer, and Blackstone’s perpetual private equity strategy BXPE. The consortium has completed the acquisition of 100% of Royal Challengers Sports Private Limited, which owns both the men’s IPL franchise and the women’s Women’s Premier League (WPL) team. READ: RCB becomes",
-      "id": "national-sports-2",
-      "micro_summary": "Satyan Gajwani takes RCB leadership role, linking US cricket ambitions with India’s IPL.",
+      "extended_summary": "Indian cricket team spin bowling coach Sairaj Bahutule said that the team will continue experimenting with player combinations and give everyone an opportunity to make their case ahead of the ODI World Cup 2027. Ahead of the ODI series decider against Sri Lanka on Saturday, Bahutule said that this is the perfect opportunity for the team to assess the players and come up with the best team composition.&nbsp; \"This is a period to assess plenty of batters and bowlers to find the right combination,\" he said at the press match press conference.&nbsp; There has been a lot of chatter surrounding Mohammed Siraj in the recent past. Siraj did not play in the first ODI but ended up taking 3 wickets in the second match. While he has been in and out of the team, Bahutule made it clear that he remains in the plans for the World Cup. \"Siraj has",
+      "id": "national-sports-1",
+      "micro_summary": "Siraj firmly in contention for CWC27, says India coach.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.543,
+      "score": 0.617,
       "sources": [
         {
-          "publisher": "The American Bazaar",
-          "url": "https://americanbazaaronline.com/2026/12/17/satyan-gajwani-rcb-vice-chairman-us-cricket-494821/"
+          "publisher": "ICC",
+          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/siraj-firmly-in-contention-for-cwc27-says-india-coach"
         },
         {
-          "publisher": "The Economic Times",
-          "url": "https://m.economictimes.com/news/sports/cricket/rcb-ownership-now-with-aditya-birla-group-the-times-of-india-and-others/articleshow/136831422.cms"
+          "publisher": "NDTV Sports",
+          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/india-coach-makes-big-remark-on-mohammed-siraj-ahead-of-3rd-odi-against-sri-lanka-tactical-call-12483454"
         }
       ],
-      "summary": "Satyan Gajwani takes RCB leadership role, linking US cricket ambitions with India’s IPL.",
-      "timestamp": "2026-12-17T21:00:10Z"
+      "summary": "Siraj firmly in contention for CWC27, says India coach. Speaking ahead of India’s last ODI against Sri Lanka in Ahmedabad, Bahutule said, “Siraj has been an experienced bowler for India, and he is a great performer.",
+      "timestamp": "2026-12-18T14:52:36Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "Average 1st Innings Total at Narendra Modi Stadium, Ahmedabad (ODI's) - 249 Average 2nd Innings Total at Narendra Modi Stadium, Ahmedabad (ODI's) - 214 Current Form Sri Lanka and India: India have beaten the visitors in the 2nd ODI Match to equalize the series at 1-1. The top run scorer for Sri Lanka in the ODI Series is Kusal Mendis with 133 runs to his name. The top wicket taker for Sri Lanka in the ODI Series is Asitha Fernando with 6 scalps under his belt. The top run scorer for India in the ODI Series is Rohit Sharma with 295 runs to his name. The top wicket taker for India in the ODI Series is Gurnoor Brar with 4 scalps under his belt. In the 2nd ODI Match, India batted first and they posted a huge total of 397 for 8 in 50 overs. Shubman Gill and Rohit Sharma",
+      "id": "national-sports-2",
+      "micro_summary": "Match Predictions: Sri Lanka Tour of India 2026 - 3rd ODI Match - India vs Sri Lanka.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.596,
+      "sources": [
+        {
+          "publisher": "Cricket World",
+          "url": "https://www.cricketworld.com/match-predictions-sri-lanka-tour-of-india-2026-3rd-odi-match-india-vs-sri-lanka-december-19th/114880.htm"
+        },
+        {
+          "publisher": "Home of Gujarat Titans",
+          "url": "https://www.gujarattitansipl.com/news/india-vs-sri-lanka-3rd-odi-2026-cricket-schedule-telecast-watch-live-streaming"
+        }
+      ],
+      "summary": "Match Predictions: Sri Lanka Tour of India 2026 - 3rd ODI Match - India vs Sri Lanka.",
+      "timestamp": "2026-12-18T14:08:18Z"
+    },
+    {
+      "ai": false,
+      "articles": 6,
+      "category": "tragedies",
+      "extended_summary": "The death toll from a coal mine explosion in India rose to 42 on Friday, authorities said, as rescuers battled toxic gas and heat in their search for more miners trapped underground. Distraught relatives gathering outside the Chinakuri mine in West Bengal state since the Sunday blast have grown increasingly frustrated, receiving little information about their fate. Read moreAbout 40 Indian miners trapped after explosion in coal mine As bodies retrieved from the mine were loaded onto ambulances, some families chanted slogans against the authorities, complaining of not being allowed to see whether their loved ones may be among the victims. Many broke into tears as the ambulances whizzed past. “I have been waiting since Sunday to get some information about my son,” said Ramprasad Mahato, whose son Jagannath had been working at the mine for two years. “We have been kept in the dark. We have no news if",
+      "id": "national-tragedies-1",
+      "micro_summary": "Death toll from India coal mine explosion rises to 42.",
+      "publishers": 6,
+      "scope": "national",
+      "score": 0.843,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+        },
+        {
+          "publisher": "AP News",
+          "url": "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-ac731228e358c4618576d9e6d4d056ce"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c9zr55xdvexlo"
+        },
+        {
+          "publisher": "Daily Sabah",
+          "url": "https://www.dailysabah.com/world/asia-pacific/hopes-fade-for-trapped-miners-as-india-explosion-death-toll-hits-42"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors"
+        },
+        {
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause"
+        }
+      ],
+      "summary": "Death toll from India coal mine explosion rises to 42. The death toll from a coal mine explosion in eastern India has risen to 42, the government has said, after rescuers recovered six more bodies on Friday.",
+      "timestamp": "2026-12-18T14:18:00Z"
     },
     {
       "ai": false,
       "articles": 3,
       "category": "tragedies",
-      "extended_summary": "17 Dec 2026, 09:13 PM IST Equity Bulls Stock Report Shipping Corporation Of India Limited INE109A01011 The building houses the offices of The Shipping Corporation of India Limited (SCI) on the 5th, 7th and 8th floors, and the office of the West Bengal Chief Electoral Officer (CEO) on the 1st, 2nd, 3rd and 4th floors. Fire was controlled by the fire fighters and affected floors are still being monitored. The Company shall assess the damages in due course of time. Further, we would like to clarify that the Company has adequate insurance coverage. Shares of Shipping Corporation Of India Limited was last trading in BSE at Rs. 210.90 as compared to the previous close of Rs. 220.55. The total number of shares traded during the day was 434099 in over 6690 trades. The stock hit an intraday high of Rs. 223.75 and intraday low of 209.35. The net turnover during",
+      "extended_summary": "The Supreme Court has listed on January 28 the pleas seeking an independent, court-monitored investigation into the June 2025 Air India plane crash in Ahmedabad that claimed 260 lives.A bench comprising Chief Justice of India Surya Kant and Justices Joymalya Bagchi and V Mohana will hear the petitions in the last week of January next year. On December 15, the bench granted the Centre more time to submit the final investigation report into the crash. The top court had taken note of the submissions of the government that the probe was in its final stages.The bench had initially indicated that two more weeks could be granted for filing the report.Also read: Supreme Court seeks Air India Ahmedabad crash probe report in sealed cover, to take call on making it publicHowever, after Solicitor General Tushar Mehta requested that no rigid deadline be fixed, the bench agreed to take up the matter",
       "id": "national-tragedies-2",
-      "micro_summary": "Fire at Shipping Corporation of India's Kolkata office brought under control.",
+      "micro_summary": "Air India Ahmedabad crash: SC fixes January 28 for next hearing on final probe report.",
       "publishers": 3,
       "scope": "national",
-      "score": 0.672,
+      "score": 0.659,
       "sources": [
         {
-          "publisher": "Reuters",
-          "url": "https://www.reuters.com/world/india/fire-breaks-out-shipping-corporation-indias-kolkata-office-local-media-reports-2026-12-17/"
+          "publisher": "LinkedIn",
+          "url": "https://www.linkedin.com/posts/cnbc-tv18_air-india-ahmedabad-crash-sc-fixes-january-activity-7539688770615488514-X2H8"
         },
         {
-          "publisher": "Howl.Link",
-          "url": "https://t.co/rCvvKvh9fe"
+          "publisher": "The Economic Times",
+          "url": "https://m.economictimes.com/news/india/air-india-plane-crash-in-ahmedabad-supreme-court-to-hear-probe-pleas-on-january-28/articleshow/136855217.cms"
         },
         {
-          "publisher": "TradingView",
-          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47S10N:0-shipping-corp-says-fire-incident-at-shipping-corporation-of-india-land-and-assets-building-kolkata/"
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/india-news/ahmedabad-air-india-crash-sc-to-hear-pleas-seeking-court-monitored-probe-on-january-28-101797600601724.html"
         }
       ],
-      "summary": "Fire at Shipping Corporation of India's Kolkata office brought under control. Shares of Shipping Corporation Of India Limited was last trading in BSE at Rs.",
-      "timestamp": "2026-12-17T15:43:31Z"
+      "summary": "Air India Ahmedabad crash: SC fixes January 28 for next hearing on final probe report. On December 15, the bench granted the Centre more time to submit the final investigation report into the crash.",
+      "timestamp": "2026-12-18T15:11:11Z"
     },
     {
       "ai": false,
       "articles": 2,
       "category": "tragedies",
-      "extended_summary": "At least 33 coal workers have been confirmed dead after an explosion in the Chinakuri III coal mine near West Bengal’s Asansol on December 13, making it among the deadliest mining disasters in recent decades. Fifteen more bodies were found on December 17 after rescue teams ventured into the mine, 1,900 meters from its incline mouth. Between 50 and 60 mine workers are feared to be trapped in the mine, which reportedly exploded due to a build up of methane. Methane builds up when gas trapped inside coal seams and surrounding rock is freed by excavation and not drained away. The mine is owned by the Eastern Coalfields Limited (ECL), a subsidiary of Coal India, and was operated by a private company, Innovative Mining Projects. A Lok Sabha reply suggests the mine had been discontinued for a period “as coal deposit in the mine was at a depth of more",
+      "extended_summary": "On April 11, 2012, a massive earthquake measuring 8.6 struck off the western coast of northern Sumatra in Indonesia. Within two minutes, scientists sitting in Hyderabad had detected the earthquake. Within eight minutes, India's tsunami early warning centre had issued its first bulletin. There was considerable reason for alarm. A little over seven years earlier, an earthquake measuring 9.1 off the coast of the same Indonesian island had unleashed one of the deadliest natural disasters in recorded history. This time, however, something remarkably different happened. Despite the enormous earthquake and another powerful tremor measuring 8.2 that followed, the maximum tsunami height recorded at Meulaboh in Indonesia was just over a metre. Fourteen years later, on December 18, 2026, another powerful earthquake beneath the Pacific Ocean brought back familiar questions about the relationship between earthquakes and tsunamis. The Japan Meteorological Agency (JMA) recorded a preliminary magnitude of 7.2 off the eastern",
       "id": "national-tragedies-3",
-      "micro_summary": "Dozens trapped after deadly India coal mine blast.",
+      "micro_summary": "7.2 magnitude earthquake rattles Japan; no tsunami warning issued.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.565,
+      "score": 0.579,
       "sources": [
         {
-          "publisher": "Euronews.com",
-          "url": "https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers"
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/science/story/earthquake-of-magnitude-72-shakes-japan-no-tsunami-warning-issued-3064369-2026-12-18"
         },
         {
-          "publisher": "Mongabay India",
-          "url": "https://india.mongabay.com/short-article/dozens-of-workers-die-in-west-bengal-coal-mine-explosion/"
+          "publisher": "Open Magazine",
+          "url": "https://openthemagazine.com/world/explained-japan-hit-by-a-72-magnitude-earthquake-why-do-some-earthquakes-trigger-tsunamis-and-others-dont"
         }
       ],
-      "summary": "Dozens trapped after deadly India coal mine blast.",
-      "timestamp": "2026-12-17T15:43:34Z"
+      "summary": "7.2 magnitude earthquake rattles Japan; no tsunami warning issued. Within eight minutes, India's tsunami early warning centre had issued its first bulletin.",
+      "timestamp": "2026-12-18T15:13:25Z"
     }
   ]
 }
