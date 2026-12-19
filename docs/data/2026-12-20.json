@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-20",
+  "events": [
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "",
+      "id": "international-politics-1",
+      "micro_summary": "",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.877,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6wy4y2m19vdo"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/us/news/2026/12/19/melania-trump-accuses-republican-baseless-lies-epstein/"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/melania-trump-epstein-files-response-b3105771.html"
+        }
+      ],
+      "summary": "",
+      "timestamp": "2026-12-19T20:38:17Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "French police have arrested hundreds of people as demonstrations in protest to high living costs disrupted the Christmas shopping rush across the country. Interior Minister Laurent Nunez said at a news conference on Saturday evening that police had arrested 662 people. The Interior Ministry estimated that 73,000 people had taken part in the demonstrations nationwide, including 5,500 in Paris. The government had earlier announced the deployment of 70,000 police and other security personnel to prevent a repeat of the unrest of October 17, when protests descended into riots, with stores being looted and violent clashes breaking out between demonstrators and security forces. “Mission accomplished,” Nunez told reporters, adding that police would remain “extremely vigilant” overnight. The previous scenes of violence prompted shops and banks to board up their windows in advance of Saturday’s demonstrations. Courts banned protesters from marching through Paris on Saturday, proposing a stationary rally east of the",
+      "id": "international-politics-2",
+      "micro_summary": "France deploys 70,000 police nationwide ahead of cost-of-living protests.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.872,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+        },
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889"
+        }
+      ],
+      "summary": "France deploys 70,000 police nationwide ahead of cost-of-living protests. French police have arrested hundreds of people as demonstrations in protest to high living costs disrupted the Christmas shopping rush across the country.",
+      "timestamp": "2026-12-19T20:26:15Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "A woman was allegedly gang-raped after four men broke into her house. The woman was allegedly attacked at night while home alone. Local reports say the 25-year-old’s husband had been out at work when the incident is said to have occurred and did not return home until the following morning. After arriving back at their home in a village in southern India, the woman informed him of what allegedly happened and reported it to the police. An investigation was then launched, with police arresting four suspects on Saturday. The four men are from Seevalaperi in Tirunelveli district, the Hindustan Times reports. The four accused allegedly entered the woman's house around midnight before sexually assaulting her, according to the complaint. The alleged incident has sparked widespread condemnation. You agree you are 18 or over. We use your sign-up to provide content in ways you've consented to and to improve our understanding",
+      "id": "international-politics-3",
+      "micro_summary": "Horror as 4 men 'barge into woman’s home and gang rape her' while husband is at work.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.862,
+      "sources": [
+        {
+          "publisher": "Daily Express",
+          "url": "https://www.express.co.uk/news/world/2275618/horror-4-men-barge-into-womans-home-gang-rape"
+        },
+        {
+          "publisher": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/Madurai/4-including-minor-held-for-gang-rape-in-palayamkottai/article71834902.ece"
+        },
+        {
+          "publisher": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/kanimozhi-slams-vijay-govt-over-tirunelveli-gangrape-case-2015648"
+        }
+      ],
+      "summary": "Horror as 4 men 'barge into woman’s home and gang rape her' while husband is at work. A woman was allegedly gang-raped after four men broke into her house.",
+      "timestamp": "2026-12-19T20:01:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Guyanese diplomat Catherine Pollard takes caretaker role after UK said to be vetoing Lana Nusseibeh over her nation’s part in Sudanese war Emily covers breaking news from all over the world. She previously reported on home news and politics for The Telegraph. You can reach her at emily.smith@telegraph.co.uk The UN has been forced to appoint an interim chief after British opposition to the Emirati candidate. Members of the UN Security Council have failed to agree on a candidate for the top job for the first time since 1961. Britain is understood to be the sole member opposing Lana Nusseibeh over the United Arab Emirates’ role in the Sudanese civil war. However Andy Burnham has been accused of vetoing the appointment to save his own skin in the wake of the Manchester City scandal. Tom Tugendhat, the shadow foreign secretary, has written to Ed Miliband, the Foreign Secretary, to question the",
+      "id": "international-politics-4",
+      "micro_summary": "UN appoints interim chief after British opposition to UAE candidate.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.798,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/19/un-appoints-interim-chief-catherine-pollard/"
+        },
+        {
+          "publisher": "The Atlantic",
+          "url": "https://www.theatlantic.com/international/2026/12/united-nations-secretary-general/689856/"
+        },
+        {
+          "publisher": "The Times",
+          "url": "https://www.thetimes.com/comment/the-times-view/article/britain-lana-nusseibeh-un-secretary-general-6jw2md066"
+        }
+      ],
+      "summary": "UN appoints interim chief after British opposition to UAE candidate. You can reach her at emily.smith@telegraph.co.uk The UN has been forced to appoint an interim chief after British opposition to the Emirati candidate.",
+      "timestamp": "2026-12-19T14:05:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Thomas Muller scored 45 goals in 131 appearances for Germany and won the 2014 World Cup Former Germany forward Thomas Muller and Scotland midfielder Ryan Gauld helped Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution. Muller, who joined the Whitecaps in August 2025 following his Bayern Munich exit, missed out on the trophy last year when Vancouver were beaten by Lionel Messi's Inter Miami in the final. This time around, a Mathias Laborda strike in the 62nd minute gave the Whitecaps victory in front of 54,620 fans at their BC Place stadium. They are only the second Canadian side to win the MLS Cup after Toronto FC in 2017. \"It was a tough loss in Miami last year, and it was a lot of hard work to get back here,\" said captain Gauld, who was replaced at half-time because of illness. \"But when",
+      "id": "international-sports-1",
+      "micro_summary": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth.",
+      "publishers": 8,
+      "scope": "international",
+      "score": 0.899,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
+        },
+        {
+          "publisher": "DW.com",
+          "url": "https://www.dw.com/en/thomas-m%C3%BCller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cmx272925q9do"
+        },
+        {
+          "publisher": "The Courier",
+          "url": "https://www.thecourier.co.uk/fp/sport/football/dundee-united/5642682/ryan-gauld-f-word-mls-vancouver-whitecaps/"
+        }
+      ],
+      "summary": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth. They are only the second Canadian side to win the MLS Cup after Toronto FC in 2017.",
+      "timestamp": "2026-12-19T15:34:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Sometimes the fumble luck just goes your way.In a game that contained five turnovers and numerous special teams errors, Iowa QB Hank Brown recovered his own fumble in the end zone for the go-ahead touchdown in the No. 11 Hawkeyes' 25-24 win over No. 6 Tennessee in the first round of the College Football Playoff on Saturday.Brown ran a third-down quarterback draw with 2:35 to go and lost the ball just two steps before the end zone. However, the ball launched forward out of his arms and Brown dove onto it in the end zone before any Tennessee player could.HANK. BROWN.WHAT AN EFFORT TO PUT IOWA BACK IN FRONT 😱 pic.twitter.com/1WLb72BUED— ESPN (@espn) December 19, 2026 The TD left plenty of time for Tennessee to get into field-goal range. And the Volunteers nearly had a touchdown with a minute to go. Braylon Staley had nothing between himself and the end",
+      "id": "international-sports-2",
+      "micro_summary": "College Football Playoff: No. 11 Iowa beats No. 6 Tennessee 25-24 after Hank Brown recovers his own fumble for the.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.887,
+      "sources": [
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/live/college-football-playoff-no-11-iowa-beats-no-6-tennessee-25-24-after-hank-brown-recovers-his-own-fumble-for-the-game-winning-td-204511507.html"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee"
+        },
+        {
+          "publisher": "NCAA.com",
+          "url": "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-live-updates-schedule-scores-first-round"
+        }
+      ],
+      "summary": "College Football Playoff: No. 11 Iowa beats No. 6 Tennessee 25-24 after Hank Brown recovers his own fumble for the game-winning TD.",
+      "timestamp": "2026-12-19T21:29:28Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "It’s the leaked sparring footage that says plenty about Liam Paro. “And bites whoever put it out,” he says, “right on the arse”. As part of the chaotic build to his unification blockbuster with Devin Haney, Paro has now opened up on the contentious sparring history between himself and the US superstar -- which spans 10 years and boasts three minutes of viral footage. It comes as Paro has also strenuously rejected Haney’s claims of once beating the Queenslander so badly in sparring, he was forced to withdraw from a 2023 bout against England's Robbie Davis Jnr due to facial injuries. In fact, the Australian delivered a simple message for Team Haney: “If you hurt me, release the footage ...\" Haney v Paro | Sun 20th December 12pm AEDT | In a blockbuster welterweight title unification showdown, three-division world champion Devin Haney takes on Australia's two-division champion Liam Paro. |",
+      "id": "international-sports-3",
+      "micro_summary": "'Release the doctor's note': Inside story of what really happened in Aussie's gym war with Haney.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.867,
+      "sources": [
+        {
+          "publisher": "Fox Sports",
+          "url": "https://www.foxsports.com.au/en-AU/news/boxing/release-the-doctors-note-what-really-happened-in-aussies-gym-war-with-haney/12k5idsnlipmi1bghruiyc1rje"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com.au/boxing/story/_/id/50810114/devin-haney-liam-paro-preview-predictions"
+        },
+        {
+          "publisher": "The Canberra Times",
+          "url": "https://www.canberratimes.com.au/story/9412198/australias-paro-poised-to-pull-off-major-boxing-upset/"
+        }
+      ],
+      "summary": "'Release the doctor's note': Inside story of what really happened in Aussie's gym war with Haney. It’s the leaked sparring footage that says plenty about Liam Paro. “And bites whoever put it out,” he says, “right on the arse”.",
+      "timestamp": "2026-12-19T19:00:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Marques Ackerman hit a dazzling century as South Africa embarked on a cricketing mission impossible on the third day of the first test against England at the Wanderers Stadium on Saturday. The left-handed opening batsman raced to a century off 87 balls, eventually scoring 108 not out as South Africa, set a massive 551 runs to win, reached 160 for two at the close. England captain Joe Root hit 148 not out, his 42nd test century, before declaring his side's second innings on 328 for eight at tea. It left South Africa, outplayed on the first two days, to attempt a record-breaking cricketing miracle. Despite Ackerman's efforts, by the end of the day they still needed another 391 runs to win. Stumps, Day 3! 🏏 A wonderful fightback from #TheProteas as they close out the day’s play on 160/2 after 30 overs. 🇿🇦 With a further 391 runs required for",
+      "id": "international-sports-4",
+      "micro_summary": "DAY 3: Root dominates as Ackerman leads Proteas fightback.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.856,
+      "sources": [
+        {
+          "publisher": "SuperSport",
+          "url": "https://supersport.com/cricket/news/0fdd4938-6bf9-4440-a994-617821bafe72/day-3-root-dominates-as-ackerman-leads-proteas-fightback"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/19/ackerman-makes-explosive-start-as-south-africa-chase-551-against-root-inspired-england"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/cricket/articles/cvy0e07rdr96o"
+        }
+      ],
+      "summary": "DAY 3: Root dominates as Ackerman leads Proteas fightback. Marques Ackerman hit a dazzling century as South Africa embarked on a cricketing mission impossible on the third day of the first test against England at the Wanderers Stadium on Saturday.",
+      "timestamp": "2026-12-19T18:45:46Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Russia is to blame for Friday's drone attacks on three cargo ships off the coast of Romania, the Nato country's president has said amid growing concern across Europe over Russian attacks against countries backing Ukraine. In a statement on Saturday, President Nicușor Dan said that, based on their flight paths, there \"is no doubt\" that the drones responsible were launched from Crimea, the Russian-occupied Ukrainian peninsula. Eighteen commercial ships have been struck in the region recently. Russia - which launched a full-scale invasion of its neighbour in February 2022 - denies targeting merchant shipping in the crucial sea corridor Ukraine needs to export grain and sunflower oil from its own and Romania's Danube ports. Romanian officials said Friday's attack on the cargo ships in the western Black Sea, close to the border with Ukraine, came in three waves - one in the morning and two more in the afternoon. According",
+      "id": "international-tragedies-1",
+      "micro_summary": "F-16 shoots down Russian drones after attack on cargo ships in Nato waters.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.847,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/19/fighter-jets-shoot-down-russian-drones-attacking-cargo-ship/"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo"
+        },
+        {
+          "publisher": "The Times",
+          "url": "https://www.thetimes.com/world/europe/article/romanian-jet-drone-black-sea-s3n2vc8nc"
+        }
+      ],
+      "summary": "F-16 shoots down Russian drones after attack on cargo ships in Nato waters.",
+      "timestamp": "2026-12-19T16:02:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week. Ukraine's security service SBU said he was a 66-year-old \"native of Russia\", who had taken the car to Kyiv before the attack and fled the country before the blast. The attack, which killed two other senior military officials as well as the car's driver, was part of a Russian \"trap\", the SBU said. \"Since the perpetrator is hiding abroad, measures are under way to bring him to justice,\" the SBU said on Telegram. It has not released the man's name. Russia has not yet responded. After the car bomb on 11 December, the Ukrainian president said the suspect was a \"retired\" military officer with \"no connection to the war, but numerous ties to Russia\". By the time of the attack, the man had already left Ukraine - first",
+      "id": "international-tragedies-2",
+      "micro_summary": "Ukraine charges man over Kyiv car bomb that killed military commander.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.794,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm62p2r1109wo"
+        },
+        {
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/sbu-formally-identifies-suspect-behind-kyiv-car-bomb-attack-that-killed-3-military-servicemen/"
+        }
+      ],
+      "summary": "Ukraine charges man over Kyiv car bomb that killed military commander. Ukraine says it has identified the suspect of a car bomb which killed a top general in the capital Kyiv last week.",
+      "timestamp": "2026-12-19T18:33:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Iran’s Islamic Revolutionary Guard Corps (IRGC) says it is taking stronger action against ship-to-ship oil cargo transfers, a workaround that has kept Gulf energy exports moving through the Strait of Hormuz since the US-Israeli war began. After Iran closed the strait and threatened to attack ships it had not approved in early March, traffic through the route plummeted to record lows. However, as operators have found new ways to avoid detection and the US has mounted a corresponding naval blockade against Iran, shipping volumes have risen again. Iran’s warning that it will target ships using such workarounds comes at the end of what maritime security advisers describe as one of the worst weeks of attacks on shipping in the strait since the conflict started. Some strikes have reached anchorages off the United Arab Emirates port of Fujairah, where many ship-to-ship transfers of oil, gas and goods now take place. In",
+      "id": "international-tragedies-3",
+      "micro_summary": "Iran targets ship-to-ship transfers.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.778,
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/iran-oil-tankers-strikes-hormuz-war-b3105440.html"
+        }
+      ],
+      "summary": "Iran targets ship-to-ship transfers. Iran is expanding the range and intensity of its drone and missile attacks beyond the Persian Gulf, threatening to reverse a recent rise in the amount of crude oil passing through the Strait of Hormuz.",
+      "timestamp": "2026-12-19T13:32:07Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "business",
+      "extended_summary": "AHMEDABAD, India, Dec. 19, 2026 /PRNewswire/ -- Mr. Jignesh Kundaria, Director &amp; CEO of FORNNAX RECYCLING TECHNOLOGY, has been honoured with the prestigious &#x27;Impactful CEO of India – Emerging Business&#x27; award by ET Edge, The Times Group in recognition of his entrepreneurial vision, transformative leadership and contribution to positioning Indian recycling technology on the global stage.This achievement comes at a defining stage in FORNNAX&#x27;s growth journey, as the company continues to strengthen its position in the international recycling equipment manufacturing landscape. Under Mr. Kundaria&#x27;s leadership, the company has evolved from a dominant domestic player in tyre recycling into a diversified recycling technology manufacturer, expanding its capabilities across municipal solid waste (MSW), refuse-derived fuel (RDF), cable recycling and e-waste sector.Mr. Kundaria&#x27;s business philosophy has always been about looking beyond immediate business success and preparing an organisation for what lies ahead. Recognising the risks of depending on a single application and geographical",
+      "id": "national-business-2",
+      "micro_summary": "FORNNAX CEO Jignesh Kundaria Recognized as Impactful CEO of India – Emerging Business by ET Edge, The Times Group.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.563,
+      "sources": [
+        {
+          "publisher": "TheWire.in",
+          "url": "https://m.thewire.in/article/ptiprnews/fornnax-ceo-jignesh-kundaria-recognized-as-impactful-ceo-of-india-emerging-business-by-et-edge-the-times-group"
+        },
+        {
+          "publisher": "ANI News",
+          "url": "https://www.aninews.in/news/business/fornnax-ceo-jignesh-kundaria-recognized-as-impactful-ceo-of-india-8211-emerging-business-by-et-edge-the-times-group20261219171147/"
+        }
+      ],
+      "summary": "FORNNAX CEO Jignesh Kundaria Recognized as Impactful CEO of India – Emerging Business by ET Edge, The Times Group.",
+      "timestamp": "2026-12-19T14:36:26Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "entertainment",
+      "extended_summary": "After a record-breaking opening in India, Avengers: Doomsday has continued its strong run at the box office. The film opened in theatres on Thursday, beating the opening-day collections of Indian blockbusters like Baahubali 2 and Dhurandhar 2 on their home turf. Despite the negative reviews, the Marvel film has managed to draw audiences to theatres over its opening weekend.Avengers: Doomsday box office collection day 3According to Sacnilk, the film earned ₹79 crore net in India on Saturday, taking its three-day collection to ₹274.65 crore.The film opened with a whopping ₹126.50 crore net in India on Thursday, becoming the first Hollywood film to cross the ₹100 crore mark on its opening day in the country. It also beat the opening-day collections of all-time blockbusters like KGF: Chapter 2 ( ₹116 crore), Dhurandhar: The Revenge ( ₹102 crore) and Baahubali 2 ( ₹121 crore). On its second day (Friday), the film saw",
+      "id": "national-entertainment-1",
+      "micro_summary": "Avengers Doomsday box office collection day 3: Marvel film beats The Odyssey, Avatar 3's lifetime collections in India, earns ₹274.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.651,
+      "sources": [
+        {
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-3-marvel-film-beats-the-odyssey-avatar-3-lifetime-collections-in-india-earns-274-crore-101797693095176.html"
+        },
+        {
+          "publisher": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-box-office-collection-day-3-marvel-film-maintains-strong-momentum-in-india-12487712"
+        },
+        {
+          "publisher": "Moneycontrol.com",
+          "url": "https://www.moneycontrol.com/entertainment/avengers-doomsday-box-office-collection-day-2-marvel-film-grosses-rs-232-crore-in-india-despite-45-drop-article-14107430.html"
+        }
+      ],
+      "summary": "Avengers Doomsday box office collection day 3: Marvel film beats The Odyssey, Avatar 3's lifetime collections in India, earns ₹274 crore.",
+      "timestamp": "2026-12-19T16:46:07Z"
+    },
+    {
+      "ai": false,
+      "articles": 4,
+      "category": "science",
+      "extended_summary": "Hours after Bank of Maharashtra reported a cybersecurity incident, Bank of India on Saturday disclosed an unauthorised access attempt on its Kenya mobile banking app, putting two public sector lenders under the spotlight over cybersecurity risks. Although neither bank expects the incidents to disrupt its broader business, Bank of India has taken its Kenya mobile banking app offline and suspended core banking services at its Kenya Centre pending further assessment. ALSO READ : Cryptocurrency, Hong Kong Link: 'Reel Star' Rohan Jadhav Arrested In Rs 10.74-Crore Digital Arrest Scam Also Read | Layoffs Are Rising In Tech, But These Skills Are Helping People Unlock Better Pay In a regulatory filing, Bank of India said the unauthorised access attempt was detected on its mobile application in Kenya, which is hosted on a third-party cloud infrastructure and connected to the bank's dedicated and separate IT infrastructure. \"Upon detection of this, its operation has",
+      "id": "national-science-1",
+      "micro_summary": "Bank of Maha, Bank of India disclose cybersecurity incidents; BoI suspends Kenya app operations.",
+      "publishers": 3,
+      "scope": "national",
+      "score": 0.639,
+      "sources": [
+        {
+          "publisher": "ETLegalWorld",
+          "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/bank-of-india-suspends-kenya-mobile-app-after-unauthorised-access-attempt/136881430"
+        },
+        {
+          "publisher": "bfsi.economictimes.indiatimes.com",
+          "url": "https://bfsi.economictimes.indiatimes.com/articles/bank-of-maha-bank-of-india-disclose-cybersecurity-incidents-boi-suspends-kenya-app-operations/136883988"
+        },
+        {
+          "publisher": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/business/two-psu-banks-one-day-bank-of-india-reports-cyber-incident-hours-after-bank-of-maharashtra-12488268"
+        }
+      ],
+      "summary": "Bank of Maha, Bank of India disclose cybersecurity incidents; BoI suspends Kenya app operations.",
+      "timestamp": "2026-12-19T18:54:57Z"
+    },
+    {
+      "ai": false,
+      "articles": 6,
+      "category": "sports",
+      "extended_summary": "<i>Gill & Ahmedabad</i>. Two words that often run in unison formed the core theme of India’s win over Sri Lanka in the <a href=\"/live-cricket-scorecard/151635/ind-vs-sl-3rd-odi-sri-lanka-tour-of-india-2026\" class=\"text-cbTextLink\">ODI decider</a>. Along with Virat Kohli, the India captain shared an imposing 273-run stand, India’s best-ever in an ODI chase. Shubman Gill struck his fourth ODI century of the year and became the first batter to record three tons in the format in a calendar year. Kohli followed suit with his 57th ODI ton. Together, they surgically blanked out Sri Lanka to extinguish their dreams of a maiden ODI series win in India. At the halfway point, Sri Lanka would have been happy with their recovery. Put in to bat, their innings operated in phases that played out very differently from one other. A quick start made it seem like there wasn’t anything for the bowlers. Then, Jasprit Bumrah’s cutter opened up possibilities for India. Ravindra",
+      "id": "national-sports-1",
+      "micro_summary": "Gill, Kohli tons fire India to 2-1 series win.",
+      "publishers": 6,
+      "scope": "national",
+      "score": 0.829,
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/sports/cricket/gill-kohli-tons-seal-indias-odi-series-win-over-sri-lanka-2026-12-19/"
+        },
+        {
+          "publisher": "Chron",
+          "url": "https://www.chron.com/sports/article/india-wins-the-toss-and-will-bowl-against-sri-22588978.php"
+        },
+        {
+          "publisher": "AP News",
+          "url": "https://apnews.com/article/india-sri-lanka-cricket-odi-a1f3ab5147ef581722dc68867e53c9e6"
+        },
+        {
+          "publisher": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141360/gill-kohli-tons-fire-india-to-2-1-series-win"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/en/sports/20261219-gill-kohli-tons-fire-india-to-odi-series-win-over-sri-lanka"
+        },
+        {
+          "publisher": "A News",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/19/gill-kohli-tons-fire-india-to-odi-series-win-over-sri-lanka"
+        }
+      ],
+      "summary": "Gill, Kohli tons fire India to 2-1 series win.",
+      "timestamp": "2026-12-19T20:14:23Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "The Border Security Force (BSF) on Saturday rejected Pakistan's allegations that its troops killed an unarmed Pakistani farmer along the Punjab border, saying an armed intruder had crossed the International Boundary, attempted to scale the border fence and opened fire on a patrol before the force retaliated in self-defence. In a statement, the BSF described Pakistan's Ministry of Foreign Affairs' allegations regarding the December 17 incident as \"factually incorrect and devoid of truth\". According to government sources, the incident took place at Border Outpost Muthiawala in Punjab's Firozpur district. The Pakistani intruder had crossed the International Boundary and was around 180 metres inside Indian territory while attempting to scale the border fence. On being cautioned by on-duty BSF personnel, the intruder opened fire at the troops, prompting them to retaliate in self-defence. The intruder was killed in the exchange of fire. The BSF said the incident took place around 4",
+      "id": "national-tragedies-1",
+      "micro_summary": "‘Intruder opened fire’: India rejects Pakistan’s claim over ‘civilian killing’ at border.",
+      "publishers": 5,
+      "scope": "national",
+      "score": 0.763,
+      "sources": [
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/intruder-opened-fire-india-rejects-pakistans-claim-over-civilian-killing-at-border/articleshow/136882605.cms"
+        },
+        {
+          "publisher": "The Pioneer",
+          "url": "https://dailypioneer.com/india/india-rejects-pakistans-civilian-killing-claim-says-intruder-opened-fire-on-patrol"
+        },
+        {
+          "publisher": "The Indian Express",
+          "url": "https://indianexpress.com/article/india/bsf-rejects-pakistan-mofa-allegations-dec-17-border-incident-drugs-rangers-11013108/"
+        },
+        {
+          "publisher": "Firstpost",
+          "url": "https://www.firstpost.com/defence/bsf-rejects-pakistans-claims-over-border-firing-says-intruder-opened-fire-on-patrol-team-14067828.html"
+        },
+        {
+          "publisher": "India Today",
+          "url": "https://www.indiatoday.in/amp/india/story/armed-intruder-opened-fire-first-bsf-says-paks-claims-of-firing-at-punjab-border-factually-incorrect-3065080-2026-12-19"
+        }
+      ],
+      "summary": "‘Intruder opened fire’: India rejects Pakistan’s claim over ‘civilian killing’ at border. The intruder was killed in the exchange of fire.",
+      "timestamp": "2026-12-19T17:52:55Z"
+    }
+  ]
+}
