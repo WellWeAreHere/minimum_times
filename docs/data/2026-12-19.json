@@ -4,353 +4,518 @@
     {
       "ai": false,
       "articles": 5,
-      "category": "business",
-      "extended_summary": "Drone and projectile strikes across the Gulf have coincided with a suspected Houthi attack off Djibouti, deepening fears of a widening maritime crisis Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Iranian forces have struck at least eight oil tankers across the Middle East over a 24-hour period, marking the largest single-day assault on commercial shipping since the US-Israeli war with Tehran erupted in February. The attacks form part of an increasingly volatile situation over Gulf energy exports, as Tehran attempts to force neighbouring oil-producing states to lobby Washington into lifting its blockade. According to tracking data from maritime security analysts, six of the eight targeted vessels were carrying crude oil. In an effort to keep shipments moving through the Strait of Hormuz, Gulf producers have turned to routing tankers through channels on the Omani side of the waterway before",
-      "id": "international-business-1",
-      "micro_summary": "Iran hits eight oil tankers in biggest single-day assault on shipping since war began.",
+      "category": "entertainment",
+      "extended_summary": "The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations. It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region. The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.\" This year's prize-giving ceremony was hosted by Mumbai, India in November. Among this year's winners was a project protecting marine wildlife in the waters around the small Pacific island nation of Niue. Prince William announced next year's host city in a short film featuring a number of well-known Australians.",
+      "id": "international-entertainment-1",
+      "micro_summary": "William and Kate plan Australia trip with their children.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.802,
+      "score": 0.859,
       "sources": [
         {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/iran-oil-tankers-strikes-hormuz-war-b3105440.html"
-        },
-        {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
-        },
-        {
-          "publisher": "WSJ",
-          "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b"
-        }
-      ],
-      "summary": "Iran hits eight oil tankers in biggest single-day assault on shipping since war began.",
-      "timestamp": "2026-12-18T17:35:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "Russian leader Vladimir Putin has ordered military base infrastructure along Russia's borders with NATO countries and in occupied Ukrainian territories to be prepared to accommodate new formations and units. Source: Putin's speech at an expanded meeting of the Russian Defence Ministry board, which has been released on the Kremlin website Details: Putin said the decision was prompted by a significant increase in the size of the Russian Armed Forces during the war against Ukraine. He noted that such facilities must also be established in occupied Ukrainian territories to train military personnel and maintain military equipment. \"The infrastructure of military bases must be prepared in good time to accommodate new formations and military units, and conditions must be created for high-quality combat training and the maintenance of military and specialised equipment,\" Putin said. He described plans to deploy troops along Russia's borders with NATO countries as a necessary response to new",
-      "id": "international-politics-1",
-      "micro_summary": "Russia issues sick nuclear strike threat to UK in chilling '800,000 troops' warning.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.829,
-      "sources": [
-        {
-          "publisher": "Daily Express",
-          "url": "https://www.express.co.uk/news/world/2275438/russia-issues-horror-nuclear-strike"
-        },
-        {
-          "publisher": "The Economist",
-          "url": "https://www.economist.com/the-world-in-brief/2026/12/18/9c0aead2-b44b-4969-a3e5-47b8c2ac7d49"
-        },
-        {
-          "publisher": "Українська правда",
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068335/"
-        }
-      ],
-      "summary": "Russia issues sick nuclear strike threat to UK in chilling '800,000 troops' warning.",
-      "timestamp": "2026-12-18T16:36:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "Leonid and Valentina Konyaeva mourn over the coffin of their son, Andrii Konyaev, a member of the Azov Regiment who was killed in the Olenivka prison camp on July 29, 2022, during his funeral in Fastiv, Ukraine, on May 23, 2023. (Evgeniy Maloletka/AP) Philosophy professor at the European Graduate School After several European leaders at the G20 summit called out Russian President Vladimir Putin for failing to end the conflict, Trump said it ​takes ‌two ⁠sides ‌to end Russia's ⁠war on Ukraine. \"It takes two to tango. You know, you have to get President (Volodymyr) Zelensky also. It takes two people to end that war, not one,\" he said. The symmetry of the two being engaged in tango-like negotiations is, of course, fake. Ukraine is being presented as having a free choice when, in reality, Russia's aggression has forced it into a situation where neither option is genuinely free. \"Russia",
-      "id": "international-politics-3",
-      "micro_summary": "Andy Burnham’s divisive slop is music to Putin’s ears.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.826,
-      "sources": [
-        {
-          "publisher": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/news/2026/12/18/andy-burnhams-divisive-slop-music-putin-ears/"
-        },
-        {
-          "publisher": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-is-given-a-choice-between-surrender-and-death/"
-        },
-        {
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato"
-        }
-      ],
-      "summary": "Andy Burnham’s divisive slop is music to Putin’s ears. Ukraine is being presented as having a free choice when, in reality, Russia's aggression has forced it into a situation where neither option is genuinely free.",
-      "timestamp": "2026-12-18T14:28:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "Germany's upper house of parliament has voted to set up a commission examining whether a ban on the far-right Alternative for Germany (AfD) would be possible. The decision came after the anti-immigrant, Russia-friendly party took control of the government in the eastern state of Saxony-Anhalt under premier Ulrich Siegmund. Twelve of Germany's 16 states backed the move to set up the working group in the Bundesrat - a move described an \"attack on our democracy\" by Siegmund in his first speech in the chamber. The AfD branch in his state is classified by domestic intelligence as right-wing extremist. The Bundesrat, which represents Germany's 16 states, voted for a working group to be made up of both the federal government and the states, including Saxony-Anhalt. It would conduct an \"open-minded\" review of whether there were legal grounds for a ban as well as considering other measures such as removing state funding.",
-      "id": "international-politics-4",
-      "micro_summary": "German states back motion which could lead to ban of far-right AfD party.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.808,
-      "sources": [
-        {
-          "publisher": "Sky News",
-          "url": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362"
+          "publisher": "The Times",
+          "url": "https://www.thetimes.com/uk/royal-family/article/william-kate-australia-children-earthshot-zndjmp6q3"
         },
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm7022219kl4o"
+          "url": "https://www.bbc.com/news/articles/c9m2j2kre53po"
         },
+        {
+          "publisher": "People.com",
+          "url": "https://people.com/prince-william-earthshot-prize-officially-announces-next-host-city-after-his-accidental-revealed-12392656"
+        }
+      ],
+      "summary": "William and Kate plan Australia trip with their children. The Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations.",
+      "timestamp": "2026-12-19T13:00:11Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "entertainment",
+      "extended_summary": "The Chinese distributor of Dune: Part Three has apologised for comments made by the film's costume designer, after the premiere in Beijing was cancelled. In an interview published last week, Jacqueline West said an outfit worn by Timothée Chalamet had been inspired by the Dalai Lama, the exiled Tibetan leader condemned by Beijing as a separatist. Legendary East, which distributes the film, said it regretted the \"misunderstanding\" caused by an interview, adding that this was the designer's \"personal artistic interpretation\" and did not reflect the film's stance or content. Cinemas in several Chinese cities have also pulled advance screenings, though tickets are still currently available for after the official release date. Legendary East, a subsidiary of Legendary Entertainment, said it was \"actively communicating with relevant parties to finalise the follow-up arrangements as soon as possible and present this work to Chinese audiences\". The company added it had \"always respected China's",
+      "id": "international-entertainment-2",
+      "micro_summary": "China pulls first screenings of ‘Dune: Part Three’.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.839,
+      "sources": [
         {
           "publisher": "Financial Times",
-          "url": "https://www.ft.com/content/dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6y80857zv9no"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
         }
       ],
-      "summary": "German states back motion which could lead to ban of far-right AfD party. Germany's upper house of parliament has voted to set up a commission examining whether a ban on the far-right Alternative for Germany (AfD) would be possible.",
-      "timestamp": "2026-12-18T16:29:39Z"
+      "summary": "China pulls first screenings of ‘Dune: Part Three’. The Chinese distributor of Dune: Part Three has apologised for comments made by the film's costume designer, after the premiere in Beijing was cancelled.",
+      "timestamp": "2026-12-19T11:39:02Z"
     },
     {
       "ai": false,
       "articles": 5,
-      "category": "science",
-      "extended_summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028. Government leaders from the European Space Agency’s 23 member states convened Tuesday in Rome and took a tentative step toward establishing the continent’s first independent human spaceflight program, aiming for a crew flight to low-Earth orbit within 10 years. Tuesday’s decision did not approve any new funding for the European Space Agency. Instead, it authorized ESA to reallocate 260 million euros ($277 million) to new space exploration initiatives. Most notably, about 100 million euros ($107 million) will go toward preliminary concept studies and technological development work for a human-rated crew vehicle capable of ferrying astronauts to and from low-Earth orbit. Over the next two years, this money will be spread across multiple industrial teams in Europe to assess options for spacecraft design, a launch abort system, and integrating a piloted spacecraft with a",
-      "id": "international-science-1",
-      "micro_summary": "ESA member states approve 1% of funding required for human spaceflight program.",
-      "publishers": 5,
+      "category": "entertainment",
+      "extended_summary": "Israeli directors Yuval Abraham and Rachel Szor pose with the Special Jury Prize Award for ‘Naza’ in Venice. Photo by Marilla Sicilia/Archivio Marilla Sicilia/Mondadori Portfolio via Getty Images By Olivia Haynie December 18, 2026 Just two years after they released their Oscar-winning documentary No Other Land, Israeli filmmakers Yuval Abraham and Rachel Szor produced NAZA, which investigates the high civilian death toll in Gaza through testimony from IDF soldiers. In October, NAZA was picked up by Neon, a film distributor whose roster includes Anora, Parasite, and this year’s Palme d’Or winner, Fjord. This would be a remarkable accomplishment for any film, but it’s especially noteworthy given how the directors failed to find a U.S. theatrical distributor for their first documentary, which detailed the Israeli government’s destruction of a Palestinian village. Both No Other Land and NAZA deal with Israeli violence towards Palestinians. Both faced backlash from pro-Israel activists, the IDF",
+      "id": "international-entertainment-3",
+      "micro_summary": "‘This film shows the courage we need in these times’: what you told us about NAZA.",
+      "publishers": 4,
       "scope": "international",
-      "score": 0.627,
+      "score": 0.648,
       "sources": [
         {
-          "publisher": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
-        },
-        {
-          "publisher": "The Register",
-          "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972"
-        },
-        {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+          "url": "https://www.theguardian.com/membership/2026/dec/19/this-film-shows-the-courage-we-need-in-these-times-what-you-told-us-about-naza"
+        },
+        {
+          "publisher": "The Forward",
+          "url": "https://forward.com/culture/869355/naza-abraham-szor-success-no-other-land-distributor-israel-america/"
         }
       ],
-      "summary": "ESA member states approve 1% of funding required for human spaceflight program. Tuesday’s decision did not approve any new funding for the European Space Agency.",
-      "timestamp": "2026-12-17T12:15:24Z"
+      "summary": "‘This film shows the courage we need in these times’: what you told us about NAZA. Israeli directors Yuval Abraham and Rachel Szor pose with the Special Jury Prize Award for ‘Naza’ in Venice.",
+      "timestamp": "2026-12-19T11:02:00Z"
     },
     {
       "ai": false,
-      "articles": 10,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Most of Russia’s military forces stationed in the Kaliningrad Region have been transferred to Ukraine, where Ukrainian troops are destroying them, Lithuanian Foreign Minister Kęstutis Budrys said, during an interview with Lithuanian television, UATV English reports. According to Budrys, Russia intends to expand its military capabilities in the Kaliningrad Region, which holds strategic importance for Moscow. In particular, the Kremlin plans to increase the size of its ground forces and naval infantry stationed there. He added that Russia was seeking to heighten tensions and create the impression that something could happen in the Baltic region. According to the minister, Moscow’s activities must be countered through a firm and coordinated response, including political measures against Russia, sanctions, restrictions on its activities, and continued support for Ukraine. The Lithuanian foreign minister also warned that Russia was increasing tensions in the Baltic region through unconventional military operations and waging a shadow war against",
+      "id": "international-politics-1",
+      "micro_summary": "Putin begins fortifying Kaliningrad.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.814,
+      "sources": [
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/19/putin-begins-fortifying-kaliningrad/"
+        },
+        {
+          "publisher": "The Conversation",
+          "url": "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133"
+        },
+        {
+          "publisher": "uatv.ua",
+          "url": "https://uatv.ua/en/russia-has-transferred-most-of-its-forces-from-kaliningrad-to-ukraine-where-they-are-being-destroyed-lithuanian-foreign-minister/"
+        }
+      ],
+      "summary": "Putin begins fortifying Kaliningrad. Vladimir Putin recently announced that Russia would strengthen its military presence in Kaliningrad.",
+      "timestamp": "2026-12-19T05:00:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Trump’s failed veto has emboldened rebels who rallied to pass act that could put millions more pages from files in public domain Based in Washington, Poppy has led investigations into Jeffrey Epstein. As Education Editor in London, she reported on Chinese influence on British and overseas schools and universities The Republican Party has been “blown up by a nuclear bomb” after US politicians rebelled against Donald Trump over his attempt to veto a fresh Epstein law. Senior Trump allies rebuked the US leader for using only the third veto of his presidency to try to torpedo the Epstein files Transparency Act II, which will potentially allow the release of millions of unredacted documents relating to the late sex offender. The veto backfired on the president spectacularly on Thursday after virtually his entire party rallied to override it, in one of the biggest congressional rebukes in American history. It signalled that",
+      "id": "international-politics-2",
+      "micro_summary": "Release of new Epstein files faces uncertain path even with new law, legal experts say.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.809,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cwx2e25pp62vo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/oklahoma-sues-trump-administration-epstein"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/us/politics/2026/12/18/epstein-atom-bomb-blows-apart-republican-party/"
+        }
+      ],
+      "summary": "Release of new Epstein files faces uncertain path even with new law, legal experts say.",
+      "timestamp": "2026-12-19T03:33:24Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "The US commerce secretary has rejected blame over the smuggling of advanced AI chips into China during a fiery hearing in which he faced calls to resign. Howard Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company suspected in the US of funnelling Nvidia chips to China, during a three-hour Senate Banking Committee hearing. He acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes and deflected blame onto other officials. Lutnick said he expected Alice Huang, the former head of Megaspeed who had an affair with Nvidia chief Jensen Huang, to be indicted - that is, formally charged - in the US \"very soon\". However, Attorney General Todd Blanche gave no indication of pending charges when asked about the matter. \"That's not knowledge I have and it depends on the status of any investigation,\" the top US prosecutor told",
+      "id": "international-politics-3",
+      "micro_summary": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.803,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/c5dj11rl8jz9o"
+        },
+        {
+          "publisher": "WSJ",
+          "url": "https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7"
+        }
+      ],
+      "summary": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony.",
+      "timestamp": "2026-12-19T04:50:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Former special forces soldier involved in Caracas raid made $400,000 from 13 bets predicting that the Venezuelan dictator would be ousted A soldier who captured Nicolás Maduro has been convicted of wire fraud after betting on the Venezuelan dictator’s ouster. Gannon Ken Van Dyke was one of the US special forces who raided Caracas and captured Mr Maduro and his wife Cilia Flores on Jan 3. The soldier was accused of using military secrets to win more than $400,000 (£313,000) in Polymarket bets predicting the president’s removal. Previously a master sergeant with the US special forces, he was found guilty of one count of wire fraud in one of the most high-profile criminal cases involving prediction markets. A jury, however, acquitted him of four other charges, including the most serious accusations that he had used military secrets for personal gain. He will be sentenced on June 25 and faces up",
+      "id": "international-politics-4",
+      "micro_summary": "US soldier who helped capture Nicolas Maduro guilty of wire fraud after betting over $400k on his removal.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.797,
+      "sources": [
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cwkgrrjdgek1o"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/us/news/2026/12/19/us-soldier-found-guilty-betting-on-maduro-raid-polymarket/"
+        }
+      ],
+      "summary": "US soldier who helped capture Nicolas Maduro guilty of wire fraud after betting over $400k on his removal.",
+      "timestamp": "2026-12-19T04:25:49Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
       "category": "sports",
-      "extended_summary": "The U.S. Soccer Federation is in the final stages of striking a deal with former Belgium and Portugal manager Roberto Martínez to become the next coach of the United States men's national team, sources confirmed to ESPN. One source told ESPN that hiring a new USMNT coach must be approved by the U.S. Soccer board of directors, with that approval due this weekend. A source told ESPN that talks progressed quickly and that Martínez emerged as a candidate in just the last 10 days. The source also said that Martínez discussed the potential role with U.S. women's national team manager Emma Hayes as well as with U.S. Soccer CEO and secretary general JT Batson and COO Dan Helfrich. Fox Soccer was first to report the news. Martínez is expected to relocate to Atlanta, sources said. Martínez, 53, had been closely linked with the managerial jobs with Algeria and Qatar, but",
+      "extended_summary": "Stormers playmaker Sacha Feinberg-Mngomezulu and assistant coach Dawie Snyman (inset). Stormers assistant coach Dawie Snyman has explained why Sacha Feinberg-Mngomezulu will be starting at full-back in Saturday’s clash against the Lions in Cape Town. The Springboks playmaker will wear the number 15 jersey in the eagerly anticipated United Rugby Championship (URC) derby while Jurie Matthee will continue at fly-half after starting in that position in last weekend’s Investec Champions Cup defeat against Bordeaux-Bègles. Feinberg-Mngomezulu was the Springboks’ first-choice fly-half in most of their Tests in 2026 and usually starts in that position for the Stormers as well, but he did line up at full-back for the Boks in the Nations Championship final against France at Allianz Stadium, Twickenham at the end of last month. The Stormers have been boosted by Feinberg-Mngomezulu’s return, along with several other Springboks, but it has led to a reshuffle elsewhere in the backline with Wandisile",
       "id": "international-sports-1",
-      "micro_summary": "USMNT in final stages of hiring Roberto Martínez as next coach.",
-      "publishers": 9,
+      "micro_summary": "LIVE NOW: Stormers v Lions.",
+      "publishers": 5,
       "scope": "international",
-      "score": 0.944,
+      "score": 0.873,
       "sources": [
+        {
+          "publisher": "Rugby365",
+          "url": "https://rugby365.com/tournaments/united-rugby-championship/live-now-stormers-v-lions-7/"
+        },
+        {
+          "publisher": "The Stormers",
+          "url": "https://stormers.co.za/dhl-stormers-v-10bet-lions-all-you-need-to-know/"
+        },
+        {
+          "publisher": "Planet Rugby",
+          "url": "https://www.planetrugby.com/news/stormers-coach-explains-why-sacha-feinberg-mngomezulu-has-different-role-against-the-lions"
+        }
+      ],
+      "summary": "LIVE NOW: Stormers v Lions. The Summer Series kicks off at DHL Stadium on Saturday with a festive derby between the DHL Stormers and 10bet Lions.",
+      "timestamp": "2026-12-19T13:08:35Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "It is not enough to look a million dollars these days. Sonny Baker had a £2m price tag to live up to this week after his IPL windfall, but he took it all in his stride with a fiery spell of bowling that put the South Africa captain on his backside and England on top at the Wanderers. It has been quite a week for Baker, the Torquay tearaway who became an overnight star in India when he was bought by the Delhi Capitals the day before the first Test. But instead of feeling overawed by his sudden elevation, Baker bowled with the conviction of a man who knows he belongs at the highest level and offered a glimpse of the future of England’s fast bowling to boot. Baker’s three for 18 from six overs included the pivotal wicket of Temba Bavuma, whose stubbornness in a tight spot is his",
+      "id": "international-sports-2",
+      "micro_summary": "South Africa vs England LIVE: First Test, day three, Johannesburg.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.868,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/sport/cricket/live/c4gyk2zez41t"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/cricket/2026/12/18/south-africa-vs-england-live-score-latest-first-test-day-2/"
+        },
+        {
+          "publisher": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-report"
+        },
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring"
-        },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino"
-        },
-        {
-          "publisher": "Boston.com",
-          "url": "https://www.boston.com/sports/sports-news/2026/12/18/roberto-martinez-coach-us-mens-national-team-soccer/"
-        },
-        {
-          "publisher": "FOX Sports",
-          "url": "https://www.foxsports.com/stories/soccer/usmnt-roberto-martinez-portugal-uefa-manager-mauricio-pochettino"
-        },
-        {
-          "publisher": "Bleacher Report",
-          "url": "https://bleacherreport.com/articles/25546652-roberto-martinez-reportedly-set-replace-mauricio-pochettino-usmnt-head-coach"
+          "url": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates"
         }
       ],
-      "summary": "USMNT in final stages of hiring Roberto Martínez as next coach.",
-      "timestamp": "2026-12-18T20:32:00Z"
+      "summary": "South Africa vs England LIVE: First Test, day three, Johannesburg. Dawid MalanFormer England batter with the BBC Sport live text team Should England change tactics to Marques Ackerman?",
+      "timestamp": "2026-12-19T15:00:14Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Having taken his team to within a game of a grand final, Dolphins coach Kristian Woolf was probably eyeing off a relatively calm, quiet and peaceful Christmas period. They finished third on the ladder, only a win away from the minor premiership, had one of the most lethal attacks in the competition, and a backline most clubs could only dream of. Dolphins coach Kristian Woolf. NRL Images But less than three months later, his team is facing a mini-crisis. Star forward Tom Gilbert has reportedly requested an immediate release, gun five-eighth Kodi Nikorima has already gone to take up a deal with the Dragons, and rep players Jack Bostock and Tom Flegler are both in the departure lounge at the end of the 2027 season. Arguably the best centre in the NRL, Herbie Farnworth is also tipped to join the spate of exits, with the Roosters widely expected to confirm",
-      "id": "international-sports-2",
-      "micro_summary": "Gun’s attempt to walk out on Dolphins takes exodus to crisis levels.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.865,
-      "sources": [
-        {
-          "publisher": "Nine.com.au",
-          "url": "https://www.nine.com.au/sport/nrl/news-dolphins-mass-exodus-tom-gilbert-stand-off-kristian-woolf-analysis-20261219-p61njo.html"
-        },
-        {
-          "publisher": "Fox Sports",
-          "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/knights-primary-target-revealed-as-chase-of-grant-cools-broncos-eye-dogs-youngster/eu2uzzurtpzj1aa7n28e63d3z"
-        },
-        {
-          "publisher": "The Courier Mail",
-          "url": "https://www.couriermail.com.au/sport/nrl/dolphins-cocaptain-tom-gilbert-requests-immediate-release-from-contract-as-club-standoff-turns-ugly/news-story/0609a25b2c380aca1ed8ce2714b062bd"
-        }
-      ],
-      "summary": "Gun’s attempt to walk out on Dolphins takes exodus to crisis levels.",
-      "timestamp": "2026-12-18T20:44:45Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Tampa Bay Buccaneers running back Bucky Irving has repeatedly suggested on social media over the last few days that he is retiring from football. Irving first raised the possibility of retirement in a cryptic Instagram post Tuesday morning, asking whether fans would still love him if he left the game. The 24-year-old took the retirement talk a step further Wednesday, writing on Instagram that he was \"closing a chapter that meant everything to me.\" When Irving went live on Instagram Thursday, he continued to fuel retirement speculation. Irving stated, \"I know who I am and I'm not a football player anymore.\" He also pushed back on the notion that he is having mental health challenges. The Buccaneers have been outspoken in their support for Irving. He was excused from team activities on Wednesday and Thursday. Irving was listed as a non-participant on Tampa Bay's practice report both days with an",
+      "extended_summary": "The NFL would prefer that all playoff spots remain unclinched until the final week of the regular season. Obviously, however, that’s not how it works. Teams clinch spots early. Through 14 weeks, one division title has been resolved. Three more could be determined this weekend. Joining the 49ers as NFC West champions could be the Bills as AFC East champions, the Jaguars as AFC South champions, and the Panthers as NFC South champions. Via NBC Sports research, it would be the first time since 2007 that four division titles have been clinched with three weeks left in the regular season. Looking more broadly at the playoff picture, there’s not an overabundance of drama. In the AFC, eight teams are vying for the seven spots. In the NFC, two teams are jockeying for the NFC East, two are vying for the NFC South, and three are trying to box each other",
       "id": "international-sports-3",
-      "micro_summary": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority.",
+      "micro_summary": "Four division titles could be clinched, with three weeks left.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.848,
+      "score": 0.849,
       "sources": [
         {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being"
+          "publisher": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left"
         },
         {
-          "publisher": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/"
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15"
         },
         {
           "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7870658/2026/12/17/bucky-irving-instagram-live-not-a-football-player-buccaneers/"
+          "url": "https://www.nytimes.com/athletic/interactive/surprisingly-possible-nfl-playoff-scenarios-2026/"
         }
       ],
-      "summary": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority. Tampa Bay Buccaneers running back Bucky Irving has repeatedly suggested on social media over the last few days that he is retiring from football.",
-      "timestamp": "2026-12-18T16:53:00Z"
+      "summary": "Four division titles could be clinched, with three weeks left. Through 14 weeks, one division title has been resolved.",
+      "timestamp": "2026-12-19T12:31:50Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "England 342 for 9 (Ben Duckett 94, Emilio Gay 84, Asa Tribe 56, Anrich Nortje 6-75, Simon Harmer 3-80) vs South Africa. If there is one truism in Test cricket currently, it’s that the Proteas never lie down. They somehow always find a way to stay in a contest, and at the Wanderers on day one of the first Test against England, fast bowler Anrich Nortje provided the way. From 173 without loss, England went to stumps on 342 for nine, thanks largely to Nortje’s fine spell after tea. The tourists lost nine wickets for 158 runs – six of those falling to Nortje. Nortje ended the day with six for 75, five of those wickets coming in the final session, to turn what had been England’s day into an even contest by stumps. Off-spinner Simon Harmer chipped in with three wickets. Kagiso Rabada, Marco Jansen and Wiaan Mulder bowled",
+      "extended_summary": "Only Rayan Cherki and Rúben Dias keep their places against Hull for this afternoon’s Premier League clash. That means there are only two changes from the side that started the 3-3 draw with Chelsea last weekend. CITY: Donnarumma, Khusanov, Dias (C), Guéhi, Gvardiol, Anderson, Fernández, Ndiaye, Cherki, Doku, Haaland Subs: Rulli, Reis, Nunes, Bouaddi, O’Reilly, Allan, Semenyo, Foden, Lewis HULL CITY: Tzolakis, Norton-Cuffy, Ajayi, Egan, Mendy, Coyle, Gourna, Slater, Crooks, Belloumi, Thomas Subs: Butland, Hughes, Gelhardt, Hjerto-Dahl, McNair, Herrington, Ansah, Vaz, Cho Gianluigi Donnarumma will have Abdukodir Khusanov and Josko Gvardiol as our right and left-back respectively. Rúben Dias and Marc Guéhi resume their central defensive partnership, while in midfield , Enzo Fernández, Elliot Anderson and Rayan Cherki are our selected trio - that also means a deeper role for Fernández on this occasion. Up front, Iliman Ndiaye and Jérémy Doku will supply the opportunities for Erling Haaland. It’s fair",
       "id": "international-sports-4",
-      "micro_summary": "DAY 2: Baker shines as England take control of first test.",
-      "publishers": 5,
+      "micro_summary": "Premier League: Man City host Hull plus two more matches.",
+      "publishers": 4,
       "scope": "international",
-      "score": 0.843,
+      "score": 0.834,
       "sources": [
         {
-          "publisher": "SuperSport",
-          "url": "https://supersport.com/cricket/news/5df7c19c-bf24-48b8-bbfa-9820ce077952/day-2-baker-shines-as-england-take-control-of-first-test"
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/sport/football/live/cqz0k1zdl9v7t"
         },
         {
-          "publisher": "Sky Sports",
-          "url": "https://www.skysports.com/cricket/news/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg"
+          "publisher": "Manchester City FC",
+          "url": "https://www.mancity.com/news/mens/manchester-city-v-hull-city-team-news-and-tactics-63933283"
         },
         {
-          "publisher": "Daily Maverick",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-17-nortje-rips-through-england-to-spark-proteas-fightback/"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
         }
       ],
-      "summary": "DAY 2: Baker shines as England take control of first test.",
-      "timestamp": "2026-12-18T16:12:20Z"
+      "summary": "Premier League: Man City host Hull plus two more matches. It’s fair to say that Hull City are the most surprising team of the current Premier League season.",
+      "timestamp": "2026-12-19T14:26:00Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "The deadly blazes also left more than 20,000 people were left homeless in central Chile A court in Chile has sentenced seven former firefighters and forestry officials to jail terms ranging from 20 and 38 years for starting massive fires that killed 138 people in February 2024. The country's deadliest fires devastated the central coastal cities of Viña del Mar and Valparaíso, as well as the nearby Quilpué, and leaving more than 20,000 people homeless. After a 45-day trial, the court in Valparaíso on Friday found the defendants guilty of arson that resulted in deaths and also of being members of a criminal organisation. Prosecutors had pressed for life sentences - a demand rejected by the court. Two other defendants were acquitted. Chile forest fire devastates Valparaiso region Investigators earlier said they believed some of the accused had started the fires to earn more overtime pay. Meanwhile, prosecutor Osvaldo Ossandón",
-      "id": "international-tragedies-2",
-      "micro_summary": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes.",
+      "extended_summary": "Nepal’s top diplomat has called for “full accountability” after a deadly Israeli strike in Syria killed four Nepali United Nations peacekeepers, saying that those responsible “must be brought to justice”. Nepali Foreign Minister Shisir Khanal said during a joint press briefing with his Syrian counterpart Asaad al-Shaibani in Damascus on Saturday that the attack earlier this week “is not something we can condone”. “It is absolutely against the United Nations charter and principles to attack against any peacekeeping forces, who are here carrying the mission of peace and stability in the mandate of the United Nations,” he said. “To the international community, to the United Nations, to Israel, we demand full accountability … In that, we have requested government of Syria to stand by us in calling for [an] impartial United Nations-led … independent investigation.” Syria’s Al-Shaibani said the attack on the UN facility was a “violation” and also called",
+      "id": "international-tragedies-1",
+      "micro_summary": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.866,
+      "score": 0.819,
       "sources": [
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo"
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers"
         },
         {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/"
         },
         {
-          "publisher": "Limapagi",
-          "url": "https://www.limapagi.id/en/chile-firefighters-wildfire-convictions"
+          "publisher": "Haaretz",
+          "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-18/ty-article/.premium/israel-sought-security-through-depth-in-syria-it-hit-a-turkish-american-wall/000001a2-85ec-dca6-abe3-b5fe56310000"
         }
       ],
-      "summary": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes. Chile forest fire devastates Valparaiso region Investigators earlier said they believed some of the accused had started the fires to earn more overtime pay.",
-      "timestamp": "2026-12-18T21:18:24Z"
+      "summary": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers. Nepal’s top diplomat has called for “full accountability” after a deadly Israeli strike in Syria killed four Nepali United Nations peacekeepers, saying that those responsible “must be brought to justice”.",
+      "timestamp": "2026-12-19T12:33:45Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "After Steve Smith's jaw-dropping catch, he was given a life by a dropped chance to reach stumps alongside hometown hero Travis Head Tom Latham's second shelling of a straightforward chance in as many Tests allowed Australia to construct a solid foundation from which to hit back against New Zealand in the second NRMA Insurance Test in Adelaide. Steve Smith (23no) and Travis Head (65no) survived several hairy moments during the second day's final session, pushing the hosts to 2-108 by stumps as the Black Caps captain was left to rue giving his opposite number a second chance. Latham, who dropped Josh Inglis on the penultimate day of the drawn series opener in Perth at mid-wicket, punched the turf in frustration during Friday's final hour after another golden opportunity went begging as he dropped a knee-high catch at second slip. He had held onto a smart catch off a Jack Clayon",
+      "id": "international-tragedies-2",
+      "micro_summary": "Travis Head hits historic century before Australia collapse allows New Zealand to build lead.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.814,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/19/australia-new-zealand-second-test-day-three-head-inglis-report"
+        },
+        {
+          "publisher": "cricket.com.au",
+          "url": "https://www.cricket.com.au/news/4625563/match-report-australia-v-new-zealand-day-two-second-test-test-series-stats-highlights-latest-news-travis-head-steve-smith-classic-catch-latham-drop"
+        },
+        {
+          "publisher": "Fox Sports",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/australia-vs-new-zealand-day-3-live-updates-and-scorecard-at-adelaide-oval-as-travis-head-nears-a-century/ghvcyfpra6wz1bgu7jdg5ag7w"
+        }
+      ],
+      "summary": "Travis Head hits historic century before Australia collapse allows New Zealand to build lead.",
+      "timestamp": "2026-12-19T09:31:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A WEEK-LONG “megaquake” warning has been issued after a powerful 7.4-magnitude earthquake rocked Japan. Officials at an emergency meeting on Saturday warned that a megaquake could spark powerful shaking and a tsunami. Striking overnight on Friday off the eastern coast, the tremor had the preliminary magnitude of 7.2 with no immediate danger of a tsunami, according to the country’s meteorological agency. However it was upgraded to 7.4 on Saturday morning, prompting officials to issue the urgent megaquake advisory. The warning has been issued to 182 towns and villages along the northeastern coast. The likelihood of a magnitude 8 quake occurring within one week has risen from from 0.1 per cent to 1 per cent. Mexico rocked by 6.8-magnitude earthquake hours after huge quake hits Alaska California 'at risk of larger earthquake' as over 90 aftershocks rattle region A megaquake could trigger powerful shaking and a tsunami, but officials are unsure",
+      "id": "international-tragedies-4",
+      "micro_summary": "Urgent ‘megaquake’ warning & tsunami fears after huge 7.4-magnitude earthquake.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.781,
+      "sources": [
+        {
+          "publisher": "The Sun",
+          "url": "https://www.thesun.co.uk/news/41443265/megaquake-warning-tsunami-fears-japan/"
+        },
+        {
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan"
+        },
+        {
+          "publisher": "USGS (.gov)",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/pager"
+        }
+      ],
+      "summary": "Urgent ‘megaquake’ warning & tsunami fears after huge 7.4-magnitude earthquake. A WEEK-LONG “megaquake” warning has been issued after a powerful 7.4-magnitude earthquake rocked Japan.",
+      "timestamp": "2026-12-19T11:56:00Z"
     },
     {
       "ai": false,
       "articles": 2,
-      "category": "business",
-      "extended_summary": "Deloitte India has launched a tool built on Nvidia technology that lets companies simulate the addition of artificial intelligence servers to existing data centers and assess whether they need to spend more on power and cooling. The consulting firm said on Thursday it plans to invest more than ₹100 crore ($11 million) over the next two to three years in its AI infrastructure business in India. The spending covers specialist labs, Nvidia graphics processors, simulation tools and staff, Dataquest reported. India’s installed data center power capacity more than quadrupled in six years, rising from about 375 megawatts in 2020 to 1.57 gigawatts in August 2026, according to government figures. Power supply alone does not settle whether an existing facility can take AI servers. A site may have room for more servers and enough electricity to run them but lack the cooling to handle the heat they generate in a single",
-      "id": "national-business-2",
-      "micro_summary": "Deloitte India launches NVIDIA-powered Data Centre Digital Twin to accelerate planning, operations and scaling of AI factories.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.56,
-      "sources": [
-        {
-          "publisher": "Deloitte",
-          "url": "https://www.deloitte.com/in/en/about/press-room/deloitte-india-launches-nvidia-powered-data-centre-digital-twin-to-accelerate-planning-operations-and-scaling-of-ai-factories.html"
-        },
-        {
-          "publisher": "PRESS Insider",
-          "url": "https://pressinsider.com/technology/deloitte-india-taps-nvidia-to-test-how-much-ai-existing-data-centers-can-handle/"
-        }
-      ],
-      "summary": "Deloitte India launches NVIDIA-powered Data Centre Digital Twin to accelerate planning, operations and scaling of AI factories.",
-      "timestamp": "2026-12-18T16:21:35Z"
-    },
-    {
-      "ai": false,
-      "articles": 3,
-      "category": "sports",
-      "extended_summary": "South Africa have been fined 10 per cent of their match fee for maintaining a slow over-rate during the first ODI of their ICC Women’s Championship series against India in Paarl on Wednesday. Shaid Wadvalla of the Emirates ICC International Panel of Match Referees imposed the sanction after South Africa were ruled to be two overs short after time allowances were taken into consideration. In accordance with Article 2.22 of the <a href=\"https://www.icc-cricket.com/about/cricket/rules-and-regulations/code-of-conduct\" target=\"_blank\">ICC Code of Conduct for Players and Player Support Personnel</a>, which relates to minimum over-rate offences, players are fined five per cent of their match fee for every over their side fails to bowl in the allotted time. South Africa captain Laura Wolvaardt pled guilty to the offence and accepted the proposed sanction, so there was no need for a formal hearing. On field umpires Claire Polosak and Stacy Lackay, third umpire Lauren Agenbag and fourth umpire",
-      "id": "national-sports-1",
-      "micro_summary": "Women’s Cricket: India beat hosts South Africa by 80 runs in first ODI of three-match series in Paarl.",
-      "publishers": 3,
-      "scope": "national",
-      "score": 0.659,
-      "sources": [
-        {
-          "publisher": "News On AIR",
-          "url": "https://newsonair.gov.in/womens-cricket-india-beat-hosts-south-africa-by-80-runs-in-first-odi-of-three-match-series-in-paarl/"
-        },
-        {
-          "publisher": "ICC",
-          "url": "https://www.icc-cricket.com/media-releases/south-africa-fined-for-slow-over-rate-in-first-women-s-odi-against-india"
-        },
-        {
-          "publisher": "Cricket World",
-          "url": "https://www.cricketworld.com/match-predictions-india-women-tour-of-south-africa-2026-2nd-odi-match-south-africa-women-vs-india-women-december-19th/114881.htm"
-        }
-      ],
-      "summary": "Women’s Cricket: India beat hosts South Africa by 80 runs in first ODI of three-match series in Paarl.",
-      "timestamp": "2026-12-18T19:07:24Z"
-    },
-    {
-      "ai": false,
-      "articles": 3,
-      "category": "tragedies",
-      "extended_summary": "On June 12, 2025, the world watched in horror as grainy airport surveillance footage tracked the fiery end of an Air India Boeing 787-8 on a scheduled flight from Ahmedabad to London Gatwick. In the preliminary report, released on July 12, 2025, by India’s Aircraft Accident Investigation Bureau, flight recorder data showed that both engine fuel control switches had moved from “Run” to “Cutoff” shortly after the plane lifted off, cutting off the fuel supply to its twin GEnx-1B70 engines. The report did not establish why this had happened, but the recorder captured one pilot on flight AI 171 asking why the cutoff had occurred and the other pilot replying that he had not done so, before the switches were moved back toward “Run”. Now, 18 months later, a three-judge Bench of the Supreme Court of India has made it clear that the judges will read the investigation report first",
-      "id": "national-tragedies-2",
+      "category": "politics",
+      "extended_summary": "India’s Supreme Court has directed that the investigation report into the crash of Air India flight 171 be submitted under seal, leaving open the question of whether its findings will ever be made public. That strikes me as a troubling development with implications far beyond India. More than 18 months have passed since an Air India Boeing 787-8 crashed in Ahmedabad in June 2025, claiming 260 lives. India’s Aircraft Accident Investigation Bureau (AAIB) is nearing the completion of its investigation, but the publication of its findings is now in question. As One Mile at a Time flagged, India’s Supreme Court has directed the government to submit the investigation report under seal, with the court reserving judgment on its public release. The court is considering a petition brought by the father of the captain, who has questioned the independence of the investigation and expressed concern that his son is being unfairly",
+      "id": "national-politics-1",
       "micro_summary": "Sealed cover-up: on the Court and the 2025 Air India crash investigation.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.627,
+      "score": 0.603,
       "sources": [
         {
           "publisher": "The Hindu",
           "url": "https://www.thehindu.com/opinion/editorial/sealed-cover-up-on-the-court-and-the-2025-air-india-crash-investigation/article71831607.ece"
         },
         {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html"
+          "publisher": "Live and Let's Fly",
+          "url": "https://liveandletsfly.com/air-india-787-crash-report-sealed/"
         }
       ],
       "summary": "Sealed cover-up: on the Court and the 2025 Air India crash investigation.",
-      "timestamp": "2026-12-18T18:40:00Z"
+      "timestamp": "2026-12-19T11:39:37Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "science",
+      "extended_summary": "December 19, 2026 4:39 PM IST AI | Union Minister of State (Independent Charge) for Science and Technology and Earth Sciences Jitendra Singh | deep tech and quantum technology | next industrial revolution India could emerge as a global manufacturing powerhouse even before 2047, driven by technology-led growth, indigenous innovation and rising private-sector participation, Union Minister of State (Independent Charge) for Science and Technology and Earth Sciences Jitendra Singh said. He said India’s growing ability to compete against global benchmarks, expanding technological capabilities and stable policy environment were laying the foundation for the next industrial revolution, which would be shaped by artificial intelligence (AI), deep technology and quantum technology. Singh was delivering the chief guest address at the Economic Times Global Manufacturing Conclave and Awards 2026 during an interactive session on the theme, “Viksit Bharat 2047: Powering India’s Next Manufacturing and Technology Revolution”. The session was moderated by Mansi Taneja,",
+      "id": "national-science-1",
+      "micro_summary": "AI, deep tech and quantum technology to drive next industrial revolution: Jitendra Singh.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.589,
+      "sources": [
+        {
+          "publisher": "Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351830"
+        },
+        {
+          "publisher": "DD India",
+          "url": "https://ddindia.co.in/2026/12/ai-deep-tech-and-quantum-technology-to-drive-next-industrial-revolution-jitendra-singh/"
+        }
+      ],
+      "summary": "AI, deep tech and quantum technology to drive next industrial revolution: Jitendra Singh.",
+      "timestamp": "2026-12-19T11:08:41Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "science",
+      "extended_summary": "Key PointsDeloitte India launched an NVIDIA-powered digital twin platform to help plan, operate, and expand AI data centers.The platform, built with NVIDIA Omniverse DSX Blueprint, creates a virtual 3D model to simulate infrastructure decisions.It addresses challenges of rising AI computing demands, such as power, cooling, and network requirements.Deloitte India is investing over Rs 100 crore in AI infrastructure capabilities, including an AI Infrastructure Centre of Excellence.The digital twin integrates various operational systems for comprehensive monitoring, capacity planning, and predictive maintenance.New Delhi, Dec 19 (PTI) Deloitte India has launched an NVIDIA-powered digital twin platform to help enterprises design, test, operate and expand artificial intelligence (AI) data centres, as rising computing demands put increasing pressure on power, cooling and other infrastructure requirements.Developed using NVIDIAs Omniverse DSX Blueprint, the Data Centre Digital Twin creates a virtual three-dimensional model of an AI factory, integrating facility layouts, power and cooling systems, network pathways, racks and",
+      "id": "national-science-2",
+      "micro_summary": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.557,
+      "sources": [
+        {
+          "publisher": "ET BrandEquity",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/digital/deloitte-india-launches-nvidia-powered-digital-twin-to-help-plan-operate-ai-data-centres/136874436?utm_source=latest_news&utm_medium=latest-news"
+        },
+        {
+          "publisher": "Rediff Money",
+          "url": "https://money.rediff.com/news/market/deloitte-india-launches-nvidia-digital-twin-for-ai-data-centers/60387220261219"
+        }
+      ],
+      "summary": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres.",
+      "timestamp": "2026-12-19T11:32:28Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "sports",
+      "extended_summary": "AHMEDEBAD, India -- Shubman Gill won the toss and India opted to bowl against Sri Lanka in the third and deciding one-day cricket international on Saturday. India has opted for an unchanged side for this deciding game. Sri Lanka has made one change — Kamindu Mendis comes in for opener Avishka Fernando. Sri Lanka won the first ODI by six wickets while India leveled the series with a 96-run win on Thursday. Sri Lanka: Pathum Nissanka, Kamindu Mendis, Kusal Mendis (captain), Pavan Rathnayake, Janith Liyanage, Dasun Shanaka, Wanindu Hasaranga, Dunith Wellalage, Dushmantha Chameera, Asitha Fernando, Dilshan Madushanka. India: Rohit Sharma, Shubman Gill (captain), Virat Kohli, Ishan Kishan, KL Rahul, Washington Sundar, Nitish Kumar Reddy, Ravindra Jadeja, Gurnoor Brar, Mohammed Siraj, Jasprit Bumrah See AP’s full cricket coverage here",
+      "id": "national-sports-1",
+      "micro_summary": "India opt to bowl against Sri Lanka in series-deciding third ODI.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.531,
+      "sources": [
+        {
+          "publisher": "ANI News",
+          "url": "https://www.aninews.in/news/sports/cricket/india-opt-to-bowl-against-sri-lanka-in-series-deciding-third-odi20261219134231/"
+        },
+        {
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/Sports/wireStory/india-wins-toss-bowl-sri-lanka-deciding-cricket-139056687"
+        }
+      ],
+      "summary": "India opt to bowl against Sri Lanka in series-deciding third ODI. AHMEDEBAD, India -- Shubman Gill won the toss and India opted to bowl against Sri Lanka in the third and deciding one-day cricket international on Saturday.",
+      "timestamp": "2026-12-19T09:07:52Z"
+    },
+    {
+      "ai": false,
+      "articles": 3,
+      "category": "sports",
+      "extended_summary": "India vs Sri Lanka 3rd ODI Free Live Streaming: India are all set to face Sri Lanka in the third and final ODI of the three-match series at the Narendra Modi Stadium in Ahmedabad on Saturday. After suffering a shocking six-wicket defeat in the opening match, India bounced back in style, thrashing Sri Lanka by 96 runs in the second ODI. With the series level at 1-1, both teams will be eager to put their best foot forward and clinch the series. However, India have some serious concerns to address as they look to prevent Sri Lanka from securing a historic maiden series victory. While India possess the batting firepower to post imposing totals, their bowling attack has struggled to defend them, leaving the hosts with plenty to ponder ahead of the series decider. When will the India vs Sri Lanka 3rd ODI match take place? The India vs Sri",
+      "id": "national-sports-2",
+      "micro_summary": "India vs Sri Lanka 3rd ODI Free Live Streaming: When And Where To Watch Live Telecast Free.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.525,
+      "sources": [
+        {
+          "publisher": "NDTV Sports",
+          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/india-vs-sri-lanka-3rd-odi-free-live-streaming-when-and-where-to-watch-live-telecast-free-12486143"
+        },
+        {
+          "publisher": "News On AIR",
+          "url": "https://newsonair.gov.in/mens-cricket-india-to-face-sri-lanka-in-decider-odi-at-ahmedabad/"
+        }
+      ],
+      "summary": "India vs Sri Lanka 3rd ODI Free Live Streaming: When And Where To Watch Live Telecast Free. When will the India vs Sri Lanka 3rd ODI match take place?",
+      "timestamp": "2026-12-19T09:29:14Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "ASANSOL, India - Hopes of finding survivors at an eastern Indian coal mine were fading on Saturday, as ‌waterlogging, toxic gases and damaged infrastructure hampered rescue efforts nearly a week after an explosion that has killed 42 people. With more than a dozen workers still missing after Sunday’s explosion, rescue teams must navigate the final stretch of the mine, where lethal gases such as methane and carbon monoxide ​are likely present, to reach the missing workers, putting rescuers at further risk, authorities said. “Water accumulation persists inside the ​mine, and efforts are continuing to keep the water levels under control,” Eastern Coalfields Ltd said ⁠in a statement. Efforts are under way to restore the infrastructure inside the mine, including electrical installations and pipelines damaged during ​the explosion, ECL said. Rescuers have recovered 41 bodies, including 6 on Friday, plus 1 worker who was killed instantly in the ​blast. Some bodies",
+      "id": "national-tragedies-2",
+      "micro_summary": "Hopes for India coal-mine survivors fade nearly a week after blast that killed 42.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.576,
+      "sources": [
+        {
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/world/india/hopes-india-coal-mine-blast-survivors-fade-nearly-week-rcna615456"
+        },
+        {
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42"
+        }
+      ],
+      "summary": "Hopes for India coal-mine survivors fade nearly a week after blast that killed 42. Rescuers have recovered 41 bodies, including 6 on Friday, plus 1 worker who was killed instantly in the ​blast.",
+      "timestamp": "2026-12-19T09:08:47Z"
     }
   ]
 }
