@@ -5,325 +5,383 @@
       "ai": false,
       "articles": 5,
       "category": "business",
-      "extended_summary": "",
+      "extended_summary": "Ukraine's General Staff said it had \"completely halted\" rail traffic to occupied Crimea following further strikes over the weekend on a key bridge that connects the peninsula to Russia. Ukrainian forces carried out a \"multi-stage\" operation on the Crimean Bridge's arch and railway portion, it said in a statement on Sunday. The Russian-installed head of the region Sergei Aksyonov said Ukraine had launched more than 200 drones and missiles in the raid. Services across the bridge have been suspended as officials inspect the structure for damage. Also known as the Kerch Bridge, it has been repeatedly attacked by Ukrainian forces - part of a wider strategy to isolate Crimea and make it militarily useless to Russia. On Monday, Aksyonov said short distance trains were operational across the bridge. Longer distance services - which use larger and heavier trains - were still not using it. Aksyonov said on Telegram those services",
       "id": "international-business-1",
-      "micro_summary": "",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.83,
-      "sources": [
-        {
-          "publisher": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/21/russia-to-ferry-passengers-to-crimea-by-boat-after-ukrainian-strikes-a812584"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cxnvvyqjeldzo"
-        },
-        {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/crimea-russia-kremlin-kerch-bridge-moscow-b3106622.html"
-        }
-      ],
-      "summary": "",
-      "timestamp": "2026-12-21T11:29:27Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "business",
-      "extended_summary": "The number of ships that have reported being attacked in and around the Strait of Hormuz has hit a new record high, BBC Verify analysis of data from the UK's Maritime Trade Operations (UKMTO) agency shows. At least 13 vessels, mostly oil tankers, were attacked between 14 and 20 December. That is the largest weekly number of strikes reported to UKMTO, a part of the Royal Navy that monitors ship security incidents, since the US-Israel war with Iran began in February. Iran has widened the geographical scope of its attacks in an attempt to disrupt the US-led military operation escorting convoys of oil tankers through the Strait of Hormuz, experts say. But data shows the number of ships moving through the critical Gulf waterway and the amount of crude oil flowing from the region has not yet been significantly impacted by Iranian strikes over recent months. This is the \"first",
-      "id": "international-business-2",
-      "micro_summary": "Two more ships attacked in Hormuz as Iran remains defiant.",
-      "publishers": 5,
-      "scope": "international",
-      "score": 0.755,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
-        },
-        {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmn002vzxyg9o"
-        },
-        {
-          "publisher": "TradeWinds News",
-          "url": "https://www.tradewindsnews.com/casualties/bulker-and-tanker-hit-within-90-minutes-in-strait-of-hormuz/2-1-2091583"
-        }
-      ],
-      "summary": "Two more ships attacked in Hormuz as Iran remains defiant. A tanker and a bulk carrier have caught fire after being struck with projectiles in the Strait of Hormuz amid an uptick in attacks in the waterway.",
-      "timestamp": "2026-12-21T08:49:12Z"
-    },
-    {
-      "ai": false,
-      "articles": 3,
-      "category": "business",
-      "extended_summary": "The European Union (EU) is set to scrutinize non-tariff barriers in all countries with which it has signed free trade agreements (FTAs), starting with Vietnam. The move aims to prevent the large trade deficit the EU has run with China from recurring in its trade with other countries. According to the Financial Times (FT) on Dec. 21, European Commissioner for Trade Maros Sefcovic said in an interview with the newspaper, \"We will review every free trade agreement,\" adding, \"We will focus in particular on countries where trade deficits are rising sharply and examine whether this is due to structural factors or the establishment of non-tariff barriers.\" He added, \"We need to put the framework in order.\" Commissioner Sefcovic said Vietnam would be the top priority for review. The EU is concerned that Vietnam could become a major supplier of low-cost imports without buying as many EU goods as China does.",
-      "id": "international-business-3",
-      "micro_summary": "EU to review free trade agreements to root out hidden barriers.",
-      "publishers": 3,
-      "scope": "international",
-      "score": 0.549,
-      "sources": [
-        {
-          "publisher": "Financial Times",
-          "url": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1"
-        },
-        {
-          "publisher": "Seoul Economic Daily",
-          "url": "https://en.sedaily.com/world/2026/12/21/eu-to-review-all-ftas-with-asian-partners-putting-korea-in"
-        },
-        {
-          "publisher": "아시아경제",
-          "url": "https://www.asiae.co.kr/en/article/2026122116244785892"
-        }
-      ],
-      "summary": "EU to review free trade agreements to root out hidden barriers. The European Union (EU) is set to scrutinize non-tariff barriers in all countries with which it has signed free trade agreements (FTAs), starting with Vietnam.",
-      "timestamp": "2026-12-21T05:00:13Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "politics",
-      "extended_summary": "Israeli Prime Minister Gadi Eisenkot has told his cabinet \"we will not surrender to violence\" after dozens of police officers were injured in anti-government protests supported by former Prime Minister Benjamin Netanyahu. Thousands of right-wing protesters took to the streets of Tel Aviv overnight, with some seen stamping on photos of Israel's new prime minister or chanting \"death to Arabs\". Netanyahu has described protests against Eisenkot's coalition government - formed with the support of Arab parties - as a \"fight\" for their home, adding that the government should have a \"solid Jewish majority\". Eisenkot called for calm after recent violence against Arab people and asked his opposition to \"act responsibly\". The Times of Israel described Saturday night as the \"largest and most violent\" rally against Eisenkot so far. Citing police figures, it said 34 people were taken to hospital for treatment, including 13 officers. The outlet said police declared the",
-      "id": "international-politics-2",
-      "micro_summary": "Israel increases security minister’s protection after violent rightwing protests.",
+      "micro_summary": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike.",
       "publishers": 5,
       "scope": "international",
       "score": 0.852,
       "sources": [
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+          "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
         },
         {
           "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o"
+          "url": "https://www.bbc.com/news/articles/cxnvvyqjeldzo"
         },
         {
-          "publisher": "The Economist",
-          "url": "https://www.economist.com/the-world-in-brief/2026/12/21/99a62406-17f5-4fb6-901c-871a47a5fbf7"
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/261266/crimean-bridge-unlikely-to-hold-up-much-longer-but-russian-forces-are-cutting-off-ukraines-left-bank-ukraine-battlefield-update-day-1761/"
         }
       ],
-      "summary": "Israel increases security minister’s protection after violent rightwing protests.",
-      "timestamp": "2026-12-21T17:13:00Z"
+      "summary": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike. Ukraine's General Staff said it had \"completely halted\" rail traffic to occupied Crimea following further strikes over the weekend on a key bridge that connects the peninsula to Russia.",
+      "timestamp": "2026-12-21T20:33:00Z"
     },
     {
       "ai": false,
       "articles": 5,
-      "category": "politics",
-      "extended_summary": "Speaking about Iran’s missile, drone and naval capabilities, Major General Izadi said on Sunday that the factor that has defeated the enemy in its calculations is the Iranian people's determination. Referring to Iran's advances in missile, drone and air defense technologies, he called for efforts to remove technological bottlenecks, strengthen links between universities, industry and the market, and involve outstanding experts in planning and policymaking. Major General Izadi said Iran's surface-to-surface missiles are advancing day by day in both production and technology, adding that witnessing these achievements firsthand is truly a source of pride. He further noted that Basij members play a prominent role in the development of drones and various unmanned systems operating in the air, at sea and on land, saying Iran would continue to make progress in these fields. The IRGC deputy commander also highlighted Iran's achievements in air defense, saying the country has acquired valuable capabilities",
-      "id": "international-politics-3",
-      "micro_summary": "‘Good News Soon’: Iran Vows ‘Complex Operation’ to Break US Blockade.",
+      "category": "business",
+      "extended_summary": "In a sign of Iran’s worsening energy crisis, government working hours have been reduced, universities have switched to online classes and authorities have been forced to announce rationing of gas, as Tehran struggles to address its energy shortfall amid the nine-month United States-Israel war on it. Interior Ministry spokesperson Ali Zeinivand said Iran is facing an additional daily gas shortfall of 130 million cubic metres as a result of the war. He warned that further government office closures may be necessary to conserve energy supplies, according to the state-run IRNA news agency. Iranian authorities have confirmed that reduced government office working hours will remain in place until March, while the Ministry of Science, Research and Technology announced on Thursday that universities nationwide would continue holding classes online until the end of the semester to conserve energy. Last month, in a sign of the cold winter to come, wearing a coat",
+      "id": "international-business-2",
+      "micro_summary": "Power cuts and rocketing prices: Iranians reel from energy and inflation crises.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.836,
+      "score": 0.718,
       "sources": [
         {
-          "publisher": "Palestine Chronicle",
-          "url": "https://www.palestinechronicle.com/good-news-soon-iran-vows-complex-operation-to-break-us-blockade/"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises"
         },
         {
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+          "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in"
         },
         {
-          "publisher": "Tasnim",
-          "url": "https://www.tasnimnews.ir/en/news/2026/12/20/3777417/irgc-general-enemy-forced-to-retreat-over-600-km"
+          "publisher": "Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/iran-accelerates-energy-saving-actions-as-us-blockade-bites"
         }
       ],
-      "summary": "‘Good News Soon’: Iran Vows ‘Complex Operation’ to Break US Blockade.",
-      "timestamp": "2026-12-21T14:29:04Z"
+      "summary": "Power cuts and rocketing prices: Iranians reel from energy and inflation crises. The measures come as increasingly cold weather threatens to exacerbate Iran’s energy crisis.",
+      "timestamp": "2026-12-21T10:32:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "business",
+      "extended_summary": "Chile's environmental watchdog has ordered one of the country's main copper mines to suspend operations for 10 days after copper-rich acidic solutions were spilled into a tributary of the Mapocho River. The Los Bronces mine - majority-owned by British mining giant Anglo American - said it would comply, and blamed the incident on the sudden thawing of snow, which overloaded reservoirs used to store the solutions. The spill from the mine - located around 65 kilometres (40 miles) east of Chile's capital Santiago - has affected the quality of water supplied to some homes in the region, authorities say. Last month, a power failure resulted in the malfunction of pumps and similarly saw solutions contaminate the tributary. Chile is one the world's top producers of copper, with the Los Bronces mine accounting for more than 2% of globally-known copper resources, according to Anglo American's website. The company said that while",
+      "id": "international-business-3",
+      "micro_summary": "Anglo American shuts Chilean copper mine as pollution crisis deepens.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.71,
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm8686eyen6vo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+        }
+      ],
+      "summary": "Anglo American shuts Chilean copper mine as pollution crisis deepens. Chile is one the world's top producers of copper, with the Los Bronces mine accounting for more than 2% of globally-known copper resources, according to Anglo American's website.",
+      "timestamp": "2026-12-21T09:23:21Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "entertainment",
+      "extended_summary": "On December 18, HII, through its shipbuilding division Newport News Shipbuilding (NNS), delivered the Virginia-class nuclear-powered attack submarine Arkansas to the U.S. Navy. HII stated this in a press release. The submarine was delivered following the successful completion of sea trials in early December 2026. Arkansas is the last Block IV submarine built and delivered to the Navy by NNS. Virginia Class Construction & Block IV Features The shipyard’s specialists are now fully focused on building submarines of the next series, Block V and Block VI. Arkansas is the 27th Virginia-class submarine in the U.S. Navy's fleet and the 13th of its class delivered by NNS. Before delivering Arkansas, the same shipyard handed over the submarine Massachusetts to the Navy in November 2025. In addition, during 2026, NNS completed the delivery of the final modules for another submarine, Arizona. Virginia-class nuclear-powered submarines were developed to replace the Los Angeles-class submarines",
+      "id": "international-entertainment-1",
+      "micro_summary": "A 7,800-ton nuclear attack submarine was handed over to the Navy at the Virginia shipyard that built it just two.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.709,
+      "sources": [
+        {
+          "publisher": "Autonocion.com",
+          "url": "https://www.autonocion.com/us/7800-ton-submarine-arkansas-delivered-navy/"
+        },
+        {
+          "publisher": "Мілітарний",
+          "url": "https://militarnyi.com/en/news/us-navy-commissions-arkansas-the-last-block-iv-virginia-class-submarine/"
+        },
+        {
+          "publisher": "Quiver Quantitative",
+          "url": "https://www.quiverquant.com/news/Press+Release%3A+Joe+Courtney+says+USS+Arkansas+has+been+delivered+to+the+U.S.+Navy"
+        }
+      ],
+      "summary": "A 7,800-ton nuclear attack submarine was handed over to the Navy at the Virginia shipyard that built it just two weeks after its first sea trials, about three years behind schedule, and it still has more trials ahead before it",
+      "timestamp": "2026-12-21T18:40:00Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "politics",
-      "extended_summary": "Daniel Kinahan has been given a trial date for January 2028 - as his barrister said he would be arguing that the case be scrapped. Kinahan (49) appeared before the latest sitting of the Special Criminal Court in Dublin this morning, where he was represented by well-known GAA figure Joe Brolly BL. Kinahan is accused of directing a criminal organisation between the dates of October 18th 2015 and April 6th 2017 - contrary to section 71A of the Criminal Justice Act 2006. Mr Brolly told presiding Judge Tony Hunt that he would be making an \"abuse of process\" application before the court - and would argue that the trial be thrown out. He also argued that an arrest warrant issued for Kinahan in Dubai was done so \"hastily\" after he was \"acquitted\" in another case in the United Arab Emirates earlier this year. Kinahan, dressed in a grey suit and",
-      "id": "international-politics-4",
-      "micro_summary": "Daniel Kinahan silent in court as barrister Joe Brolly bids to scrap 2028 trial.",
+      "extended_summary": "The US Congress has passed export legislation imposing controls on countries building equipment with American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations. The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy. Lawmakers have been alarmed in recent weeks about the US maintaining its edge over China in the battle for chip technology. President Donald Trump has not indicated whether he will sign the bill. The House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority. The BBC has contacted the White House about Trump's plans. The export control legislation includes new",
+      "id": "international-politics-1",
+      "micro_summary": "US Congress passes AI chip export restrictions in wake of Nvidia scandal.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.872,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/ckq66r34m9z0o"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+        },
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
+        }
+      ],
+      "summary": "US Congress passes AI chip export restrictions in wake of Nvidia scandal.",
+      "timestamp": "2026-12-21T22:52:24Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Violent protests in Israel extended into Sunday night as several people gathered to rally against the new government. Some demonstrators attacked a bus driven by a Palestinian while others set fire to a tree outside the home of Yair Golan, the new national security minister. The protests have rocked Israel less than two weeks after Gadi Eisenkot was sworn in as prime minister. His predecessor Benjamin Netanyahu, seeking to topple the new government, has called for the rallies. Sunday’s violence came as a judicial watchdog urged the government to open a criminal probe into Netanyahu on suspicion of incitement to violence and sedition over calls to protest, which analysts said are part of his strategy to collapse the new government and regain power. Addressing a crowd of right-wing protesters in Tel Aviv who were chanting for Arabs to be killed, Netanyahu said by video on Saturday: “We fight everywhere, …",
+      "id": "international-politics-2",
+      "micro_summary": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’.",
       "publishers": 5,
       "scope": "international",
       "score": 0.833,
       "sources": [
         {
-          "publisher": "Belfast Live",
-          "url": "https://www.belfastlive.co.uk/news/daniel-kinahan-silent-court-barrister-35085137"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
         },
         {
-          "publisher": "RTE.ie",
-          "url": "https://www.rte.ie/news/courts/2026/1221/1603648-daniel-kinahan-court/"
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power"
         },
         {
-          "publisher": "The Irish Times",
-          "url": "https://www.irishtimes.com/crime-law/courts/2026/12/21/daniel-kinahan-moves-to-stop-trial-for-alleged-directing-activities-of-a-criminal-organisation/"
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972"
         }
       ],
-      "summary": "Daniel Kinahan silent in court as barrister Joe Brolly bids to scrap 2028 trial. Daniel Kinahan has been given a trial date for January 2028 - as his barrister said he would be arguing that the case be scrapped.",
-      "timestamp": "2026-12-21T13:03:22Z"
+      "summary": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’. Violent protests in Israel extended into Sunday night as several people gathered to rally against the new government.",
+      "timestamp": "2026-12-21T20:42:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "The judge investigating the port explosion that devastated Beirut in 2020 has issued new arrest warrants for several former senior officials and unveiled his long-awaited indictment. The full details are not yet clear, but at least four people have been detained, including the former Lebanese army chief, Jean Kahwaji. Thirty people, including a former prime minister, had been summoned to appear before the judge, Tarek Bitar. Nobody had until now been charged over the blast in the port that killed 220 people and injured more than 6,500. The current Lebanese Prime Minister, Nawaf Salam, has said that a \"crucial step has been taken towards uncovering the truth and delivering justice\". Lebanese authorities have said the explosion was caused by a fire in a warehouse port where hundreds of tons of ammonium nitrate fertiliser had been stored without proper supervision for years, despite warnings to senior officials. The failure to prosecute",
+      "id": "international-politics-3",
+      "micro_summary": "Lebanon arrests top former officials over Beirut port blast.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.821,
+      "sources": [
+        {
+          "publisher": "Financial Times",
+          "url": "https://www.ft.com/content/d0337b2d-c50f-4ef7-a477-2f04a6c43d6e?syn-25a6b1a6=1"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cvlyy8xxzl5po"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
+        }
+      ],
+      "summary": "Lebanon arrests top former officials over Beirut port blast. The judge investigating the port explosion that devastated Beirut in 2020 has issued new arrest warrants for several former senior officials and unveiled his long-awaited indictment.",
+      "timestamp": "2026-12-21T17:49:47Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "“When we look back in 10 years, I hope we think it’s completely absurd,” Prime Minister Jens-Frederik Nielsen said about the annexation row. At the height of Greenland’s diplomatic dispute with the U.S. earlier this year, the Danish territory’s leaders were preparing for all circumstances — including the possibility of its prime minister being kidnapped by Washington. “It has been completely macabre, the conversations we have had during this process,” Greenland’s Prime Minister Jens-Frederik Nielsen said in an interview with DR, the Danish Broadcasting Corporation, published Monday. “When we look back in ten years, I hope we think it’s completely absurd.” U.S. President Donald Trump had repeatedly threatened to annex the large, mineral-rich Arctic island, citing national security reasons, triggering alarm in Nuuk, Copenhagen and key European capitals. Asked if Greenland’s leaders had prepared for a scenario in which its prime minister might meet the same fate as former Venezuelan",
+      "id": "international-politics-4",
+      "micro_summary": "Greenland made plan for possible kidnap of PM during US tensions.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.804,
+      "sources": [
+        {
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/21/greenland-made-contingency-plan-for-possible-kidnap-of-pm-during-us-tensions"
+        },
+        {
+          "publisher": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/21/jens-frederik-nielsen-greenland-maduro-style-capture-us/"
+        },
+        {
+          "publisher": "POLITICO.eu",
+          "url": "https://www.politico.eu/article/greenland-jens-frederik-nielsen-donald-trump-kidnap/"
+        }
+      ],
+      "summary": "Greenland made plan for possible kidnap of PM during US tensions. You can reach her at emily.smith@telegraph.co.uk Greenland’s prime minister has said he feared the US would capture him in similar circumstances to Nicolás Maduro, the former Venezuelan leader.",
+      "timestamp": "2026-12-21T13:10:07Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "science",
-      "extended_summary": "The discovery was made inside a hidden burial shaft in Saqqara, Egypt Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Archaeologists have unearthed two sarcophagi linked to pharaoh Ramses II’s son and another to his mother in Egypt. The team of experts had worked on the site in Saqqara for around five years when the discovery was made inside a previously hidden burial shaft. Within the chamber, they also found a collection of ancient artefacts and funerary furnishings. The find is considered exceptional due to its link to Prince Khaemwaset, a son of Ramses II and Queen Isetnofret I, tourism and antiquities minister Sherif Fathy said on Monday. Fathy said that the team found a pink granite sarcophagus inscribed with the name and royal titles of Queen Isetnofret during the excavation. To the west of this discovery, they found a",
+      "extended_summary": "Thai authorities have launched a human trafficking investigation after finding 240 foreigners across several islands and what appeared to be a makeshift detention camp in Thailand's Krabi province. The foreigners are from Bangladesh and Myanmar, including Rohingyas, a stateless ethnic minority who have over decades fled persecution in Myanmar. Police say they discovered the abandoned camp on Koh Tao Than island on Friday after a plea for help from two men who had escaped from it. Krabi provincial police head Pitsanu Atchanapornkul told the BBC that the foreigners had paid smugglers to go to Malaysia but were instead taken to a Thai island and asked for ransom. Since Saturday, police have found 240 foreigners across three small islands in Krabi, Pitsanu told the BBC on Monday. He said they were asking the tourist boats and local fishermen to look out for more stranded migrants on the islands. The court has",
       "id": "international-science-1",
-      "micro_summary": "Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II.",
+      "micro_summary": "Thai authorities rescue 240 people, probe suspected trafficking network.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.817,
+      "score": 0.79,
       "sources": [
         {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network"
+        },
+        {
           "publisher": "BBC",
-          "url": "https://www.bbc.com/news/articles/cme881ll69r7o"
+          "url": "https://www.bbc.com/news/articles/ck9qqgn3gy10o"
         },
         {
           "publisher": "Reuters",
-          "url": "https://www.reuters.com/science/egyptian-archaeologists-find-sarcophagi-linked-prince-who-restored-ancient-2026-12-21/"
-        },
-        {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/africa/moses-ramses-burial-ground-egypt-giza-b3106553.html"
+          "url": "https://www.reuters.com/world/asia-pacific/thailand-rescues-240-migrants-island-camps-probes-human-trafficking-ring-2026-12-21/"
         }
       ],
-      "summary": "Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II. Archaeologists have unearthed two sarcophagi linked to pharaoh Ramses II’s son and another to his mother in Egypt.",
-      "timestamp": "2026-12-21T17:52:08Z"
+      "summary": "Thai authorities rescue 240 people, probe suspected trafficking network. Thai authorities have launched a human trafficking investigation after finding 240 foreigners across several islands and what appeared to be a makeshift detention camp in Thailand's Krabi province.",
+      "timestamp": "2026-12-21T10:46:20Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "science",
-      "extended_summary": "THE first Ukrainian casualty to be flown from the frontline by an ambulance drone told The Sun a pledge to his daughter kept him fighting for his life. The 25-year-old soldier, who we are identifying only as Artem, was stranded in the “kill-zone” for eight days after a landmine blew off his foot. Four attempts to rescue him with ground drones had failed and a rescue crew were still seven miles away — but Artem refused to give up hope. Speaking from his hospital bed, he recalled: “I’d simply promised my daughter Mia that I’d come back.” With time running out, commanders called in a Ukrainian-made 400kg StarGate drone under the cover of darkness. More than 8ft in diameter, its six engines allows it to carry a 150kg casualty 18 miles at more than 60mph. Crimea ‘completely cut off’ as Ukraine blasts bridge with 200-drone onslaught Frost, cobwebs or lethal",
+      "extended_summary": "As the sun rises on the shortest day of the year, communities around the world gather to mark the winter solstice, which falls on 21 December in the Northern Hemisphere this year. In some cultures, the occasion is a chance to ward off evil spirits; in others, it honours an ancient sun god. From sharing steaming bowls of dumplings to watching capybaras wallow in yuzu-infused hot springs, these six destinations offer different ways to mark the year’s shortest day. As the winter solstice signals the arrival of the coldest months of the year, hearty food and family reunions take centre stage during the Dongzhi Festival. One of the most significant dates in the Chinese calendar, the celebration has been officially observed since the Han Dynasty (206 BCE to 220 CE). In northern China, families gather around the dinner table to share steamed dumplings, while in the south, bowls of tangyuan",
       "id": "international-science-2",
-      "micro_summary": "Ukrainian soldier who CUT OFF part of his own leg rescued by ambulance drone.",
+      "micro_summary": "Winter Solstice 2026 Is Today — Here’s The Exact Moment Winter Begins.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.717,
+      "score": 0.722,
       "sources": [
         {
-          "publisher": "The Sun",
-          "url": "https://www.thesun.co.uk/news/41464427/ukrainian-soldier-rescued-stargate-ambulance-drone/"
+          "publisher": "Forbes",
+          "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/21/winter-solstice-2026-is-today---heres-the-exact-moment-winter-begins/"
         },
         {
-          "publisher": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/ukrainian-soldier-ambulance-drone-rescue-b3106216.html"
+          "publisher": "National Geographic",
+          "url": "https://www.nationalgeographic.com/travel/article/winter-solstice-celebrations-around-the-world"
         },
         {
-          "publisher": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/93159"
+          "publisher": "ITVX",
+          "url": "https://www.itv.com/news/2026-12-20/winter-solstice-2026-shortest-day-of-year-to-be-followed-by-christmas-supermoon"
         }
       ],
-      "summary": "Ukrainian soldier who CUT OFF part of his own leg rescued by ambulance drone.",
-      "timestamp": "2026-12-20T21:32:00Z"
+      "summary": "Winter Solstice 2026 Is Today — Here’s The Exact Moment Winter Begins. December 21 marks the winter solstice – the shortest day and longest night of the year in the Northern Hemisphere.",
+      "timestamp": "2026-12-21T09:45:06Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Palmer is on the bench as Joao Pedro returns to the Chelsea squad Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Cole Palmer has been left out of Chelsea’s starting line-up for tonight’s Premier League meeting with Aston Villa at Stamford Bridge due to illness. Chelsea manager Xabi Alonso will start the game with an attacking trio of Estevao, Morgan Rogers and Pedro Neto behind striker Danny Welbeck, with Palmer, who has struggled for form in recent weeks, left on the bench. “He had a cold this week,” Xabi Alonso told Sky Sports. “He missed a few training sessions. He wasn’t perfect to start, so he can be ready for second half.” Sitting alongside Palmer is Brazilian striker Joao Pedro, whose return to the matchday squad is a major boost after missing nine games in all competitions due to a",
+      "extended_summary": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run A young and talented Brazilian winger was expected to seize his moment to shine when Chelsea took on Aston Villa - and that's what happened, but not in the way many inside Stamford Bridge had hoped. Chelsea fans have been crying out for 19-year-old Estevao to start more and, with Cole Palmer suffering a cold that caused him to miss a training session and only be among the substitutes, the teenager was given a chance. His inclusion in the line-up received the biggest cheer from Blues fans before the game, and a lightning run from Estevao inside the opening few minutes gave the impression it was his night to make an impact. But, in the end, he was outshone by compatriot Alysson, who proved to be the match-winner with two first-half goals as Villa won 2-0, despite playing the",
       "id": "international-sports-1",
-      "micro_summary": "Premier League LIVE: Chelsea vs Aston Villa.",
+      "micro_summary": "Chelsea 0-2 Aston Villa: 'Inconsistent' Chelsea once again pay the price for defensive 'immaturity' in home defeat.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.875,
+      "score": 0.881,
       "sources": [
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/sport/football/live/c68x00pwg0wqt"
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat"
         },
         {
-          "publisher": "Chelsea Football Club",
-          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-aston-villa-dec-26"
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o"
         },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report"
+        }
+      ],
+      "summary": "Chelsea 0-2 Aston Villa: 'Inconsistent' Chelsea once again pay the price for defensive 'immaturity' in home defeat.",
+      "timestamp": "2026-12-22T00:05:25Z"
+    },
+    {
+      "ai": false,
+      "articles": 10,
+      "category": "sports",
+      "extended_summary": "Palmer is on the bench as Joao Pedro returns to the Chelsea squad Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Cole Palmer has been left out of Chelsea’s starting line-up for tonight’s Premier League meeting with Aston Villa at Stamford Bridge due to illness. Chelsea manager Xabi Alonso will start the game with an attacking trio of Estevao, Morgan Rogers and Pedro Neto behind striker Danny Welbeck, with Palmer, who has struggled for form in recent weeks, left on the bench. “He had a cold this week,” Xabi Alonso told Sky Sports. “He missed a few training sessions. He wasn’t perfect to start, so he can be ready for second half.” Sitting alongside Palmer is Brazilian striker Joao Pedro, whose return to the matchday squad is a major boost after missing nine games in all competitions due to a",
+      "id": "international-sports-2",
+      "micro_summary": "Xabi Alonso explains why Cole Palmer starts on the bench as Chelsea face Aston Villa in Premier League.",
+      "publishers": 8,
+      "scope": "international",
+      "score": 0.88,
+      "sources": [
         {
           "publisher": "The Independent",
           "url": "https://www.independent.co.uk/sport/football/cole-palmer-chelsea-aston-villa-premier-league-b3106627.html"
+        },
+        {
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13610662/chelsea-vs-aston-villa-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream"
+        },
+        {
+          "publisher": "Chelsea Football Club",
+          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedros-return-and-why-cole-palmer-doesnt-start"
+        },
+        {
+          "publisher": "Opta Analyst",
+          "url": "https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026"
         }
       ],
-      "summary": "Premier League LIVE: Chelsea vs Aston Villa. Cole Palmer has been left out of Chelsea’s starting line-up for tonight’s Premier League meeting with Aston Villa at Stamford Bridge due to illness.",
-      "timestamp": "2026-12-21T18:45:00Z"
+      "summary": "Xabi Alonso explains why Cole Palmer starts on the bench as Chelsea face Aston Villa in Premier League.",
+      "timestamp": "2026-12-21T19:46:00Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Manchester United have lost nine out of their 16 Premier League games so far this season and five out of six since Mauricio Pochettino replaced Michael Carrick In a season scarred by claims Manchester United have hit rock bottom, now they actually have. Their 3-2 defeat at Arsenal meant Mauricio Pochettino's side will spend Christmas Day at the foot of the top flight for the first time since 1936. For context, that was only a fortnight after the abdication of King Edward VIII, Stanley Baldwin was over five months away from standing down as Prime Minister with Neville Chamberlain replacing him. It shows the enormity of where Manchester United find themselves. Only four teams out of 34 have been bottom on Christmas Day in the Premier League era and survived - the last one of those, Wolves, in 2022-23, had only played 14 games compared to United's current 16 due",
-      "id": "international-sports-2",
-      "micro_summary": "Manchester United and the reality of being bottom at Christmas.",
+      "extended_summary": "Todd Murphy has been added to the squad for Boxing Day. (Getty Images: Mark Brake) Todd Murphy and Sam Konstas have been called into the Australian Test squad. Australia has been injury-ravaged, and is 1-0 down in the four-Test series against New Zealand. The Boxing Day Test, the third match of the series, begins on Saturday. Victorian off-spin bowler Todd Murphy has been called into Australia's Boxing Day Test squad, while NSW youngster Sam Konstas has been named for batting cover. Australia went down 1-0 in the four-Test series against New Zealand on Monday, suffering a day five batting collapse that handed the tourists a famous win on Aussie soil. Needing at least a draw to keep alive its Trans-Tasman Trophy defence, the Australian team has been injury ravaged throughout the opening two matches. Murphy has been called into the squad after fellow finger-spin bowler Matthew Kuhnemann was ruled out",
+      "id": "international-sports-3",
+      "micro_summary": "Murphy and Konstas called into Aussie Test squad after injuries.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.866,
+      "score": 0.878,
       "sources": [
+        {
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2026-12-22/todd-murphy-sam-konstas-boxing-day-test-squad/107527020"
+        },
         {
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas"
+          "url": "https://www.theguardian.com/sport/2026/dec/21/australia-must-recall-nathan-lyon-as-injury-decimates-bowling-attack"
         },
         {
-          "publisher": "BBC",
-          "url": "https://www.bbc.com/sport/football/articles/cj200r4ev26po"
-        },
-        {
-          "publisher": "Arsenal.com",
-          "url": "https://www.arsenal.com/feature/arsenal-analysed-how-we-managed-to-beat-man-utd-aIqmF4O2PT3z"
+          "publisher": "cricket.com.au",
+          "url": "https://www.cricket.com.au/news/4627155/todd-murphy-sam-konstas-boxing-day-test-australia-injury-issues-new-zealand-series-mitchell-starc-alex-carey-finger-matthew-renshaw-matt-kuhnemann-pat-cummins-josh-hazlewood-mitchell-santner"
         }
       ],
-      "summary": "Manchester United and the reality of being bottom at Christmas. It shows the enormity of where Manchester United find themselves.",
-      "timestamp": "2026-12-21T16:23:00Z"
+      "summary": "Murphy and Konstas called into Aussie Test squad after injuries. Todd Murphy has been added to the squad for Boxing Day. (Getty Images: Mark Brake) Todd Murphy and Sam Konstas have been called into the Australian Test squad.",
+      "timestamp": "2026-12-21T23:36:35Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "sports",
-      "extended_summary": "Week 15 of the 2026 NFL season is nearly a wrap, with just one matchup remaining as the New England Patriots and Kansas City Chiefs face off on \"Monday Night Football.\" It was an action-packed Sunday slate, with several games holding playoff implications. The Jacksonville Jaguars clinched the AFC South with a 16-10 win over the Houston Texans, improving to 10-4 to guarantee home-field advantage in the wild-card round. The AFC North, meanwhile, had a brutal showing in Week 15, without a single win in the division on Sunday despite the fact that two AFC North teams played each other; the Baltimore Ravens and Pittsburgh Steelers finished in a 13-13 tie. The Cincinnati Bengals fell to the Carolina Panthers in a massive 45-20 upset (in which the Panthers clinched the NFC South), and the Cleveland Browns lost to the New York Giants on the back of three turnovers from Shedeur",
-      "id": "international-sports-3",
-      "micro_summary": "NFL news, live updates: Jaguars, Panthers clinch their divisions; Drake London, Carnell Tate, Bijan Robinson exit with injuries in Week.",
-      "publishers": 4,
-      "scope": "international",
-      "score": 0.835,
-      "sources": [
-        {
-          "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html"
-        },
-        {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
-        },
-        {
-          "publisher": "NFL.com",
-          "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-        }
-      ],
-      "summary": "NFL news, live updates: Jaguars, Panthers clinch their divisions; Drake London, Carnell Tate, Bijan Robinson exit with injuries in Week 15.",
-      "timestamp": "2026-12-21T18:50:00Z"
-    },
-    {
-      "ai": false,
-      "articles": 5,
-      "category": "sports",
-      "extended_summary": "Cooper Flagg is no longer a teenager, as the second-year star for the Dallas Mavericks celebrated his 20th birthday on Monday. Flagg has been one of the NBA's best players, regardless of age, this season, but as he moves on to his 20s, he has etched his name in NBA history with one of the most productive runs as a teenager the league has ever seen. Flagg ended his teenage years in style with a 48-point performance in a win over the Bulls on Saturday night, giving him his fourth 40-point game before the age of 20 -- the most in NBA history -- and tying LeBron James with his 20th 30-point game as a teenager. The answer to almost every \"who had the most 'X' as a teenager in NBA history\" is now either James, Flagg or Dwight Howard. That's pretty spectacular company to keep, as James continues to",
+      "extended_summary": "Scores of 24 and 40 are pretty much par for the course for Green, who averages 33.44 from 24 Tests on Australian soil. For a player once described by Greg Chappell as the best batting talent since Ricky Ponting, Green isn’t living up to the hype. His running between the wickets remains questionable, and his second innings run out was the catalyst for a major Australian batting collapse. Indeed, it may well have been the turning point of the Test. Green claimed the important second-innings wicket of Devon Conway (86) but averaged 52.5 with the ball at an economy rate of 4.4. The keeper-batsman came good after a lean Test in Perth with a well-made 99 and 23 in the second innings. He would have dearly loved a maiden Test century on Australian soil, but he is a good enough player for that milestone to come soon enough. Inglis took",
       "id": "international-sports-4",
-      "micro_summary": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record.",
+      "micro_summary": "Australia’s ‘tease’ strikes again: Every player rated from disastrous loss.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.834,
+      "score": 0.876,
       "sources": [
         {
-          "publisher": "CBS Sports",
-          "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
+          "publisher": "Herald Sun",
+          "url": "https://www.heraldsun.com.au/sport/cricket/every-aussie-rated-from-2nd-test-defeat-against-new-zealand-at-adelaide-oval/news-story/1e7c2f18077c07e263982df42c26a237"
         },
         {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory"
+          "publisher": "SMH.com.au",
+          "url": "https://www.smh.com.au/sport/cricket/in-a-losing-side-one-australian-stood-head-and-shoulders-above-second-test-player-ratings-20261221-p61nzj.html"
         },
         {
-          "publisher": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7876140/2026/12/20/cooper-flagg-dallas-mavericks-bulls-nba/"
+          "publisher": "The West Australian",
+          "url": "https://thewest.com.au/sport/cricket/australia-v-new-zealand-player-ratings-every-player-assessed-in-historic-loss-in-adelaide-c-23328464"
         }
       ],
-      "summary": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record. Cooper Flagg is no longer a teenager, as the second-year star for the Dallas Mavericks celebrated his 20th birthday on Monday.",
-      "timestamp": "2026-12-21T16:06:50Z"
+      "summary": "Australia’s ‘tease’ strikes again: Every player rated from disastrous loss. Here’s how we assessed every player’s performance in Adelaide.",
+      "timestamp": "2026-12-22T00:41:21Z"
     },
     {
       "ai": false,
@@ -334,7 +392,7 @@
       "micro_summary": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.873,
+      "score": 0.826,
       "sources": [
         {
           "publisher": "Sky News",
@@ -345,8 +403,8 @@
           "url": "https://www.rte.ie/news/middle-east/2026/1221/1603633-gaza-israel/"
         },
         {
-          "publisher": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-didnt-tell-eisenkot-he-had-ordered-preparations-for-iran-strike-during-handover-report/"
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
         }
       ],
       "summary": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel.",
@@ -356,101 +414,105 @@
       "ai": false,
       "articles": 5,
       "category": "tragedies",
-      "extended_summary": "Around 320 BYD vehicles were affected at the port of El Musel in Gijón. Severe sea conditions damaged a protective structure, allowing water to enter the storage area. A fire at the port of El Musel, in Gijón, northern Spain, damaged around 320 electric vehicles manufactured by Chinese carmaker BYD that were awaiting distribution across the European market. The incident occurred in the early hours of Sunday, December 20, after severe sea conditions caused damage to port infrastructure. The vehicles were parked in a storage area holding approximately 4,400 cars. According to the port authorities’ initial assessment, 255 vehicles were directly affected by the fire, while around 70 others sustained damage following movements and collisions caused by the force of the waves. No injuries were reported. The storm that struck the Asturian coast caused part of the concrete coping of the port’s northern breakwater to collapse. Between 60 and 70",
+      "extended_summary": "A team of European investigators and prosecutors are set to arrive in Serbia on Monday to help establish the cause of a deadly explosion at a munitions plant near Belgrade earlier this month. The disaster at the factory at Barič on 12 December killed 16 people and injured more than 1,700. A US media report has suggested US intelligence believes Russia's military spy agency was behind the explosion. Moscow, which has previously described claims of involvement as \"entirely groundless\", has said Russia should also be asked to participate in the investigation. Serbia will handle the main thrust of the investigation and a team from Eurojust - the European agency for cooperation on criminal justice - will help compare suspected sabotage and drone attacks from elsewhere in Europe. Eurojust's presence could also help reassure the Serbian public that the investigation will be comprehensive and transparent. On Sunday, local media quoted leading",
       "id": "international-tragedies-2",
-      "micro_summary": "Storm Diane burns 255 BYD cars at Gijón port in Spain.",
+      "micro_summary": "Russia Demands Role in Investigation Into Serbia Plant Blast.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.802,
+      "score": 0.797,
       "sources": [
         {
-          "publisher": "CarNewsChina.com",
-          "url": "https://carnewschina.com/2026/12/21/storm-diane-damages-320-byd-cars-gijon-port-spain/"
+          "publisher": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/21/russia-demands-role-in-investigation-into-serbia-plant-blast-a812586"
         },
         {
-          "publisher": "Nacionale",
-          "url": "https://www.nacionale.com/en/articles/why-did-electric-cars-catch-fire-gijon-port-storm-diane-el-musel"
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cvrllr2w18n0o"
         },
         {
-          "publisher": "Plataforma Media",
-          "url": "https://www.plataformamedia.com/en/2026/12/21/incendio-num-porto-espanhol-danifica-mais-de-300-carros-eletricos-chineses-destinados-a-europa/"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
         }
       ],
-      "summary": "Storm Diane burns 255 BYD cars at Gijón port in Spain.",
-      "timestamp": "2026-12-21T10:02:00Z"
+      "summary": "Russia Demands Role in Investigation Into Serbia Plant Blast.",
+      "timestamp": "2026-12-21T14:19:15Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "An attack on a car in southern Iraq on Monday killed a commander from the pro-Iran Kata'ib Hezbollah group, an Iraqi Shia militia, two sources close to the group told the AFP news agency. Three security sources had earlier told the outlet that four people had been killed when their vehicle caught fire in Dhi Qar province, with local media reports suggesting a \"US drone strike\" had caused the blaze. The sources did not give a cause for the incident but said some of the victims were not Iraqi nationals. Local media reported that some of the passengers may have been Iranian and that it could have been \"a US drone strike.\" The incident took place in the evening on a highway in the Batha district of Dhi Qar province, two of the sources said, adding that \"four unidentified bodies\" had been found. The driver survived and was taken to",
+      "id": "international-tragedies-3",
+      "micro_summary": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.784,
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/iraq-opens-probe-after-four-charred-bodies-found-burned-vehicle-2026-12-21/"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+        },
+        {
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report"
+        }
+      ],
+      "summary": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians.",
+      "timestamp": "2026-12-21T23:37:30Z"
     },
     {
       "ai": false,
       "articles": 5,
       "category": "tragedies",
       "extended_summary": "Hundreds of thousands of people in Washington state, California and Oregon were left without power on Monday after a weekend of winter storms, a precursor to stormy weather expected to roll across the continent over Christmas holidays. Officials in Canada and the US have warned travellers to brace for disruptions as the powerful winter storm is expected to bring dangerous wind speeds and heavy snowfall. The system is expected to reach the US east coast on Tuesday and last until Friday, Christmas Day. At the same time, US officials have predicted this holiday season will be one of the busiest in the last 20 years for air travel, with as many as 18 million passengers expected. In Washington state, nearly 400,000 customers were without power on Monday, according to Poweroutage.us. Some 56,000 in Oregon and 26,000 in California also had no power. Seattle recorded 5in (13cm) of snow on Sunday",
-      "id": "international-tragedies-3",
+      "id": "international-tragedies-4",
       "micro_summary": "Thousands without power in northwest US as winter storm threatens Christmas travel.",
       "publishers": 5,
       "scope": "international",
-      "score": 0.779,
+      "score": 0.769,
       "sources": [
         {
           "publisher": "BBC",
           "url": "https://www.bbc.com/news/articles/cq6228l377mdo"
         },
         {
-          "publisher": "Port of Seattle",
-          "url": "https://www.portseattle.org/news/sea-operations-recovering-after-winter-weather-event"
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages"
         },
         {
-          "publisher": "KING5.com",
-          "url": "https://www.king5.com/article/news/local/trapped-for-6-hours-and-running-out-of-water-passengers-stranded-at-sea/281-93e31c68-53c0-470f-aadc-6fe4f679a8c6"
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate"
         }
       ],
-      "summary": "Thousands without power in northwest US as winter storm threatens Christmas travel. We want to acknowledge that today’s severe winter weather created extraordinarily challenging travel conditions across the region, including to and from SEA Airport.",
-      "timestamp": "2026-12-21T16:45:04Z"
+      "summary": "Thousands without power in northwest US as winter storm threatens Christmas travel. A storm threatening to disrupt holiday travel for millions of Americans moving across the country this week is already causing travel woes in the Pacific Northwest.",
+      "timestamp": "2026-12-21T19:12:03Z"
     },
     {
       "ai": false,
       "articles": 2,
       "category": "business",
-      "extended_summary": "New Delhi: India has emerged as ChatGPT’s largest market globally in terms of weekly active users as of September 2026, with OpenAI expanding its presence in the country through local AI infrastructure, educational partnerships and workforce skilling initiatives, according to its latest Impact Report. The report highlighted India’s growing adoption of artificial intelligence (AI) across diverse user groups, including students, teachers, developers and entrepreneurs. “As of September 2026, India is ChatGPT’s largest market by weekly active users, from students and teachers to developers and entrepreneurs,” the report stated. To further strengthen its presence in the country, OpenAI launched its ‘OpenAI for India’ initiative in 2026, focusing on expanding access to AI, developing local capabilities and investing in workforce skills. The company also highlighted its partnership with the Tata Group to develop local AI infrastructure aimed at facilitating secure access to its most advanced models. “This year, we launched OpenAI for",
+      "extended_summary": "India is ChatGPT's largest market by weekly active users, its maker OpenAI said in its first Public Benefit Impact Report, which also disclosed that the company had paused frontier model training twice this year and withheld models to meet safety standards.OpenAI's products had more than 1.2 billion weekly active users as of October 2026, across 180 countries and territories and in nearly 150 languages. More than nine in 10 users accessed them for free, according to the 34-page report.Nearly 90 per cent of its weekly active users were outside the US in September 2026, the report said. India was its largest market by weekly users that month, with users ranging from students and teachers to developers and entrepreneurs.In the nine months leading up to September, Asia-Pacific accounted for the largest number of new weekly users, while Latin America recorded the fastest growth rate, it said.The company noted that it had",
       "id": "national-business-1",
-      "micro_summary": "India Leads As ChatGPT's Biggest Market Globally.",
+      "micro_summary": "ChatGPT has over 1.2 billion weekly users, with India its largest market: OpenAI.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.62,
+      "score": 0.653,
       "sources": [
         {
-          "publisher": "Rediff.com",
-          "url": "https://m.rediff.com/money/report/india-is-chatgpts-largest-market-openai-report-reveals/20261222.htm"
+          "publisher": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/business/2026/Dec/21/chatgpt-has-over-12-billion-weekly-users-with-india-its-largest-market-openai"
         },
         {
-          "publisher": "ChiniMandi",
-          "url": "https://www.chinimandi.com/india-emerges-as-chatgpts-largest-market-globally-by-weekly-active-users-openai-report/"
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/india-news/india-chatgpts-largest-market-by-weekly-users-openai-12496469"
         }
       ],
-      "summary": "India Leads As ChatGPT's Biggest Market Globally. To further strengthen its presence in the country, OpenAI launched its ‘OpenAI for India’ initiative in 2026, focusing on expanding access to AI, developing local capabilities and investing in workforce skills.",
-      "timestamp": "2026-12-21T18:40:19Z"
-    },
-    {
-      "ai": false,
-      "articles": 2,
-      "category": "business",
-      "extended_summary": "New Delhi, Dec 21: Prime Minister Narendra Modi on Monday said that India had amazed the world with its democracy and economy. Advertisment Addressing the media ahead of the start of the Winter Session of Parliament, PM Modi said, \"India has amazed the world with its achievements in both 'Loktantra' and 'Arthtantra'. This remarkable progress has filled the nation with joy, brought boundless happiness to Nari Shakti, and infused new energy, enthusiasm, hope, and resolve among the country's youth, farmers, and workers.\" Noting the onset of winter, reports of snowfall, and the busy schedule of journalists, the Prime Minister advised them to look after themselves and their health while the Members of Parliament take care of the House. Advertisment Highlighting that this session presents both a major opportunity and a significant responsibility for all MPs, he expressed hope for their collective effort. Pointing out that Parliament and honorable MPs have",
-      "id": "national-business-2",
-      "micro_summary": "Winter Session must celebrate victories of India’s democracy and economy: PM Modi.",
-      "publishers": 2,
-      "scope": "national",
-      "score": 0.564,
-      "sources": [
-        {
-          "publisher": "DD News",
-          "url": "https://ddnews.gov.in/en/winter-session-must-celebrate-victories-of-indias-democracy-and-economy-pm-modi/"
-        },
-        {
-          "publisher": "Greater Kashmir",
-          "url": "https://www.greaterkashmir.com/national/india-dazzles-world-with-its-democracy-economy-pm-modi-12934502"
-        }
-      ],
-      "summary": "Winter Session must celebrate victories of India’s democracy and economy: PM Modi. New Delhi, Dec 21: Prime Minister Narendra Modi on Monday said that India had amazed the world with its democracy and economy.",
-      "timestamp": "2026-12-21T18:00:16Z"
+      "summary": "ChatGPT has over 1.2 billion weekly users, with India its largest market: OpenAI.",
+      "timestamp": "2026-12-21T20:09:15Z"
     },
     {
       "ai": false,
@@ -461,7 +523,7 @@
       "micro_summary": "Randeep Hooda makes South Indian film debut with Kannada film ‘Paraak’.",
       "publishers": 6,
       "scope": "national",
-      "score": 0.765,
+      "score": 0.719,
       "sources": [
         {
           "publisher": "Public TV English",
@@ -480,12 +542,12 @@
           "url": "https://www.moneycontrol.com/entertainment/randeep-hooda-to-make-his-south-indian-cinema-debut-with-kannada-film-paraak-character-inspired-by-ashwatthama-article-14108564.html"
         },
         {
-          "publisher": "Indulge Express",
-          "url": "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/21/randeep-hooda-set-to-make-kannada-debut-with-paraak"
-        },
-        {
           "publisher": "ANI News",
           "url": "https://www.aninews.in/news/entertainment/bollywood/randeep-hooda-makes-south-indian-film-debut-with-kannada-film-paraak20261221150045/"
+        },
+        {
+          "publisher": "IndulgExpress",
+          "url": "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/21/randeep-hooda-set-to-make-kannada-debut-with-paraak"
         }
       ],
       "summary": "Randeep Hooda makes South Indian film debut with Kannada film ‘Paraak’. Actor Randeep Hooda is set to make his debut in South Indian cinema with the upcoming Kannada film Paraak.",
@@ -494,37 +556,41 @@
     {
       "ai": false,
       "articles": 2,
-      "category": "science",
-      "extended_summary": "Hyderabad: Astrology apps have emerged as one of India s fastest-growing consumer technology categories, surpassing dating platforms in downloads for the first time as artificial intelligence (AI) increasingly enters digital fortune-telling. According to market intelligence firm Sensor Tower, astrology applications recorded more than 190 million downloads in India between January and November 2026, registering year-on-year growth of over 100%. In comparison, dating app downloads declined 15% to 171 million. Astrology apps first overtook dating platforms in monthly downloads in June.Astrology has long been popular in India, with people seeking guidance on marriage, relationships, careers and other personal decisions. Platforms such as Astrotalk and AstroSage have brought these consultations online through calls and chats.AI is now changing how these services operate, with newer platforms using the technology to deliver personalised readings and automate consultations.Sensor Tower data showed that half of India s 10 most downloaded astrology applications in 2026 were launched",
-      "id": "national-science-1",
-      "micro_summary": "AI fuels astrology boom in India as fortune-telling apps outpace dating platforms: Report.",
+      "category": "entertainment",
+      "extended_summary": "Mumbai, December 21, 2026: Prabhas continues to lead the Indian film star popularity charts, securing the No. 1 position in Ormax Media's Stars India Loves rankings for November 2026. The Telugu superstar has now remained at the top for 11 consecutive months this year, while Shah Rukh Khan occupies the second position ahead of his much-anticipated Christmas release, King. The latest rankings also reflect the evolving landscape of Indian cinema, with six stars primarily associated with South Indian film industries featuring among the country's ten most popular male film stars. Four of the top five positions are occupied by actors from Telugu and Tamil cinema. Source: Ormax Media's Stars India Loves, November 2026. Shah Rukh Khan's second position is particularly relevant given that the superstar is returning to cinemas as a leading man after nearly three years. His previous theatrical release, Dunki, arrived during Christmas 2023, following the historic commercial",
+      "id": "national-entertainment-2",
+      "micro_summary": "Prabhas Remains India's Most Popular Male Film Star for 11th Straight Month, Srk Ranks Second Ahead of King.",
       "publishers": 2,
       "scope": "national",
-      "score": 0.627,
+      "score": 0.589,
       "sources": [
         {
-          "publisher": "The Federal",
-          "url": "https://thefederal.com/category/business/astrology-apps-outpace-dating-platforms-india-ai-266976"
+          "publisher": "IMDb",
+          "url": "https://www.imdb.com/news/ni66162580/?ref_=int_nwr_5"
         },
         {
-          "publisher": "ETV Bharat",
-          "url": "https://www.etvbharat.com/en/technology/astrology-apps-surpass-dating-apps-india-ai-download-surge-enn26122107656"
+          "publisher": "Sacnilk",
+          "url": "https://www.sacnilk.com/news/prabhas-remains-indias-most-popular-male-film-star-for-11th-straight-month-srk-ranks-second-ahead-of-king"
         }
       ],
-      "summary": "AI fuels astrology boom in India as fortune-telling apps outpace dating platforms: Report.",
-      "timestamp": "2026-12-21T16:25:13Z"
+      "summary": "Prabhas Remains India's Most Popular Male Film Star for 11th Straight Month, Srk Ranks Second Ahead of King.",
+      "timestamp": "2026-12-21T12:33:45Z"
     },
     {
       "ai": false,
-      "articles": 12,
+      "articles": 11,
       "category": "tragedies",
       "extended_summary": "The final investigation report into the Air India AI-171 crash in Ahmedabad will be made public, the Centre told Parliament on Monday. Responding to a question by CPI(M) MP AA Rahim in the Rajya Sabha, Minister of State for Civil Aviation Murlidhar Mohol said investigators were examining all possible causes and contributing factors behind the crash in accordance with the International Civil Aviation Organisation's (ICAO) Annex 13 procedures. \"The final investigation report (including all the findings) will be made public and published on Aircraft Accident Investigation Bureau (AAIB) website after completion of the investigation,\" Mohol said in his written reply. It has been over 18 months since the crash killed 260 people, including 241 passengers and crew members on board and 19 people on the ground. The minister did not elaborate on the progress made in the investigation or explained whether the Supreme Court's deadline would be met. The government",
       "id": "national-tragedies-1",
       "micro_summary": "Air India crash report will be made public once probe is complete, government says.",
       "publishers": 8,
       "scope": "national",
-      "score": 0.909,
+      "score": 0.889,
       "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/india-air-india-flight-171-crash-report-public-release"
+        },
         {
           "publisher": "News On AIR",
           "url": "https://newsonair.gov.in/government-says-investigation-into-air-india-ai-171-crash-in-ahmedabad-underway/"
@@ -542,16 +608,35 @@
           "url": "https://m.economictimes.com/industry/transportation/airlines-/-aviation/air-india-crash-report-will-be-made-public-once-investigation-is-complete-govt/articleshow/136932328.cms"
         },
         {
-          "publisher": "NDTV",
-          "url": "https://www.ndtv.com/india-news/air-india-crash-report-to-be-made-public-centre-tells-parliament-12495189"
-        },
-        {
-          "publisher": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/india-news/air-india-crash-report-will-be-made-public-once-probe-is-complete-government-says-101797852506721.html"
+          "publisher": "Arab News",
+          "url": "https://www.arabnews.com/world/air-india-crash-report-will-be-made-public-once-probe-is-complete-government-says-3017261"
         }
       ],
       "summary": "Air India crash report will be made public once probe is complete, government says. The final investigation report into the Air India AI-171 crash in Ahmedabad will be made public, the Centre told Parliament on Monday.",
-      "timestamp": "2026-12-21T18:49:42Z"
+      "timestamp": "2026-12-21T22:10:09Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "NEW DELHI — The search for workers trapped in a coal mine in India's eastern state of West Bengal entered its eighth day on Sunday as rescuers began the final phase of recovery operations, officials said. Indian army divers have joined efforts to recover bodies from waterlogged sections of the mine. On December 13, a blast ripped through an underground colliery of Eastern Coalfields Limited (ECL) in Chinakuri near Asansol, about 201 km Northwest of Kolkata, the capital city of West Bengal. According to the official list, 58 workers were believed to be trapped. The blast released large amounts of carbon monoxide, which is thought to have killed some miners instantly. India's state-run broadcaster All India Radio reported that 42 bodies have been located, of which 34 have been recovered, with DNA tests underway. ALSO READ: At least 36 killed after explosion, fire at Indian factory ECL chairman Satish Chandra",
+      "id": "national-tragedies-2",
+      "micro_summary": "DW News. . Families of missing miners in India's West Bengal state clashed with police as they demanded information more.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.621,
+      "sources": [
+        {
+          "publisher": "Facebook",
+          "url": "https://www.facebook.com/deutschewellenews/videos/families-of-missing-miners-in-indias-west-bengal-state-clashed-with-police-as-th/2249202656012173/"
+        },
+        {
+          "publisher": "chinadailyhk",
+          "url": "https://www.chinadailyasia.com/article/644538"
+        }
+      ],
+      "summary": "DW News. . Families of missing miners in India's West Bengal state clashed with police as they demanded information more than a week after a deadly coal mine explosion. The blast, believed to have been triggered by a buildup of",
+      "timestamp": "2026-12-21T23:15:08Z"
     }
   ]
 }
