@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-24",
+  "events": [
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "A seven-months-pregnant pregnant woman was allegedly gang-raped and murdered before her headless body was found dumped in a forest. Usha Devi, aged 20, was found dead in Uttar Pradesh's Hamirpur district, in India, on November 19. Her husband and another man have now been arrested over the brutal killing. Uttar Pradesh is a region plagued by horrific rape cases and violence against women, sparking large protests from campaigners calling for change and action from the authorities. Usha's husband, father-in-law and two other men are suspected of involvement in the alleged crime, which investigators believe followed a dispute over suspected infidelity. Police have arrested her husband, 27-year-old Rakesh, and another suspect, Gokul Pal. Two others, identified as Rakesh's father, Khalak Singh, and Shivlal, remain at large. Usha, who came from neighbouring Mahoba district, was seven months pregnant when she was killed. Her body was discovered in Girwar forest, within the jurisdiction",
+      "id": "international-politics-1",
+      "micro_summary": "Horror as pregnant woman ‘gang raped' and beheaded.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.855,
+      "sources": [
+        {
+          "publisher": "AOL.co.uk",
+          "url": "https://www.aol.co.uk/articles/horror-pregnant-woman-gang-raped-202000000.html"
+        },
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/india-news/pregnant-up-woman-gang-raped-beheaded-by-husband-father-in-law-12503820"
+        },
+        {
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/cities/lucknow-news/husband-accomplice-held-for-woman-s-murder-in-hamirpur-two-absconding-101797879202425.html"
+        }
+      ],
+      "summary": "Horror as pregnant woman ‘gang raped' and beheaded.",
+      "timestamp": "2026-12-23T20:24:16Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Finland's Air Force has said it has shot down an aerial object which crossed the country's eastern border with Russia. The object was likely an unmanned aircraft or missile and was destroyed in a sparsely populated areas in central Finland after being tracked by fighter jets, officials said. There were no injuries. The senior defence officials refused to mention on whether the object originated in Russia, with which Finland shares a long land border, but they said there was no risk to civilians and no military threat to the Nordic country. Several drones have strayed into Finland this year, though not from Russia which launched a full-scale invasion of Ukraine in 2022. Finland, a Nato member, is strong supporter of Ukraine. It is thought to be the first time an unidentified object has been shot down over Finnish airspace since World War Two. The Finnish Air Force said its F/A-18",
+      "id": "international-politics-4",
+      "micro_summary": "Finland shoots down uncrewed object flying in its airspace.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.805,
+      "sources": [
+        {
+          "publisher": "POLITICO.eu",
+          "url": "https://www.politico.eu/article/finland-shoots-down-suspected-drone-flying-in-its-airspace/"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw200m0pekdro"
+        },
+        {
+          "publisher": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region"
+        }
+      ],
+      "summary": "Finland shoots down uncrewed object flying in its airspace. Finland's Air Force has said it has shot down an aerial object which crossed the country's eastern border with Russia.",
+      "timestamp": "2026-12-23T14:45:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications. With Democrats set to take control of Congress in less than two weeks, SpaceX sought Wednesday to head off a simmering controversy over its control of Starlink internet service in Ukraine by issuing a lengthy statement on its website. “It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine,” the company said at the beginning of the statement. SpaceX has developed the consumer Starlink service over the last decade, which provides high-speed Internet from low-Earth orbit to user terminals on Earth. For government customers, SpaceX has also developed Starshield, a suite of satellite services that includes a militarized version of Starlink communications. The US government has purchased Starshield services and extended access to Ukraine, although the terms governing that access have not been publicly disclosed. A controversy",
+      "id": "international-science-1",
+      "micro_summary": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.842,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+        },
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/news/ukraine-elon-musk-spacex-russia-washington-b3107897.html"
+        },
+        {
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+        }
+      ],
+      "summary": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use. SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "timestamp": "2026-12-23T21:24:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "science",
+      "extended_summary": "Large language models (LLMs) are known to generate plausible but false information across a wide range of contexts1,2,3, yet the real-world magnitude and consequences of hallucinations4,5,6,7 remain poorly understood. Scientific citations offer a tractable ground truth for understanding hallucinations in the wild8,9,10. Here we show, using four scientific corpora encompassing 5.5 million papers (arXiv, bioRxiv, SSRN and PubMed Central), that references to non-existent articles rose sharply following widespread adoption of LLMs, corresponding to an estimate of more than 100,000 hallucinated citations in 2025 alone. These errors are diffusely embedded across many papers but most pronounced in fields with rapid uptake of artificial intelligence (AI), in manuscripts with linguistic signatures of AI-assisted writing, in smaller teams and among authors with fewer past publications. Hallucinated references are often attributed to actual scholars, disproportionately assigning credit to already prominent and male scholars, and potentially reinforcing existing inequities in scientific recognition11. Preprint moderation, peer",
+      "id": "international-science-2",
+      "micro_summary": "Large language model use distorts the scientific record with hallucinated citations.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.789,
+      "sources": [
+        {
+          "publisher": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9"
+        },
+        {
+          "publisher": "IFLScience",
+          "url": "https://www.iflscience.com/ai-may-have-hallucinated-over-100000-citations-in-scientific-papers-in-2025-alone-and-the-problem-is-growing-85524"
+        },
+        {
+          "publisher": "Superpower Daily",
+          "url": "https://superpowerdaily.com/posts/researchers-estimate-128-193-fake-citations-entered-four-research-databases-in-2025"
+        }
+      ],
+      "summary": "Large language model use distorts the scientific record with hallucinated citations. A Cornell-led study estimates 128,193 fabricated citations appeared across four research databases in 2025.",
+      "timestamp": "2026-12-23T17:39:39Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "PORTLAND Ore. (KPTV) -- Forward Sophia Wilson will not return to the Portland Thorns for the 2027 National Women’s Soccer League season, the club announced on Wednesday. On her own social media, Wilson posted a goodbye letter to Portland, the fans and club owners: A post shared by Sophia Wilson (@sophiawilson) Wilson leaves Portland with 65 goals in 124 appearances across all competitions, according to the team. She ranks second in club history in goals scored, behind Christine Sinclair. The Thorns selected Wilson with the No. 1 overall pick in the 2020 NWSL draft. She has spent her entire professional career with Portland. Wilson was named NWSL MVP in 2022 and helped lead the Thorns to the league championship that year. She also earned championship MVP honors. In 2023, she became the first Thorns player to win the NWSL Golden Boot, awarded to the league’s leading scorer. “We thank Sophia",
+      "id": "international-sports-1",
+      "micro_summary": "Portland Thorns MVP leaves the team. Where will Sophia Wilson go next?",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.877,
+      "sources": [
+        {
+          "publisher": "OregonLive.com",
+          "url": "https://www.oregonlive.com/portland-thorns/2026/12/portland-thorns-star-sophia-wilson-leaves-the-team.html"
+        },
+        {
+          "publisher": "KPTV",
+          "url": "https://www.kptv.com/2026/12/23/sophia-wilson-will-not-return-portland-thorns-next-season/"
+        },
+        {
+          "publisher": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7886404/2026/12/23/nwsl-uswnt-free-agent-sophia-wilson-portland-thorns/"
+        }
+      ],
+      "summary": "Portland Thorns MVP leaves the team. Where will Sophia Wilson go next? PORTLAND Ore. (KPTV) -- Forward Sophia Wilson will not return to the Portland Thorns for the 2027 National Women’s Soccer League season, the club announced on Wednesday.",
+      "timestamp": "2026-12-23T22:00:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "In a 25-page letter, Commissioner Rob Manfred responded Wednesday to U.S. Representative Dave Min (D-CA) and 11 other House Democrats who had questioned Major League Baseball’s motivations during the current lockout in a letter to the Commissioner earlier this month. Pushing back on the lawmakers’ characterization -- based on reporting in The Athletic -- that owners are seeking a salary cap and floor primarily to boost franchise values, Manfred laid out MLB’s case for overhauling baseball’s economic system to mirror the revenue and salary growth successes in the NFL, NBA and NHL. “The fact that three other sports have substantially similar systems to the one we proposed,” Manfred writes, “and those unions have been led by many thoughtful and forward-thinking leaders, including individuals who have held leadership roles in the AFL-CIO, demonstrates that MLB’s proposal is neither radical nor inherently bad for players, but rather is a system in which",
+      "id": "international-sports-2",
+      "micro_summary": "MLB response to Congressional inquiry regarding lockout.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.855,
+      "sources": [
+        {
+          "publisher": "MLB.com",
+          "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
+        },
+        {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/mlb-says-lost-money-7-230642747.html"
+        }
+      ],
+      "summary": "MLB response to Congressional inquiry regarding lockout. While Manfred’s letter presents management’s side of the argument, it also crystallizes the central disagreements over revenue, payroll disparity and player pay that have stalled negotiations.",
+      "timestamp": "2026-12-23T20:26:14Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "This content is provided by Exco Player and may use cookies or similar technologies. Please click 'Allow and Continue' below to load the content. Manchester United will spend Christmas in an unfamiliar position; bottom of the Premier League. Defeat to Arsenal on Sunday was Man Utd’s fourth in five league games since Mauricio Pochettino took charge, though there were some positives from the performance to build on. Bruno Fernandes scored twice at the Emirates Stadium and stressed to supporters that United will not suffer the humiliation of relegation, despite a worrying Premier League omen. As such, there will be a huge importance on Man United claiming all three points in their next game - at home to Nottingham Forest this weekend - and Pochettino could be handed a double fitness boost for that. Here is all the latest Manchester United injury news and potential return dates... Bryan Mbeumo started for",
+      "id": "international-sports-4",
+      "micro_summary": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.823,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino"
+        },
+        {
+          "publisher": "The Sun",
+          "url": "https://www.thesun.co.uk/sport/41494700/man-utd-nottingham-forest-tactics-exposed/"
+        },
+        {
+          "publisher": "London Evening Standard",
+          "url": "https://www.standard.co.uk/sport/football/man-utd-injury-update-mbeumo-sesko-baleba-latest-news-return-dates-b1309723.html"
+        }
+      ],
+      "summary": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’. MANCHESTER UNITED will be hoping to climb off the bottom of the Premier League table against Nottingham Forest.",
+      "timestamp": "2026-12-23T13:58:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A strong storm system continues to move across the central and eastern US, bringing heavy snow and rain, strong winds and thunderstorms. Blizzard conditions are expected to continue on Wednesday night across parts of Iowa, Minnesota, and northwest Wisconsin, the National Weather Service (NWS) says. The bad weather will make travel \"very dangerous, if not impossible\", and power outages are possible, it warns. The same storm system is bringing heaving rain and thunderstorms to the South East. New Jersey has declared a state of emergency effective from 22:00 (03:00 GMT Thursday). Tornado watch alerts continue across a swathe of southern states - including parts of Alabama, Kentucky, Tennessee, Florida, Georgia, and South Carolina. It's all part of a severe weather pattern affecting dozens of states across the US, coinciding with what's expected to be the busiest Christmas travel period in the US for 20 years, according to the Federal Aviation",
+      "id": "international-tragedies-2",
+      "micro_summary": "Severe weather sweeps across US on busiest travel day before Christmas.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.822,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/ckgjj77x61neo"
+        },
+        {
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/12/22/weather/live-news/snow-storm-holiday-travel-climate"
+        }
+      ],
+      "summary": "Severe weather sweeps across US on busiest travel day before Christmas.",
+      "timestamp": "2026-12-23T22:16:20Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "The man in his 40s tragically killed in a road traffic collision this morning at Manorcunningham has been named locally as Adrian Brown. Mr Brown had been living in Letterkenny and was originally from Inch Island. The single vehicle collision, involving a van, occurred at around 5.30am this morning in the townland of Moneyhaughly. In a notice confirming his sad passing, posted by Inishowen Funeral Services, it was stated that Mr Brown was a much-loved partner, father, stepfather and grandfather. It reads: “The tragic death has occurred of Adrian Brown, 26 Windmill View, Glencar, Letterkenny F92 X20P and formerly Grange, Inch Island. “Beloved partner of Elaina Gallagher, much loved father of Shannon Kelly and stepfather of Jessica (William). Dear grandfather of Savannah, Holly, Cayden and Colson. “Cherished son of Bridget and the late David Brown. Much loved brother of Paul, Rory, Dermot, William, Gavin and Anthea. Deeply regretted by his",
+      "id": "international-tragedies-4",
+      "micro_summary": "Donegal: Man in his 40s dies in single-vehicle crash.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.706,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cq1448d4n7klo"
+        },
+        {
+          "publisher": "Donegal Daily",
+          "url": "https://www.donegaldaily.com/lead-stories/man-who-died-in-manor-crash-named-locally-as-adrian-brown-668663"
+        },
+        {
+          "publisher": "Highland Radio",
+          "url": "https://highlandradio.com/2026/12/23/man-killed-in-n13-collision-in-donegal-named-locally-as-adrian-brown/"
+        }
+      ],
+      "summary": "Donegal: Man in his 40s dies in single-vehicle crash. A man in his 40s has died following a single-vehicle crash in County Donegal.",
+      "timestamp": "2026-12-23T11:20:15Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "CHINAKURI, India -- Rescue operations at an explosion-hit coal mine in eastern India resumed late Friday after the mine’s ventilation system was repaired, the mine’s owner said. Crews earlier located nine more bodies underground, taking the death toll to 42. It is unclear how many workers are still missing. Officials have given conflicting figures for the number of trapped miners throughout the rescue operation, raising questions about coordination among the agencies involved. The blast ripped through the mine near the city of Asansol in West Bengal state on Sunday, trapping dozens of workers. Preliminary reports suggested a buildup of methane gas during coal extraction may have triggered the blast. The operations remained suspended for hours after the underground ventilation fan was further damaged early Friday. The system had been repaired following the explosion to expel toxic gases from the underground passages and allow rescuers to navigate the mine. State-run Eastern",
+      "id": "national-tragedies-2",
+      "micro_summary": "Death toll at explosion-hit coal mine in eastern India rises to 42.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.581,
+      "sources": [
+        {
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/International/wireStory/death-toll-explosion-hit-coal-mine-eastern-india-139030258"
+        },
+        {
+          "publisher": "Daily Sabah",
+          "url": "https://www.dailysabah.com/world/asia-pacific/india-coal-mine-disaster-recovery-stalls-as-58-workers-remain-missing"
+        }
+      ],
+      "summary": "Death toll at explosion-hit coal mine in eastern India rises to 42. CHINAKURI, India -- Rescue operations at an explosion-hit coal mine in eastern India resumed late Friday after the mine’s ventilation system was repaired, the mine’s owner said.",
+      "timestamp": "2026-12-23T15:06:56Z"
+    },
+    {
+      "ai": false,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "The Delhi Transport Corporation (DTC) has initiated proceedings to terminate the driver of the electric bus involved in the fatal Sangam Vihar accident, with its preliminary investigation pointing towards possible driver negligence, even as the exact cause of the crash remains under investigation. According to the preliminary report, accessed exclusively by CNN-News18, GPS records showed that the bus was travelling at approximately 39.7 kmph when the accident occurred. An initial physical inspection also found the braking system to be functioning properly. “The driver seems responsible for the incident; however, no definitive conclusion regarding the cause of the accident can be drawn at this stage,\" the report stated. It added that a comprehensive technical assessment by an independent expert agency was necessary to determine whether a mechanical or technical malfunction, including a possible defect in the braking system or other vehicle components, contributed to the crash. Also Read: CCTV Shows DTC",
+      "id": "national-tragedies-3",
+      "micro_summary": "‘Driver Seems Responsible’: DTC Crash Report Says Bus Driver Lost Control, Process To Terminate Him Initiated.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.455,
+      "sources": [
+        {
+          "publisher": "News18",
+          "url": "https://www.news18.com/india/driver-seems-responsible-dtc-crash-report-says-bus-driver-lost-control-process-to-terminate-him-initiated-ws-l-10479973.html"
+        },
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/india-news/delhi-bus-crash-drivers-negligence-delhi-transport-minister-rules-out-brake-failure-in-dtc-bus-crash-12502965"
+        }
+      ],
+      "summary": "‘Driver Seems Responsible’: DTC Crash Report Says Bus Driver Lost Control, Process To Terminate Him Initiated.",
+      "timestamp": "2026-12-23T07:59:26Z"
+    }
+  ]
+}
