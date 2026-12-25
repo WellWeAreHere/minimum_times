@@ -110,6 +110,28 @@ std::string event_headline(const Event& e, const std::vector<Article>& all) {
   return best->title;
 }
 
+PublishedEvent to_published(const Event& e, const std::vector<Article>& all) {
+  PublishedEvent pe;
+  pe.id = e.id;
+  pe.scope = e.scope;
+  pe.category = e.category;
+  pe.score = std::round(e.score * 1000) / 1000;
+  pe.n_publishers = e.n_publishers;
+  pe.n_articles = e.n_articles;
+  pe.timestamp = e.newest ? format_iso(e.newest) : "";
+  pe.summary = e.summary;
+  pe.micro = e.micro;
+  pe.extended = e.extended;
+  pe.ai = e.ai;
+  std::set<std::string> seen_publishers;
+  for (int i : e.articles) {
+    const Article& a = all[i];
+    if (a.url.empty() || !seen_publishers.insert(to_lower(a.publisher)).second) continue;
+    if (pe.sources.size() < 6) pe.sources.push_back({a.url, a.publisher});
+  }
+  return pe;
+}
+
 }  // namespace
 
 std::vector<Event> build_events(const std::vector<Article>& all, const std::string& scope) {
@@ -284,92 +306,83 @@ int run_pipeline(const Options& opt) {
   for (const auto& [name, count] : status_counts) std::cout << " " << name << "=" << count;
   std::cout << "\n";
 
-  // ---- 3. group, grade, select ----
+  // ---- 3. cluster: group articles into events ----
   std::vector<Event> all_events;
   for (const auto& scope : cfg::SCOPES) {
     auto events = build_events(articles, scope);
     for (auto& e : events) all_events.push_back(std::move(e));
   }
   const std::time_t now = std::time(nullptr);
+  std::vector<Event*> candidates;  // events that can be published: with text and enough outlets
   for (auto& e : all_events) {
     e.category = assign_category(e, articles);
-    score_event(e, articles, now);
-    e.keep_prob = classifier.keep_probability(event_headline(e, articles), e);
-    if (e.demoted) e.keep_prob *= cfg::DEMOTE_FACTOR;
-  }
-
-  std::map<std::pair<std::string, std::string>, std::vector<Event*>> buckets;
-  for (auto& e : all_events) {
+    score_event(e, articles, now);  // outlet count, rank and freshness
     bool has_text = std::any_of(e.articles.begin(), e.articles.end(),
                                 [&](int i) { return articles[i].has_text(); });
     if (!has_text) e.drop_reason = "no_extracted_text";
     else if (e.n_publishers < cfg::MIN_PUBLISHERS) e.drop_reason = "single_publisher";
-    else if (e.keep_prob < cfg::KEEP_CUTOFF) e.drop_reason = "classifier_discard";
-    else buckets[{e.scope, e.category}].push_back(&e);
-  }
-  std::vector<Event*> chosen;
-  for (auto& [key, list] : buckets) {
-    std::sort(list.begin(), list.end(), [](const Event* a, const Event* b) {
-      if (a->keep_prob != b->keep_prob) return a->keep_prob > b->keep_prob;
-      return a->n_publishers > b->n_publishers;
-    });
-    int number = 0;
-    for (Event* e : list) {
-      if (number >= cfg::MAX_EVENTS_PER_CATEGORY) {
-        e->drop_reason = "category_full";
-        continue;
-      }
-      e->id = key.first + "-" + key.second + "-" + std::to_string(++number);
-      chosen.push_back(e);
+    else {
+      e.id = "candidate-" + std::to_string(candidates.size());  // replaced once ranked
+      candidates.push_back(&e);
     }
   }
 
-  // ---- 4. summaries (the only AI step) ----
-  std::cout << "summarizing " << chosen.size() << " events\n";
-  parallel_for(chosen.size(), cfg::AI_THREADS, [&](std::size_t k) {
-    Summary s = summarize(*chosen[k], articles, api_key, model);
-    chosen[k]->summary = s.summary;
-    chosen[k]->micro = s.micro;
-    chosen[k]->extended = s.extended;
-    chosen[k]->ai = s.ai;
+  // ---- 4. summarize every candidate (the only AI step) ----
+  std::cout << "summarizing " << candidates.size() << " events\n" << std::flush;
+  parallel_for(candidates.size(), cfg::AI_THREADS, [&](std::size_t k) {
+    Summary s = summarize(*candidates[k], articles, api_key, model);
+    candidates[k]->summary = s.summary;
+    candidates[k]->micro = s.micro;
+    candidates[k]->extended = s.extended;
+    candidates[k]->ai = s.ai;
   });
+
+  // ---- 5. score ----
+  for (Event* e : candidates) {
+    e->keep_prob = classifier.keep_probability(event_headline(*e, articles), *e);
+    if (e->demoted) e->keep_prob *= cfg::DEMOTE_FACTOR;
+  }
+
+  // ---- 6. rank: cut off, drop what earlier editions already told the reader, keep the best ----
+  std::vector<Event*> ranked;
+  for (Event* e : candidates) {
+    if (!cfg::SHOW_ALL && e->keep_prob < cfg::KEEP_CUTOFF) e->drop_reason = "classifier_discard";
+    else ranked.push_back(e);
+  }
+  std::sort(ranked.begin(), ranked.end(), [](const Event* a, const Event* b) {
+    if (a->scope != b->scope) return a->scope < b->scope;
+    if (a->category != b->category) return a->category < b->category;
+    if (a->keep_prob != b->keep_prob) return a->keep_prob > b->keep_prob;
+    return a->n_publishers > b->n_publishers;
+  });
+
+  std::vector<PublishedEvent> fresh;
+  for (const Event* e : ranked) fresh.push_back(to_published(*e, articles));
+  // Repeats go before the top N are picked, so the next best story takes a repeat's place.
+  auto previous = load_recent_editions(opt.out_dir, date, cfg::PREVIOUS_EDITIONS_TO_CHECK);
+  std::vector<std::string> repeats;
+  if (!cfg::SHOW_ALL) repeats = drop_repeats(fresh, previous, cfg::PREVIOUS_SIMILARITY_THRESHOLD);
+  const std::set<std::string> repeated(repeats.begin(), repeats.end());
 
   Edition edition;
   edition.date = date;
-  for (Event* e : chosen) {
-    PublishedEvent pe;
-    pe.id = e->id;
-    pe.scope = e->scope;
-    pe.category = e->category;
-    pe.score = std::round(e->score * 1000) / 1000;
-    pe.n_publishers = e->n_publishers;
-    pe.n_articles = e->n_articles;
-    pe.timestamp = e->newest ? format_iso(e->newest) : "";
-    pe.summary = e->summary;
-    pe.micro = e->micro;
-    pe.extended = e->extended;
-    pe.ai = e->ai;
-    std::set<std::string> seen_publishers;
-    for (int i : e->articles) {
-      const Article& a = articles[i];
-      if (a.url.empty() || !seen_publishers.insert(to_lower(a.publisher)).second) continue;
-      if (pe.sources.size() < 6) pe.sources.push_back({a.url, a.publisher});
+  std::map<std::pair<std::string, std::string>, int> taken;
+  for (Event* e : ranked) {
+    if (repeated.count(e->id)) {
+      e->drop_reason = "repeat_of_previous_edition";
+      continue;
     }
-    edition.events.push_back(std::move(pe));
+    int& number = taken[{e->scope, e->category}];
+    if (!cfg::SHOW_ALL && number >= cfg::MAX_EVENTS_PER_CATEGORY) {
+      e->drop_reason = "category_full";
+      continue;
+    }
+    e->id = e->scope + "-" + e->category + "-" + std::to_string(++number);
+    e->published = true;
+    edition.events.push_back(to_published(*e, articles));
   }
 
-  // ---- 5. drop what the last editions already told the reader ----
-  auto previous = load_recent_editions(opt.out_dir, date, cfg::PREVIOUS_EDITIONS_TO_CHECK);
-  auto dropped = drop_repeats(edition.events, previous, cfg::PREVIOUS_SIMILARITY_THRESHOLD);
-  for (const auto& id : dropped) {
-    std::cout << "  dropped repeat of an earlier edition: " << id << "\n";
-    for (Event* e : chosen)
-      if (e->id == id) e->drop_reason = "repeat_of_previous_edition";
-  }
-  for (Event* e : chosen)
-    if (e->drop_reason.empty()) e->published = true;
-
-  // ---- 6. write the site and the log ----
+  // ---- 7. write the site and the log ----
   write_site(opt.out_dir, edition);
 
   fs::create_directories(opt.log_dir);
@@ -381,7 +394,7 @@ int run_pipeline(const Options& opt) {
       titles.push_back(articles[i].title);
       if (pubs.insert(articles[i].publisher).second) publishers.push_back(articles[i].publisher);
     }
-    log << json{{"type", "event"},
+    json row{{"type", "event"},
                 {"date", date},
                 {"scope", e.scope},
                 {"category", e.category},
@@ -399,9 +412,14 @@ int run_pipeline(const Options& opt) {
                 {"published", e.published},
                 {"drop_reason", e.drop_reason},
                 {"publishers", publishers},
-                {"titles", titles}}
-               .dump()
-        << "\n";
+                {"titles", titles}};
+    // Kept for every candidate so the classifier can later learn from content. Only our own
+    // summaries: the fallback text is copied from publishers.
+    if (e.ai) {
+      row["summary"] = e.summary;
+      row["extended_summary"] = e.extended;
+    }
+    log << row.dump() << "\n";
   }
   log << json{{"type", "run"},
               {"date", date},
@@ -419,11 +437,11 @@ int run_pipeline(const Options& opt) {
   for (const auto& [k, v] : per) std::cout << "  " << k << ": " << v << "\n";
 
   // A broken key or retired model must not go unnoticed behind the fallback summaries.
-  if (!api_key.empty() && !chosen.empty()) {
+  if (!api_key.empty() && !candidates.empty()) {
     const auto written = static_cast<std::size_t>(
-        std::count_if(chosen.begin(), chosen.end(), [](const Event* e) { return e->ai; }));
-    std::cout << "AI summaries: " << written << "/" << chosen.size() << "\n";
-    if (written * 2 < chosen.size()) {
+        std::count_if(candidates.begin(), candidates.end(), [](const Event* e) { return e->ai; }));
+    std::cout << "AI summaries: " << written << "/" << candidates.size() << "\n";
+    if (written * 2 < candidates.size()) {
       std::cerr << "Most AI summaries failed (model " << model << "); see the fallback lines above.\n";
       return 3;
     }

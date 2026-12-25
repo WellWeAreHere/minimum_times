@@ -11,14 +11,17 @@ grades them, summarizes the best ones and writes a static website (`docs/`).
 2. **Extract** – resolve the real publisher URL and pull the article text. Blocked, empty or too
    short pages are skipped and logged.
 3. **Group** – TF-IDF similarity merges articles about the same event.
-4. **Grade** (no AI service) – a small logistic regression (`data/model.json`) reads the headline,
+4. **Summarize** (the only AI step) – every event with text and 2+ outlets gets micro (20 words),
+   normal (40) and extended (150) summaries from NVIDIA's API. Rule checks reject over-long text,
+   "this article…" phrasing and any number not in the sources. On failure, or without a key, real
+   sentences are copied from the articles.
+5. **Score** (no AI service) – a small logistic regression (`data/model.json`) reads the headline,
    outlet count, Google rank and freshness and gives a keep probability. Local stories are demoted
-   and categories are fixed with keyword lists. An event needs 2+ outlets and a probability of 0.2;
-   each category keeps its best 4.
-5. **Summarize** (the only AI step) – micro (20 words), normal (40) and extended (150) summaries
-   from NVIDIA's API. Rule checks reject over-long text, "this article…" phrasing and any number
-   not in the sources. On failure, or without a key, real sentences are copied from the articles.
-6. **Drop repeats** of the last two editions, then write the site and a log of every candidate.
+   and categories are fixed with keyword lists.
+6. **Rank** – events under 0.2 and repeats of the last two editions are dropped, each category keeps
+   its best 4, then the site and a log of every candidate are written. **For now `SHOW_ALL` in
+   `src/config.hpp` is on:** every summarized event is published, ordered by probability, and nothing
+   in this step is dropped.
 
 ## Build and run
 

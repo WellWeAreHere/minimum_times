@@ -1,5 +1,7 @@
 #include "summarize.hpp"
 
+#include <chrono>
+#include <thread>
 #include <algorithm>
 #include <cctype>
 #include <cstdlib>
@@ -252,6 +254,11 @@ std::optional<Summary> summarize_ai(const Event& e, const std::vector<Article>& 
                                                        ". Fix exactly that and return the JSON again."}}});
     }
     HttpResponse r = http_post(cfg::AI_ENDPOINT, body.dump(), opt);
+    // Every candidate is summarized, so the API's rate limit is reachable: wait and try again.
+    for (int wait = 1; r.status == 429 && wait <= 4; ++wait) {
+      std::this_thread::sleep_for(std::chrono::seconds(15 * wait));
+      r = http_post(cfg::AI_ENDPOINT, body.dump(), opt);
+    }
     if ((r.status == 400 || r.status == 422) && body.contains("reasoning_effort")) {
       body.erase("reasoning_effort");  // this model rejects the setting: try again without it
       r = http_post(cfg::AI_ENDPOINT, body.dump(), opt);

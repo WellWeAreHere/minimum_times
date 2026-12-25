@@ -7,6 +7,9 @@
 namespace mt::cfg {
 
 // ---- what to publish ----
+// true = publish every summarized event: no cut-off, no limit per category, repeats of earlier
+// editions included. Set to false to rank and filter with the three settings below.
+inline constexpr bool SHOW_ALL = true;
 inline constexpr int MAX_EVENTS_PER_CATEGORY = 4;
 inline constexpr int MIN_PUBLISHERS = 2;           // an event needs this many different outlets
 inline constexpr double KEEP_CUTOFF = 0.2;         // minimum classifier keep probability (0..1)
