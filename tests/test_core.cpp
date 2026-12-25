@@ -8,6 +8,7 @@
 #include <iostream>
 #include <string>
 
+#include "classifier.hpp"
 #include "cluster.hpp"
 #include "extract.hpp"
 #include "gnews.hpp"
@@ -427,7 +428,30 @@ static void test_category_and_demotion() {
   CHECK(top.rank_score > bottom.rank_score);
 }
 
+static void test_classifier() {
+  const char* path = "test_model.json";
+  std::ofstream(path) << R"({"bias":-1.0,"numeric":{"log_publishers":0.5,"rank_score":0.25,"fresh_score":-0.5},
+    "terms":{"fire":[2.0,3.0],"mine fire":[1.0,1.0],"film":[1.5,-4.0]}})";
+  Classifier c;
+  std::string error;
+  CHECK(c.load(path, error));
+  Event e;
+  e.n_publishers = 3;
+  e.rank_score = 0.8;
+  e.fresh_score = 0.4;
+  const double numbers = -1.0 + 0.5 * std::log(4.0) + 0.25 * 0.8 - 0.5 * 0.4;
+  // "fire" twice and "mine fire" once; unknown words are ignored, case and punctuation too.
+  const double fire = (1.0 + std::log(2.0)) * 2.0;
+  const double z = numbers + (fire * 3.0 + 1.0) / std::sqrt(fire * fire + 1.0);
+  CHECK(std::abs(c.keep_probability("Mine FIRE: fire!", e) - 1.0 / (1.0 + std::exp(-z))) < 1e-12);
+  CHECK(std::abs(c.keep_probability("nothing known", e) - 1.0 / (1.0 + std::exp(-numbers))) < 1e-12);
+  CHECK(!c.load("no_such_model.json", error));
+  CHECK(!error.empty());
+  std::remove(path);
+}
+
 int main() {
+  test_classifier();
   test_util();
   test_env_file();
   test_rss();

@@ -24,6 +24,7 @@ add_library(mt_core STATIC
   src/extract.cpp
   src/cluster.cpp
   src/score.cpp
+  src/classifier.cpp
   src/summarize.cpp
   src/render.cpp
   src/pipeline.cpp

@@ -10,6 +10,7 @@ namespace mt {
 struct Options {
   std::string out_dir = "docs";
   std::string log_dir = "data/logs";
+  std::string model_path = "data/model.json";  // keep/discard classifier
   std::string date;              // YYYY-MM-DD; empty = today in India
   bool use_ai = true;            // false = extractive summaries only
   int max_per_feed = 1000;       // upper limit per feed (each feed also has its own limit)

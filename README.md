@@ -11,9 +11,10 @@ grades them, summarizes the best ones and writes a static website (`docs/`).
 2. **Extract** – resolve the real publisher URL and pull the article text. Blocked, empty or too
    short pages are skipped and logged.
 3. **Group** – TF-IDF similarity merges articles about the same event.
-4. **Grade** (no AI) – outlets covering it (60%), Google rank (20%), freshness (20%). Local stories
-   are demoted and categories are fixed with keyword lists. An event needs 2+ outlets and a score
-   of 0.35; each category keeps its best 4.
+4. **Grade** (no AI service) – a small logistic regression (`data/model.json`) reads the headline,
+   outlet count, Google rank and freshness and gives a keep probability. Local stories are demoted
+   and categories are fixed with keyword lists. An event needs 2+ outlets and a probability of 0.2;
+   each category keeps its best 4.
 5. **Summarize** (the only AI step) – micro (20 words), normal (40) and extended (150) summaries
    from NVIDIA's API. Rule checks reject over-long text, "this article…" phrasing and any number
    not in the sources. On failure, or without a key, real sentences are copied from the articles.
@@ -64,7 +65,8 @@ All numbers, feeds, category keywords and demote phrases live in `src/config.hpp
 
 ## Limits
 
-- Importance is coverage-based, and the keyword rules are blunt.
+- The classifier learned mostly from headlines and favours crime and disaster stories; the keyword
+  rules are blunt.
 - Fallback summaries read like headlines.
 - Google link decoding and publisher sites can break or block us; failures are logged.
 - International sports / science are thin when the feeds have little, and Germany and China have

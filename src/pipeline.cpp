@@ -13,6 +13,7 @@
 #include <set>
 #include <thread>
 
+#include "classifier.hpp"
 #include "cluster.hpp"
 #include "extract.hpp"
 #include "http.hpp"
@@ -217,6 +218,13 @@ int run_pipeline(const Options& opt) {
   std::cout << "Edition " << date << (api_key.empty() ? " (no AI: extractive summaries)\n"
                                                       : " (AI summaries)\n");
 
+  Classifier classifier;
+  std::string model_error;
+  if (!classifier.load(opt.model_path, model_error)) {
+    std::cerr << "No classifier: " << model_error << "\n";
+    return 1;
+  }
+
   // ---- 1. feeds ----
   auto feed_defs = cfg::feeds();
   std::vector<FeedResult> feed_results(feed_defs.size());
@@ -286,6 +294,8 @@ int run_pipeline(const Options& opt) {
   for (auto& e : all_events) {
     e.category = assign_category(e, articles);
     score_event(e, articles, now);
+    e.keep_prob = classifier.keep_probability(event_headline(e, articles), e);
+    if (e.demoted) e.keep_prob *= cfg::DEMOTE_FACTOR;
   }
 
   std::map<std::pair<std::string, std::string>, std::vector<Event*>> buckets;
@@ -294,13 +304,13 @@ int run_pipeline(const Options& opt) {
                                 [&](int i) { return articles[i].has_text(); });
     if (!has_text) e.drop_reason = "no_extracted_text";
     else if (e.n_publishers < cfg::MIN_PUBLISHERS) e.drop_reason = "single_publisher";
-    else if (e.score < cfg::PUBLISH_THRESHOLD) e.drop_reason = "below_threshold";
+    else if (e.keep_prob < cfg::KEEP_CUTOFF) e.drop_reason = "classifier_discard";
     else buckets[{e.scope, e.category}].push_back(&e);
   }
   std::vector<Event*> chosen;
   for (auto& [key, list] : buckets) {
     std::sort(list.begin(), list.end(), [](const Event* a, const Event* b) {
-      if (a->score != b->score) return a->score > b->score;
+      if (a->keep_prob != b->keep_prob) return a->keep_prob > b->keep_prob;
       return a->n_publishers > b->n_publishers;
     });
     int number = 0;
@@ -384,6 +394,7 @@ int run_pipeline(const Options& opt) {
                 {"rank_score", e.rank_score},
                 {"fresh_score", e.fresh_score},
                 {"score", e.score},
+                {"keep_prob", e.keep_prob},
                 {"demoted", e.demoted},
                 {"published", e.published},
                 {"drop_reason", e.drop_reason},

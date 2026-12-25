@@ -9,7 +9,7 @@ namespace mt::cfg {
 // ---- what to publish ----
 inline constexpr int MAX_EVENTS_PER_CATEGORY = 4;
 inline constexpr int MIN_PUBLISHERS = 2;           // an event needs this many different outlets
-inline constexpr double PUBLISH_THRESHOLD = 0.35;  // minimum importance score (0..1)
+inline constexpr double KEEP_CUTOFF = 0.2;         // minimum classifier keep probability (0..1)
 
 // ---- grouping articles into events ----
 // Two articles are "the same event" when their blended similarity is at least this (0..1).
@@ -19,6 +19,7 @@ inline constexpr double BODY_WEIGHT = 0.7;   // similarity of title+text
 inline constexpr double TITLE_WEIGHT = 0.3;  // similarity of headlines only
 
 // ---- importance score = weighted mix of three things, each 0..1 ----
+// No longer decides what is published (the classifier does); still logged and saved for comparison.
 inline constexpr double W_COVERAGE = 0.6;        // how many different outlets covered it
 inline constexpr double W_RANK = 0.2;            // how high Google ranked it
 inline constexpr double W_FRESH = 0.2;           // how recent it is
@@ -27,7 +28,7 @@ inline constexpr int FEED_ITEMS = 20;            // items read from each India k
 inline constexpr double FRESH_DECAY_HOURS = 24;  // freshness halves roughly every ~17 hours
 
 // ---- keeping local / off-topic stories out ----
-// Headlines containing any of these phrases get their score multiplied by DEMOTE_FACTOR.
+// Headlines containing any of these phrases get score and keep probability multiplied by DEMOTE_FACTOR.
 inline const std::vector<std::string> DEMOTE_PHRASES = {"high school", "ihsaa", "ihsa", "athletics"};
 inline constexpr double DEMOTE_FACTOR = 0.5;
 

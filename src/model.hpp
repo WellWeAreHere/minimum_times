@@ -53,6 +53,7 @@ struct Event {
   std::time_t newest = 0;
   double coverage = 0, rank_score = 0, fresh_score = 0, score = 0;
   bool demoted = false;  // headline matched a DEMOTE_PHRASES entry
+  double keep_prob = 0;  // from the classifier; decides what is published
 
   // Filled in only for events that make it into the edition.
   std::string summary, micro, extended;

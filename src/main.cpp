@@ -12,6 +12,7 @@ static void usage() {
   std::cout << "minimum_times [options]\n"
                "  --out DIR           where to write the site        (default: docs)\n"
                "  --log-dir DIR       where to write the run log     (default: data/logs)\n"
+               "  --model FILE        keep/discard classifier      (default: data/model.json)\n"
                "  --date YYYY-MM-DD   edition date                   (default: today, India time)\n"
                "  --no-ai             use extractive summaries only (also used if NVIDIA_API_KEY is unset)\n"
                "  --max-per-feed N    read only N items per feed (quick test runs)\n"
@@ -33,6 +34,7 @@ int main(int argc, char** argv) {
     };
     if (arg == "--out") options.out_dir = value();
     else if (arg == "--log-dir") options.log_dir = value();
+    else if (arg == "--model") options.model_path = value();
     else if (arg == "--date") options.date = value();
     else if (arg == "--no-ai") options.use_ai = false;
     else if (arg == "--rerender") rerender_only = true;
