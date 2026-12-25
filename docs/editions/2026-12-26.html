@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Minimum Times — 2026-12-26</title><style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.5 Georgia,'Times New Roman',serif;background:#000}
+.ctl{position:absolute;opacity:0;pointer-events:none}
+.page{--bg:#000;--fg:#fff;--muted:#9a9a9a;--line:#333;--panel:#111;
+  background:var(--bg);color:var(--fg);min-height:100vh}
+@media (prefers-color-scheme:light){
+  .page{--bg:#fff;--fg:#111;--muted:#666;--line:#ddd;--panel:#f6f6f6}}
+#flip:checked ~ .page{--bg:#fff;--fg:#111;--muted:#666;--line:#ddd;--panel:#f6f6f6}
+@media (prefers-color-scheme:light){
+  #flip:checked ~ .page{--bg:#000;--fg:#fff;--muted:#9a9a9a;--line:#333;--panel:#111}}
+.wrap{max-width:56rem;margin:0 auto;padding:2rem 1rem 3rem}
+h1{font-size:2.4rem;letter-spacing:-.02em;margin:0 0 .25rem}
+.tag{color:var(--muted);margin:0}
+.date{color:var(--muted);font:12px/1.4 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:.5rem 0 0}
+.top{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:flex-end;margin-bottom:2.5rem}
+.btns{display:flex;flex-wrap:wrap;gap:.5rem}
+.btn,.tab,.catmenu summary{font:600 13px/1 system-ui,sans-serif;border:1px solid var(--line);
+  color:var(--muted);padding:.8rem 1rem;min-height:44px;display:inline-flex;align-items:center;
+  cursor:pointer;background:transparent;text-decoration:none;user-select:none;list-style:none}
+.btn:hover,.tab:hover,.catmenu summary:hover{border-color:var(--muted)}
+.catmenu summary::-webkit-details-marker{display:none}
+.bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:flex-start;margin-bottom:2rem}
+.catmenu{position:relative}
+.menu{position:absolute;z-index:5;left:0;top:calc(100% + .4rem);width:18rem;background:var(--bg);
+  border:1px solid var(--line);padding:1rem;display:grid;gap:.4rem;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.menu label{font:14px/1.2 system-ui,sans-serif;padding:.6rem .2rem;cursor:pointer;color:var(--fg)}
+h2{font-size:1.5rem;border-bottom:1px solid var(--line);padding-bottom:.6rem;margin:0 0 1.5rem}
+.cat{margin-bottom:2rem}
+.cat>details>summary{font-weight:700;font-size:1.2rem;border-bottom:1px solid var(--line);
+  padding:.4rem 0 .7rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.cat>details>summary::-webkit-details-marker{display:none}
+.cat>details>summary::after{content:"\2212"}
+.cat>details:not([open])>summary::after{content:"+"}
+.none{color:var(--muted);padding:1rem 0;margin:0}
+.event{border-bottom:1px solid var(--line)}
+.event>summary{padding:1rem 0;cursor:pointer;list-style:none}
+.event>summary::-webkit-details-marker{display:none}
+.event>summary:hover{background:var(--panel)}
+.line{font-size:1.15rem;line-height:1.35;display:block}
+.meta{display:block;font:12px/1.4 system-ui,sans-serif;color:var(--muted);margin-top:.4rem}
+.more{background:var(--panel);padding:1.25rem 1rem;margin-bottom:.25rem}
+.label{font:600 11px/1.2 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 .6rem}
+.more p.body{margin:0;line-height:1.75}
+.src{margin:1rem 0 0;padding:1rem 0 0 1.1rem;border-top:1px solid var(--line);font:14px/1.9 system-ui,sans-serif}
+.src a{color:var(--fg)}
+footer{border-top:1px solid var(--line);padding-top:1.25rem;font:14px/1.5 system-ui,sans-serif;color:var(--muted);margin-top:3rem}
+footer a{color:var(--fg)}
+.archive a{color:var(--fg)}
+.archive li{padding:.4rem 0}
+.scope{display:block}
+#sc-national:checked ~ .page #scope-international{display:none}
+#sc-international:checked ~ .page #scope-national{display:none}
+#extreme:checked ~ .page .normal{display:none}
+#extreme:not(:checked) ~ .page .micro{display:none}
+#sc-national:checked ~ .page label[for=sc-national],
+#sc-international:checked ~ .page label[for=sc-international],
+#extreme:checked ~ .page label[for=extreme]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.menu label::before{content:"\2610\00a0\00a0"}
+#sc-national:checked ~ .page .menu-international{display:none}
+#sc-international:checked ~ .page .menu-national{display:none}
+#cat-national-politics:not(:checked) ~ .page #scope-national .sec-politics{display:none}
+#cat-national-politics:checked ~ .page label[for=cat-national-politics]::before{content:"\2611\00a0\00a0"}
+#cat-national-politics:focus-visible ~ .page label[for=cat-national-politics]{outline:2px solid var(--fg)}
+#cat-national-sports:not(:checked) ~ .page #scope-national .sec-sports{display:none}
+#cat-national-sports:checked ~ .page label[for=cat-national-sports]::before{content:"\2611\00a0\00a0"}
+#cat-national-sports:focus-visible ~ .page label[for=cat-national-sports]{outline:2px solid var(--fg)}
+#cat-national-business:not(:checked) ~ .page #scope-national .sec-business{display:none}
+#cat-national-business:checked ~ .page label[for=cat-national-business]::before{content:"\2611\00a0\00a0"}
+#cat-national-business:focus-visible ~ .page label[for=cat-national-business]{outline:2px solid var(--fg)}
+#cat-national-science:not(:checked) ~ .page #scope-national .sec-science{display:none}
+#cat-national-science:checked ~ .page label[for=cat-national-science]::before{content:"\2611\00a0\00a0"}
+#cat-national-science:focus-visible ~ .page label[for=cat-national-science]{outline:2px solid var(--fg)}
+#cat-national-entertainment:not(:checked) ~ .page #scope-national .sec-entertainment{display:none}
+#cat-national-entertainment:checked ~ .page label[for=cat-national-entertainment]::before{content:"\2611\00a0\00a0"}
+#cat-national-entertainment:focus-visible ~ .page label[for=cat-national-entertainment]{outline:2px solid var(--fg)}
+#cat-national-tragedies:not(:checked) ~ .page #scope-national .sec-tragedies{display:none}
+#cat-national-tragedies:checked ~ .page label[for=cat-national-tragedies]::before{content:"\2611\00a0\00a0"}
+#cat-national-tragedies:focus-visible ~ .page label[for=cat-national-tragedies]{outline:2px solid var(--fg)}
+#cat-international-politics:not(:checked) ~ .page #scope-international .sec-politics{display:none}
+#cat-international-politics:checked ~ .page label[for=cat-international-politics]::before{content:"\2611\00a0\00a0"}
+#cat-international-politics:focus-visible ~ .page label[for=cat-international-politics]{outline:2px solid var(--fg)}
+#cat-international-sports:not(:checked) ~ .page #scope-international .sec-sports{display:none}
+#cat-international-sports:checked ~ .page label[for=cat-international-sports]::before{content:"\2611\00a0\00a0"}
+#cat-international-sports:focus-visible ~ .page label[for=cat-international-sports]{outline:2px solid var(--fg)}
+#cat-international-business:not(:checked) ~ .page #scope-international .sec-business{display:none}
+#cat-international-business:checked ~ .page label[for=cat-international-business]::before{content:"\2611\00a0\00a0"}
+#cat-international-business:focus-visible ~ .page label[for=cat-international-business]{outline:2px solid var(--fg)}
+#cat-international-science:not(:checked) ~ .page #scope-international .sec-science{display:none}
+#cat-international-science:checked ~ .page label[for=cat-international-science]::before{content:"\2611\00a0\00a0"}
+#cat-international-science:focus-visible ~ .page label[for=cat-international-science]{outline:2px solid var(--fg)}
+#cat-international-entertainment:not(:checked) ~ .page #scope-international .sec-entertainment{display:none}
+#cat-international-entertainment:checked ~ .page label[for=cat-international-entertainment]::before{content:"\2611\00a0\00a0"}
+#cat-international-entertainment:focus-visible ~ .page label[for=cat-international-entertainment]{outline:2px solid var(--fg)}
+#cat-international-tragedies:not(:checked) ~ .page #scope-international .sec-tragedies{display:none}
+#cat-international-tragedies:checked ~ .page label[for=cat-international-tragedies]::before{content:"\2611\00a0\00a0"}
+#cat-international-tragedies:focus-visible ~ .page label[for=cat-international-tragedies]{outline:2px solid var(--fg)}
+#sc-national:focus-visible ~ .page label[for=sc-national]{outline:2px solid var(--fg);outline-offset:2px}
+#sc-international:focus-visible ~ .page label[for=sc-international]{outline:2px solid var(--fg);outline-offset:2px}
+#extreme:focus-visible ~ .page label[for=extreme]{outline:2px solid var(--fg);outline-offset:2px}
+#flip:focus-visible ~ .page label[for=flip]{outline:2px solid var(--fg);outline-offset:2px}
+</style></head>
+<body>
+<input type="radio" name="scope" id="sc-national" class="ctl" checked>
+<input type="radio" name="scope" id="sc-international" class="ctl">
+<input type="checkbox" id="extreme" class="ctl" checked>
+<input type="checkbox" id="flip" class="ctl">
+<input type="checkbox" id="cat-national-politics" class="ctl" checked>
+<input type="checkbox" id="cat-national-sports" class="ctl" checked>
+<input type="checkbox" id="cat-national-business" class="ctl" checked>
+<input type="checkbox" id="cat-national-science" class="ctl" checked>
+<input type="checkbox" id="cat-national-entertainment" class="ctl" checked>
+<input type="checkbox" id="cat-national-tragedies" class="ctl" checked>
+<input type="checkbox" id="cat-international-politics" class="ctl" checked>
+<input type="checkbox" id="cat-international-sports" class="ctl" checked>
+<input type="checkbox" id="cat-international-business" class="ctl" checked>
+<input type="checkbox" id="cat-international-science" class="ctl" checked>
+<input type="checkbox" id="cat-international-entertainment" class="ctl" checked>
+<input type="checkbox" id="cat-international-tragedies" class="ctl" checked>
+<script src="../prefs.js"></script>
+<div class="page"><div class="wrap">
+<header class="top"><div><h1>MINIMUM TIMES</h1><p class="tag">The minimum news you need.</p><p class="date">Saturday, 26 December 2026</p></div>
+<div class="btns"><label class="btn" for="flip" title="Switch light/dark theme" aria-label="Switch light or dark theme">◐</label><label class="btn" for="extreme" title="Extreme mode: shortest summaries" aria-label="Toggle extreme mode, the shortest summaries">⚡</label><a class="btn" href="../archive.html">ARCHIVE</a></div></header>
+<nav class="bar" aria-label="Edition scope"><label class="tab" for="sc-national">NATIONAL — INDIA</label><label class="tab" for="sc-international">INTERNATIONAL</label><details class="catmenu"><summary>CATEGORIES ▾</summary><div class="menu menu-national"><label for="cat-national-politics">POLITICS</label><label for="cat-national-sports">SPORTS</label><label for="cat-national-business">BUSINESS</label><label for="cat-national-science">SCIENCE &amp; TECHNOLOGY</label><label for="cat-national-entertainment">ENTERTAINMENT</label><label for="cat-national-tragedies">TRAGEDIES</label></div><div class="menu menu-international"><label for="cat-international-politics">POLITICS</label><label for="cat-international-sports">SPORTS</label><label for="cat-international-business">BUSINESS</label><label for="cat-international-science">SCIENCE &amp; TECHNOLOGY</label><label for="cat-international-entertainment">ENTERTAINMENT</label><label for="cat-international-tragedies">TRAGEDIES</label></div></details></nav>
+<main>
+<section class="scope" id="scope-national"><h2>NATIONAL — INDIA</h2>
+<div class="cat sec-politics"><details open><summary>POLITICS</summary>
+<p class="none">No major news.</p>
+</details></div>
+<div class="cat sec-sports"><details open><summary>SPORTS</summary>
+<p class="none">No major news.</p>
+</details></div>
+<div class="cat sec-business"><details open><summary>BUSINESS</summary>
+<p class="none">No major news.</p>
+</details></div>
+<div class="cat sec-science"><details open><summary>SCIENCE &amp; TECHNOLOGY</summary>
+<p class="none">No major news.</p>
+</details></div>
+<div class="cat sec-entertainment"><details open><summary>ENTERTAINMENT</summary>
+<p class="none">No major news.</p>
+</details></div>
+<div class="cat sec-tragedies"><details open><summary>TRAGEDIES</summary>
+<details class="event"><summary><span class="line micro">Builder and son remanded four days over Gurugram high-rise fire that killed one and injured two.</span><span class="line normal">Builder and son sent to four-day police remand in Gurugram high-rise fire case; fire killed one woman and injured two, allegedly due to negligence at ILD Grand Society.</span><span class="meta">2 outlets · 2026-12-25 17:18 UTC</span></summary><div class="more"><p class="label">Extended summary</p><p class="body">A builder and his son were sent to four-day police remand following their arrest in Amritsar in connection with a high-rise fire in Gurugram that claimed one life and injured two others. The fire broke out on December 21 in flat 16-B on the 16th floor of Tower B-1 at ILD Grand Society, Sector 37, spreading to the 18th floor. Farhana Khan, 42, died after falling from a balcony while escaping; her husband suffered burns. Police allege the developer failed to maintain adequate fire safety arrangements and functioning firefighting equipment. The accused were traced using technical methods and produced before a magistrate. The Chief Minister ordered an enquiry and visited the society, directing arrest of remaining accused. Two Fire Station Officers were suspended, and two society officials remain in judicial custody pending investigation into fire safety lapses and alleged negligence.</p><ul class="src"><li><a href="https://www.rediff.com/news/report/builder-and-son-remanded-in-gurugram-high-rise-fire/20261225.htm" target="_blank" rel="noopener noreferrer">Rediff.com</a></li><li><a href="https://www.tribuneindia.com/news/gurugram/gurugram-fire-ild-builder-son-sent-to-4-day-police-remand-duo-was-not-trying-to-flee-abroad-says-official/" target="_blank" rel="noopener noreferrer">The Tribune</a></li></ul></div></details>
+</details></div>
+</section>
+<section class="scope" id="scope-international"><h2>INTERNATIONAL</h2>
+<div class="cat sec-politics"><details open><summary>POLITICS</summary>
+<details class="event"><summary><span class="line micro">Chilean mine suspended 10 days after acidic spill into Mapocho River tributary.</span><span class="line normal">Chile&#39;s environmental watchdog ordered a 10-day suspension of operations at the Los Bronces copper mine following a spill of acidic solutions into a Mapocho River tributary, affecting regional water quality.</span><span class="meta">5 outlets · 2026-12-19 19:07 UTC</span></summary><div class="more"><p class="label">Extended summary</p><p class="body">Chile&#39;s environmental authority mandated a 10-day operational halt at the Los Bronces copper mine after acidic solutions contaminated a Mapocho River tributary. The incident, attributed to sudden snowmelt overloading storage reservoirs, impacted regional water quality. Anglo American, the majority owner, confirmed compliance while noting operations suspension would not directly resolve the contamination. Authorities confirmed drinking water safety through alternative sources, and the SMA reported no irrigation risks. This enforcement follows prior accusations of violations and a subsequent criminal investigation by prosecutors, with potential penalties reaching up to $13.8 million for the mining giant.</p><ul class="src"><li><a href="https://www.bbc.com/news/articles/cm8686eyen6vo" target="_blank" rel="noopener noreferrer">BBC</a></li><li><a href="https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile" target="_blank" rel="noopener noreferrer">The Guardian</a></li><li><a href="https://www.reuters.com/markets/commodities/anglo-american-extends-los-bronces-copper-mine-suspension-15-days-2026-12-24/" target="_blank" rel="noopener noreferrer">Reuters</a></li></ul></div></details>
+<details class="event"><summary><span class="line micro">Pregnant woman allegedly gang-raped, murdered and beheaded in Uttar Pradesh; husband and one suspect arrested.</span><span class="line normal">A seven-months-pregnant woman was allegedly gang-raped and murdered, her headless body dumped in a forest in Uttar Pradesh&#39;s Hamirpur district; her husband and another suspect arrested, two others remain at large.</span><span class="meta">5 outlets · 2026-12-23 20:24 UTC</span></summary><div class="more"><p class="label">Extended summary</p><p class="body">A 20-year-old pregnant woman, Usha Devi, was allegedly gang-raped and brutally murdered before her headless body was dumped in Girwar forest in Uttar Pradesh&#39;s Hamirpur district on November 19. Her identity was established after a locket recovered near the remains was recognised by her mother. Police investigations revealed the killing occurred on November 16, following a dispute over suspected infidelity. Usha was lured into the forest by her father-in-law and two other men while travelling towards Kaitha village, where her husband, Rakesh, was already waiting. Authorities have arrested Rakesh and Gokul Pal; Khalak Singh and Shivlal remain at large. An axe allegedly used in the murder was recovered based on information provided by one suspect. The Superintendent of Police confirmed four individuals were involved in the crime.</p><ul class="src"><li><a href="https://www.aol.co.uk/articles/horror-pregnant-woman-gang-raped-202000000.html" target="_blank" rel="noopener noreferrer">AOL.co.uk</a></li><li><a href="https://www.ndtv.com/india-news/pregnant-up-woman-gang-raped-beheaded-by-husband-father-in-law-12503820" target="_blank" rel="noopener noreferrer">NDTV</a></li><li><a href="https://www.hindustantimes.com/cities/lucknow-news/husband-accomplice-held-for-woman-s-murder-in-hamirpur-two-absconding-101797879202425.html" target="_blank" rel="noopener noreferrer">Hindustan Times</a></li></ul></div></details>
+<details class="event"><summary><span class="line micro">UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General.</span><span class="line normal">UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General. The UN has appointed Catherine Pollard of Guyana as its caretaker secretary-general, following months of deadlock over who should replace António Guterres as the next permanent leader of the organisation.</span><span class="meta">4 outlets · 2026-12-23 20:38 UTC</span></summary><div class="more"><p class="label">Extended summary</p><p class="body">The 193-member Assembly acted on a recommendation from the UN Security Council, which adopted a similar resolution on 21 December. Ms. Pollard will serve until 28 February 2027, while the process to select and appoint a successor to António Guterres continues. Under the terms of the Security Council text, she will not be considered for appointment as the next Secretary-General. Ms. Pollard, a national of Guyana, joined the United Nations in 1989 and currently serves as Under-Secretary-General for Management Strategy, Policy and Compliance. Mr. Guterres&#39;s second five-year term ends on 31 December. Taking the oath of office before Member States in the UN General Assembly Hall, Ms. Pollard said she did so with a “profound sense of humility,” recognizing it as a “solemn undertaking.” She noted that she took the oath as the “challenges confronting our world are growing in scale, complexity and severity.” She added that her “overriding commitment</p><ul class="src"><li><a href="https://news.un.org/en/story/2026/12/1169065" target="_blank" rel="noopener noreferrer">UN News</a></li><li><a href="https://theconversation.com/where-catherine-pollards-appointment-as-caretaker-secretary-general-leaves-the-un-299549" target="_blank" rel="noopener noreferrer">The Conversation</a></li></ul></div></details>
+<details class="event"><summary><span class="line micro">Eisenkot and Trump meet to discuss military aid, Iran nuclear talks, and Gaza peace plan.</span><span class="line normal">Israeli PM Eisenkot and President Trump met at Mar-a-Lago to discuss military aid, Iran&#39;s nuclear program, and Gaza peace plan implementation.</span><span class="meta">5 outlets · 2026-12-23 19:46 UTC</span></summary><div class="more"><p class="label">Extended summary</p><p class="body">Israeli Prime Minister Gadi Eisenkot met with US President Donald Trump at Mar-a-Lago to discuss key security and diplomatic issues. Eisenkot warned that a sharp end to the $3.8 billion annual US military aid package by 2027 would pose serious challenges for Israel&#39;s military capabilities. Trump reiterated his plan to end the assistance early. The leaders agreed to establish a joint strategic team to coordinate efforts regarding Iran&#39;s nuclear and chemical capabilities. Eisenkot emphasized preventing Iran from acquiring nuclear weapons and reiterated commitment to implementing Trump&#39;s 20-point Gaza peace plan, under which Hamas would disarm and Israeli forces would withdraw. Trump said he would support Israeli action against Hamas if the group refused to disarm. Both leaders stressed the importance of rebuilding diplomatic relations, particularly with the Democratic Party. Eisenkot described Trump as a strong friend of Israel, while Trump stated there are no immediate plans for further military action in Iran following the talks.</p><ul class="src"><li><a href="https://www.independent.co.uk/bulletin/news/israel-pm-eisenkot-trump-meeting-b3107827.html" target="_blank" rel="noopener noreferrer">The Independent</a></li><li><a href="https://www.bbc.com/news/articles/cj3vvk1e9wd4o" target="_blank" rel="noopener noreferrer">BBC</a></li><li><a href="https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel" target="_blank" rel="noopener noreferrer">The Guardian</a></li></ul></div></details>
+</details></div>
+<div class="cat sec-sports"><details open><summary>SPORTS</summary>
+<details class="event"><summary><span class="line micro">UPDATED | Under attack: The growing list of SA companies hit by hackers.</span><span class="line normal">UPDATED | Under attack: The growing list of SA companies hit by hackers.</span><span class="meta">3 outlets · 2026-12-22 19:12 UTC</span></summary><div class="more"><p class="label">Extended summary</p><p class="body">Follow the live action as the Stormers host the Lions in round seven of the United Rugby Championship. &lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot; style=&quot;display: inline-block; width: 0px; overflow: hidden; line-height: 0;&quot; class=&quot;mce_SELRES_start&quot;&gt;﻿&lt;/span&gt;&lt;span data-mce-type=&quot;bookmark&quot;</p><ul class="src"><li><a href="https://www.news24.com/business/tech/under-attack-the-growing-list-of-sa-companies-hit-by-hackers-20261222/" target="_blank" rel="noopener noreferrer">News24</a></li><li><a href="https://www.sarugbymag.co.za/live-stormers-vs-lions-7/" target="_blank" rel="noopener noreferrer">SA Rugby magazine</a></li></ul></div></details>
+<details class="event"><summary><span class="line micro">Loveland returns from knee injury for Bears&#39; Christmas game vs Packers.</span><span class="line normal">Chicago Bears tight end Colston Loveland returns from a knee injury for the Christmas Day game against the Green Bay Packers after missing three games.</span><span class="meta">5 outlets · 2026-12-25 13:40 UTC</span></summary><div class="more"><p class="label">Extended summary</p><p class="body">Chicago Bears tight end Colston Loveland is set to return for the Christmas Day game against the Green Bay Packers at Soldier Field after missing the previous three games due to a knee injury. Loveland sustained the injury during a Thanksgiving Day win over the Detroit Lions and was initially diagnosed with a sprained MCL. He returned to practice this week as a full participant and was cleared of any injury designation for the matchup. His return provides a significant boost to the Bears&#39; passing game, as he has recorded 41 receptions for 397 yards and three touchdowns in 11 games this season. The Bears have been depleted at the tight end position during his absence, with Cole Kmet and Stephen Carlson suffering season-ending injuries.</p><ul class="src"><li><a href="https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dillon-thieneman-returns-six-days-after-concussion-that-sparked-fencing-posture" target="_blank" rel="noopener noreferrer">NBC Sports</a></li><li><a href="https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers" target="_blank" rel="noopener noreferrer">ESPN</a></li><li><a href="https://www.windycitygridiron.com/chicago-bears-game-information/130602/bears-packers-inactives-dillon-thieneman-will-play-kyler-gordon" target="_blank" rel="noopener noreferrer">Windy City Gridiron</a></li></ul></div></details>
+<details class="event"><summary><span class="line micro">Family wins court battle to bury Thando Mngomeni in Cape Town after he was found with stab wounds.</span><span class="line normal">Thando Mngomeni&#39;s family secured a Gauteng High Court judgement allowing his burial in Cape Town, preventing cremation in Johannesburg after his body was found with stab wounds along Malibongwe Drive.</span><span class="meta">5 outlets · 2026-12-24 11:04 UTC</span></summary><div class="more"><p class="label">Extended summary</p><p class="body">The family of the late Bafana Bafana player Thando Mngomeni successfully challenged the cremation of his body in the Gauteng High Court, securing the right for him to be buried in Cape Town. Mngomeni&#39;s body was discovered with multiple stab wounds along Malibongwe Drive earlier this month. The family had approached the court to prevent cremation in Johannesburg, seeking to honour his life, uphold cultural traditions, and protect the interests of his children. The family expressed commitment to working with his widow, Mrs Palesa Mkhwanazi, to finalise funeral arrangements and ensure a dignified farewell, thanking their legal team and the football fraternity for support while requesting space to mourn in peace.</p><ul class="src"><li><a href="https://iol.co.za/news/crime-and-courts/2026-12-24-high-court-rules-thando-mngomeni-can-be-buried-in-cape-town/" target="_blank" rel="noopener noreferrer">IOL</a></li><li><a href="https://www.sabcnews.com/sabcnews/mngomenis-family-welcomes-court-ruling-on-burial-in-cape-town/" target="_blank" rel="noopener noreferrer">SABC News</a></li><li><a href="https://www.ewn.co.za/thando-mngomeni-s-family-welcomes-court-ruling-clearing-way-for-cape-town-burial/" target="_blank" rel="noopener noreferrer">EWN</a></li></ul></div></details>
+</details></div>
+<div class="cat sec-business"><details open><summary>BUSINESS</summary>
+<p class="none">No major news.</p>
+</details></div>
+<div class="cat sec-science"><details open><summary>SCIENCE &amp; TECHNOLOGY</summary>
+<p class="none">No major news.</p>
+</details></div>
+<div class="cat sec-entertainment"><details open><summary>ENTERTAINMENT</summary>
+<p class="none">No major news.</p>
+</details></div>
+<div class="cat sec-tragedies"><details open><summary>TRAGEDIES</summary>
+<details class="event"><summary><span class="line micro">Russian crypto dealer Denis falls to death from Dubai high-rise; wife Tatyana found dead, allegedly beaten with a clothes iron.</span><span class="line normal">Russian cryptocurrency dealer Denis died after falling from a Dubai high-rise; his wife Tatyana was found dead in their apartment, allegedly beaten with a clothes iron.</span><span class="meta">5 outlets · 2026-12-24 13:31 UTC</span></summary><div class="more"><p class="label">Extended summary</p><p class="body">Denis, a Russian cryptocurrency dealer with alleged ties to influential Moscow figures, died after falling from a high-rise window in Dubai. His wife Tatyana was discovered dead in their apartment, having been savagely beaten with a clothes iron, suffering multiple fractures and asphyxiation. Reports indicate Denis had accumulated £9.5 million in debt prior to his death. The couple had relocated to the UAE two years ago, where Denis helped move cash for wealthy Russians. Their deaths occurred shortly after a fast-moving romance and marriage in early September. Speculation in Russian media suggests the pair may have been killed in a double contract hit, though the source of Denis&#39;s debts remains unclear.</p><ul class="src"><li><a href="https://www.thesun.co.uk/news/41499717/kremlin-linked-crypto-dealer-dead-wife-murdered/" target="_blank" rel="noopener noreferrer">The Sun</a></li><li><a href="https://timesofindia.indiatimes.com/world/rest-of-world/russian-crypto-dealer-linked-to-kremlin-falls-to-death-from-highrise-in-dubai-new-bride-found-battered-strangled-in-apartment/articleshow/137022074.cms" target="_blank" rel="noopener noreferrer">The Times of India</a></li><li><a href="https://www.dailystar.co.uk/news/latest-news/russian-crypto-investor-plunged-death-38011746" target="_blank" rel="noopener noreferrer">Daily Star</a></li></ul></div></details>
+<details class="event"><summary><span class="line micro">Con Edison substation fire on Christmas morning sends flames, shuts Roosevelt Island Bridge, no injuries reported.</span><span class="line normal">A Con Edison substation fire in Queens on Christmas morning sent flames and smoke into the sky, shut down the Roosevelt Island Bridge for hours, and injured no one, though the cause remains under investigation.</span><span class="meta">5 outlets · 2026-12-25 07:54 UTC</span></summary><div class="more"><p class="label">Extended summary</p><p class="body">A fire broke out at a Con Edison substation in Long Island City, Queens shortly after 12:30 a.m. on Christmas morning. More than 140 fire and EMS personnel responded to the scene, sending huge flames and thick smoke into the sky. The fire caused the Roosevelt Island Bridge to be shut down for roughly four hours, cutting off vehicle access to the island. No injuries were reported, and officials have not yet determined the cause of the fire or the extent of damage to the substation. The Roosevelt Island Bridge&#39;s status as of midday Christmas Day remained unclear. Residents near Vernon Boulevard and 38th Avenue were advised to take precautions due to road closures and traffic delays. The cause of the explosion and resulting fire remains unknown.</p><ul class="src"><li><a href="https://www.thesun.co.uk/news/41502830/nyc-con-ed-plant-fire-explosion-queens/" target="_blank" rel="noopener noreferrer">The Sun</a></li><li><a href="https://gothamist.com/news/early-christmas-fire-at-con-edison-substation-sends-plumes-of-smoke-into-queens-sky" target="_blank" rel="noopener noreferrer">Gothamist</a></li><li><a href="https://www.fox5ny.com/news/roosevelt-island-bridge-shut-down-hours-christmas-morning-after-transformer-fire-queens" target="_blank" rel="noopener noreferrer">FOX 5 New York</a></li></ul></div></details>
+</details></div>
+</section>
+</main>
+<footer>Ideas, issues, or suggestions? <a href="mailto:iamherebcozidontknow@gmail.com?subject=Feedback%20for%20Minimum%20Times">→ Email us</a></footer>
+</div></div></body></html>

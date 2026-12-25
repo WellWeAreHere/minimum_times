@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-26",
+  "events": [
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Chile's environmental authority mandated a 10-day operational halt at the Los Bronces copper mine after acidic solutions contaminated a Mapocho River tributary. The incident, attributed to sudden snowmelt overloading storage reservoirs, impacted regional water quality. Anglo American, the majority owner, confirmed compliance while noting operations suspension would not directly resolve the contamination. Authorities confirmed drinking water safety through alternative sources, and the SMA reported no irrigation risks. This enforcement follows prior accusations of violations and a subsequent criminal investigation by prosecutors, with potential penalties reaching up to $13.8 million for the mining giant.",
+      "id": "international-politics-1",
+      "micro_summary": "Chilean mine suspended 10 days after acidic spill into Mapocho River tributary.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.61,
+      "sources": [
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cm8686eyen6vo"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/anglo-american-extends-los-bronces-copper-mine-suspension-15-days-2026-12-24/"
+        }
+      ],
+      "summary": "Chile's environmental watchdog ordered a 10-day suspension of operations at the Los Bronces copper mine following a spill of acidic solutions into a Mapocho River tributary, affecting regional water quality.",
+      "timestamp": "2026-12-19T19:07:20Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "A 20-year-old pregnant woman, Usha Devi, was allegedly gang-raped and brutally murdered before her headless body was dumped in Girwar forest in Uttar Pradesh's Hamirpur district on November 19. Her identity was established after a locket recovered near the remains was recognised by her mother. Police investigations revealed the killing occurred on November 16, following a dispute over suspected infidelity. Usha was lured into the forest by her father-in-law and two other men while travelling towards Kaitha village, where her husband, Rakesh, was already waiting. Authorities have arrested Rakesh and Gokul Pal; Khalak Singh and Shivlal remain at large. An axe allegedly used in the murder was recovered based on information provided by one suspect. The Superintendent of Police confirmed four individuals were involved in the crime.",
+      "id": "international-politics-2",
+      "micro_summary": "Pregnant woman allegedly gang-raped, murdered and beheaded in Uttar Pradesh; husband and one suspect arrested.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.555,
+      "sources": [
+        {
+          "publisher": "AOL.co.uk",
+          "url": "https://www.aol.co.uk/articles/horror-pregnant-woman-gang-raped-202000000.html"
+        },
+        {
+          "publisher": "NDTV",
+          "url": "https://www.ndtv.com/india-news/pregnant-up-woman-gang-raped-beheaded-by-husband-father-in-law-12503820"
+        },
+        {
+          "publisher": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/cities/lucknow-news/husband-accomplice-held-for-woman-s-murder-in-hamirpur-two-absconding-101797879202425.html"
+        }
+      ],
+      "summary": "A seven-months-pregnant woman was allegedly gang-raped and murdered, her headless body dumped in a forest in Uttar Pradesh's Hamirpur district; her husband and another suspect arrested, two others remain at large.",
+      "timestamp": "2026-12-23T20:24:16Z"
+    },
+    {
+      "ai": false,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "The 193-member Assembly acted on a recommendation from the UN Security Council, which adopted a similar resolution on 21 December. Ms. Pollard will serve until 28 February 2027, while the process to select and appoint a successor to António Guterres continues. Under the terms of the Security Council text, she will not be considered for appointment as the next Secretary-General. Ms. Pollard, a national of Guyana, joined the United Nations in 1989 and currently serves as Under-Secretary-General for Management Strategy, Policy and Compliance. Mr. Guterres's second five-year term ends on 31 December. Taking the oath of office before Member States in the UN General Assembly Hall, Ms. Pollard said she did so with a “profound sense of humility,” recognizing it as a “solemn undertaking.” She noted that she took the oath as the “challenges confronting our world are growing in scale, complexity and severity.” She added that her “overriding commitment",
+      "id": "international-politics-3",
+      "micro_summary": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General.",
+      "publishers": 4,
+      "scope": "international",
+      "score": 0.585,
+      "sources": [
+        {
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169065"
+        },
+        {
+          "publisher": "The Conversation",
+          "url": "https://theconversation.com/where-catherine-pollards-appointment-as-caretaker-secretary-general-leaves-the-un-299549"
+        }
+      ],
+      "summary": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General. The UN has appointed Catherine Pollard of Guyana as its caretaker secretary-general, following months of deadlock over who should replace António Guterres as the next permanent leader of the organisation.",
+      "timestamp": "2026-12-23T20:38:04Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "politics",
+      "extended_summary": "Israeli Prime Minister Gadi Eisenkot met with US President Donald Trump at Mar-a-Lago to discuss key security and diplomatic issues. Eisenkot warned that a sharp end to the $3.8 billion annual US military aid package by 2027 would pose serious challenges for Israel's military capabilities. Trump reiterated his plan to end the assistance early. The leaders agreed to establish a joint strategic team to coordinate efforts regarding Iran's nuclear and chemical capabilities. Eisenkot emphasized preventing Iran from acquiring nuclear weapons and reiterated commitment to implementing Trump's 20-point Gaza peace plan, under which Hamas would disarm and Israeli forces would withdraw. Trump said he would support Israeli action against Hamas if the group refused to disarm. Both leaders stressed the importance of rebuilding diplomatic relations, particularly with the Democratic Party. Eisenkot described Trump as a strong friend of Israel, while Trump stated there are no immediate plans for further military action in Iran following the talks.",
+      "id": "international-politics-4",
+      "micro_summary": "Eisenkot and Trump meet to discuss military aid, Iran nuclear talks, and Gaza peace plan.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.671,
+      "sources": [
+        {
+          "publisher": "The Independent",
+          "url": "https://www.independent.co.uk/bulletin/news/israel-pm-eisenkot-trump-meeting-b3107827.html"
+        },
+        {
+          "publisher": "BBC",
+          "url": "https://www.bbc.com/news/articles/cj3vvk1e9wd4o"
+        },
+        {
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel"
+        }
+      ],
+      "summary": "Israeli PM Eisenkot and President Trump met at Mar-a-Lago to discuss military aid, Iran's nuclear program, and Gaza peace plan implementation.",
+      "timestamp": "2026-12-23T19:46:00Z"
+    },
+    {
+      "ai": false,
+      "articles": 4,
+      "category": "sports",
+      "extended_summary": "Follow the live action as the Stormers host the Lions in round seven of the United Rugby Championship. <span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\" style=\"display: inline-block; width: 0px; overflow: hidden; line-height: 0;\" class=\"mce_SELRES_start\">﻿</span><span data-mce-type=\"bookmark\"",
+      "id": "international-sports-1",
+      "micro_summary": "UPDATED | Under attack: The growing list of SA companies hit by hackers.",
+      "publishers": 3,
+      "scope": "international",
+      "score": 0.429,
+      "sources": [
+        {
+          "publisher": "News24",
+          "url": "https://www.news24.com/business/tech/under-attack-the-growing-list-of-sa-companies-hit-by-hackers-20261222/"
+        },
+        {
+          "publisher": "SA Rugby magazine",
+          "url": "https://www.sarugbymag.co.za/live-stormers-vs-lions-7/"
+        }
+      ],
+      "summary": "UPDATED | Under attack: The growing list of SA companies hit by hackers.",
+      "timestamp": "2026-12-22T19:12:11Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "Chicago Bears tight end Colston Loveland is set to return for the Christmas Day game against the Green Bay Packers at Soldier Field after missing the previous three games due to a knee injury. Loveland sustained the injury during a Thanksgiving Day win over the Detroit Lions and was initially diagnosed with a sprained MCL. He returned to practice this week as a full participant and was cleared of any injury designation for the matchup. His return provides a significant boost to the Bears' passing game, as he has recorded 41 receptions for 397 yards and three touchdowns in 11 games this season. The Bears have been depleted at the tight end position during his absence, with Cole Kmet and Stephen Carlson suffering season-ending injuries.",
+      "id": "international-sports-2",
+      "micro_summary": "Loveland returns from knee injury for Bears' Christmas game vs Packers.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.771,
+      "sources": [
+        {
+          "publisher": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dillon-thieneman-returns-six-days-after-concussion-that-sparked-fencing-posture"
+        },
+        {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers"
+        },
+        {
+          "publisher": "Windy City Gridiron",
+          "url": "https://www.windycitygridiron.com/chicago-bears-game-information/130602/bears-packers-inactives-dillon-thieneman-will-play-kyler-gordon"
+        }
+      ],
+      "summary": "Chicago Bears tight end Colston Loveland returns from a knee injury for the Christmas Day game against the Green Bay Packers after missing three games.",
+      "timestamp": "2026-12-25T13:40:48Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "sports",
+      "extended_summary": "The family of the late Bafana Bafana player Thando Mngomeni successfully challenged the cremation of his body in the Gauteng High Court, securing the right for him to be buried in Cape Town. Mngomeni's body was discovered with multiple stab wounds along Malibongwe Drive earlier this month. The family had approached the court to prevent cremation in Johannesburg, seeking to honour his life, uphold cultural traditions, and protect the interests of his children. The family expressed commitment to working with his widow, Mrs Palesa Mkhwanazi, to finalise funeral arrangements and ensure a dignified farewell, thanking their legal team and the football fraternity for support while requesting space to mourn in peace.",
+      "id": "international-sports-3",
+      "micro_summary": "Family wins court battle to bury Thando Mngomeni in Cape Town after he was found with stab wounds.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.553,
+      "sources": [
+        {
+          "publisher": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-24-high-court-rules-thando-mngomeni-can-be-buried-in-cape-town/"
+        },
+        {
+          "publisher": "SABC News",
+          "url": "https://www.sabcnews.com/sabcnews/mngomenis-family-welcomes-court-ruling-on-burial-in-cape-town/"
+        },
+        {
+          "publisher": "EWN",
+          "url": "https://www.ewn.co.za/thando-mngomeni-s-family-welcomes-court-ruling-clearing-way-for-cape-town-burial/"
+        }
+      ],
+      "summary": "Thando Mngomeni's family secured a Gauteng High Court judgement allowing his burial in Cape Town, preventing cremation in Johannesburg after his body was found with stab wounds along Malibongwe Drive.",
+      "timestamp": "2026-12-24T11:04:05Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "Denis, a Russian cryptocurrency dealer with alleged ties to influential Moscow figures, died after falling from a high-rise window in Dubai. His wife Tatyana was discovered dead in their apartment, having been savagely beaten with a clothes iron, suffering multiple fractures and asphyxiation. Reports indicate Denis had accumulated £9.5 million in debt prior to his death. The couple had relocated to the UAE two years ago, where Denis helped move cash for wealthy Russians. Their deaths occurred shortly after a fast-moving romance and marriage in early September. Speculation in Russian media suggests the pair may have been killed in a double contract hit, though the source of Denis's debts remains unclear.",
+      "id": "international-tragedies-3",
+      "micro_summary": "Russian crypto dealer Denis falls to death from Dubai high-rise; wife Tatyana found dead, allegedly beaten with a clothes iron.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.595,
+      "sources": [
+        {
+          "publisher": "The Sun",
+          "url": "https://www.thesun.co.uk/news/41499717/kremlin-linked-crypto-dealer-dead-wife-murdered/"
+        },
+        {
+          "publisher": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/russian-crypto-dealer-linked-to-kremlin-falls-to-death-from-highrise-in-dubai-new-bride-found-battered-strangled-in-apartment/articleshow/137022074.cms"
+        },
+        {
+          "publisher": "Daily Star",
+          "url": "https://www.dailystar.co.uk/news/latest-news/russian-crypto-investor-plunged-death-38011746"
+        }
+      ],
+      "summary": "Russian cryptocurrency dealer Denis died after falling from a Dubai high-rise; his wife Tatyana was found dead in their apartment, allegedly beaten with a clothes iron.",
+      "timestamp": "2026-12-24T13:31:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 5,
+      "category": "tragedies",
+      "extended_summary": "A fire broke out at a Con Edison substation in Long Island City, Queens shortly after 12:30 a.m. on Christmas morning. More than 140 fire and EMS personnel responded to the scene, sending huge flames and thick smoke into the sky. The fire caused the Roosevelt Island Bridge to be shut down for roughly four hours, cutting off vehicle access to the island. No injuries were reported, and officials have not yet determined the cause of the fire or the extent of damage to the substation. The Roosevelt Island Bridge's status as of midday Christmas Day remained unclear. Residents near Vernon Boulevard and 38th Avenue were advised to take precautions due to road closures and traffic delays. The cause of the explosion and resulting fire remains unknown.",
+      "id": "international-tragedies-4",
+      "micro_summary": "Con Edison substation fire on Christmas morning sends flames, shuts Roosevelt Island Bridge, no injuries reported.",
+      "publishers": 5,
+      "scope": "international",
+      "score": 0.81,
+      "sources": [
+        {
+          "publisher": "The Sun",
+          "url": "https://www.thesun.co.uk/news/41502830/nyc-con-ed-plant-fire-explosion-queens/"
+        },
+        {
+          "publisher": "Gothamist",
+          "url": "https://gothamist.com/news/early-christmas-fire-at-con-edison-substation-sends-plumes-of-smoke-into-queens-sky"
+        },
+        {
+          "publisher": "FOX 5 New York",
+          "url": "https://www.fox5ny.com/news/roosevelt-island-bridge-shut-down-hours-christmas-morning-after-transformer-fire-queens"
+        }
+      ],
+      "summary": "A Con Edison substation fire in Queens on Christmas morning sent flames and smoke into the sky, shut down the Roosevelt Island Bridge for hours, and injured no one, though the cause remains under investigation.",
+      "timestamp": "2026-12-25T07:54:00Z"
+    },
+    {
+      "ai": true,
+      "articles": 2,
+      "category": "tragedies",
+      "extended_summary": "A builder and his son were sent to four-day police remand following their arrest in Amritsar in connection with a high-rise fire in Gurugram that claimed one life and injured two others. The fire broke out on December 21 in flat 16-B on the 16th floor of Tower B-1 at ILD Grand Society, Sector 37, spreading to the 18th floor. Farhana Khan, 42, died after falling from a balcony while escaping; her husband suffered burns. Police allege the developer failed to maintain adequate fire safety arrangements and functioning firefighting equipment. The accused were traced using technical methods and produced before a magistrate. The Chief Minister ordered an enquiry and visited the society, directing arrest of remaining accused. Two Fire Station Officers were suspended, and two society officials remain in judicial custody pending investigation into fire safety lapses and alleged negligence.",
+      "id": "national-tragedies-3",
+      "micro_summary": "Builder and son remanded four days over Gurugram high-rise fire that killed one and injured two.",
+      "publishers": 2,
+      "scope": "national",
+      "score": 0.623,
+      "sources": [
+        {
+          "publisher": "Rediff.com",
+          "url": "https://www.rediff.com/news/report/builder-and-son-remanded-in-gurugram-high-rise-fire/20261225.htm"
+        },
+        {
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/gurugram/gurugram-fire-ild-builder-son-sent-to-4-day-police-remand-duo-was-not-trying-to-flee-abroad-says-official/"
+        }
+      ],
+      "summary": "Builder and son sent to four-day police remand in Gurugram high-rise fire case; fire killed one woman and injured two, allegedly due to negligence at ILD Grand Society.",
+      "timestamp": "2026-12-25T17:18:07Z"
+    }
+  ]
+}
