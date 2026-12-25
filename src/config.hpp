@@ -88,7 +88,7 @@ inline constexpr int FETCH_THREADS = 6;
 inline constexpr int AI_THREADS = 8;  // summaries are slow (reasoning model), so run many at once
 
 inline const char* AI_ENDPOINT = "https://integrate.api.nvidia.com/v1/chat/completions";
-inline const char* AI_DEFAULT_MODEL = "mistralai/mistral-large-4-1t-a52b";
+inline const char* AI_DEFAULT_MODEL = "nvidia/nemotron-3.5-lightning-30b-a3b";
 
 inline const std::vector<std::string> SCOPES = {"national", "international"};
 inline const std::vector<std::string> CATEGORIES = {

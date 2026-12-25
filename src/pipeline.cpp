@@ -406,6 +406,17 @@ int run_pipeline(const Options& opt) {
   std::map<std::string, int> per;
   for (const auto& ev : edition.events) ++per[ev.scope + "/" + ev.category];
   for (const auto& [k, v] : per) std::cout << "  " << k << ": " << v << "\n";
+
+  // A broken key or retired model must not go unnoticed behind the fallback summaries.
+  if (!api_key.empty() && !chosen.empty()) {
+    const auto written = static_cast<std::size_t>(
+        std::count_if(chosen.begin(), chosen.end(), [](const Event* e) { return e->ai; }));
+    std::cout << "AI summaries: " << written << "/" << chosen.size() << "\n";
+    if (written * 2 < chosen.size()) {
+      std::cerr << "Most AI summaries failed (model " << model << "); see the fallback lines above.\n";
+      return 3;
+    }
+  }
   return 0;
 }
 

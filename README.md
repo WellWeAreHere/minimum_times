@@ -39,8 +39,8 @@ Options: `--no-ai`, `--out DIR`, `--log-dir DIR`, `--date YYYY-MM-DD`, `--max-pe
 
 **Key and model:** put `NVIDIA_API_KEY=...` (and optionally `NVIDIA_MODEL=...`) in `.env.local`
 in the folder you run from (git-ignored; see `.env.example`). Default model:
-`mistralai/mistral-large-4-1t-a52b`. It is a reasoning model, so requests are slow; set
-`NVIDIA_REASONING_EFFORT=none` for models that allow it.
+`nvidia/nemotron-3.5-lightning-30b-a3b`, with reasoning off. If most AI summaries fail (for example
+because a model was retired), the edition is still published but the workflow run fails.
 
 ## Deploy
 

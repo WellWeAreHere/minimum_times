@@ -15,7 +15,8 @@ struct Options {
   int max_per_feed = 1000;       // upper limit per feed (each feed also has its own limit)
 };
 
-// Exit codes: 0 = published, 75 = every feed returned HTTP 503 (try again later), 1 = failed.
+// Exit codes: 0 = published, 75 = every feed returned HTTP 503 (try again later), 1 = failed,
+// 3 = published, but AI was requested and most summaries fell back (something is wrong).
 int run_pipeline(const Options& options);
 
 // ---- pieces exposed so they can be tested without the network ----

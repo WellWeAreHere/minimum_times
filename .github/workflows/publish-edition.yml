@@ -35,6 +35,7 @@ jobs:
           ctest --test-dir build --output-on-failure
 
       - name: Generate edition (with retries)
+        id: generate
         shell: bash
         run: |
           delayed_retry_used=false
@@ -46,6 +47,10 @@ jobs:
             set -e
 
             if [ "$status" -eq 0 ]; then exit 0; fi
+            if [ "$status" -eq 3 ]; then   # edition written, but the AI mostly failed
+              echo "ai_failed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
 
             if [ "$attempt" -lt 5 ]; then
               if [ "$status" -eq 75 ] && [ "$delayed_retry_used" = false ]; then
@@ -83,3 +88,10 @@ jobs:
             echo "Could not push the edition"
             exit 1
           fi
+
+      # Last, so the edition is already published. A red run makes GitHub email you.
+      - name: Report AI failure
+        if: steps.generate.outputs.ai_failed == 'true'
+        run: |
+          echo "::error::The edition was published, but most AI summaries failed. Check the model and API key."
+          exit 1

@@ -233,15 +233,14 @@ std::optional<Summary> summarize_ai(const Event& e, const std::vector<Article>& 
   opt.timeout_seconds = 420;
   opt.headers = {"Content-Type: application/json", "Authorization: Bearer " + api_key};
 
-  // Nemotron models "think" before answering by default. Those hidden tokens count against
-  // max_tokens, and when they use the whole budget the visible reply comes back null.
-  // Reasoning models "think" before answering, which is slow and counts against max_tokens.
-  // Mistral Large 4 cannot switch it off ("none" is rejected), so the lowest it accepts is "low".
-  // Models that accept "none" (Nemotron) can use it: set NVIDIA_REASONING_EFFORT=none.
-  // If a model rejects the setting entirely, the request is retried once without it (below).
+  // Reasoning models "think" before answering. Those hidden tokens are slow and count against
+  // max_tokens; when they use it all, the visible reply comes back null. Nemotron can switch it
+  // off ("none"); other models get "low". NVIDIA_REASONING_EFFORT overrides this. A model that
+  // rejects the setting is retried once without it (below).
   {
     const char* effort = std::getenv("NVIDIA_REASONING_EFFORT");
-    body["reasoning_effort"] = effort && *effort ? effort : "low";
+    const bool nemotron = to_lower(model).find("nemotron") != std::string::npos;
+    body["reasoning_effort"] = effort && *effort ? effort : (nemotron ? "none" : "low");
   }
 
   std::string feedback;  // why the previous attempt was rejected, sent back on the retry
