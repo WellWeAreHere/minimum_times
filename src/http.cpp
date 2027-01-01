@@ -1,21 +1,24 @@
-#include "http.hpp"
-
+// curl pulls in the Windows headers, which break if "using namespace std" comes first (std::byte).
 #include <curl/curl.h>
 
+#include "http.hpp"
+
 #include <memory>
+
+using namespace std;
 
 namespace mt {
 
 namespace {
 
 struct Sink {
-  std::string* body;
-  std::size_t max_bytes;
+  string* body;
+  size_t max_bytes;
 };
 
-std::size_t write_cb(char* data, std::size_t size, std::size_t n, void* user) {
+size_t write_cb(char* data, size_t size, size_t n, void* user) {
   auto* sink = static_cast<Sink*>(user);
-  std::size_t bytes = size * n;
+  size_t bytes = size * n;
   if (sink->body->size() + bytes > sink->max_bytes) return 0;  // too big: abort the transfer
   sink->body->append(data, bytes);
   return bytes;
@@ -28,9 +31,9 @@ struct SlistDeleter {
   void operator()(curl_slist* l) const { curl_slist_free_all(l); }
 };
 
-HttpResponse perform(const std::string& url, const std::string* post_body, const HttpOptions& opt) {
+HttpResponse perform(const string& url, const string* post_body, const HttpOptions& opt) {
   HttpResponse res;
-  std::unique_ptr<CURL, CurlDeleter> h(curl_easy_init());
+  unique_ptr<CURL, CurlDeleter> h(curl_easy_init());
   if (!h) {
     res.error = "curl_easy_init failed";
     return res;
@@ -38,7 +41,7 @@ HttpResponse perform(const std::string& url, const std::string* post_body, const
   Sink sink{&res.body, opt.max_bytes};
   curl_slist* raw = nullptr;
   for (const auto& header : opt.headers) raw = curl_slist_append(raw, header.c_str());
-  std::unique_ptr<curl_slist, SlistDeleter> headers(raw);
+  unique_ptr<curl_slist, SlistDeleter> headers(raw);
 
   curl_easy_setopt(h.get(), CURLOPT_URL, url.c_str());
   curl_easy_setopt(h.get(), CURLOPT_FOLLOWLOCATION, 1L);
@@ -81,11 +84,11 @@ HttpResponse perform(const std::string& url, const std::string* post_body, const
 void http_global_init() { curl_global_init(CURL_GLOBAL_DEFAULT); }
 void http_global_cleanup() { curl_global_cleanup(); }
 
-HttpResponse http_get(const std::string& url, const HttpOptions& opt) {
+HttpResponse http_get(const string& url, const HttpOptions& opt) {
   return perform(url, nullptr, opt);
 }
 
-HttpResponse http_post(const std::string& url, const std::string& body, const HttpOptions& opt) {
+HttpResponse http_post(const string& url, const string& body, const HttpOptions& opt) {
   return perform(url, &body, opt);
 }
 

@@ -6,15 +6,17 @@
 #include <nlohmann/json.hpp>
 #include <vector>
 
+using namespace std;
+
 namespace mt {
 
 namespace {
 
 // Must split words exactly as the training script does: runs of [a-z0-9] after lowercasing.
 // (util's tokenize() also drops stopwords and stems, so it cannot be used here.)
-std::vector<std::string> model_words(const std::string& text) {
-  std::vector<std::string> out;
-  std::string cur;
+vector<string> model_words(const string& text) {
+  vector<string> out;
+  string cur;
   for (char c : text) {
     if (c >= 'A' && c <= 'Z') c = static_cast<char>(c - 'A' + 'a');
     if ((c >= 'a' && c <= 'z') || (c >= '0' && c <= '9')) {
@@ -30,8 +32,8 @@ std::vector<std::string> model_words(const std::string& text) {
 
 }  // namespace
 
-bool Classifier::load(const std::string& path, std::string& error) {
-  std::ifstream in(path, std::ios::binary);
+bool Classifier::load(const string& path, string& error) {
+  ifstream in(path, ios::binary);
   if (!in) {
     error = "cannot open " + path;
     return false;
@@ -53,14 +55,14 @@ bool Classifier::load(const std::string& path, std::string& error) {
   return true;
 }
 
-double Classifier::keep_probability(const std::string& headline, const Event& e) const {
+double Classifier::keep_probability(const string& headline, const Event& e) const {
   // Count the known single words and word pairs (ordered map: same sum order every run).
   const auto words = model_words(headline);
-  std::map<std::string, int> counts;
-  for (std::size_t i = 0; i < words.size(); ++i) {
+  map<string, int> counts;
+  for (size_t i = 0; i < words.size(); ++i) {
     if (terms_.count(words[i])) ++counts[words[i]];
     if (i + 1 < words.size()) {
-      const std::string pair = words[i] + " " + words[i + 1];
+      const string pair = words[i] + " " + words[i + 1];
       if (terms_.count(pair)) ++counts[pair];
     }
   }
@@ -68,13 +70,13 @@ double Classifier::keep_probability(const std::string& headline, const Event& e)
   double sum = 0, norm = 0;
   for (const auto& [term, n] : counts) {
     const Term& t = terms_.at(term);
-    const double value = (1.0 + std::log(n)) * t.idf;
+    const double value = (1.0 + log(n)) * t.idf;
     sum += value * t.weight;
     norm += value * value;
   }
-  double z = bias_ + (norm > 0 ? sum / std::sqrt(norm) : 0.0);
-  z += w_publishers_ * std::log1p(e.n_publishers) + w_rank_ * e.rank_score + w_fresh_ * e.fresh_score;
-  return 1.0 / (1.0 + std::exp(-z));
+  double z = bias_ + (norm > 0 ? sum / sqrt(norm) : 0.0);
+  z += w_publishers_ * log1p(e.n_publishers) + w_rank_ * e.rank_score + w_fresh_ * e.fresh_score;
+  return 1.0 / (1.0 + exp(-z));
 }
 
 }  // namespace mt

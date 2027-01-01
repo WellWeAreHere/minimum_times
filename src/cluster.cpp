@@ -4,14 +4,16 @@
 #include <cmath>
 #include <map>
 
+using namespace std;
+
 namespace mt {
 
-void TfIdf::fit(const std::vector<std::vector<std::string>>& docs) {
+void TfIdf::fit(const vector<vector<string>>& docs) {
   ids_.clear();
   idf_.clear();
-  std::vector<int> df;
+  vector<int> df;
   for (const auto& doc : docs) {
-    std::vector<int> seen;
+    vector<int> seen;
     for (const auto& word : doc) {
       auto it = ids_.find(word);
       if (it == ids_.end()) {
@@ -20,18 +22,18 @@ void TfIdf::fit(const std::vector<std::vector<std::string>>& docs) {
       }
       seen.push_back(it->second);
     }
-    std::sort(seen.begin(), seen.end());
-    seen.erase(std::unique(seen.begin(), seen.end()), seen.end());
+    sort(seen.begin(), seen.end());
+    seen.erase(unique(seen.begin(), seen.end()), seen.end());
     for (int id : seen) ++df[id];  // in how many texts does this word appear?
   }
   const double n = static_cast<double>(docs.size());
   idf_.resize(df.size());
-  for (std::size_t i = 0; i < df.size(); ++i)
-    idf_[i] = static_cast<float>(std::log((n + 1.0) / (df[i] + 1.0)) + 1.0);
+  for (size_t i = 0; i < df.size(); ++i)
+    idf_[i] = static_cast<float>(log((n + 1.0) / (df[i] + 1.0)) + 1.0);
 }
 
-SparseVec TfIdf::transform(const std::vector<std::string>& tokens) const {
-  std::map<int, int> counts;  // ordered by id
+SparseVec TfIdf::transform(const vector<string>& tokens) const {
+  map<int, int> counts;  // ordered by id
   for (const auto& word : tokens) {
     auto it = ids_.find(word);
     if (it != ids_.end()) ++counts[it->second];
@@ -39,12 +41,12 @@ SparseVec TfIdf::transform(const std::vector<std::string>& tokens) const {
   SparseVec out;
   double norm = 0;
   for (const auto& [id, count] : counts) {
-    float tf = 1.0f + std::log(static_cast<float>(count));  // damp repeated words
+    float tf = 1.0f + log(static_cast<float>(count));  // damp repeated words
     float w = tf * idf_[id];
     out.v.emplace_back(id, w);
     norm += static_cast<double>(w) * w;
   }
-  norm = std::sqrt(norm);
+  norm = sqrt(norm);
   if (norm > 0)
     for (auto& p : out.v) p.second = static_cast<float>(p.second / norm);
   return out;
@@ -52,7 +54,7 @@ SparseVec TfIdf::transform(const std::vector<std::string>& tokens) const {
 
 double cosine(const SparseVec& a, const SparseVec& b) {
   double dot = 0;
-  std::size_t i = 0, j = 0;
+  size_t i = 0, j = 0;
   while (i < a.v.size() && j < b.v.size()) {
     if (a.v[i].first == b.v[j].first) {
       dot += static_cast<double>(a.v[i].second) * b.v[j].second;
@@ -67,11 +69,11 @@ double cosine(const SparseVec& a, const SparseVec& b) {
   return dot;  // both vectors have length 1, so the dot product is the cosine
 }
 
-std::vector<std::vector<int>> cluster_average_link(std::vector<std::vector<double>> sim,
+vector<vector<int>> cluster_average_link(vector<vector<double>> sim,
                                                    double threshold) {
   const int n = static_cast<int>(sim.size());
-  std::vector<std::vector<int>> groups(n);
-  std::vector<bool> alive(n, true);
+  vector<vector<int>> groups(n);
+  vector<bool> alive(n, true);
   for (int i = 0; i < n; ++i) groups[i] = {i};
 
   for (;;) {
@@ -102,11 +104,11 @@ std::vector<std::vector<int>> cluster_average_link(std::vector<std::vector<doubl
     alive[bj] = false;
   }
 
-  std::vector<std::vector<int>> out;
+  vector<vector<int>> out;
   for (int i = 0; i < n; ++i) {
     if (!alive[i]) continue;
-    std::sort(groups[i].begin(), groups[i].end());
-    out.push_back(std::move(groups[i]));
+    sort(groups[i].begin(), groups[i].end());
+    out.push_back(move(groups[i]));
   }
   return out;
 }

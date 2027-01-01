@@ -6,21 +6,23 @@
 
 #include "model.hpp"
 
+using namespace std;
+
 namespace mt {
 
 class Classifier {
  public:
   // False (with the reason in `error`) if the file is missing or unreadable.
-  bool load(const std::string& path, std::string& error);
+  bool load(const string& path, string& error);
 
   // Probability (0..1) that an event is worth publishing. Needs score_event() to have run.
-  double keep_probability(const std::string& headline, const Event& e) const;
+  double keep_probability(const string& headline, const Event& e) const;
 
  private:
   struct Term {
     double idf = 0, weight = 0;
   };
-  std::unordered_map<std::string, Term> terms_;
+  unordered_map<string, Term> terms_;
   double bias_ = 0, w_publishers_ = 0, w_rank_ = 0, w_fresh_ = 0;
 };
 

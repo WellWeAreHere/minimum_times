@@ -4,16 +4,18 @@
 
 #include "model.hpp"
 
+using namespace std;
+
 namespace mt {
 
 struct Extracted {
-  std::string text;
+  string text;
   TextStatus status = TextStatus::Empty;
-  std::string reason;
+  string reason;
 };
 
 // Pure function (no network): given the page HTML, returns the article text and how good it is.
-Extracted extract_article(const std::string& html);
+Extracted extract_article(const string& html);
 
 // Downloads the page and extracts it. Fills `a.text`, `a.status`, `a.reason`.
 void fetch_article_text(Article& a);

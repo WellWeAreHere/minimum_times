@@ -5,13 +5,15 @@
 #include "config.hpp"
 #include "model.hpp"
 
+using namespace std;
+
 namespace mt {
 
 struct Options {
-  std::string out_dir = "docs";
-  std::string log_dir = "data/logs";
-  std::string model_path = "data/model.json";  // keep/discard classifier
-  std::string date;              // YYYY-MM-DD; empty = today in India
+  string out_dir = "docs";
+  string log_dir = "data/logs";
+  string model_path = "data/model.json";  // keep/discard classifier
+  string date;              // YYYY-MM-DD; empty = today in India
   bool use_ai = true;            // false = extractive summaries only
   int max_per_feed = 1000;       // upper limit per feed (each feed also has its own limit)
 };
@@ -23,10 +25,10 @@ int run_pipeline(const Options& options);
 // ---- pieces exposed so they can be tested without the network ----
 
 // Groups articles of one scope into events. Returns events whose `articles` index into `all`.
-std::vector<Event> build_events(const std::vector<Article>& all, const std::string& scope);
+vector<Event> build_events(const vector<Article>& all, const string& scope);
 
 // Drops events too similar to ones in earlier editions. Returns the ids dropped.
-std::vector<std::string> drop_repeats(std::vector<PublishedEvent>& events,
-                                      const std::vector<Edition>& previous, double threshold);
+vector<string> drop_repeats(vector<PublishedEvent>& events,
+                                      const vector<Edition>& previous, double threshold);
 
 }  // namespace mt

@@ -11,25 +11,27 @@
 #include "config.hpp"
 #include "util.hpp"
 
-namespace fs = std::filesystem;
+using namespace std;
+
+namespace fs = filesystem;
 using nlohmann::json;
 
 namespace mt {
 
 namespace {
 
-const char* kScopeLabel(const std::string& scope) {
+const char* kScopeLabel(const string& scope) {
   return scope == "national" ? "NATIONAL \xE2\x80\x94 INDIA" : "INTERNATIONAL";
 }
 
-std::string category_label(const std::string& c) {
+string category_label(const string& c) {
   if (c == "science") return "SCIENCE &amp; TECHNOLOGY";
-  std::string up = c;
-  for (auto& ch : up) ch = static_cast<char>(std::toupper(static_cast<unsigned char>(ch)));
+  string up = c;
+  for (auto& ch : up) ch = static_cast<char>(toupper(static_cast<unsigned char>(ch)));
   return html_escape(up);
 }
 
-std::string short_time(const std::string& iso) {
+string short_time(const string& iso) {
   if (iso.size() < 16) return iso;
   return iso.substr(0, 10) + " " + iso.substr(11, 5) + " UTC";
 }
@@ -98,12 +100,12 @@ footer a{color:var(--fg)}
 #sc-international:checked ~ .page .menu-national{display:none}
 )CSS";
 
-std::string control_css() {
-  std::ostringstream css;
+string control_css() {
+  ostringstream css;
   // Each tab (National / International) has its own set of category checkboxes.
   for (const auto& scope : cfg::SCOPES) {
     for (const auto& c : cfg::CATEGORIES) {
-      const std::string id = "cat-" + scope + "-" + c;
+      const string id = "cat-" + scope + "-" + c;
       css << "#" << id << ":not(:checked) ~ .page #scope-" << scope << " .sec-" << c
           << "{display:none}\n";
       css << "#" << id << ":checked ~ .page label[for=" << id
@@ -119,8 +121,8 @@ std::string control_css() {
   return css.str();
 }
 
-std::string page_head(const std::string& title) {
-  std::ostringstream h;
+string page_head(const string& title) {
+  ostringstream h;
   h << "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
     << "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
     << "<title>" << html_escape(title) << "</title><style>" << kStyle << control_css()
@@ -153,9 +155,9 @@ const char* kPrefsJs = R"JS((function () {
 })();
 )JS";
 
-void write_file(const fs::path& path, const std::string& content) {
+void write_file(const fs::path& path, const string& content) {
   fs::create_directories(path.parent_path());
-  std::ofstream out(path, std::ios::binary);
+  ofstream out(path, ios::binary);
   out << content;
 }
 
@@ -200,13 +202,13 @@ Edition edition_from_json(const json& j) {
     ev.ai = item.value("ai", false);
     for (const auto& s : item.value("sources", json::array()))
       ev.sources.push_back({s.value("url", ""), s.value("publisher", "")});
-    e.events.push_back(std::move(ev));
+    e.events.push_back(move(ev));
   }
   return e;
 }
 
-std::string render_edition_html(const Edition& e, const std::string& root) {
-  std::ostringstream h;
+string render_edition_html(const Edition& e, const string& root) {
+  ostringstream h;
   h << page_head("Minimum Times \xE2\x80\x94 " + e.date);
   h << "<body>\n"
     << "<input type=\"radio\" name=\"scope\" id=\"sc-national\" class=\"ctl\" checked>\n"
@@ -283,8 +285,8 @@ std::string render_edition_html(const Edition& e, const std::string& root) {
   return h.str();
 }
 
-std::string render_archive_html(const std::vector<std::string>& dates_desc) {
-  std::ostringstream h;
+string render_archive_html(const vector<string>& dates_desc) {
+  ostringstream h;
   h << page_head("Minimum Times \xE2\x80\x94 Archive");
   h << "<body><div class=\"page\"><div class=\"wrap\"><header class=\"top\"><div>"
     << "<h1>MINIMUM TIMES</h1><p class=\"tag\">Past editions</p></div>"
@@ -297,40 +299,40 @@ std::string render_archive_html(const std::vector<std::string>& dates_desc) {
   return h.str();
 }
 
-std::vector<std::string> list_edition_dates(const std::string& out_dir) {
-  std::vector<std::string> dates;
+vector<string> list_edition_dates(const string& out_dir) {
+  vector<string> dates;
   fs::path dir = fs::path(out_dir) / "data";
-  std::error_code ec;
+  error_code ec;
   if (!fs::exists(dir, ec)) return dates;
   for (const auto& entry : fs::directory_iterator(dir, ec)) {
     if (entry.path().extension() != ".json") continue;
-    std::string stem = entry.path().stem().string();
+    string stem = entry.path().stem().string();
     if (valid_date(stem)) dates.push_back(stem);
   }
-  std::sort(dates.begin(), dates.end(), std::greater<>());
+  sort(dates.begin(), dates.end(), greater<>());
   return dates;
 }
 
-static std::optional<Edition> load_edition(const std::string& out_dir, const std::string& date) {
-  std::ifstream in(fs::path(out_dir) / "data" / (date + ".json"), std::ios::binary);
-  if (!in) return std::nullopt;
+static optional<Edition> load_edition(const string& out_dir, const string& date) {
+  ifstream in(fs::path(out_dir) / "data" / (date + ".json"), ios::binary);
+  if (!in) return nullopt;
   json j = json::parse(in, nullptr, false);
-  if (j.is_discarded()) return std::nullopt;
+  if (j.is_discarded()) return nullopt;
   return edition_from_json(j);
 }
 
-std::vector<Edition> load_recent_editions(const std::string& out_dir, const std::string& date,
+vector<Edition> load_recent_editions(const string& out_dir, const string& date,
                                           int count) {
-  std::vector<Edition> out;
+  vector<Edition> out;
   for (const auto& d : list_edition_dates(out_dir)) {
     if (d >= date) continue;
-    if (auto e = load_edition(out_dir, d)) out.push_back(std::move(*e));
+    if (auto e = load_edition(out_dir, d)) out.push_back(move(*e));
     if (static_cast<int>(out.size()) >= count) break;
   }
   return out;
 }
 
-void write_site(const std::string& out_dir, const Edition& e) {
+void write_site(const string& out_dir, const Edition& e) {
   fs::path root(out_dir);
   write_file(root / "data" / (e.date + ".json"), edition_to_json(e).dump(2) + "\n");
   write_file(root / "editions" / (e.date + ".html"), render_edition_html(e, "../"));
@@ -344,7 +346,7 @@ void write_site(const std::string& out_dir, const Edition& e) {
   write_file(root / "prefs.js", kPrefsJs);
 }
 
-int rerender_site(const std::string& out_dir) {
+int rerender_site(const string& out_dir) {
   fs::path root(out_dir);
   auto dates = list_edition_dates(out_dir);
   for (const auto& d : dates) {

@@ -8,8 +8,10 @@
 #include "render.hpp"
 #include "util.hpp"
 
+using namespace std;
+
 static void usage() {
-  std::cout << "minimum_times [options]\n"
+  cout << "minimum_times [options]\n"
                "  --out DIR           where to write the site        (default: docs)\n"
                "  --log-dir DIR       where to write the run log     (default: data/logs)\n"
                "  --model FILE        keep/discard classifier      (default: data/model.json)\n"
@@ -24,11 +26,11 @@ int main(int argc, char** argv) {
   mt::Options options;
   bool rerender_only = false;
   for (int i = 1; i < argc; ++i) {
-    std::string arg = argv[i];
-    auto value = [&]() -> std::string {
+    string arg = argv[i];
+    auto value = [&]() -> string {
       if (i + 1 >= argc) {
-        std::cerr << "Missing value for " << arg << "\n";
-        std::exit(2);
+        cerr << "Missing value for " << arg << "\n";
+        exit(2);
       }
       return argv[++i];
     };
@@ -38,10 +40,10 @@ int main(int argc, char** argv) {
     else if (arg == "--date") options.date = value();
     else if (arg == "--no-ai") options.use_ai = false;
     else if (arg == "--rerender") rerender_only = true;
-    else if (arg == "--max-per-feed") options.max_per_feed = std::atoi(value().c_str());
+    else if (arg == "--max-per-feed") options.max_per_feed = atoi(value().c_str());
     else if (arg == "--help" || arg == "-h") { usage(); return 0; }
     else {
-      std::cerr << "Unknown option: " << arg << "\n";
+      cerr << "Unknown option: " << arg << "\n";
       usage();
       return 2;
     }
@@ -50,7 +52,7 @@ int main(int argc, char** argv) {
 
   if (rerender_only) {  // rebuild pages from saved data: no network, no key needed
     int n = mt::rerender_site(options.out_dir);
-    std::cout << "Rebuilt " << n << " edition page(s) in " << options.out_dir << "/\n";
+    cout << "Rebuilt " << n << " edition page(s) in " << options.out_dir << "/\n";
     return n > 0 ? 0 : 1;
   }
 

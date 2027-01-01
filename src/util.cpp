@@ -10,29 +10,31 @@
 #include <set>
 #include <sstream>
 
+using namespace std;
+
 namespace mt {
 
 // ---------------------------------------------------------------- strings
 
-std::string to_lower(std::string s) {
-  for (auto& c : s) c = static_cast<char>(std::tolower(static_cast<unsigned char>(c)));
+string to_lower(string s) {
+  for (auto& c : s) c = static_cast<char>(tolower(static_cast<unsigned char>(c)));
   return s;
 }
 
-std::string trim(const std::string& s) {
-  std::size_t b = 0, e = s.size();
-  while (b < e && std::isspace(static_cast<unsigned char>(s[b]))) ++b;
-  while (e > b && std::isspace(static_cast<unsigned char>(s[e - 1]))) --e;
+string trim(const string& s) {
+  size_t b = 0, e = s.size();
+  while (b < e && isspace(static_cast<unsigned char>(s[b]))) ++b;
+  while (e > b && isspace(static_cast<unsigned char>(s[e - 1]))) --e;
   return s.substr(b, e - b);
 }
 
-std::string collapse_ws(const std::string& s) {
-  std::string out;
+string collapse_ws(const string& s) {
+  string out;
   out.reserve(s.size());
   bool space = false;
   for (unsigned char c : s) {
     // Treat the UTF-8 non-breaking space (C2 A0) as whitespace too.
-    if (std::isspace(c)) {
+    if (isspace(c)) {
       space = true;
     } else {
       if (space && !out.empty()) out.push_back(' ');
@@ -41,25 +43,25 @@ std::string collapse_ws(const std::string& s) {
     }
   }
   // Replace NBSP sequences left behind.
-  std::string::size_type p;
-  while ((p = out.find("\xC2\xA0")) != std::string::npos) out.replace(p, 2, " ");
+  string::size_type p;
+  while ((p = out.find("\xC2\xA0")) != string::npos) out.replace(p, 2, " ");
   return out;
 }
 
-std::vector<std::string> split_words(const std::string& s) {
-  std::vector<std::string> out;
-  std::istringstream in(s);
-  std::string w;
+vector<string> split_words(const string& s) {
+  vector<string> out;
+  istringstream in(s);
+  string w;
   while (in >> w) out.push_back(w);
   return out;
 }
 
-int word_count(const std::string& s) { return static_cast<int>(split_words(s).size()); }
+int word_count(const string& s) { return static_cast<int>(split_words(s).size()); }
 
-std::string limit_words(const std::string& s, int max_words) {
+string limit_words(const string& s, int max_words) {
   auto words = split_words(s);
   if (static_cast<int>(words.size()) <= max_words) return collapse_ws(s);
-  std::string out;
+  string out;
   for (int i = 0; i < max_words; ++i) {
     if (i) out += ' ';
     out += words[i];
@@ -67,8 +69,8 @@ std::string limit_words(const std::string& s, int max_words) {
   return out;
 }
 
-std::string html_escape(const std::string& s) {
-  std::string out;
+string html_escape(const string& s) {
+  string out;
   out.reserve(s.size());
   for (char c : s) {
     switch (c) {
@@ -83,14 +85,14 @@ std::string html_escape(const std::string& s) {
   return out;
 }
 
-std::string html_unescape(const std::string& s) {
-  std::string out;
-  for (std::size_t i = 0; i < s.size(); ++i) {
+string html_unescape(const string& s) {
+  string out;
+  for (size_t i = 0; i < s.size(); ++i) {
     if (s[i] != '&') { out.push_back(s[i]); continue; }
     auto semi = s.find(';', i);
-    if (semi == std::string::npos || semi - i > 8) { out.push_back(s[i]); continue; }
-    std::string ent = s.substr(i + 1, semi - i - 1);
-    std::string rep;
+    if (semi == string::npos || semi - i > 8) { out.push_back(s[i]); continue; }
+    string ent = s.substr(i + 1, semi - i - 1);
+    string rep;
     if (ent == "amp") rep = "&";
     else if (ent == "lt") rep = "<";
     else if (ent == "gt") rep = ">";
@@ -99,9 +101,9 @@ std::string html_unescape(const std::string& s) {
     else if (ent == "nbsp") rep = " ";
     else if (!ent.empty() && ent[0] == '#') {
       long code = ent.size() > 1 && (ent[1] == 'x' || ent[1] == 'X')
-                      ? std::strtol(ent.c_str() + 2, nullptr, 16)
-                      : std::strtol(ent.c_str() + 1, nullptr, 10);
-      if (code > 0 && code < 0x80) rep = std::string(1, static_cast<char>(code));
+                      ? strtol(ent.c_str() + 2, nullptr, 16)
+                      : strtol(ent.c_str() + 1, nullptr, 10);
+      if (code > 0 && code < 0x80) rep = string(1, static_cast<char>(code));
       else if (code >= 0x80 && code < 0x800) {
         rep.push_back(static_cast<char>(0xC0 | (code >> 6)));
         rep.push_back(static_cast<char>(0x80 | (code & 0x3F)));
@@ -118,21 +120,21 @@ std::string html_unescape(const std::string& s) {
   return out;
 }
 
-bool starts_with(const std::string& s, const std::string& p) {
+bool starts_with(const string& s, const string& p) {
   return s.size() >= p.size() && s.compare(0, p.size(), p) == 0;
 }
-bool ends_with(const std::string& s, const std::string& p) {
+bool ends_with(const string& s, const string& p) {
   return s.size() >= p.size() && s.compare(s.size() - p.size(), p.size(), p) == 0;
 }
-bool contains(const std::string& s, const std::string& part) {
-  return s.find(part) != std::string::npos;
+bool contains(const string& s, const string& part) {
+  return s.find(part) != string::npos;
 }
 
-std::vector<std::string> split_sentences(const std::string& text) {
-  std::vector<std::string> out;
-  std::string cur;
-  const std::string t = collapse_ws(text);
-  for (std::size_t i = 0; i < t.size(); ++i) {
+vector<string> split_sentences(const string& text) {
+  vector<string> out;
+  string cur;
+  const string t = collapse_ws(text);
+  for (size_t i = 0; i < t.size(); ++i) {
     cur.push_back(t[i]);
     char c = t[i];
     if (c != '.' && c != '!' && c != '?') continue;
@@ -140,34 +142,34 @@ std::vector<std::string> split_sentences(const std::string& text) {
     bool boundary = end_of_text;
     if (!end_of_text && t[i + 1] == ' ') {
       // Look at the next visible character: a new sentence starts with a capital, digit or quote.
-      std::size_t j = i + 2;
+      size_t j = i + 2;
       while (j < t.size() && (t[j] == '"' || t[j] == '\'')) ++j;
-      boundary = j < t.size() && (std::isupper(static_cast<unsigned char>(t[j])) ||
-                                  std::isdigit(static_cast<unsigned char>(t[j])));
+      boundary = j < t.size() && (isupper(static_cast<unsigned char>(t[j])) ||
+                                  isdigit(static_cast<unsigned char>(t[j])));
       if (boundary && c == '.') {
         // Avoid cutting after short abbreviations like "Mr." or "U.S." or "No.".
-        std::size_t k = cur.size() - 1;  // index of '.'
-        std::size_t b = k;
+        size_t k = cur.size() - 1;  // index of '.'
+        size_t b = k;
         while (b > 0 && cur[b - 1] != ' ') --b;
-        std::string word = cur.substr(b, k - b);
+        string word = cur.substr(b, k - b);
         if (word.size() == 1 || contains(word, ".") || word == "Mr" || word == "Mrs" ||
             word == "Dr" || word == "Ms" || word == "St" || word == "No")
           boundary = false;
       }
     }
     if (boundary) {
-      std::string s = trim(cur);
+      string s = trim(cur);
       if (!s.empty()) out.push_back(s);
       cur.clear();
     }
   }
-  std::string s = trim(cur);
+  string s = trim(cur);
   if (!s.empty()) out.push_back(s);
   return out;
 }
 
-static const std::set<std::string>& stopwords() {
-  static const std::set<std::string> w = {
+static const set<string>& stopwords() {
+  static const set<string> w = {
       "the", "and", "for", "with", "from", "that", "this", "was", "were", "are", "has", "have",
       "had", "his", "her", "its", "their", "they", "them", "she", "him", "who", "whom", "will",
       "would", "could", "should", "can", "not", "but", "also", "after", "before", "over", "into",
@@ -181,13 +183,13 @@ static const std::set<std::string>& stopwords() {
   return w;
 }
 
-std::vector<std::string> tokenize(const std::string& text) {
-  std::vector<std::string> out;
-  std::string cur;
+vector<string> tokenize(const string& text) {
+  vector<string> out;
+  string cur;
   auto flush = [&] {
     if (cur.empty()) return;
-    bool numeric = std::all_of(cur.begin(), cur.end(),
-                               [](unsigned char c) { return std::isdigit(c); });
+    bool numeric = all_of(cur.begin(), cur.end(),
+                               [](unsigned char c) { return isdigit(c); });
     bool keep = numeric ? cur.size() >= 2 : (cur.size() >= 3 && !stopwords().count(cur));
     if (keep) {
       // Very light stemming: "wickets"->"wicket", "elections"->"election".
@@ -198,8 +200,8 @@ std::vector<std::string> tokenize(const std::string& text) {
     cur.clear();
   };
   for (unsigned char c : text) {
-    if (std::isalnum(c)) {
-      cur.push_back(static_cast<char>(std::tolower(c)));
+    if (isalnum(c)) {
+      cur.push_back(static_cast<char>(tolower(c)));
     } else {
       flush();
     }
@@ -210,28 +212,28 @@ std::vector<std::string> tokenize(const std::string& text) {
 
 // ---------------------------------------------------------------- URLs
 
-std::string host_of(const std::string& url) {
+string host_of(const string& url) {
   auto p = url.find("://");
-  if (p == std::string::npos) return "";
-  std::size_t b = p + 3;
-  std::size_t e = url.find_first_of("/?#:", b);
-  std::string host = to_lower(url.substr(b, e == std::string::npos ? std::string::npos : e - b));
+  if (p == string::npos) return "";
+  size_t b = p + 3;
+  size_t e = url.find_first_of("/?#:", b);
+  string host = to_lower(url.substr(b, e == string::npos ? string::npos : e - b));
   // Drop any user@ prefix, then a leading www.
   auto at = host.find('@');
-  if (at != std::string::npos) host = host.substr(at + 1);
+  if (at != string::npos) host = host.substr(at + 1);
   if (starts_with(host, "www.")) host = host.substr(4);
   return host;
 }
 
-bool is_http_url(const std::string& url) {
+bool is_http_url(const string& url) {
   return starts_with(url, "http://") || starts_with(url, "https://");
 }
 
-std::string url_encode(const std::string& s) {
+string url_encode(const string& s) {
   static const char* hex = "0123456789ABCDEF";
-  std::string out;
+  string out;
   for (unsigned char c : s) {
-    if (std::isalnum(c) || c == '-' || c == '_' || c == '.' || c == '~') {
+    if (isalnum(c) || c == '-' || c == '_' || c == '.' || c == '~') {
       out.push_back(static_cast<char>(c));
     } else {
       out.push_back('%');
@@ -242,8 +244,8 @@ std::string url_encode(const std::string& s) {
   return out;
 }
 
-std::string base64url_decode(const std::string& s) {
-  std::string out;
+string base64url_decode(const string& s) {
+  string out;
   int val = 0, bits = -8;
   for (unsigned char c : s) {
     int d;
@@ -263,11 +265,11 @@ std::string base64url_decode(const std::string& s) {
   return out;
 }
 
-std::string strip_publisher_suffix(const std::string& title) {
-  std::string t = collapse_ws(title);
+string strip_publisher_suffix(const string& title) {
+  string t = collapse_ws(title);
   for (const char* sep : {" - ", " | ", " \xE2\x80\x93 "}) {
     auto p = t.rfind(sep);
-    if (p != std::string::npos && p > 15 && t.size() - p <= 45) {
+    if (p != string::npos && p > 15 && t.size() - p <= 45) {
       return trim(t.substr(0, p));
     }
   }
@@ -299,93 +301,93 @@ static void civil_from_days(long long z, int& y, unsigned& m, unsigned& d) {
   y = static_cast<int>(yy + (m <= 2));
 }
 
-std::time_t parse_rfc822(const std::string& s) {
+time_t parse_rfc822(const string& s) {
   static const char* months[] = {"Jan", "Feb", "Mar", "Apr", "May", "Jun",
                                  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
   int day, year, hh, mm, ss = 0;
   char mon[4] = {0};
-  const char* p = std::strchr(s.c_str(), ',');
+  const char* p = strchr(s.c_str(), ',');
   p = p ? p + 1 : s.c_str();
-  if (std::sscanf(p, " %d %3s %d %d:%d:%d", &day, mon, &year, &hh, &mm, &ss) < 5) return 0;
+  if (sscanf(p, " %d %3s %d %d:%d:%d", &day, mon, &year, &hh, &mm, &ss) < 5) return 0;
   int mi = -1;
   for (int i = 0; i < 12; ++i)
-    if (std::strncmp(mon, months[i], 3) == 0) mi = i;
+    if (strncmp(mon, months[i], 3) == 0) mi = i;
   if (mi < 0) return 0;
   long long days = days_from_civil(year, static_cast<unsigned>(mi + 1), static_cast<unsigned>(day));
   long long t = days * 86400 + hh * 3600 + mm * 60 + ss;
   // Offsets such as "+0530" are rare in Google feeds (they use GMT); handle the numeric form.
   auto z = s.find_last_of("+-");
-  if (z != std::string::npos && z + 5 == s.size() - 0 && z > 10) {
-    int off = std::atoi(s.c_str() + z + 1);
+  if (z != string::npos && z + 5 == s.size() - 0 && z > 10) {
+    int off = atoi(s.c_str() + z + 1);
     int secs = (off / 100) * 3600 + (off % 100) * 60;
     t += (s[z] == '+') ? -secs : secs;
   }
-  return static_cast<std::time_t>(t);
+  return static_cast<time_t>(t);
 }
 
-std::string format_iso(std::time_t t) {
+string format_iso(time_t t) {
   long long days = static_cast<long long>(t) / 86400;
   long long rem = static_cast<long long>(t) % 86400;
   if (rem < 0) { rem += 86400; --days; }
   int y; unsigned m, d;
   civil_from_days(days, y, m, d);
   char buf[32];
-  std::snprintf(buf, sizeof buf, "%04d-%02u-%02uT%02d:%02d:%02dZ", y, m, d,
+  snprintf(buf, sizeof buf, "%04d-%02u-%02uT%02d:%02d:%02dZ", y, m, d,
                 static_cast<int>(rem / 3600), static_cast<int>(rem % 3600 / 60),
                 static_cast<int>(rem % 60));
   return buf;
 }
 
-std::string today_ist() {
-  long long t = static_cast<long long>(std::time(nullptr)) + 19800;  // UTC+5:30
+string today_ist() {
+  long long t = static_cast<long long>(time(nullptr)) + 19800;  // UTC+5:30
   int y; unsigned m, d;
   civil_from_days(t / 86400, y, m, d);
   char buf[16];
-  std::snprintf(buf, sizeof buf, "%04d-%02u-%02u", y, m, d);
+  snprintf(buf, sizeof buf, "%04d-%02u-%02u", y, m, d);
   return buf;
 }
 
-bool valid_date(const std::string& ymd) {
+bool valid_date(const string& ymd) {
   int y, m, d;
-  if (ymd.size() != 10 || std::sscanf(ymd.c_str(), "%4d-%2d-%2d", &y, &m, &d) != 3) return false;
+  if (ymd.size() != 10 || sscanf(ymd.c_str(), "%4d-%2d-%2d", &y, &m, &d) != 3) return false;
   if (ymd[4] != '-' || ymd[7] != '-' || m < 1 || m > 12 || d < 1 || d > 31) return false;
   return true;
 }
 
-std::string format_date_long(const std::string& ymd) {
+string format_date_long(const string& ymd) {
   static const char* months[] = {"January", "February", "March", "April", "May", "June", "July",
                                  "August", "September", "October", "November", "December"};
   static const char* days[] = {"Sunday", "Monday", "Tuesday", "Wednesday",
                                "Thursday", "Friday", "Saturday"};
   int y, m, d;
   if (!valid_date(ymd)) return ymd;
-  std::sscanf(ymd.c_str(), "%4d-%2d-%2d", &y, &m, &d);
+  sscanf(ymd.c_str(), "%4d-%2d-%2d", &y, &m, &d);
   long long n = days_from_civil(y, static_cast<unsigned>(m), static_cast<unsigned>(d));
   int wd = static_cast<int>(((n % 7) + 11) % 7);  // 1970-01-01 was a Thursday (4)
   char buf[64];
-  std::snprintf(buf, sizeof buf, "%s, %d %s %d", days[wd], d, months[m - 1], y);
+  snprintf(buf, sizeof buf, "%s, %d %s %d", days[wd], d, months[m - 1], y);
   return buf;
 }
 
-int load_env_file(const std::string& path) {
-  std::ifstream in(path);
+int load_env_file(const string& path) {
+  ifstream in(path);
   if (!in) return 0;
   int set_count = 0;
-  std::string line;
-  while (std::getline(in, line)) {
+  string line;
+  while (getline(in, line)) {
     line = trim(line);
     if (line.empty() || line[0] == '#') continue;
     if (starts_with(line, "export ")) line = trim(line.substr(7));
     auto eq = line.find('=');
-    if (eq == std::string::npos || eq == 0) continue;
-    std::string key = trim(line.substr(0, eq));
-    std::string value = trim(line.substr(eq + 1));
+    if (eq == string::npos || eq == 0) continue;
+    string key = trim(line.substr(0, eq));
+    string value = trim(line.substr(eq + 1));
     if (value.size() >= 2 && ((value.front() == '"' && value.back() == '"') ||
                               (value.front() == '\'' && value.back() == '\''))) {
       value = value.substr(1, value.size() - 2);
     }
     if (key.empty() || value.empty()) continue;
-    const char* existing = std::getenv(key.c_str());
+    const char* existing = getenv(key.c_str());
     if (existing && *existing) continue;  // a real environment variable wins over the file
 #ifdef _WIN32
     _putenv_s(key.c_str(), value.c_str());

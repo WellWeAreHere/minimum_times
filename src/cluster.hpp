@@ -13,31 +13,33 @@
 #include <utility>
 #include <vector>
 
+using namespace std;
+
 namespace mt {
 
 // A text as (word id, weight) pairs, sorted by id and scaled to length 1.
 struct SparseVec {
-  std::vector<std::pair<int, float>> v;
+  vector<pair<int, float>> v;
 };
 
 class TfIdf {
  public:
   // Learns word rarity from a set of tokenized texts.
-  void fit(const std::vector<std::vector<std::string>>& docs);
+  void fit(const vector<vector<string>>& docs);
   // Turns one tokenized text into a vector (words unseen during fit are ignored).
-  SparseVec transform(const std::vector<std::string>& tokens) const;
-  std::size_t vocabulary_size() const { return ids_.size(); }
+  SparseVec transform(const vector<string>& tokens) const;
+  size_t vocabulary_size() const { return ids_.size(); }
 
  private:
-  std::unordered_map<std::string, int> ids_;
-  std::vector<float> idf_;
+  unordered_map<string, int> ids_;
+  vector<float> idf_;
 };
 
 double cosine(const SparseVec& a, const SparseVec& b);
 
 // Average-link clustering over a precomputed similarity matrix (n x n, symmetric).
 // Returns groups of indices. Every index appears in exactly one group.
-std::vector<std::vector<int>> cluster_average_link(std::vector<std::vector<double>> sim,
+vector<vector<int>> cluster_average_link(vector<vector<double>> sim,
                                                    double threshold);
 
 }  // namespace mt

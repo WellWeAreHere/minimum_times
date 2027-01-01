@@ -5,34 +5,36 @@
 
 #include "util.hpp"
 
+using namespace std;
+
 namespace mt {
 
 namespace {
 
-std::string link_key(const std::string& link) { return link.substr(0, link.find('?')); }
+string link_key(const string& link) { return link.substr(0, link.find('?')); }
 
 // Google puts its own story cluster in the description as a list:
 //   <li><a href="LINK">Title</a>&nbsp;&nbsp;<font color="#6f6f6f">Outlet</font></li>
-std::vector<RssRelated> parse_related(const std::string& description, const std::string& own_link) {
-  static const std::regex entry(R"re(<a href="([^"]+)"[^>]*>(.*?)</a>(?:&nbsp;|\s)*<font[^>]*>(.*?)</font>)re",
-                                std::regex::icase);
-  std::vector<RssRelated> out;
-  const std::string& html = description;  // the XML parser already turned it into plain HTML
-  for (auto it = std::sregex_iterator(html.begin(), html.end(), entry); it != std::sregex_iterator(); ++it) {
+vector<RssRelated> parse_related(const string& description, const string& own_link) {
+  static const regex entry(R"re(<a href="([^"]+)"[^>]*>(.*?)</a>(?:&nbsp;|\s)*<font[^>]*>(.*?)</font>)re",
+                                regex::icase);
+  vector<RssRelated> out;
+  const string& html = description;  // the XML parser already turned it into plain HTML
+  for (auto it = sregex_iterator(html.begin(), html.end(), entry); it != sregex_iterator(); ++it) {
     RssRelated r;
     r.link = html_unescape((*it)[1]);
     r.title = collapse_ws(html_unescape((*it)[2]));
     r.source_name = collapse_ws(html_unescape((*it)[3]));
     if (r.link.empty() || link_key(r.link) == link_key(own_link)) continue;
-    out.push_back(std::move(r));
+    out.push_back(move(r));
   }
   return out;
 }
 
 }  // namespace
 
-std::vector<RssItem> parse_rss(const std::string& xml, int max_items) {
-  std::vector<RssItem> items;
+vector<RssItem> parse_rss(const string& xml, int max_items) {
+  vector<RssItem> items;
   pugi::xml_document doc;
   if (!doc.load_buffer(xml.data(), xml.size())) return items;
 
@@ -47,7 +49,7 @@ std::vector<RssItem> parse_rss(const std::string& xml, int max_items) {
     item.source_name = source.text().as_string();
     item.source_url = source.attribute("url").as_string();
     item.related = parse_related(node.child_value("description"), item.link);
-    if (!item.title.empty() && !item.link.empty()) items.push_back(std::move(item));
+    if (!item.title.empty() && !item.link.empty()) items.push_back(move(item));
   }
   return items;
 }

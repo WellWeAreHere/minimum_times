@@ -9,8 +9,9 @@ grades them, summarizes the best ones and writes a static website (`docs/`).
    the US, UK, Australia and South Africa editions. Each Google item also lists the same story from
    other outlets; those become extra articles of one event.
 2. **Extract** – resolve the real publisher URL and pull the article text. Blocked, empty or too
-   short pages are skipped and logged.
-3. **Group** – TF-IDF similarity merges articles about the same event.
+   short pages are logged; such articles still count as outlets in their Google group, but their
+   headlines are not used.
+3. **Group** – TF-IDF similarity of the article text (not headlines) merges articles about the same event.
 4. **Summarize** (the only AI step) – every event with text and 2+ outlets gets micro (20 words),
    normal (40) and extended (150) summaries from NVIDIA's API. Rule checks reject over-long text,
    "this article…" phrasing and any number not in the sources. On failure, or without a key, real
@@ -18,9 +19,10 @@ grades them, summarizes the best ones and writes a static website (`docs/`).
 5. **Score** (no AI service) – a small logistic regression (`data/model.json`) reads the headline,
    outlet count, Google rank and freshness and gives a keep probability. Local stories are demoted
    and categories are fixed with keyword lists.
-6. **Rank** – events under 0.2 and repeats of the last two editions are dropped, each category keeps
+6. **Rank** – the AI scores the summaries 1–10 in batches of 25, with a separate prompt per category (`src/config.hpp`), and stories are ordered by that score,
+   with the classifier probability as tie-break and backup. Events under 0.2 and repeats of the last two editions are dropped, each category keeps
    its best 4, then the site and a log of every candidate are written. **For now `SHOW_ALL` in
-   `src/config.hpp` is on:** every summarized event is published, ordered by probability, and nothing
+   `src/config.hpp` is on:** every summarized event is published, ordered by those scores, and nothing
    in this step is dropped.
 
 ## Build and run
